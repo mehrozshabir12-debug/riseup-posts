@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-28-kuwait-drone-attack-pakistani-injured",
+  "type": "news",
+  "headline": "Prime Minister Shehbaz Sharif on Saturday condemned Thursday's drone attack on Kuwait that killed two Italian technicians and injured a Kuwaiti and a Pakistani national; doctors say the Pakistani is in stable condition and the Pakistani embassy is assisting him, Dawn reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2047684/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national",
+      "published_at": "2026-11-28T19:28:43+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d2d78150-6cd5-47f1-ad6f-e00067c0a30f/483ad19d-ae68-47c0-9621-4d6736b9fbc3/Realistic_photo_of_a_modern_hospital_ward_in_Kuwait_at_night.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDFjMWQwZjEzYTdlZjM1OSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NTk3NjE3N30.Rg7goCClflPKhZi4pOP_obDXzbKAmClneL5RlUHI6Z0",
+    "head1": "Kuwait Drone Hamla",
+    "head2_hl": "Pakistani",
+    "head2": "Zakhmi",
+    "kicker": "PM Shehbaz Ki Mazammat",
+    "desc": "Doctors ke mutabiq Pakistani shehri ki halat stable hai",
+    "source": "Dawn",
+    "date": "28 NOV 2026"
+  },
+  "caption": "Kuwait par drone hamle mein ek Pakistani bhi zakhmi! 🇵🇰\nDawn ke mutabiq Prime Minister Shehbaz Sharif ne Saturday ko Kuwait par haaliya drone hamle ki sakht mazammat ki. Thursday ko hone wale is hamle mein 2 Italian technicians jaan se gaye, jabke Kuwait ki wazarat-e-kharja ke mutabiq ek Kuwaiti aur ek Pakistani shehri zakhmi hue. Doctors ke mutabiq Pakistani shehri ki halat stable hai, aur PM ne kaha ke Kuwait mein Pakistani embassy Kuwaiti hukaam se rabte mein hai aur zakhmi shehri ki har mumkin madad kar rahi hai.\nKya aap ke ghar ka koi fard Gulf mein kaam karta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Kuwait #OverseasPakistanis #ShehbazSharif #PakistanNews",
+  "tiktok_title": "Kuwait par drone hamla: ek Pakistani zakhmi, PM Shehbaz ki mazammat",
+  "publish": {
+    "slot": "2026-11-28T23:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
