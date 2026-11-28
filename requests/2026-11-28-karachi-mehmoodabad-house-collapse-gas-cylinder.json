@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder",
+  "type": "news",
+  "headline": "Two people were injured with burns when a two-storey house collapsed after an apparent gas cylinder explosion near Mehmoodabad's Ambala Bakery in Karachi on Saturday evening, and the Karachi commissioner announced a city-wide campaign from Sunday against unsafe gas cylinders, Dawn reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+      "published_at": "2026-11-28T19:48:07+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/16a3e877-4496-4d66-ad37-7345f284ef1b/d10de571-2008-4412-8b5e-1e4c06333a83/Realistic_news_photo_at_dusk_in_a_crowded_residential_street.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzdkMzQ2OGM5NTFiODc4YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjAxNjE0MH0.cVvQ5PL9QBA4U9unYPZfWMEQ_9Aw5lnPXywKzkCkGi4",
+    "head1": "Karachi Mein Ghar",
+    "head2_hl": "Gir Gaya",
+    "head2": "",
+    "kicker": "Gas Cylinder Dhamaka",
+    "desc": "Mehmoodabad mein 2 log jhulas kar zakhmi hue",
+    "source": "Dawn",
+    "date": "28 NOV 2026"
+  },
+  "caption": "Karachi mein gas cylinder dhamake ke baad do manzila ghar gir gaya! ⚠️\nDawn ke mutabiq Saturday ki shaam Mehmoodabad mein Ambala Bakery ke qareeb bazahir gas cylinder phatne se ek do manzila ghar gir gaya. Rescue 1122 ke mutabiq 2 log jhulas kar zakhmi hue, jinhein Civil Hospital Karachi ke Burns Centre le jaya gaya. Rescue 1122 ne kaha ke malbe tale ab koi nahi hai. Karachi Commissioner Syed Hassan Naqvi ne Sunday se poore shehar mein ghair mayari aur khatarnak gas cylinders ki farokht ke khilaf muhim ka elaan kiya hai.\nKya aap ke ghar mein gas cylinder istemal hota hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #GasCylinder #Rescue1122 #PakistanNews",
+  "tiktok_title": "Karachi: Mehmoodabad mein gas cylinder dhamake se ghar gir gaya, 2 zakhmi",
+  "publish": {
+    "slot": "2026-11-28T22:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
