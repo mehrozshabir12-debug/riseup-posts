@@ -16168,5 +16168,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T22:00:00+05:00",
+  "request_id": "2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder",
+  "layout": "bold",
+  "headline": "Two people were injured with burns when a two-storey house collapsed after an apparent gas cylinder explosion near Mehmoodabad's Ambala Bakery in Karachi on Saturday evening, and the Karachi commissioner announced a city-wide campaign from Sunday against unsafe gas cylinders, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+    "published_at": "2026-11-28T19:48:07+05:00"
+   }
+  ],
+  "published": "2026-11-28T19:48:07+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 912017499,
+  "image": "posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.jpg",
+  "story": "posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-28 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,103 @@
+{
+ "id": "2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder",
+ "revision": 1,
+ "request": "requests/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.json",
+ "type": "news",
+ "headline": "Two people were injured with burns when a two-storey house collapsed after an apparent gas cylinder explosion near Mehmoodabad's Ambala Bakery in Karachi on Saturday evening, and the Karachi commissioner announced a city-wide campaign from Sunday against unsafe gas cylinders, Dawn reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-28T22:00:00+05:00",
+ "target_slot": "2026-11-28T22:00:00+05:00",
+ "riseup_day": "2026-11-28",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.jpg",
+  "story": "posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 912017499,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-28T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi mein gas cylinder dhamake ke baad do manzila ghar gir gaya! ⚠️\nDawn ke mutabiq Saturday ki shaam Mehmoodabad mein Ambala Bakery ke qareeb bazahir gas cylinder phatne se ek do manzila ghar gir gaya. Rescue 1122 ke mutabiq 2 log jhulas kar zakhmi hue, jinhein Civil Hospital Karachi ke Burns Centre le jaya gaya. Rescue 1122 ne kaha ke malbe tale ab koi nahi hai. Karachi Commissioner Syed Hassan Naqvi ne Sunday se poore shehar mein ghair mayari aur khatarnak gas cylinders ki farokht ke khilaf muhim ka elaan kiya hai.\nKya aap ke ghar mein gas cylinder istemal hota hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #GasCylinder #Rescue1122 #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-28T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-28T21:53:27+05:00"
+}
