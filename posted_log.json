@@ -16210,5 +16210,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T23:00:00+05:00",
+  "request_id": "2026-11-28-kuwait-drone-attack-pakistani-injured",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif on Saturday condemned Thursday's drone attack on Kuwait that killed two Italian technicians and injured a Kuwaiti and a Pakistani national; doctors say the Pakistani is in stable condition and the Pakistani embassy is assisting him, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2047684/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047684/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national",
+    "published_at": "2026-11-28T19:28:43+05:00"
+   }
+  ],
+  "published": "2026-11-28T19:28:43+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 536742075,
+  "image": "posts/2026-11-28-kuwait-drone-attack-pakistani-injured.jpg",
+  "story": "posts/2026-11-28-kuwait-drone-attack-pakistani-injured-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-28 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
