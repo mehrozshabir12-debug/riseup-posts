@@ -1,1 +1,65 @@
-{"slot": "2026-11-28T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-28T22:47:35+05:00"}
+{
+ "slot": "2026-11-28T23:00:00+05:00",
+ "riseup_day": "2026-11-28",
+ "run_started_pkt": "2026-11-28T22:47:35+05:00",
+ "run_finished_pkt": "2026-11-28T22:54:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PM Shehbaz Sharif condemned Thursday's drone attack on Kuwait that killed two Italian technicians and injured a Kuwaiti and a Pakistani national; the Pakistani is in stable condition (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047684/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national",
+    "published_at": "2026-11-28T19:28:43+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h",
+ "request_id": "2026-11-28-kuwait-drone-attack-pakistani-injured",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-kuwait-drone-attack-pakistani-injured.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (tiny illegible digits on a medical monitor screen only; no readable text, no public figures)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 445664758,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=844628512101253824",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 445664770,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3642264822144744378",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 26 Nov 22:00 - 29 Nov 11:00 all OK; no non-Story post at 23:00 (owner reel at 23:03 and 23:50 untouched). News posts this RiseUp day before this: 9 (this is #10 = daily cap). TikTok already 8 today, so TikTok omitted.",
+  "previous_slot_check": "22:00 feed 445612556 FB+IG PUBLISHED; story 445612575 FB+IG PUBLISHED",
+  "news_search": "Dawn + Tribune/Geo/The News searches; Kuwait drone attack story (Dawn 19:28 PKT) chosen: affects Pakistanis abroad, not covered in last 48 h.",
+  "verification": "Dawn article read via fetch; meta published/modified 2026-11-28T19:28:43+05:00; all facts from article (Pakistani unnamed in source, so unnamed in post).",
+  "image": "Runway nano-banana-2-lite, 1 image (4 credits)",
+  "publish": "card + story match approved design (compared with 2026-11-13 Ivanhoe card); feed 23:00 + story 23:05 scheduled from payloads exactly"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "CDA seals Fazl's Islamabad residence",
+   "reason": "political/contentious; Fazl-related coverage already on page; Kuwait story more relevant to ordinary Pakistanis"
+  },
+  {
+   "headline": "Baloch Colony building collapse death toll rises to 13",
+   "reason": "casualty-count update of an ongoing story; Karachi collapse topic already posted at 22:00"
+  }
+ ],
+ "errors": []
+}
