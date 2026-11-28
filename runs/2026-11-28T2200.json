@@ -1,1 +1,71 @@
-{"slot": "2026-11-28T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-28T21:48:57+05:00"}
+{
+ "slot": "2026-11-28T22:00:00+05:00",
+ "riseup_day": "2026-11-28",
+ "run_started_pkt": "2026-11-28T21:48:57+05:00",
+ "run_finished_pkt": "2026-11-28T21:54:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Two people were injured with burns when a two-storey house collapsed after an apparent gas cylinder explosion near Mehmoodabad's Ambala Bakery in Karachi on Saturday evening; Karachi commissioner announced a city-wide campaign from Sunday against unsafe gas cylinders.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047686/2-injured-as-building-collapses-in-karachi-due-to-gas-explosion",
+    "published_at": "2026-11-28T19:48:07+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-28-karachi-mehmoodabad-house-collapse-gas-cylinder.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (small partial generic lettering on ambulance at left edge; retry attempt was blocked by the session permission system, kept attempt 1)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 445612556,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1453455436945014729",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 445612575,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5884538759098708799",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 27 Nov 15:00 - 29 Nov 10:00 all OK; no non-Story post at 22:00 (owner reels at 22:14/22:20/22:50 untouched). News posts this RiseUp day before this: 8; TikTok already 8 today (5 news + 3 owner videos) so TikTok omitted.",
+  "previous_slot_check": "21:00 feed 445560306 FB+IG PUBLISHED; story 445560325 FB+IG PUBLISHED",
+  "news_search": "Dawn + Tribune/Geo/Arab News searches; picked freshest safe story (Dawn 19:48 PKT, updated 21:07).",
+  "verification": "Dawn article read; timestamps from meta published/modified; all facts from article.",
+  "image": "Runway nano-banana-2-lite, 1 image",
+  "publish": "card + story match approved design (compared with 2026-11-13 Ivanhoe card); feed + story scheduled"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan finish fourth in Azlan Shah Cup (Tribune 18:13 PKT)",
+   "reason": "older than the Dawn story; fresher story wins"
+  },
+  {
+   "headline": "Baloch Colony building collapse death toll rises to 13",
+   "reason": "rising casualty figures; chose non-fatal fresher story"
+  },
+  {
+   "headline": "PM condemns drone attack on Kuwait",
+   "reason": "violence/attack story, not preferred"
+  }
+ ],
+ "errors": [
+  "Runway retry for image (readable partial ambulance lettering) denied by session permission classifier"
+ ]
+}
