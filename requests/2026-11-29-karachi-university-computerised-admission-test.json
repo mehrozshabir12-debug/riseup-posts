@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-29-karachi-university-computerised-admission-test",
+  "type": "news",
+  "headline": "The University of Karachi on Sunday held its first-ever computerised admission test for its BS Computer Science and BS Software Engineering programmes for the 2027 academic year, Geo News reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Geo News",
+      "url": "https://www.geo.tv/latest/693122-ku-holds-first-computerised-admission-test-for-evening-programme",
+      "published_at": "2026-11-29T17:35:00+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/993acd50-440b-42da-aa0f-80373e574d3d/ca4d2e5a-d0a1-42bd-9127-61e0a1e73728/Realistic_news_photo_inside_a_modern_university_computer_lab.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzZlNjkyZjBhZWMwYzc4MyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjEwMjM4NH0.xlm7sUvt4kqbtt5hswnlF3_18_j4I-e4VCICD7bXzvw",
+    "head1": "KU Ka Pehla",
+    "head2_hl": "Computerised",
+    "head2": "Test",
+    "kicker": "Karachi University Admission Test",
+    "desc": "Hazaron umeedwaron ne pehle din test diya, agla batch Monday ko",
+    "source": "Geo News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Karachi University mein pehla computerised admission test! 💻\nGeo News ke mutabiq University of Karachi (KU) ne Sunday ko 2027 ke academic year ke liye BS Computer Science aur BS Software Engineering programmes ka pehla computerised admission test liya, jis mein hazaron umeedwaron ne hissa liya. Yeh do din ka test do computerised classrooms mein kai batches mein ho raha hai: pehle batch ne Sunday, 29 November ko test diya aur agla batch Monday, 30 November ko test dega. Vice Chancellor Professor Dr Wasim Qazi ne ise admission ke amal ko zyada shaffaf banane ki taraf ahem qadam kaha. University ke mutabiq paper jama karte hi result screen par aa jata hai.\nKya computerised test purane paper wale test se behtar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #KarachiUniversity #Admissions #Education #PakistanNews",
+  "tiktok_title": "KU ka pehla computerised admission test, hazaron umeedwaron ne hissa liya",
+  "publish": {
+    "slot": "2026-11-29T20:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
