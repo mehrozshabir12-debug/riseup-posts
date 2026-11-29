@@ -1,0 +1,12 @@
+{
+ "id": "2026-11-29-karachi-saddar-roads-closed-stp-rally",
+ "revision": 1,
+ "request": "requests/2026-11-29-karachi-saddar-roads-closed-stp-rally.json",
+ "status": "rejected",
+ "errors": [
+  "sources[0].substantive_update must be true or false when updated_at is given"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-11-29T17:54:55+05:00"
+}
