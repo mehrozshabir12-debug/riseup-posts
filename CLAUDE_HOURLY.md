@@ -1,3 +1,5 @@
+> 🖼️ **30 Nov 2026 — owner's order:** photo posts NEVER use the reel style (no yellow border, no reel captions/outro). Photo posts = approved news-card style only. See POSTING_GUIDE.md top.
+
 > 🚫 **17 Nov 2026 — owner's order: NO DUPLICATE PHOTO POST FOR A STORY THAT ALREADY HAS A REEL.**
 > On 16 Nov 2026 the Alfaaz/Alan Walker reel went out at 11:44 PM PKT with its cover, and one minute later a
 > separate photo post on the same story went out to Facebook + Instagram. On Facebook it looked like the reel and

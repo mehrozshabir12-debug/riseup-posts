@@ -1,3 +1,10 @@
+> 🖼️ **30 Nov 2026 — owner's order: NO REEL STYLE ON PHOTO POSTS.** Photo/image posts (news, star, showbiz,
+> drama scenes or memes the owner sends) must NEVER use the reel look: no travelling/thin yellow border, no
+> blurred-copy layout, no reel-style word captions, no reel outro. Every photo post uses the approved news-card
+> style from make_post.py ("style": "bold": logo top, scene, big UPPERCASE white headline, key word in yellow box,
+> kicker, source + date, FB/IG/TikTok icons). The reel style is ONLY for real videos/Reels.
+> (Reason: on 29 Nov 2026 the "Zaryab tension" owner post went out as a drama still with a yellow reel border.)
+
 > 🎯 **19 Nov 2026 — owner's order: MATURE, DECENT TONE in every caption.** Use only decent emojis (e.g. 🤍 📌 🎙️ 📝 👇 🇵🇰).
 > NEVER use laughing emojis (😂 🤣 😆 😅) or flexing/arm emojis (💪). Captions stay serious and respectful, even on light clips.
 
