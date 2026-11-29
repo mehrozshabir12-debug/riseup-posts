@@ -1,1 +1,36 @@
-{"slot": "2026-11-29T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T09:47:03+05:00"}
+{
+ "slot": "2026-11-29T10:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T09:47:03+05:00",
+ "run_finished_pkt": "2026-11-29T09:53:42+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction (Arab News).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-urges-unhindered-gaza-aid-immediate-reconstruction-as-winter-deepens-crisis-3008397", "published_at": "2026-11-29T09:19:46+05:00"}]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-29-pakistan-urges-gaza-aid-reconstruction",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (aid warehouse + truck, anonymous workers, no text/logos)"}],
+ "metricool": {
+  "feed": {"id": 446095331, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8311527333223678907", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 446095340, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4414115384588321344", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Windows 27 Nov 09:00 - 29 Nov 22:00 all OK. No non-Story post at 10:00 (owner TikTok video at 10:14 untouched). News posts this RiseUp day before this: 0 (this is #1 of 10). TikTok this RiseUp day: 4 owner videos scheduled + this = 5 (<8).",
+  "previous_slot_check": "23:00 (28 Nov) feed 445664758 FB+IG PUBLISHED; story 445664770 FB+IG PUBLISHED",
+  "news_search": "Searches on Dawn/Tribune/Geo/The News/Brecorder/APP/Arab News. Arab News Gaza statement (09:19 PKT) is the newest suitable story (2h window); not covered in last 48 h.",
+  "verification": "Arab News article read via fetch; meta published 2026-11-29T04:19:46Z (09:19 PKT), modified 04:21Z; all facts from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image",
+  "publish": "Feed card + story match approved design (compared with 2026-11-13 Ivanhoe card); feed 10:00 + story 10:05 scheduled from payloads exactly"
+ },
+ "skipped_candidates": [
+  {"headline": "Finance Division projects Nov inflation at 9-10% (Brecorder, 02:20 PKT)", "reason": "older (8h window); newer qualifying story in 2h window"},
+  {"headline": "Punjab outdoor drone ban extended till Dec 26 (Dawn, 05:23 PKT)", "reason": "older (6h window)"},
+  {"headline": "World Bank: Pakistan digital talent falls short (Dawn, 05:23 PKT)", "reason": "older (6h window)"},
+  {"headline": "PPP to assess govt bills on merit (Dawn, 07:35 PKT)", "reason": "article body could not be read; political"}
+ ],
+ "errors": []
+}
