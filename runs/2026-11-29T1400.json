@@ -1,1 +1,35 @@
-{"slot": "2026-11-29T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T13:48:18+05:00"}
+{
+ "slot": "2026-11-29T14:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T13:47:00+05:00",
+ "run_finished_pkt": "2026-11-29T13:53:19+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan announced on Sunday it is deploying troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities amid emerging security concerns (Arab News).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3008403", "published_at": "2026-11-29T12:03:03+05:00"}]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-29-pakistan-deploys-troops-saudi-arabia",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-deploys-troops-saudi-arabia.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (transport aircraft, anonymous soldiers from behind, no weapons, no readable text)"}],
+ "metricool": {
+  "feed": {"id": 446212117, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2427169201180292396", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 446212125, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-970505444278320252", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Six-hour windows 27 Nov 13:00 - 30 Nov 02:00 plus slot window 13:00-15:00 all OK. No post at 14:00. News posts this RiseUp day before this: 2 (this is #3 of 10). TikTok this RiseUp day: 10:00, 10:14, 12:00, 12:16 + pending owner videos 15:14, 18:13 = 6, +this = 7 (<8).",
+  "previous_slot_check": "12:00 feed 446152317 FB+IG+TikTok PUBLISHED; story 446152337 FB+IG PUBLISHED",
+  "news_search": "Search on Dawn/Tribune/Geo/Brecorder/Arab News/APP/The News. Arab News troops-to-Saudi (12:03 PKT) chosen in 2h window; no post on this event in last 48h (Metricool).",
+  "verification": "Arab News article read; meta published 2026-11-29T07:03:03Z (12:03 PKT), modified 07:16Z; ISPR quotes, Khawaja Asif + Saudi Ambassador Rajeh Albugamy at send-off Saturday, numbers/duration undisclosed - all from article.",
+  "image": "Runway nano-banana-2-lite, 1 image (task 14802952-4560-46ba-a5bf-4ea8f684f748)",
+  "publish": "Feed card + story checked, same approved design as 2026-11-13 Ivanhoe card; feed 14:00 + story 14:05 scheduled from payloads exactly. Caption language English (policy/security story; 12:00 was Roman Urdu)."
+ },
+ "skipped_candidates": [
+  {"headline": "Karachi building collapse toll rises to 15 (Brecorder)", "reason": "same collapse event covered 26 Nov; toll update only"},
+  {"headline": "Both Pakistan teams reach IBSF Team World Cup semi-finals (Dawn)", "reason": "troops story more important; snooker covered 27 Nov"},
+  {"headline": "Pakistan plans Dec 1 assembly session (Arab News)", "reason": "less impact for ordinary people than chosen story"}
+ ],
+ "errors": []
+}
