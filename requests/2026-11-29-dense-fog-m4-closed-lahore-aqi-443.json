@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-29-dense-fog-m4-closed-lahore-aqi-443",
+  "type": "news",
+  "headline": "Motorway police closed a section of the M4 between Faisalabad and Pindi Bhattian on Sunday due to dense fog, as Lahore topped global pollution rankings with an AQI of 443, Arab News reported.",
+  "language": "Roman Urdu",
+  "sources": [
+    {"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistans-lahore-tops-global-pollution-rankings-as-dense-fog-disrupts-highway-traffic-3008401", "published_at": "2026-11-29T10:32:23+05:00"}
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ae244b55-888b-4ff6-90ac-9cd4f1fa8d91/9714eab1-4b7a-41ba-bc65-4f5093ed3beb/Realistic_news_photo_of_a_wide_Pakistani_motorway_in_the_ear.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNTkwZGVkN2M0NjE0MGY1NyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjA1Mjk4OH0.-9h2JbAlB3KwrcH0xbQ1a8wpXbnYcG4khZKi584E318",
+    "head1": "Shadeed Dhund",
+    "head2_hl": "M4 Ka Hissa",
+    "head2": "Band",
+    "kicker": "Lahore Ka AQI 443",
+    "desc": "Faisalabad aur Pindi Bhattian ke darmiyan motorway ka hissa band",
+    "source": "Arab News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Shadeed dhund ki wajah se Motorway M4 ka hissa band! 🌫️\nArab News ke mutabiq Sunday subah shadeed dhund ki wajah se motorway police ne M4 par Faisalabad aur Pindi Bhattian ke darmiyan ka hissa band kar diya, jabke Abdul Hakeem aur Faisalabad ke darmiyan bhari traffic par pabandi lagayi gayi. Motorway police ne logon ko dhund mein ghair zaroori safar na karne aur din ki roshni mein, behtar hai subah 10 se shaam 6 baje ke darmiyan, safar karne ka mashwara diya hai. Swiss company IQAir ke mutabiq Sunday subah 9 se 10 baje ke darmiyan Lahore ka AQI 443 raha aur Lahore duniya ka sab se aloodah bara shehar raha, jabke Karachi 175 AQI ke sath paanchwein number par tha.\nKya aap ke shehar mein bhi dhund ya smog hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Smog #Fog #Lahore #PakistanNews",
+  "tiktok_title": "Shadeed dhund se M4 ka hissa band, Lahore ka AQI 443",
+  "publish": {"slot": "2026-11-29T12:00:00+05:00", "networks": ["facebook", "instagram", "tiktok"], "stories": true, "dry_run": false},
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
