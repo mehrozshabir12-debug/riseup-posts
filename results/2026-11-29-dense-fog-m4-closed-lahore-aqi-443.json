@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-29-dense-fog-m4-closed-lahore-aqi-443",
+ "revision": 1,
+ "request": "requests/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.json",
+ "type": "news",
+ "headline": "Motorway police closed a section of the M4 between Faisalabad and Pindi Bhattian on Sunday due to dense fog, as Lahore topped global pollution rankings with an AQI of 443, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T12:00:00+05:00",
+ "target_slot": "2026-11-29T12:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.jpg",
+  "story": "posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 352805427,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Shadeed dhund ki wajah se Motorway M4 ka hissa band! 🌫️\nArab News ke mutabiq Sunday subah shadeed dhund ki wajah se motorway police ne M4 par Faisalabad aur Pindi Bhattian ke darmiyan ka hissa band kar diya, jabke Abdul Hakeem aur Faisalabad ke darmiyan bhari traffic par pabandi lagayi gayi. Motorway police ne logon ko dhund mein ghair zaroori safar na karne aur din ki roshni mein, behtar hai subah 10 se shaam 6 baje ke darmiyan, safar karne ka mashwara diya hai. Swiss company IQAir ke mutabiq Sunday subah 9 se 10 baje ke darmiyan Lahore ka AQI 443 raha aur Lahore duniya ka sab se aloodah bara shehar raha, jabke Karachi 175 AQI ke sath paanchwein number par tha.\nKya aap ke shehar mein bhi dhund ya smog hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Smog #Fog #Lahore #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Shadeed dhund se M4 ka hissa band, Lahore ka AQI 443",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T11:52:53+05:00"
+}

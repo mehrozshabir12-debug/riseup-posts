@@ -16295,5 +16295,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T12:00:00+05:00",
+  "request_id": "2026-11-29-dense-fog-m4-closed-lahore-aqi-443",
+  "layout": "bold",
+  "headline": "Motorway police closed a section of the M4 between Faisalabad and Pindi Bhattian on Sunday due to dense fog, as Lahore topped global pollution rankings with an AQI of 443, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistans-lahore-tops-global-pollution-rankings-as-dense-fog-disrupts-highway-traffic-3008401",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-lahore-tops-global-pollution-rankings-as-dense-fog-disrupts-highway-traffic-3008401",
+    "published_at": "2026-11-29T10:32:23+05:00"
+   }
+  ],
+  "published": "2026-11-29T10:32:23+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 352805427,
+  "image": "posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.jpg",
+  "story": "posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
