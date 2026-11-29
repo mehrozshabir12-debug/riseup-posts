@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-29-pia-plans-50-aircraft-order",
+  "type": "news",
+  "headline": "PIA is preparing to order more than 50 aircraft in the first quarter of 2027, which would be the largest single aircraft order in Pakistan's aviation history, Arab News reports citing Aviation Week.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-report-3008435",
+      "published_at": "2026-11-29T18:16:41+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/46391fc8-0c2e-40c3-9716-7c74b16bbe50/12d940f0-ed68-4f19-80d2-a7a59cfe4e22/Realistic_news_photo_of_a_row_of_modern_white_wide_body_and_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWJhNzc2ODU1ZTc2MzIxMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjA3NDg4NX0.hmkYZ2T0cMPqQ9rOGkUyhX9FFHOcLE-ZElPlaKAOvdY",
+    "head1": "PIA Plans Order For",
+    "head2_hl": "50+ Aircraft",
+    "head2": "",
+    "kicker": "Largest In Pakistan's History",
+    "desc": "20 wide-body and 30 narrow-body jets planned for early 2027",
+    "source": "Arab News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "PIA plans the biggest aircraft order in Pakistan's history! ✈️\nAccording to Arab News, citing an Aviation Week interview with PIA CEO Adrian Hamilton-Manns, the airline is preparing an order for more than 50 aircraft in the first quarter of 2027: 20 wide-body and 30 narrow-body planes. Once finalized, it would be the largest single aircraft order in Pakistan's aviation history. PIA currently has 31 aircraft, and the new jets would expand the fleet and replace ageing Boeing 777s. The airline also plans more flights to Europe and the UK and is interested in North America routes.\nWhich new route would you like PIA to fly? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PIA #Aviation #Pakistan #PakistanNews",
+  "tiktok_title": "PIA plans order for 50+ aircraft, largest in Pakistan's history",
+  "publish": {
+    "slot": "2026-11-29T22:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
