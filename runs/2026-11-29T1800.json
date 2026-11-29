@@ -1,1 +1,70 @@
-{"slot": "2026-11-29T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T17:50:40+05:00"}
+{
+ "slot": "2026-11-29T18:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T17:50:40+05:00",
+ "run_finished_pkt": "2026-11-29T18:07:21+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Several roads around Fawara Chowk in Karachi's Saddar were closed on Sunday due to the Sindh Taraqqi-pasand Party's rally against new provinces, and Karachi Traffic Police asked commuters to avoid unnecessary travel, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047872/multiple-roads-in-karachis-saddar-closed-due-to-nationalist-partys-rally",
+    "published_at": "2026-11-29T10:44:10+05:00",
+    "updated_at": "2026-11-29T17:44:18+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-karachi-saddar-roads-closed-stp-rally-v2",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446385323,
+   "publicationDate": "2026-11-29T18:12:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2887367878564268750",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446385343,
+   "publicationDate": "2026-11-29T18:17:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8768937734246845300",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows 27 Nov 18:00 - 30 Nov 06:00 PKT read OK. No non-Story post at 18:00 (owner TikTok video at 18:13 is not at the slot). News feed posts this RiseUp day before this run: 4 (10,12,14,16). TikTok posts today: 8 (4 news + owner videos 10:14, 12:16, 15:14, 18:13) -> TikTok cap reached, FB+IG only.",
+  "previous_slot_check": "16:00 feed 446288721 FB/IG/TikTok PUBLISHED; 16:05 story 446288733 FB/IG PUBLISHED.",
+  "news_search": "Dawn Saddar road closures (updated 17:44 with 5:34pm closures) chosen. Not a duplicate: 28 Nov post was MQM-P postponing its rally; this is STP's rally and today's traffic closures.",
+  "verification": "Dawn article read in full; published 10:44:10+05:00, modified 17:44:18+05:00 with new closures (substantive update). All names, roads, times and helpline from article.",
+  "image": "Runway nano-banana-2-lite, 1 image, credits remaining 1979 after start.",
+  "publish": "First request 2026-11-29-karachi-saddar-roads-closed-stp-rally rejected (sources[0].substantive_update missing when updated_at given). Corrected request committed with new id -v2 (same photo, no extra credits). Pipeline set slot 18:12. Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 18:12, Story 18:17 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi building collapse death toll rises to 16 (Arab News)",
+   "reason": "death-toll story; not checked in time, slot already had a safer verified story"
+  },
+  {
+   "headline": "PM Shehbaz calls for political unity, bitter decisions on loans (Dawn)",
+   "reason": "same PM address theme as 16:00 post"
+  }
+ ],
+ "errors": [
+  "first request rejected: sources[0].substantive_update must be true or false when updated_at is given (fixed via -v2)"
+ ]
+}
