@@ -1,0 +1,103 @@
+{
+ "id": "2026-11-29-pakistan-silver-ibsf-team-world-cup",
+ "revision": 1,
+ "request": "requests/2026-11-29-pakistan-silver-ibsf-team-world-cup.json",
+ "type": "news",
+ "headline": "Pakistan's Rana Irfan and Mubashir Raza won silver at the IBSF Snooker Team World Cup in Muscat on Sunday after losing the final 3-2 to India's Pankaj Advani and Aditya Mehta, Dawn reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T21:00:00+05:00",
+ "target_slot": "2026-11-29T21:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-silver-ibsf-team-world-cup.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-silver-ibsf-team-world-cup-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-pakistan-silver-ibsf-team-world-cup.jpg",
+  "story": "posts/2026-11-29-pakistan-silver-ibsf-team-world-cup-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 799535957,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Snooker Team World Cup mein Pakistan ko silver medal! 🇵🇰\nDawn ke mutabiq Sunday ko Muscat, Oman mein IBSF Team World Cup ke final mein Pakistan ke Rana Irfan aur Mubashir Raza ko India ke Pankaj Advani aur Aditya Mehta ne 3-2 se haraya, aur Pakistan ne silver medal jeeta. Pakistan 0-2 se peeche tha, phir Mubashir ke 99 ke break aur Rana Irfan ki 86-13 ki jeet se score 2-2 ho gaya, lekin faisla kun frame Aditya Mehta ne jeet liya. Semi-final mein Rana Irfan aur Mubashir Raza ne Iran ko 3-0 se haraya tha.\nKya agli baar Pakistan yeh title jeetega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Snooker #IBSFWorldCup #PakistanSports #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-silver-ibsf-team-world-cup.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-silver-ibsf-team-world-cup-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T20:53:33+05:00"
+}

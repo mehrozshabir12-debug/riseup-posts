@@ -16554,5 +16554,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T21:00:00+05:00",
+  "request_id": "2026-11-29-pakistan-silver-ibsf-team-world-cup",
+  "layout": "bold",
+  "headline": "Pakistan's Rana Irfan and Mubashir Raza won silver at the IBSF Snooker Team World Cup in Muscat on Sunday after losing the final 3-2 to India's Pankaj Advani and Aditya Mehta, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+    "published_at": "2026-11-29T20:28:17+05:00"
+   }
+  ],
+  "published": "2026-11-29T20:28:17+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 799535957,
+  "image": "posts/2026-11-29-pakistan-silver-ibsf-team-world-cup.jpg",
+  "story": "posts/2026-11-29-pakistan-silver-ibsf-team-world-cup-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
