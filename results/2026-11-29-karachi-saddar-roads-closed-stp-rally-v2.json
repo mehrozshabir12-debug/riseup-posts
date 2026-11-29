@@ -1,0 +1,103 @@
+{
+ "id": "2026-11-29-karachi-saddar-roads-closed-stp-rally-v2",
+ "revision": 1,
+ "request": "requests/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2.json",
+ "type": "news",
+ "headline": "Several roads around Fawara Chowk in Karachi's Saddar were closed on Sunday due to the Sindh Taraqqi-pasand Party's rally against new provinces, and Karachi Traffic Police asked commuters to avoid unnecessary travel, Dawn reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T18:12:00+05:00",
+ "target_slot": "2026-11-29T18:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2.jpg",
+  "story": "posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 414111936,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T18:12:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi ke Saddar mein kai sarkein band! 🚧\nDawn ke mutabiq Sunday ko Sindh Taraqqi-pasand Party (STP) ki naye subon ke khilaf rally ki wajah se Saddar mein Fawara Chowk ke aas paas ki kai sarkein band kar di gayin. Karachi Traffic Police ke mutabiq Aiwan-i-Sadr Road, Abdullah Haroon Road aur Din Mohammad Wafai Road par traffic roka gaya aur gariyon ko doosre raston par bheja gaya. Shaam 5:34 baje rally shuru hone par MA Jinnah Road bhi band kar di gayi. Traffic Police ne logon se ghair zaroori safar na karne ki apeel ki hai, aur maloomat ke liye helpline 1915 di hai.\nKya aap aaj traffic mein phanse? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #Traffic #Saddar #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T18:17:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-saddar-roads-closed-stp-rally-v2-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T18:06:14+05:00"
+}
