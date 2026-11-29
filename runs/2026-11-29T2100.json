@@ -1,1 +1,72 @@
-{"slot": "2026-11-29T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T20:49:12+05:00"}
+{
+ "slot": "2026-11-29T21:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T20:49:12+05:00",
+ "run_finished_pkt": "2026-11-29T20:54:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's Rana Irfan and Mubashir Raza won silver at the IBSF Snooker Team World Cup in Muscat on Sunday after losing the final 3-2 to India's Pankaj Advani and Aditya Mehta, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+    "published_at": "2026-11-29T20:28:17+05:00",
+    "updated_at": "2026-11-29T20:28:17+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-pakistan-silver-ibsf-team-world-cup",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-silver-ibsf-team-world-cup.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446534620,
+   "publicationDate": "2026-11-29T21:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1538351466774769994",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446534641,
+   "publicationDate": "2026-11-29T21:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6912697025751201582",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 27 Nov 20:00 - 30 Nov 09:00 PKT all read OK. No post at 21:00. News feed posts this RiseUp day before this run: 7 (10,12,14,16,18,19,20). TikTok already 8 (cap reached) -> FB+IG only.",
+  "previous_slot_check": "20:00 slot: feed 446481411 FB/IG PUBLISHED; story 446481436 FB/IG PUBLISHED.",
+  "news_search": "2h window: Dawn IBSF Team World Cup final result (20:28) chosen. Earlier snooker post (27 Nov) covered the tournament opening; final result is a genuine new development.",
+  "verification": "Dawn article read via fetch; article:published_time 2026-11-29T20:28:17+05:00 (modified same). Names, scores and venue from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image, credits remaining 1967 before generation; no readable text, no real people.",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, text correct. Feed 21:00 and Story 21:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan seeks tariff financing to curb electricity prices (Tribune, 15:11 PKT)",
+   "reason": "older (6h window), no concrete figures; fresher 2h story available"
+  },
+  {
+   "headline": "11 coal miners killed in Kohlu (Dawn/Geo)",
+   "reason": "violence/casualty story; fresher safe story available"
+  },
+  {
+   "headline": "Fazl moved to hospital (Dawn)",
+   "reason": "political/health, unclear developing story"
+  }
+ ],
+ "errors": []
+}
