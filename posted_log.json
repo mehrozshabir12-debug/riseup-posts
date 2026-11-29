@@ -16381,5 +16381,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T16:00:00+05:00",
+  "request_id": "2026-11-29-pm-shehbaz-six-percent-growth-target",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif said on Sunday Pakistan must reach at least six percent economic growth as early as possible, against a 3.5 percent projection this fiscal year, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-pm-links-makkah-pact-to-prosperity-calls-for-six-percent-economic-growth-3008416",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-pm-links-makkah-pact-to-prosperity-calls-for-six-percent-economic-growth-3008416",
+    "published_at": "2026-11-29T15:28:33+05:00"
+   }
+  ],
+  "published": "2026-11-29T15:28:33+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 125424512,
+  "image": "posts/2026-11-29-pm-shehbaz-six-percent-growth-target.jpg",
+  "story": "posts/2026-11-29-pm-shehbaz-six-percent-growth-target-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

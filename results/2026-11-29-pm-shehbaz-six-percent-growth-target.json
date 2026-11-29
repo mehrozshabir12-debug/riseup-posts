@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-29-pm-shehbaz-six-percent-growth-target",
+ "revision": 1,
+ "request": "requests/2026-11-29-pm-shehbaz-six-percent-growth-target.json",
+ "type": "news",
+ "headline": "Prime Minister Shehbaz Sharif said on Sunday Pakistan must reach at least six percent economic growth as early as possible, against a 3.5 percent projection this fiscal year, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T16:00:00+05:00",
+ "target_slot": "2026-11-29T16:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pm-shehbaz-six-percent-growth-target.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pm-shehbaz-six-percent-growth-target-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-pm-shehbaz-six-percent-growth-target.jpg",
+  "story": "posts/2026-11-29-pm-shehbaz-six-percent-growth-target-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 125424512,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PM Shehbaz Sharif: Pakistan ki growth kam az kam 6% honi chahiye! 📈\nArab News ke mutabiq Prime Minister Shehbaz Sharif ne Sunday ko Islamabad mein National Security Workshop ke shurakaa se khitab karte hue kaha ke ab waqt hai ke diplomatic kamyabiyon ko maashi faide mein badla jaye. Unhon ne kaha: \"We have to touch minimum six percent as early as possible.\" Is maali saal GDP growth ka andaza 3.5 percent hai, jo June mein National Economic Council ke manzoor karda 4 percent target se kam hai. PM ke mutabiq hukumat ne 2025-26 mein tax enforcement ke zariye Rs900 billion wasool kiye. Unhon ne zarat, livestock, IT, artificial intelligence aur vocational training mein investment par zor diya.\nAap ke khayal mein mulk ki taraqqi ke liye sab se zaroori kya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ShehbazSharif #Economy #GDP #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pm-shehbaz-six-percent-growth-target.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PM Shehbaz: Pakistan ki growth kam az kam 6% honi chahiye, abhi andaza 3.5%",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pm-shehbaz-six-percent-growth-target-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T15:53:12+05:00"
+}
