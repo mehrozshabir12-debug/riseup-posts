@@ -1,1 +1,35 @@
-{"slot": "2026-11-29T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T11:47:15+05:00"}
+{
+ "slot": "2026-11-29T12:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T11:47:15+05:00",
+ "run_finished_pkt": "2026-11-29T11:53:54+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Motorway police closed a section of the M4 between Faisalabad and Pindi Bhattian on Sunday due to dense fog, as Lahore topped global pollution rankings with an AQI of 443 (Arab News).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistans-lahore-tops-global-pollution-rankings-as-dense-fog-disrupts-highway-traffic-3008401", "published_at": "2026-11-29T10:32:23+05:00"}]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-29-dense-fog-m4-closed-lahore-aqi-443",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-dense-fog-m4-closed-lahore-aqi-443.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (foggy motorway, cars/truck, anonymous distant figures, no readable text)"}],
+ "metricool": {
+  "feed": {"id": 446152317, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6724794602724700320", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 446152337, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7975644897825241878", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Six-hour windows 27 Nov 11:00 - 30 Nov 00:00 plus slot window 11:00-13:00 all OK. No non-Story post at 12:00 (owner TikTok video at 12:16 untouched). News posts this RiseUp day before this: 1 (this is #2 of 10). TikTok this RiseUp day: 10:00 news + owner videos 10:14, 12:16, 15:14, 18:13 = 5, +this = 6 (<8).",
+  "previous_slot_check": "10:00 feed 446095331 FB+IG+TikTok PUBLISHED; story 446095340 FB+IG PUBLISHED",
+  "news_search": "Searches on Dawn/Tribune/Geo/The News/Brecorder/APP/Arab News. Arab News fog/M4 + Lahore AQI 443 (10:32 PKT) chosen in 2h window; last Lahore smog post was 22 Nov (>48h), new day's readings + motorway closure.",
+  "verification": "Arab News article fetched; meta published 2026-11-29T05:32:23Z (10:32 PKT); M4 Faisalabad-Pindi Bhattian closure, Abdul Hakeem-Faisalabad heavy traffic restriction, 10am-6pm advice, AQI 443 (9-10am, IQAir), Karachi 5th at 175 all from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image (task ae244b55-888b-4ff6-90ac-9cd4f1fa8d91)",
+  "publish": "Feed card + story checked and match approved design (compared with 2026-11-13 Ivanhoe card); template sha OK; feed 12:00 + story 12:05 scheduled from payloads exactly"
+ },
+ "skipped_candidates": [
+  {"headline": "Karachi Baloch Colony building collapse toll rises to 15 (Brecorder, 11:27 PKT)", "reason": "same collapse event already covered on 26 Nov (SBCA chief suspended); toll update only, chose fresh non-duplicate story"},
+  {"headline": "Tribune: Lahore 'very unhealthy' AQI 270 Saturday (09:12 PKT)", "reason": "same topic, older than Arab News piece"},
+  {"headline": "LPG prices nearly halve (Arab News, 27 Nov)", "reason": "older than 8h"}
+ ],
+ "errors": []
+}
