@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-29-pakistan-silver-ibsf-team-world-cup",
+  "type": "news",
+  "headline": "Pakistan's Rana Irfan and Mubashir Raza won silver at the IBSF Snooker Team World Cup in Muscat on Sunday after losing the final 3-2 to India's Pankaj Advani and Aditya Mehta, Dawn reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2047913/pakistans-irfan-and-mubashir-settle-for-silver-as-india-claim-ibsf-team-world-cup-title",
+      "published_at": "2026-11-29T20:28:17+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/32c7a3c3-6280-4ac5-9507-97eadf68665e/3abccb1b-8df3-4c89-bbf8-600a72327b31/Realistic_news_photo_of_a_professional_snooker_table_in_a_mo.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTRlZjAwYjc0YTY0ZTFlOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjEyNjEzNX0.EcSUJs-M5IOggzKw4lhVvh3DnwIIQD_Y8Y2J-X3KecI",
+    "head1": "Pakistan Ko",
+    "head2_hl": "Silver Medal",
+    "head2": "",
+    "kicker": "IBSF Snooker Team World Cup",
+    "desc": "Final mein India ne Pakistan ko 3-2 se haraya",
+    "source": "Dawn",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Snooker Team World Cup mein Pakistan ko silver medal! 🇵🇰\nDawn ke mutabiq Sunday ko Muscat, Oman mein IBSF Team World Cup ke final mein Pakistan ke Rana Irfan aur Mubashir Raza ko India ke Pankaj Advani aur Aditya Mehta ne 3-2 se haraya, aur Pakistan ne silver medal jeeta. Pakistan 0-2 se peeche tha, phir Mubashir ke 99 ke break aur Rana Irfan ki 86-13 ki jeet se score 2-2 ho gaya, lekin faisla kun frame Aditya Mehta ne jeet liya. Semi-final mein Rana Irfan aur Mubashir Raza ne Iran ko 3-0 se haraya tha.\nKya agli baar Pakistan yeh title jeetega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Snooker #IBSFWorldCup #PakistanSports #PakistanNews",
+  "tiktok_title": "Snooker Team World Cup: final mein India se 3-2 ki haar, Pakistan ko silver",
+  "publish": {
+    "slot": "2026-11-29T21:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
