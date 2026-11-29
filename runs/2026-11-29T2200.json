@@ -1,1 +1,73 @@
-{"slot": "2026-11-29T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T21:48:56+05:00"}
+{
+ "slot": "2026-11-29T22:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T21:48:56+05:00",
+ "run_finished_pkt": "2026-11-29T21:54:11+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PIA is preparing to order more than 50 aircraft in the first quarter of 2027, which would be the largest single aircraft order in Pakistan's aviation history, Arab News reports citing Aviation Week.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-report-3008435",
+    "published_at": "2026-11-29T18:16:41+05:00",
+    "updated_at": "2026-11-29T18:16:41+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-pia-plans-50-aircraft-order",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pia-plans-50-aircraft-order.jpg",
+ "freshness_window": "4h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446591585,
+   "publicationDate": "2026-11-29T22:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7965777896653340752",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446591597,
+   "publicationDate": "2026-11-29T22:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5648570496246104470",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 27 Nov 21:00 - 30 Nov 10:00 PKT all read OK. No non-Story post at 22:00 (owner reel at 21:55, untouched). News feed posts this RiseUp day before this run: 8 (10,12,14,16,18,19,20,21). TikTok already 8 (cap reached) -> FB+IG only.",
+  "previous_slot_check": "21:00 slot: feed 446534620 FB/IG PUBLISHED; story 446534641 FB/IG PUBLISHED.",
+  "news_search": "Shaheens Rising Stars final result not yet reported (only first-innings stories, already posted at 19:00). Arab News PIA 50+ aircraft order (18:16 PKT) chosen; not a duplicate (28 Nov PIA-Saudia charter is a different event).",
+  "verification": "Arab News article fetched; article:published_time 2026-11-29T13:16:41Z = 18:16:41 PKT (modified same). Figures (50+, 20 wide-body, 30 narrow-body, Q1 2027, 31 aircraft, CEO Adrian Hamilton-Manns, Aviation Week) from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image (credits 1963 after start); no text, no logos, no real people.",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, text correct. Feed 22:00 and Story 22:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gunmen kill 11 coal miners in Balochistan (Arab News)",
+   "reason": "violence/casualty story; already rejected earlier today"
+  },
+  {
+   "headline": "Fazl discharged from hospital (Dawn)",
+   "reason": "political/health, low public relevance"
+  },
+  {
+   "headline": "Shaheens Rising Stars final result",
+   "reason": "no result article from approved outlet yet"
+  }
+ ],
+ "errors": []
+}
