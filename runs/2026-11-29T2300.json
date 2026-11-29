@@ -1,1 +1,69 @@
-{"slot": "2026-11-29T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T22:49:05+05:00"}
+{
+ "slot": "2026-11-29T23:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T22:47:40+05:00",
+ "run_finished_pkt": "2026-11-29T22:55:25+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "China's Shenzhou-23 spacecraft carrying Pakistan's first astronaut Zeeshan Ali undocked from the Tiangong space station on Sunday and began its journey back to Earth, Arab News reports citing SUPARCO.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth-3008446",
+    "published_at": "2026-11-29T21:45:16+05:00",
+    "updated_at": "2026-11-29T22:29:44+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-zeeshan-ali-shenzhou23-return",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-zeeshan-ali-shenzhou23-return.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446650036,
+   "publicationDate": "2026-11-29T23:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8701812662546941285",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446650062,
+   "publicationDate": "2026-11-29T23:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1156147762418006915",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB, IG, TikTok connected, Asia/Karachi). 6h windows 27 Nov 22:00 - 30 Nov 11:00 PKT all read OK. No non-Story post at 23:00 (owner reels at 22:50 and 23:31 untouched). News feed posts this RiseUp day before this run: 9 (10,12,14,16,18:12,19,20,21,22) -> this is #10 (cap 10). TikTok already 8 (cap reached) -> FB+IG only.",
+  "previous_slot_check": "22:00 slot: feed 446591585 FB/IG PUBLISHED; story 446591597 FB/IG PUBLISHED.",
+  "news_search": "Shaheens Rising Stars final result still not reported by approved outlets (Dawn 2047897 innings-only, updated 18:31). Arab News Reuters story on Shenzhou-23 undocking with Zeeshan Ali (21:45 PKT) chosen; new development vs 28 Nov 18:00 post (live call from space).",
+  "verification": "Arab News article fetched: article:published_time 2026-11-29T16:45:16Z = 21:45 PKT, modified 17:29:44Z. Facts (undocking 11:42pm Beijing time Sunday, SUPARCO, arrived 25 Nov, 4 joint China-Pakistan experiments, crew Zhang Zhiyuan and Lai Ka-ying, ~5.5 hours to landing) from the article; Express Tribune (Reuters, 22:04 PKT) agrees.",
+  "image": "Runway nano-banana-2-lite, 1 image (credits 1959 after start); no text, no logos, no people.",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, text correct. Feed 23:00 and Story 23:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Shaheens vs Sri Lanka A Rising Stars final result",
+   "reason": "no result article from approved outlet yet"
+  },
+  {
+   "headline": "Rana Sana: new provinces referendum by consensus (Dawn)",
+   "reason": "political statement, lower public relevance"
+  }
+ ],
+ "errors": []
+}
