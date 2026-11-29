@@ -1,0 +1,24 @@
+{
+  "id": "2026-11-29-pakistan-deploys-troops-saudi-arabia",
+  "type": "news",
+  "headline": "Pakistan announced on Sunday it is deploying troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities amid emerging security concerns, Arab News reported.",
+  "language": "English",
+  "sources": [
+    {"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3008403", "published_at": "2026-11-29T12:03:03+05:00"}
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/14802952-4560-46ba-a5bf-4ea8f684f748/db069795-733c-4677-ac40-2b23c02b5624/Realistic_photo_of_a_large_grey_military_transport_aircraft_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMDhkZGZmNmE3OGFiNGUxNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjA2ODk3MH0.tCkVL1Pny9HgFNL6i1ROWm6EqfammNza5VdqvpRNOjw",
+    "head1": "Pakistan Sends Troops",
+    "head2_hl": "Saudi Arabia",
+    "head2": "",
+    "kicker": "ISPR Confirms Deployment",
+    "desc": "Troops to strengthen the Kingdom's defensive capabilities",
+    "source": "Arab News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Pakistan deploys troops to Saudi Arabia! 🇵🇰\nAccording to Arab News, Pakistan announced on Sunday that it is deploying troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities amid emerging security concerns. ISPR said the troops will discharge their assigned responsibilities within Saudi territory under agreed commitments and the established framework of defense cooperation. Defence Minister Khawaja Muhammad Asif attended the send-off ceremony on Saturday with Saudi Ambassador Rajeh Albugamy. Troop numbers and duration have not been disclosed.\nWhat do you think about this step? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SaudiArabia #PakistanArmy #ISPR #PakistanNews",
+  "tiktok_title": "Pakistan deploys troops to Saudi Arabia to strengthen Kingdom's defence",
+  "publish": {"slot": "2026-11-29T14:00:00+05:00", "networks": ["facebook", "instagram", "tiktok"], "stories": true, "dry_run": false},
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
