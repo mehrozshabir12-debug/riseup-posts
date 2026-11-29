@@ -16338,5 +16338,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T14:00:00+05:00",
+  "request_id": "2026-11-29-pakistan-deploys-troops-saudi-arabia",
+  "layout": "bold",
+  "headline": "Pakistan announced on Sunday it is deploying troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities amid emerging security concerns, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3008403",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3008403",
+    "published_at": "2026-11-29T12:03:03+05:00"
+   }
+  ],
+  "published": "2026-11-29T12:03:03+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 485666165,
+  "image": "posts/2026-11-29-pakistan-deploys-troops-saudi-arabia.jpg",
+  "story": "posts/2026-11-29-pakistan-deploys-troops-saudi-arabia-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
