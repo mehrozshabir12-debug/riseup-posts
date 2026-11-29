@@ -1,0 +1,103 @@
+{
+ "id": "2026-11-29-karachi-university-computerised-admission-test",
+ "revision": 1,
+ "request": "requests/2026-11-29-karachi-university-computerised-admission-test.json",
+ "type": "news",
+ "headline": "The University of Karachi on Sunday held its first-ever computerised admission test for its BS Computer Science and BS Software Engineering programmes for the 2027 academic year, Geo News reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T20:00:00+05:00",
+ "target_slot": "2026-11-29T20:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-university-computerised-admission-test.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-university-computerised-admission-test-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-karachi-university-computerised-admission-test.jpg",
+  "story": "posts/2026-11-29-karachi-university-computerised-admission-test-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 835986765,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi University mein pehla computerised admission test! 💻\nGeo News ke mutabiq University of Karachi (KU) ne Sunday ko 2027 ke academic year ke liye BS Computer Science aur BS Software Engineering programmes ka pehla computerised admission test liya, jis mein hazaron umeedwaron ne hissa liya. Yeh do din ka test do computerised classrooms mein kai batches mein ho raha hai: pehle batch ne Sunday, 29 November ko test diya aur agla batch Monday, 30 November ko test dega. Vice Chancellor Professor Dr Wasim Qazi ne ise admission ke amal ko zyada shaffaf banane ki taraf ahem qadam kaha. University ke mutabiq paper jama karte hi result screen par aa jata hai.\nKya computerised test purane paper wale test se behtar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #KarachiUniversity #Admissions #Education #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-university-computerised-admission-test.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-university-computerised-admission-test-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T19:53:03+05:00"
+}
