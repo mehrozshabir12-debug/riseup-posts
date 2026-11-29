@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-29-zeeshan-ali-shenzhou23-return",
+  "type": "news",
+  "headline": "China's Shenzhou-23 spacecraft carrying Pakistan's first astronaut Zeeshan Ali undocked from the Tiangong space station on Sunday and began its journey back to Earth, Arab News reports citing SUPARCO.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth-3008446",
+      "published_at": "2026-11-29T21:45:16+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/38916ba0-5924-4774-ab5c-5aa1423cabf1/65aded71-1876-4466-927f-ab98e708013e/Realistic_news_photo_of_a_white_spacecraft_capsule_with_sola.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTEwZTgxZjhmNGM3NDBmOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjEwMTQ5Nn0.fCcLe6FPK5IKVRER7_HWoUWsN4dY-k-c-DXYqwzh0kY",
+    "head1": "Khala Se Wapsi",
+    "head2_hl": "Zeeshan Ali",
+    "head2": "",
+    "kicker": "Shenzhou-23 Zameen Ki Taraf Rawana",
+    "desc": "Landing tak ka safar taqreeban 5.5 ghante ka hoga",
+    "source": "Arab News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Pakistan ke pehle astronaut Zeeshan Ali ki zameen ki taraf wapsi shuru! 🚀\nArab News ke mutabiq SUPARCO ne bataya ke Zeeshan Ali ko le kar China ka Shenzhou-23 spacecraft Sunday ko Beijing waqt ke mutabiq raat 11:42 baje China ke space station Tiangong se alag ho gaya. Zeeshan Ali 25 November ko space station pahunche thay, aur wahan unhon ne China aur Pakistan ke 4 mushtarka science tajurbaat kiye. Un ke saath Zhang Zhiyuan aur Lai Ka-ying bhi wapas aa rahe hain, aur space station se landing tak ka safar taqreeban 5.5 ghante ka hoga.\nZeeshan Ali ke liye aap kya paigham dena chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ZeeshanAli #Shenzhou23 #PakistanInSpace #PakistanNews",
+  "tiktok_title": "Zeeshan Ali ki khala se wapsi shuru, Shenzhou-23 zameen ki taraf rawana",
+  "publish": {
+    "slot": "2026-11-29T23:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
