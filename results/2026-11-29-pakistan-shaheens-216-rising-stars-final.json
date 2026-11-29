@@ -1,0 +1,103 @@
+{
+ "id": "2026-11-29-pakistan-shaheens-216-rising-stars-final",
+ "revision": 1,
+ "request": "requests/2026-11-29-pakistan-shaheens-216-rising-stars-final.json",
+ "type": "news",
+ "headline": "Pakistan Shaheens recovered from a middle-order collapse to post 216 for nine in 50 overs against Sri Lanka A in the Asia Cup Rising Stars final in Doha, Dawn reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T19:00:00+05:00",
+ "target_slot": "2026-11-29T19:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-shaheens-216-rising-stars-final.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-shaheens-216-rising-stars-final-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-pakistan-shaheens-216-rising-stars-final.jpg",
+  "story": "posts/2026-11-29-pakistan-shaheens-216-rising-stars-final-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 676885749,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Rising Stars final mein Pakistan Shaheens ne 216 run banaye! 🏏\nDawn ke mutabiq Doha mein Asia Cup Rising Stars ke final mein Pakistan Shaheens ne toss jeet kar pehle batting ki aur middle-order ke girne ke baad sambhal kar 50 overs mein 9 wickets par 216 run banaye. Shahzaib Khan ne 91 balls par 60 run banaye, Shamyl Hussain ne 40, Rohail Nazir ne 37 aur captain Abdul Samad ne 33 run kiye. Sri Lanka A ki taraf se Ravindu Fernando ne 26 run de kar 3 wickets aur Garuka Sanketh ne 46 run de kar 3 wickets li.\nKya Shaheens yeh score bacha payenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanShaheens #RisingStarsAsiaCup #Cricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-shaheens-216-rising-stars-final.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-shaheens-216-rising-stars-final-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T18:54:03+05:00"
+}
