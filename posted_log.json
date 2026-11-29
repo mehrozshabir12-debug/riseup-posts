@@ -16596,5 +16596,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T22:00:00+05:00",
+  "request_id": "2026-11-29-pia-plans-50-aircraft-order",
+  "layout": "bold",
+  "headline": "PIA is preparing to order more than 50 aircraft in the first quarter of 2027, which would be the largest single aircraft order in Pakistan's aviation history, Arab News reports citing Aviation Week.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-report-3008435",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-report-3008435",
+    "published_at": "2026-11-29T18:16:41+05:00"
+   }
+  ],
+  "published": "2026-11-29T18:16:41+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 175987355,
+  "image": "posts/2026-11-29-pia-plans-50-aircraft-order.jpg",
+  "story": "posts/2026-11-29-pia-plans-50-aircraft-order-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
