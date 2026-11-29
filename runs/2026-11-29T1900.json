@@ -1,1 +1,72 @@
-{"slot": "2026-11-29T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T18:48:37+05:00"}
+{
+ "slot": "2026-11-29T19:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T18:47:30+05:00",
+ "run_finished_pkt": "2026-11-29T18:54:58+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan Shaheens recovered from a middle-order collapse to post 216 for nine in 50 overs against Sri Lanka A in the Asia Cup Rising Stars final in Doha, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047897/sri-lanka-a-restrict-pakistan-shaheens-to-216-in-asia-cup-rising-stars-final",
+    "published_at": "2026-11-29T15:08:19+05:00",
+    "updated_at": "2026-11-29T18:31:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-pakistan-shaheens-216-rising-stars-final",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-shaheens-216-rising-stars-final.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446424128,
+   "publicationDate": "2026-11-29T19:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6127444303989198315",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446424143,
+   "publicationDate": "2026-11-29T19:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7514512650528704878",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 27 Nov 18:00 - 30 Nov 07:00 PKT all read OK. No non-Story post at 19:00. News feed posts this RiseUp day before this run: 5 (10,12,14,16,18). TikTok today already 8 (4 news + owner videos 10:14, 12:16, 15:14, 18:13) -> cap reached, FB+IG only.",
+  "previous_slot_check": "18:00 slot: feed 446385323 (18:12) FB/IG PUBLISHED; story 446385343 (18:17) FB/IG PUBLISHED.",
+  "news_search": "Dawn Rising Stars final innings report (updated 18:31 with Pakistan 216/9) chosen: fresh cricket story, not covered in last 48h.",
+  "verification": "Dawn article read; published 15:08:19+05:00 (toss report), modified 18:31:57+05:00 with full innings figures (substantive update). All names and figures taken from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image, credits remaining 1975 at start; no text/logos, no real people.",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, text correct. Feed 19:00 and Story 19:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "NA session from Dec 1 to 24 for 'important legislation' (Arab News 13:31)",
+   "reason": "older (5.5h) than the cricket update; legislation unspecified"
+  },
+  {
+   "headline": "Karachi building collapse toll rises to 16 (Arab News)",
+   "reason": "death-toll story; fresher cricket story preferred"
+  },
+  {
+   "headline": "Punjab minister denies JUI-F claim of Fazl's detention (Dawn)",
+   "reason": "contested political claim"
+  }
+ ],
+ "errors": []
+}
