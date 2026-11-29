@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-29-pakistan-urges-gaza-aid-reconstruction",
+  "type": "news",
+  "headline": "Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction, as about 1.7 million displaced people remain in tents, makeshift shelters or damaged buildings more than a year after a ceasefire, Arab News reports.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-urges-unhindered-gaza-aid-immediate-reconstruction-as-winter-deepens-crisis-3008397",
+      "published_at": "2026-11-29T09:19:46+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3d10cb31-b73c-4bef-9590-dcb467597381/65c6b5f8-c6e0-4217-8f9d-673b50090d08/Realistic_news_photograph_of_a_large_humanitarian_aid_wareho.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNjAxNjliZTNjYzdiYzVkYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjA0MDAzNX0.ENu60mQHk8EYzTaEIP4ajkfDJm0Hdb3SRoBjbg-DtQ4",
+    "head1": "Pakistan Urges",
+    "head2_hl": "Gaza Aid",
+    "head2": "",
+    "kicker": "Rebuild Without Delay",
+    "desc": "About 1.7 million displaced people still in tents, shelters",
+    "source": "Arab News",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Pakistan calls for unhindered aid to Gaza! 🇵🇰\nAccording to Arab News, Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction. In statements marking the International Day of Solidarity with the Palestinian People, President Asif Ali Zardari and Prime Minister Shehbaz Sharif spoke about the crisis, and PM Shehbaz said the ceasefire must be fully implemented and reconstruction must commence without delay. More than a year after the ceasefire, about 1.7 million displaced people remain in tents, makeshift shelters or damaged buildings, and UNICEF says rains this month damaged more than 40,000 shelters.\nHow can the world help Gaza this winter? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Gaza #Palestine #ShehbazSharif #PakistanNews",
+  "tiktok_title": "Pakistan urges unhindered Gaza aid and immediate reconstruction",
+  "publish": {
+    "slot": "2026-11-29T10:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
