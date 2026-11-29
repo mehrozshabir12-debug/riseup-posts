@@ -1,1 +1,78 @@
-{"slot": "2026-11-29T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T15:48:38+05:00"}
+{
+ "slot": "2026-11-29T16:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T15:48:38+05:00",
+ "run_finished_pkt": "2026-11-29T15:54:11+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PM Shehbaz Sharif said on Sunday Pakistan must reach at least six percent economic growth as early as possible, against a 3.5 percent projection this fiscal year (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-pm-links-makkah-pact-to-prosperity-calls-for-six-percent-economic-growth-3008416",
+    "published_at": "2026-11-29T15:28:33+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-29-pm-shehbaz-six-percent-growth-target",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pm-shehbaz-six-percent-growth-target.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (small brand name on tractor) - task bc0c0266-a0b3-4cea-bec2-7591bbc6409a"
+  },
+  {
+   "attempt": 2,
+   "result": "ok (textile factory floor, anonymous workers, no text) - task 845e5bb0-5f64-4f1d-a9d8-f9fecb8e140f"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446288721,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5432358018334672414",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446288733,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4685581161131392808",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings skipped (previous runs confirmed); slot window 15:00-17:00 + six-hour windows 27 Nov 15:00 - 30 Nov 04:00 all OK. No non-Story post at 16:00 (only owner TikTok video at 15:14). News posts this RiseUp day before this: 3 (this is #4 of 10). TikTok this RiseUp day: 10:00, 10:14, 12:00, 12:16, 14:00, 15:14 + pending owner video 18:13 = 7, +this = 8 (limit reached for the day).",
+  "previous_slot_check": "14:00 feed 446212117 FB+IG+TikTok PUBLISHED; story 446212125 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn/Tribune/Geo/Brecorder/Arab News/APP/The News. Chose Arab News PM 6% growth speech (15:28 PKT) in 2h window; distinct from 14:00 troops post (economy angle, new speech).",
+  "verification": "Arab News article read; meta published 2026-11-29T10:28:33Z (15:28 PKT), modified 10:30:52Z; quote 'We have to touch minimum six percent as early as possible', 3.5% projection vs 4% NEC target, Rs900 billion tax recovery in 2025-26, National Security Workshop Islamabad - all from article.",
+  "image": "Runway nano-banana-2-lite, 2 images (1 retry for brand text)",
+  "publish": "Feed card + story checked against approved 2026-11-13 Ivanhoe card: same layout/logo/fonts/yellow box/footer. Feed 16:00 + story 16:05 scheduled from payloads exactly. Caption Roman Urdu (14:00 was English)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan Shaheens win toss in Asia Cup Rising Stars final vs Sri Lanka A (Dawn 15:08)",
+   "reason": "toss only, no result yet"
+  },
+  {
+   "headline": "Karachi building collapse toll rises to 16",
+   "reason": "same event covered 26 Nov; toll update only"
+  },
+  {
+   "headline": "Karachi Saddar roads closed for nationalist party rally (Dawn)",
+   "reason": "local traffic notice, lower impact"
+  },
+  {
+   "headline": "Minister denies Fazl detention in Punjab (Dawn)",
+   "reason": "political claim/denial"
+  }
+ ],
+ "errors": []
+}
