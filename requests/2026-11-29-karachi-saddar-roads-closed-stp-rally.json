@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-29-karachi-saddar-roads-closed-stp-rally",
+  "type": "news",
+  "headline": "Several roads around Fawara Chowk in Karachi's Saddar were closed on Sunday due to the Sindh Taraqqi-pasand Party's rally against new provinces, and Karachi Traffic Police asked commuters to avoid unnecessary travel, Dawn reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2047872/multiple-roads-in-karachis-saddar-closed-due-to-nationalist-partys-rally",
+      "published_at": "2026-11-29T10:44:10+05:00",
+      "updated_at": "2026-11-29T17:44:18+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fdb430ca-57e7-40b6-8252-aacf8678d608/3822fe5c-0cca-46bf-9fea-a4827675e44b/Realistic_news_photo_of_a_busy_city_road_junction_in_Karachi.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDRjOWQxYzllYjA4ZjIzNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjExNTUyOX0.pRkc2xl8PYp5WOW3pcOEC_y3nTOGpYXvCEBFAzmxVic",
+    "head1": "Karachi Saddar Mein",
+    "head2_hl": "Sarkein Band",
+    "head2": "",
+    "kicker": "STP Rally Ki Wajah Se",
+    "desc": "Traffic Police ki ghair zaroori safar na karne ki apeel",
+    "source": "Dawn",
+    "date": "29 NOV 2026"
+  },
+  "caption": "Karachi ke Saddar mein kai sarkein band! 🚧\nDawn ke mutabiq Sunday ko Sindh Taraqqi-pasand Party (STP) ki naye subon ke khilaf rally ki wajah se Saddar mein Fawara Chowk ke aas paas ki kai sarkein band kar di gayin. Karachi Traffic Police ke mutabiq Aiwan-i-Sadr Road, Abdullah Haroon Road aur Din Mohammad Wafai Road par traffic roka gaya aur gariyon ko doosre raston par bheja gaya. Shaam 5:34 baje rally shuru hone par MA Jinnah Road bhi band kar di gayi. Traffic Police ne logon se ghair zaroori safar na karne ki apeel ki hai, aur maloomat ke liye helpline 1915 di hai.\nKya aap aaj traffic mein phanse? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #Traffic #Saddar #PakistanNews",
+  "tiktok_title": "STP rally ki wajah se Karachi Saddar mein kai sarkein band",
+  "publish": {
+    "slot": "2026-11-29T18:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
