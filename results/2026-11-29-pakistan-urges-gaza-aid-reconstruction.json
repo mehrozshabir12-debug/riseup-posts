@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-29-pakistan-urges-gaza-aid-reconstruction",
+ "revision": 1,
+ "request": "requests/2026-11-29-pakistan-urges-gaza-aid-reconstruction.json",
+ "type": "news",
+ "headline": "Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction, as about 1.7 million displaced people remain in tents, makeshift shelters or damaged buildings more than a year after a ceasefire, Arab News reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-29T10:00:00+05:00",
+ "target_slot": "2026-11-29T10:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction.jpg",
+  "story": "posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 138311671,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan calls for unhindered aid to Gaza! 🇵🇰\nAccording to Arab News, Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction. In statements marking the International Day of Solidarity with the Palestinian People, President Asif Ali Zardari and Prime Minister Shehbaz Sharif spoke about the crisis, and PM Shehbaz said the ceasefire must be fully implemented and reconstruction must commence without delay. More than a year after the ceasefire, about 1.7 million displaced people remain in tents, makeshift shelters or damaged buildings, and UNICEF says rains this month damaged more than 40,000 shelters.\nHow can the world help Gaza this winter? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Gaza #Palestine #ShehbazSharif #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan urges unhindered Gaza aid and immediate reconstruction",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-29T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-29T09:52:44+05:00"
+}

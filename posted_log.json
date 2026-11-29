@@ -16252,5 +16252,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "2026-11-29T10:00:00+05:00",
+  "request_id": "2026-11-29-pakistan-urges-gaza-aid-reconstruction",
+  "layout": "bold",
+  "headline": "Pakistan on Sunday called for unhindered humanitarian aid to Gaza and the immediate start of reconstruction, as about 1.7 million displaced people remain in tents, makeshift shelters or damaged buildings more than a year after a ceasefire, Arab News reports.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-urges-unhindered-gaza-aid-immediate-reconstruction-as-winter-deepens-crisis-3008397",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-urges-unhindered-gaza-aid-immediate-reconstruction-as-winter-deepens-crisis-3008397",
+    "published_at": "2026-11-29T09:19:46+05:00"
+   }
+  ],
+  "published": "2026-11-29T09:19:46+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 138311671,
+  "image": "posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction.jpg",
+  "story": "posts/2026-11-29-pakistan-urges-gaza-aid-reconstruction-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-29 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
