@@ -1,1 +1,80 @@
-{"slot": "2026-11-29T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-29T19:47:03+05:00"}
+{
+ "slot": "2026-11-29T20:00:00+05:00",
+ "riseup_day": "2026-11-29",
+ "run_started_pkt": "2026-11-29T19:47:03+05:00",
+ "run_finished_pkt": "2026-11-29T19:54:29+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The University of Karachi on Sunday held its first-ever computerised admission test for its BS Computer Science and BS Software Engineering programmes for the 2027 academic year, Geo News reports.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693122-ku-holds-first-computerised-admission-test-for-evening-programme",
+    "published_at": "2026-11-29T17:35:00+05:00",
+    "updated_at": "2026-11-29T17:35:35+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-29-karachi-university-computerised-admission-test",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-29-karachi-university-computerised-admission-test.jpg",
+ "freshness_window": "3h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 446481411,
+   "publicationDate": "2026-11-29T20:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-941004457869032359",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 446481436,
+   "publicationDate": "2026-11-29T20:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-62809317191038224",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 27 Nov 18:00 - 30 Nov 08:00 PKT all read OK. No post at 20:00. News feed posts this RiseUp day before this run: 6 (10,12,14,16,18,19). TikTok already 8 (cap reached) -> FB+IG only.",
+  "previous_slot_check": "19:00 slot: feed 446424128 FB/IG PUBLISHED; story 446424143 FB/IG PUBLISHED.",
+  "news_search": "No suitable story found within 2h. 3h window: Geo KU computerised admission test (17:35) chosen. Not covered in last 48h.",
+  "verification": "Geo article read; published 2026-11-29T17:35:00+05:00, modified 17:35:35. All names, dates and programme names from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image, credits remaining 1971 after; no readable text, no real people.",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, text correct. Feed 20:00 and Story 20:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PIA plans order for 50 aircraft in Q1 2027 (Tribune, 16:29 PKT)",
+   "reason": "older (4h window); fresher 3h story available"
+  },
+  {
+   "headline": "Energy minister: tariff financing to curb electricity prices (Tribune, 15:11 PKT)",
+   "reason": "older; no concrete figures"
+  },
+  {
+   "headline": "11 coal miners killed in Kohlu (Geo/Brecorder)",
+   "reason": "violence / casualty story"
+  },
+  {
+   "headline": "CM Bugti bans oil transport in passenger buses (Dawn, 05:23 PKT)",
+   "reason": "older than 8 hours"
+  },
+  {
+   "headline": "Rana Sana on new provinces referendum (Dawn)",
+   "reason": "contested political debate"
+  }
+ ],
+ "errors": []
+}
