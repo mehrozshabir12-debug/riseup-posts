@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-30-zeeshan-ali-lands-safely",
+  "type": "news",
+  "headline": "Pakistan's first astronaut Zeeshan Ali returned safely to Earth on Monday when the Shenzhou-23 capsule landed at the Dongfeng landing site in Inner Mongolia at 2:21 a.m. Pakistan time after five days aboard the Tiangong space station, Arab News reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/my-heart-remains-in-the-sky-says-pakistani-astronaut-after-returning-to-earth-3008479",
+      "published_at": "2026-11-30T09:14:49+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/50e33414-a200-4f7e-9916-3de891de2b10/e8c8ccc1-928e-4a30-aaeb-40a1b19737e3/Realistic_news_photo_of_a_scorched__cone_shaped_space_return.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTdiNGExOWJhZTI3YTA0YyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjE0OTE0N30.8ZqaoLuhjX-g-5KhgTRVHydWVMV3V9x72tDMdC9BX7w",
+    "head1": "Khala Se Wapas",
+    "head2_hl": "Zeeshan Ali",
+    "head2": "",
+    "kicker": "Shenzhou-23 Ki Kamyab Landing",
+    "desc": "Inner Mongolia mein Pakistani waqt subah 2:21 baje landing hui",
+    "source": "Arab News",
+    "date": "30 NOV 2026"
+  },
+  "caption": "Pakistan ke pehle astronaut Zeeshan Ali khairiyat se zameen par wapas aa gaye! 🚀\nArab News ke mutabiq Shenzhou-23 capsule Monday ko Pakistani waqt ke mutabiq subah 2:21 baje Inner Mongolia ke Dongfeng landing site par utra. Zeeshan Ali ne Tiangong space station par 5 din guzare, aur un ke saath Chinese astronauts Zhang Zhiyuan aur Lai Ka-ying bhi wapas aaye. Xinhua ke mutabiq teeno ki sehat theek hai. Chinese Embassy ke mutabiq wapsi par Zeeshan Ali ne kaha: \"My heart remains in the sky, and I look forward to returning to space.\"\nZeeshan Ali ke liye aap kya paigham dena chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ZeeshanAli #Shenzhou23 #PakistanInSpace #PakistanNews",
+  "tiktok_title": "Zeeshan Ali khairiyat se zameen par wapas, Shenzhou-23 ki kamyab landing",
+  "publish": {
+    "slot": "2026-11-30T10:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
