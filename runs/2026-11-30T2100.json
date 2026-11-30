@@ -1,1 +1,61 @@
-{"slot": "2026-11-30T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T20:48:43+05:00"}
+{
+ "slot": "2026-11-30T21:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T20:48:43+05:00",
+ "run_finished_pkt": "2026-11-30T20:57:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PPP chairman Bilawal Bhutto-Zardari said on Monday that the new-provinces debate was started in a very wrong and irresponsible manner and such issues must be settled through political consensus and constitutional means.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-government-ally-warns-against-divisive-debate-on-new-provinces-urges-consensus-3008541",
+    "published_at": "2026-11-30T20:03:08+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-30-bilawal-new-provinces-consensus",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-bilawal-new-provinces-consensus.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 447976747,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6594618044755363093",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 447976985,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6352145044551873853",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 28 Nov 20:00 - 1 Dec 08:00 all read OK; slot 21:00 free; no post on Bilawal/PPP Foundation Day provinces statement in last 48h (Ducky Bhai provinces reel 28 Nov and STP rally roads 29 Nov are different events); news posts today before this: 6.",
+  "previous_slot_check": "20:00 feed 447883562 FB/IG/TikTok PUBLISHED; story 447883611 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn/Tribune/Geo/The News/BR/Arab News/APP; picked Arab News PPP provinces story (20:03 PKT). Rejected snooker talent hunt (Tribune 15:34 PKT, older and follows recent snooker coverage).",
+  "verification": "Single approved outlet (Arab News), article read in full, meta published_time 2026-11-30T15:03:08Z = 20:03 PKT; quotes/numbers (20, 12 provinces, two-thirds rule) checked.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/faces of public figures; credits remaining 1927.",
+  "publish": "Card compared to approved 2026-11-30-pta-netflix-indian-content.jpg: identical layout. Feed FB+IG POST 21:00, Story FB+IG 21:05. TikTok skipped by pipeline (daily limit reached)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan announces biggest-ever snooker talent hunt after Muscat triumph (Tribune)",
+   "reason": "older (15:34 PKT); fresher story available"
+  }
+ ],
+ "errors": []
+}
