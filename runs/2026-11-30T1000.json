@@ -1,1 +1,61 @@
-{"slot": "2026-11-30T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T09:49:56+05:00"}
+{
+ "slot": "2026-11-30T10:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T09:49:56+05:00",
+ "run_finished_pkt": "2026-11-30T09:56:21+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's first astronaut Zeeshan Ali returned safely to Earth on Monday when the Shenzhou-23 capsule landed at the Dongfeng landing site in Inner Mongolia at 2:21 a.m. Pakistan time after five days aboard the Tiangong space station, Arab News reports.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/my-heart-remains-in-the-sky-says-pakistani-astronaut-after-returning-to-earth-3008479",
+    "published_at": "2026-11-30T09:14:49+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-30-zeeshan-ali-lands-safely",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-zeeshan-ali-lands-safely.jpg",
+ "freshness_window": "4h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 447183315,
+   "publicationDate": "2026-11-30T10:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2404760127275944425",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 447183326,
+   "publicationDate": "2026-11-30T10:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5848060521189691334",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All 6-hour windows 28 Nov 09:45 .. 30 Nov 21:45 read OK. No non-Story post at 10:00 (owner TikTok video at 10:16). News today before this: 0; TikTok today incl. owner videos: 3 before this, 4 with this.",
+  "previous_slot_check": "29 Nov 23:00 feed 446650036 FB+IG PUBLISHED; story 446650062 FB+IG PUBLISHED.",
+  "news_search": "Picked Zeeshan Ali safe landing (new development after 29 Nov 23:00 undocking post). First report Dawn 06:03 PKT (4h window); Arab News article 09:14 PKT.",
+  "verification": "Arab News article read: published 2026-11-30T04:14:49Z = 09:14:49 PKT; landing 5:21 a.m. local / 2:21 a.m. Pakistan, Dongfeng, Inner Mongolia; five days aboard Tiangong; with Zhang Zhiyuan and Lai Ka-ying; good health per Xinhua; quote via Chinese Embassy X post. Cross-checked with Dawn 2048019 (06:03 PKT).",
+  "image": "Runway nano-banana-2-lite, 1 image, task 50e33414-a200-4f7e-9916-3de891de2b10, no text/faces.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; all text correct. Template sha256 OK.",
+  "publish": "NOW 09:55:48 was later than T-5, so feed scheduled at NOW+5 (10:01) and story 10:06; payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
