@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30-pakistan-shrimp-exports-plan",
+  "type": "news",
+  "headline": "Pakistan unveiled a plan on Monday to raise shrimp exports by 73 percent to $107.5 million over two years, targeting China, Gulf countries and Malaysia first, Maritime Affairs Minister Junaid Anwar Chaudhry said, Arab News reports.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-targets-gulf-asian-markets-in-push-to-lift-shrimp-exports-73-percent-3008491",
+      "published_at": "2026-11-30T12:19:29+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/cd66f0a4-7a1f-4be3-b2c3-b322d541be4a/3623bddf-8e90-4981-a70a-01fe54c36e43/Realistic_news_photo_of_a_shrimp_farm_and_seafood_processing.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYTVlNTlmYTYyMmUyOTE0ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjE2OTI1NH0.khfXzusZOojJ3nfCWw8WI1_lamrJCHgGkbHn93Exfho",
+    "head1": "Pakistan Eyes",
+    "head2_hl": "$107.5M",
+    "head2": "Shrimp Exports",
+    "kicker": "Plan To Lift Exports 73%",
+    "desc": "China, Gulf and Malaysia first in two-year roadmap",
+    "source": "Arab News",
+    "date": "30 NOV 2026"
+  },
+  "caption": "Pakistan wants to lift shrimp exports by 73%! 🦐\nAccording to Arab News, Pakistan unveiled a plan on Monday to raise shrimp exports to $107.5 million over two years, from an estimated $62.1 million. Maritime Affairs Minister Junaid Anwar Chaudhry said China, Gulf countries and Malaysia come first, with the United States, Russia and Japan to follow later. The roadmap proposes certifying 1,000 acres in Sindh, registering farms, testing shrimp for residues, digital tracing of shipments and more bank loans for shrimp farmers.\nCan Pakistan's blue economy become a big export earner? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ShrimpExports #BlueEconomy #Exports #PakistanNews",
+  "tiktok_title": "Pakistan plans to lift shrimp exports 73% to $107.5 million in two years",
+  "publish": {
+    "slot": "2026-11-30T14:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
