@@ -16837,5 +16837,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T18:00:00+05:00",
+  "request_id": "2026-11-30-ihc-rejects-live-broadcast-plea",
+  "layout": "bold",
+  "headline": "The Islamabad High Court on Monday rejected a plea seeking the immediate live broadcast of the appeals filed by Imran Khan and Bushra Bibi in the £190 million case, saying the request could be reconsidered once the relevant rules are finalised, Geo News reports.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/693205-ihc-rejects-plea-for-live-broadcast-of-imran-bushras-appeals-in-190m-case",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693205-ihc-rejects-plea-for-live-broadcast-of-imran-bushras-appeals-in-190m-case",
+    "published_at": "2026-11-30T17:13:00+05:00"
+   }
+  ],
+  "published": "2026-11-30T17:13:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 703078607,
+  "image": "posts/2026-11-30-ihc-rejects-live-broadcast-plea.jpg",
+  "story": "posts/2026-11-30-ihc-rejects-live-broadcast-plea-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
