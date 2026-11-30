@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-30-pm-shehbaz-russia-visit",
+  "type": "news",
+  "headline": "Prime Minister Shehbaz Sharif departed from Lahore on Monday on a four-day official visit to Russia (Nov 30 to Dec 3) at President Vladimir Putin's invitation, and is scheduled to hold talks with Putin in the Kremlin, Dawn reports.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+      "published_at": "2026-11-30T14:15:24+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7122034f-2617-4253-9014-c80ca35caa50/78233f65-417c-4f8a-8ded-f68b5808a1e0/Realistic_news_photograph__a_white_official_government_passe.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWY5OGVkMjcyNzVjNDY3OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjE4NDEwM30.4qwllgQAmaYeYDQbTCwTp3LFW6upPLOe8M6R2Uw81ZI",
+    "head1": "PM Shehbaz",
+    "head2_hl": "Russia",
+    "head2": "Rawana",
+    "kicker": "4 Din Ka Sarkari Daura",
+    "desc": "Moscow mein President Putin se mulaqat hogi",
+    "source": "Dawn",
+    "date": "30 NOV 2026"
+  },
+  "caption": "PM Shehbaz Sharif 4 din ke sarkari daure par Russia rawana! 🇵🇰\nDawn ke mutabiq Prime Minister Shehbaz Sharif Monday ko Lahore se Russia ke 4 din ke sarkari daure par rawana ho gaye. Foreign Office ke mutabiq yeh daura 30 November se 3 December tak hai aur President Vladimir Putin ki dawat par ho raha hai. Moscow mein PM ki Kremlin mein President Putin se baat cheet hogi, Russian Prime Minister Mikhail Mishustin se bhi mulaqat hogi, aur woh Saint Petersburg bhi jayenge. Wafd mein Deputy PM aur Foreign Minister Ishaq Dar, Ahad Khan Cheema, Awais Leghari, Attaullah Tarar aur Tariq Fatemi shamil hain. Daure mein tijarat, sarmaya kari, energy aur zarat par khaas tawajjo hogi, aur Pakistan-Russia Business Forum bhi hoga.\nIs daure se Pakistan ko sab se zyada faida kis cheez mein ho sakta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ShehbazSharif #PakistanRussia #Moscow #PakistanNews",
+  "tiktok_title": "PM Shehbaz 4 din ke daure par Russia rawana, Putin se mulaqat hogi",
+  "publish": {
+    "slot": "2026-11-30T16:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
