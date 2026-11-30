@@ -1,1 +1,81 @@
-{"slot": "2026-11-30T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T21:49:55+05:00"}
+{
+ "slot": "2026-11-30T22:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T21:48:17+05:00",
+ "run_finished_pkt": "2026-11-30T21:57:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Islamabad High Court on Monday dismissed an intra-court appeal against the CDA's sealing of the Bari Imam House-related property in Islamabad, ruling that the ownership dispute must first be decided by the CDA, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048132/bari-imam-house-case-ihc-dismisses-appeal-against-sealing-of-property",
+    "published_at": "2026-11-30T20:06:27+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-30-ihc-bari-imam-house-appeal",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-ihc-bari-imam-house-appeal.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 448085875,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3654284185746783273",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 448085929,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5518992686886702450",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 28 Nov 21:00 - 1 Dec 10:00 all read OK; 22:00 slot free; no Bari Imam/IHC sealing post in last 48h; news feed posts today before this: 7 (16:00 feed missing, story only).",
+  "previous_slot_check": "21:00 feed 447976747 FB/IG PUBLISHED; story 447976985 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn/Geo/Tribune/The News/BR/APP/Arab News. Picked Dawn IHC Bari Imam House (20:06 PKT).",
+  "verification": "Single approved outlet (Dawn), article read; meta published/modified 2026-11-30T20:06:27+05:00; names (Justices Muhammad Asif, Muhammad Azam Khan; Muhammad Akmal), dates (Oct 30 sealing, 1963 acquisition) checked.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/public figures; credits remaining ~1919.",
+  "publish": "Card compared to approved 2026-11-30-bilawal-new-provinces-consensus.jpg: identical layout, all text correct. Feed FB+IG POST 22:02, Story FB+IG 22:07. TikTok removed from pipeline payload: Metricool shows 8 TikTok posts already today (5 news + 3 owner videos) = daily cap 8."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "President summons NA session for Dec 1 (Dawn)",
+   "reason": "published 06:02 PKT, older than 8h"
+  },
+  {
+   "headline": "Ahsan Iqbal: harming any religious site is terror (Tribune)",
+   "reason": "published 04:00 PKT, older than 8h"
+  },
+  {
+   "headline": "Peshawar AQI hits 443 (Tribune)",
+   "reason": "published 08:37 PKT, older than 8h"
+  },
+  {
+   "headline": "Pakistan-Iran FMs to meet at ECO summit (Arab News)",
+   "reason": "published 10:19 PKT, older than 8h"
+  },
+  {
+   "headline": "PM Shehbaz arrives in Moscow (BR)",
+   "reason": "same event as 16:00 Russia-visit post (story published)"
+  },
+  {
+   "headline": "Banned-group workers booked over slogans at Karachi rally (Dawn)",
+   "reason": "sensitive/one-sided security story"
+  }
+ ],
+ "errors": []
+}
