@@ -16965,5 +16965,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T21:00:00+05:00",
+  "request_id": "2026-11-30-bilawal-new-provinces-consensus",
+  "layout": "bold",
+  "headline": "PPP chairman Bilawal Bhutto-Zardari said on Monday, addressing party workers on the PPP's Foundation Day, that the debate on creating new provinces was started in a very wrong and irresponsible manner and that such sensitive issues must be settled through political consensus and constitutional means, Arab News reports.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-government-ally-warns-against-divisive-debate-on-new-provinces-urges-consensus-3008541",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-government-ally-warns-against-divisive-debate-on-new-provinces-urges-consensus-3008541",
+    "published_at": "2026-11-30T20:03:08+05:00"
+   }
+  ],
+  "published": "2026-11-30T20:03:08+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 416899787,
+  "image": "posts/2026-11-30-bilawal-new-provinces-consensus.jpg",
+  "story": "posts/2026-11-30-bilawal-new-provinces-consensus-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
