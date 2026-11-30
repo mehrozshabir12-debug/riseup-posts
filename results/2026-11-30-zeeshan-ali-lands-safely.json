@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-30-zeeshan-ali-lands-safely",
+ "revision": 1,
+ "request": "requests/2026-11-30-zeeshan-ali-lands-safely.json",
+ "type": "news",
+ "headline": "Pakistan's first astronaut Zeeshan Ali returned safely to Earth on Monday when the Shenzhou-23 capsule landed at the Dongfeng landing site in Inner Mongolia at 2:21 a.m. Pakistan time after five days aboard the Tiangong space station, Arab News reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-30T10:00:00+05:00",
+ "target_slot": "2026-11-30T10:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-zeeshan-ali-lands-safely.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-zeeshan-ali-lands-safely-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-30-zeeshan-ali-lands-safely.jpg",
+  "story": "posts/2026-11-30-zeeshan-ali-lands-safely-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 372122996,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan ke pehle astronaut Zeeshan Ali khairiyat se zameen par wapas aa gaye! 🚀\nArab News ke mutabiq Shenzhou-23 capsule Monday ko Pakistani waqt ke mutabiq subah 2:21 baje Inner Mongolia ke Dongfeng landing site par utra. Zeeshan Ali ne Tiangong space station par 5 din guzare, aur un ke saath Chinese astronauts Zhang Zhiyuan aur Lai Ka-ying bhi wapas aaye. Xinhua ke mutabiq teeno ki sehat theek hai. Chinese Embassy ke mutabiq wapsi par Zeeshan Ali ne kaha: \"My heart remains in the sky, and I look forward to returning to space.\"\nZeeshan Ali ke liye aap kya paigham dena chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ZeeshanAli #Shenzhou23 #PakistanInSpace #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-zeeshan-ali-lands-safely.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Zeeshan Ali khairiyat se zameen par wapas, Shenzhou-23 ki kamyab landing",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-zeeshan-ali-lands-safely-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-30T09:55:04+05:00"
+}
