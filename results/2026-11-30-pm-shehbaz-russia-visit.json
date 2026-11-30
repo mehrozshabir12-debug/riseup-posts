@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-30-pm-shehbaz-russia-visit",
+ "revision": 1,
+ "request": "requests/2026-11-30-pm-shehbaz-russia-visit.json",
+ "type": "news",
+ "headline": "Prime Minister Shehbaz Sharif departed from Lahore on Monday on a four-day official visit to Russia (Nov 30 to Dec 3) at President Vladimir Putin's invitation, and is scheduled to hold talks with Putin in the Kremlin, Dawn reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-30T16:00:00+05:00",
+ "target_slot": "2026-11-30T16:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pm-shehbaz-russia-visit.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pm-shehbaz-russia-visit-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-30-pm-shehbaz-russia-visit.jpg",
+  "story": "posts/2026-11-30-pm-shehbaz-russia-visit-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 732402819,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PM Shehbaz Sharif 4 din ke sarkari daure par Russia rawana! 🇵🇰\nDawn ke mutabiq Prime Minister Shehbaz Sharif Monday ko Lahore se Russia ke 4 din ke sarkari daure par rawana ho gaye. Foreign Office ke mutabiq yeh daura 30 November se 3 December tak hai aur President Vladimir Putin ki dawat par ho raha hai. Moscow mein PM ki Kremlin mein President Putin se baat cheet hogi, Russian Prime Minister Mikhail Mishustin se bhi mulaqat hogi, aur woh Saint Petersburg bhi jayenge. Wafd mein Deputy PM aur Foreign Minister Ishaq Dar, Ahad Khan Cheema, Awais Leghari, Attaullah Tarar aur Tariq Fatemi shamil hain. Daure mein tijarat, sarmaya kari, energy aur zarat par khaas tawajjo hogi, aur Pakistan-Russia Business Forum bhi hoga.\nIs daure se Pakistan ko sab se zyada faida kis cheez mein ho sakta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ShehbazSharif #PakistanRussia #Moscow #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pm-shehbaz-russia-visit.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PM Shehbaz 4 din ke daure par Russia rawana, Putin se mulaqat hogi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pm-shehbaz-russia-visit-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-30T15:54:48+05:00"
+}

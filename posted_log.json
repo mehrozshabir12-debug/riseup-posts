@@ -16802,5 +16802,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T16:00:00+05:00",
+  "request_id": "2026-11-30-pm-shehbaz-russia-visit",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif departed from Lahore on Monday on a four-day official visit to Russia (Nov 30 to Dec 3) at President Vladimir Putin's invitation, and is scheduled to hold talks with Putin in the Kremlin, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+    "published_at": "2026-11-30T14:15:24+05:00"
+   }
+  ],
+  "published": "2026-11-30T14:15:24+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 732402819,
+  "image": "posts/2026-11-30-pm-shehbaz-russia-visit.jpg",
+  "story": "posts/2026-11-30-pm-shehbaz-russia-visit-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
