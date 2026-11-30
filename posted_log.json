@@ -16880,5 +16880,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T19:00:00+05:00",
+  "request_id": "2026-11-30-flynas-faisalabad-jeddah-flights",
+  "layout": "bold",
+  "headline": "Saudi budget airline Flynas has started direct flights between Faisalabad and Jeddah, with the inaugural flight landing at Faisalabad International Airport on Monday and two weekly flights planned every Monday and Wednesday, the Pakistan Airports Authority said, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048128/saudi-carrier-flynas-launches-direct-flights-between-faisalabad-and-jeddah",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048128/saudi-carrier-flynas-launches-direct-flights-between-faisalabad-and-jeddah",
+    "published_at": "2026-11-30T18:20:05+05:00"
+   }
+  ],
+  "published": "2026-11-30T18:20:05+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 814630438,
+  "image": "posts/2026-11-30-flynas-faisalabad-jeddah-flights.jpg",
+  "story": "posts/2026-11-30-flynas-faisalabad-jeddah-flights-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 19:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

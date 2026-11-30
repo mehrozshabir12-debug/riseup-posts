@@ -1,0 +1,105 @@
+{
+ "id": "2026-11-30-flynas-faisalabad-jeddah-flights",
+ "revision": 1,
+ "request": "requests/2026-11-30-flynas-faisalabad-jeddah-flights.json",
+ "type": "news",
+ "headline": "Saudi budget airline Flynas has started direct flights between Faisalabad and Jeddah, with the inaugural flight landing at Faisalabad International Airport on Monday and two weekly flights planned every Monday and Wednesday, the Pakistan Airports Authority said, Dawn reports.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-11-30; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-11-30T19:01:00+05:00",
+ "target_slot": "2026-11-30T19:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-flynas-faisalabad-jeddah-flights.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-flynas-faisalabad-jeddah-flights-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-30-flynas-faisalabad-jeddah-flights.jpg",
+  "story": "posts/2026-11-30-flynas-faisalabad-jeddah-flights-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 814630438,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T19:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Faisalabad se Jeddah ab direct flight! ✈️\nDawn ke mutabiq Pakistan Airports Authority (PAA) ne Monday ko bataya ke Saudi Arabia ki budget airline Flynas ne Faisalabad aur Jeddah ke darmiyan flights shuru kar di hain. Jeddah se pehli flight Monday subah 10:50 baje Faisalabad International Airport par utri. Shuru mein Flynas is route par haftay mein 2 flights chalayegi, har Monday aur Wednesday. PAA ke mutabiq is se Faisalabad aur aas paas ke ilaqon ke musafiron ko safar ke mazeed mauqay milenge.\nKya aap bhi Faisalabad se Umrah ya Saudi Arabia ka safar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Faisalabad #Jeddah #Flynas #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-flynas-faisalabad-jeddah-flights.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T19:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-flynas-faisalabad-jeddah-flights-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-30T18:55:59+05:00"
+}
