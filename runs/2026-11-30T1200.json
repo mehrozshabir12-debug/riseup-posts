@@ -1,1 +1,71 @@
-{"slot": "2026-11-30T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T11:49:46+05:00"}
+{
+ "slot": "2026-11-30T12:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T11:49:46+05:00",
+ "run_finished_pkt": "2026-11-30T11:54:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Shabbir Tiles and Ceramics Limited told the Pakistan Stock Exchange on Monday that it is discontinuing operations at its tile plant in Landhi, Karachi, effective November 30, 2026, to consolidate production in one plant amid energy supply disruptions, rising freight costs and low demand, Business Recorder reports.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures",
+    "published_at": "2026-11-30T10:17:27+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-30-shabbir-tiles-shuts-landhi-plant",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-shabbir-tiles-shuts-landhi-plant.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 447258404,
+   "uuid": "-2213902857893035450",
+   "publicationDate": "2026-11-30T12:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2213902857893035450",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 447258418,
+   "uuid": "-7949013138597592276",
+   "publicationDate": "2026-11-30T12:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7949013138597592276",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "9 six-hour/slot windows 2026-11-28T23:45..2026-12-01T00:00 all succeeded. No non-Story post at 12:00 (12:17 TikTok drama video by owner is not at slot). News feed posts this RiseUp day before this run: 1 (10:00). TikTok posts this day incl. this one: 5 (10:01 news, 10:16 MrBeast, 12:00 this, 12:17 drama, 15:15 Quran).",
+  "previous_slot_check": "10:00 Zeeshan Ali feed: FB/IG/TikTok PUBLISHED; 10:06 Story FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched approved outlets. Picked Shabbir Tiles Landhi plant closure (BR 10:17 PKT, within 2h of T). Not a duplicate in posted_log/celebrity_log/Metricool 48h.",
+  "verification": "Single approved outlet (Business Recorder), article timestamp from meta 2026-11-30T10:17:27+05:00. All card/caption facts from the article. Article's odd 'Rs11.89 million' net-sales figure deliberately not used.",
+  "image": "Runway nano-banana-2-lite, 1 image, task afc77020-7098-41fc-9562-a7dde02a1209; no text/faces/logos. Credits remaining 1951.",
+  "publish": "results awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card: identical layout. Scheduled payloads.feed 12:00 and payloads.story 12:05 exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Lahore AQI crosses 500 (Dawn 11:42)",
+   "reason": "Same recurring smog/fog + motorway closure story already posted 29 Nov 12:00 (Lahore AQI 443, M4 closed); avoided as duplicate"
+  },
+  {
+   "headline": "Pakistani forces leave to shore up Saudi defences (Dawn)",
+   "reason": "Duplicate of 29 Nov 14:00 post"
+  }
+ ],
+ "errors": []
+}
