@@ -1,1 +1,71 @@
-{"slot": "2026-11-30T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T13:49:49+05:00"}
+{
+ "slot": "2026-11-30T14:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T13:49:49+05:00",
+ "run_finished_pkt": "2026-11-30T13:56:53+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan unveiled a plan on Monday to raise shrimp exports by 73 percent to $107.5 million over two years, targeting China, Gulf countries and Malaysia first, Maritime Affairs Minister Junaid Anwar Chaudhry said, Arab News reports.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-targets-gulf-asian-markets-in-push-to-lift-shrimp-exports-73-percent-3008491",
+    "published_at": "2026-11-30T12:19:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-30-pakistan-shrimp-exports-plan",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pakistan-shrimp-exports-plan.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 447370735,
+   "uuid": "2985115912485489632",
+   "publicationDate": "2026-11-30T14:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2985115912485489632",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 447370829,
+   "uuid": "7659280576849070647",
+   "publicationDate": "2026-11-30T14:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7659280576849070647",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getScheduledPosts windows 2026-11-28T13:00..2026-12-01T02:00 (10 windows) all succeeded. No post at 13:00-15:00 slot window, slot free. News feed posts this RiseUp day before this run: 2 (10:00, 12:00); this is #3 of 10. TikTok this day incl. this one: 6 of 8 (10:01, 10:16, 12:00, 12:17, 14:01 this, 15:15 owner Quran).",
+  "previous_slot_check": "12:00 Shabbir Tiles feed: FB/IG/TikTok PUBLISHED; 12:05 Story FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched approved outlets (web search with allowed_domains). Picked Arab News shrimp exports plan (12:19 PKT, within 2h of T). Not a duplicate of posted_log/celebrity_log/Metricool 48h.",
+  "verification": "Single approved outlet (Arab News), article meta published_time 2026-11-30T07:19:29Z = 12:19:29 PKT. All card/caption facts ($107.5M, 73%, $62.1M, China/Gulf/Malaysia, US/Russia/Japan, 1,000 acres Sindh, minister name) taken from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image, task cd66f0a4-7a1f-4be3-b2c3-b322d541be4a; no text/logos/public figures. Credits remaining 1947.",
+  "publish": "results awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card: identical layout. Scheduled payloads.feed 14:01 and payloads.story 14:06 exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan explores IFC financing to curb electricity price rises (Arab News 11:57)",
+   "reason": "Published 2h03m before T (3h window); shrimp story is fresher in the 2h window"
+  },
+  {
+   "headline": "2 children killed in Bannu blast targeting police van (Dawn)",
+   "reason": "Violence involving minors; skipped by content rules"
+  }
+ ],
+ "errors": []
+}
