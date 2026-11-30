@@ -1,0 +1,39 @@
+{
+ "id": "2026-11-30-pta-netflix-indian-content",
+ "type": "news",
+ "headline": "The Pakistan Telecommunication Authority on Monday asked Netflix to immediately suspend access to Indian-origin content in Pakistan and not add new Indian content until further communication, after reports that Netflix will not release its Pakistani series Jo Bachay Hain Sang Samait Lo in India, giving Netflix three working days to respond, Express Tribune reports.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2643162/pta-urges-netflix-to-suspend-indian-content-in-pakistan-over-jo-bachay-hain-sang-samait-lo-ban",
+   "published_at": "2026-11-30T18:16:16+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/27bcc157-384f-4ffd-8a50-7fbc6e0c24d0/6b73864e-09dc-420d-aa0c-26b1e78b7497/Realistic_photo_of_a_Pakistani_living_room_at_night__a_large.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmQxMWVlNDgzZmQ4ZDA1YiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjE0ODkzNn0.HKPWGDxwAdsqGr0bQ5BvpBu0ZW4IQ4uKqxdKO7ZY-TI",
+  "head1": "Netflix Par Indian Content",
+  "head2_hl": "Band Karein",
+  "head2": "",
+  "kicker": "PTA Ka Netflix Se Mutalba",
+  "desc": "Netflix se 3 working days mein jawab manga gaya",
+  "source": "Express Tribune",
+  "date": "30 NOV 2026"
+ },
+ "caption": "PTA ne Netflix se Pakistan mein Indian content band karne ko kaha! 📺\nExpress Tribune ke mutabiq Pakistan Telecommunication Authority (PTA) ne Monday ko Netflix se kaha ke Pakistan mein Indian films, dramas, web series aur documentaries fauran band ki jayen, aur agle hukm tak naya Indian content na laya jaye. Yeh qadam un reports ke baad uthaya gaya jin ke mutabiq Netflix apni Pakistani series \"Jo Bachay Hain Sang Samait Lo\" India mein release nahi karega. PTA ne kaha ke aisa ghair barabar sulook barabari ke usool par sawal uthata hai, aur Netflix se 3 working days mein apna agla qadam batane ko kaha hai.\nKya aap PTA ke is faisle se mutafiq hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PTA #Netflix #JoBachayHainSangSamaitLo #PakistanNews",
+ "tiktok_title": "PTA ka Netflix se mutalba: Pakistan mein Indian content band karein",
+ "publish": {
+  "slot": "2026-11-30T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
