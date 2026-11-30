@@ -1,1 +1,69 @@
-{"slot": "2026-11-30T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T22:49:48+05:00"}
+{
+ "slot": "2026-11-30T23:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T22:49:48+05:00",
+ "run_finished_pkt": "2026-11-30T22:55:42+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The rescue operation at the site of the building collapse in Karachi's Baloch Colony concluded on Monday after nearly 122 hours, with 16 bodies recovered and 15 people rescued alive, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048150/rescue-operation-at-site-of-building-collapse-in-karachis-baloch-colony-concludes",
+    "published_at": "2026-11-30T22:27:26+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-11-30-karachi-baloch-colony-rescue-ends",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-karachi-baloch-colony-rescue-ends.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 448181388,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6077503944758900563",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 448181408,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6097531973805623978",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 28 Nov 22:00 - 1 Dec 11:00 all read OK; 23:00 slot free; no Baloch Colony collapse post in last 48h (earlier collapse post 26 Nov, outside 48h; this is a new development: operation ended, final toll, FIR). News feed posts today before this: 8. TikTok today already 8 (cap) -> no TikTok.",
+  "previous_slot_check": "22:00 feed 448085875 FB/IG PUBLISHED; story 448085929 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, The News. Picked Dawn Baloch Colony rescue concluded (22:27 PKT).",
+  "verification": "Single approved outlet (Dawn), article read; meta published 2026-11-30T22:27:26+05:00, modified 22:39:56; names (Giyan Chand Essrani, Tipu Sultan police station), figures (122 hours, 16 bodies, 15 rescued alive, 4 owners) checked.",
+  "image": "Runway nano-banana-2-lite, 1 image, no readable text/public figures/gore; credits ~1915.",
+  "publish": "Card compared to approved 2026-11-30-ihc-bari-imam-house-appeal.jpg: identical layout, all text correct. Feed FB+IG POST 23:00, Story FB+IG 23:05, payloads scheduled exactly as returned (pipeline skipped TikTok: daily cap)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan explores financing with IFC to curb electricity price rises (Arab News)",
+   "reason": "published 11:57 PKT, older than 8h"
+  },
+  {
+   "headline": "Moscow ready to support Pakistan's US-Iran mediation (Arab News)",
+   "reason": "same Russia-visit event as 16:00 post"
+  },
+  {
+   "headline": "2 children killed in Bannu blast (Dawn)",
+   "reason": "violence/casualties involving minors"
+  }
+ ],
+ "errors": []
+}
