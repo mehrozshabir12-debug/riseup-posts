@@ -16723,5 +16723,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T12:00:00+05:00",
+  "request_id": "2026-11-30-shabbir-tiles-shuts-landhi-plant",
+  "layout": "bold",
+  "headline": "Shabbir Tiles and Ceramics Limited told the Pakistan Stock Exchange on Monday that it is discontinuing operations at its tile plant in Landhi, Karachi, effective November 30, 2026, to consolidate production in one plant amid energy supply disruptions, rising freight costs and low demand, Business Recorder reports.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures",
+    "published_at": "2026-11-30T10:17:27+05:00"
+   }
+  ],
+  "published": "2026-11-30T10:17:27+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 760091270,
+  "image": "posts/2026-11-30-shabbir-tiles-shuts-landhi-plant.jpg",
+  "story": "posts/2026-11-30-shabbir-tiles-shuts-landhi-plant-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
