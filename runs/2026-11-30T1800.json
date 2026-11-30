@@ -1,1 +1,72 @@
-{"slot": "2026-11-30T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T17:50:31+05:00"}
+{
+ "slot": "2026-11-30T18:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T17:50:31+05:00",
+ "run_finished_pkt": "2026-11-30T17:56:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Islamabad High Court on Monday rejected a plea seeking the immediate live broadcast of the appeals filed by Imran Khan and Bushra Bibi in the £190 million case, saying the request could be reconsidered once the relevant rules are finalised, Geo News reports.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693205-ihc-rejects-plea-for-live-broadcast-of-imran-bushras-appeals-in-190m-case",
+    "published_at": "2026-11-30T17:13:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-30-ihc-rejects-live-broadcast-plea",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-ihc-rejects-live-broadcast-plea.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 447691109,
+   "uuid": "-295947575652825000",
+   "publicationDate": "2026-11-30T18:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-295947575652825000",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 447691151,
+   "uuid": "7575861956566402511",
+   "publicationDate": "2026-11-30T18:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7575861956566402511",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 17:00-19:00 empty. 6h windows 28 Nov 17:50 - 1 Dec 05:50 all read OK; no IHC/live-broadcast post in 48h. Today before this post: 3 news feed posts (10:01, 12:00, 14:01); 6 TikTok posts, so TikTok included (7th).",
+  "previous_slot_check": "16:00: only Story 447518548 FB/IG PUBLISHED; the 16:00 feed post was never created (blocked in that run), nothing in ERROR, no retry. 14:00 feed 447370735 and story 447370829 PUBLISHED.",
+  "news_search": "Geo 'IHC rejects plea for live broadcast of Imran, Bushra's appeals in £190m case' published 17:13 PKT (meta article:published_time). PM Russia visit skipped (its story already went out at 16:06).",
+  "verification": "Read on Geo: IHC CJ Sardar Muhammad Sarfraz Dogar and Justice Muhammad Asif written order; rules not yet formulated, matter with Rules Committee, may be reconsidered after rules; accountability court sentences 14 yrs + Rs1m (Imran), 7 yrs + Rs500,000 (Bushra).",
+  "image": "Runway nano-banana-2-lite, 1 image (court building, anonymous lawyers from behind), no text/faces.",
+  "card_check": "Feed card and story match approved layout (compared with 2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg); text correct.",
+  "publish": "Feed 447691109 at 18:01 (FB/IG POST + TikTok photo), Story 447691151 at 18:06 (FB/IG), all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz departs for 4-day Russia visit",
+   "reason": "duplicate: Story on same event published 16:06 today"
+  },
+  {
+   "headline": "2 cops martyred in Musakhel police station attack / 11 coal miners killed in Kohlu / Bannu IED blast",
+   "reason": "violence/casualty stories; not preferred, IHC story fresher"
+  }
+ ],
+ "errors": []
+}
