@@ -1,1 +1,71 @@
-{"slot": "2026-11-30T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-11-30T15:50:06+05:00"}
+{
+ "slot": "2026-11-30T16:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "run_started_pkt": "2026-11-30T15:50:06+05:00",
+ "run_finished_pkt": "2026-11-30T15:55:36+05:00",
+ "test_mode": false,
+ "outcome": "error_metricool_feed_denied",
+ "story": {
+  "headline": "Prime Minister Shehbaz Sharif departed from Lahore on Monday on a four-day official visit to Russia (Nov 30 to Dec 3) at President Vladimir Putin's invitation, and is scheduled to hold talks with Putin in the Kremlin, Dawn reports.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+    "published_at": "2026-11-30T14:15:24+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-11-30-pm-shehbaz-russia-visit",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pm-shehbaz-russia-visit.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": null,
+   "networks": {
+    "facebook": "NOT_SCHEDULED",
+    "instagram": "NOT_SCHEDULED",
+    "tiktok": "NOT_SCHEDULED"
+   }
+  },
+  "story": {
+   "id": 447518548,
+   "uuid": "-1084094782484627430",
+   "publicationDate": "2026-11-30T16:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1084094782484627430",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 16:00 free (only a TikTok video at 15:15). Windows 28 Nov 15:45 - 1 Dec 04:00 read OK; no Russia-visit post in 48h. Today: 3 news feed posts; 6 TikTok posts.",
+  "previous_slot_check": "14:00 feed 447370735 FB/IG/TikTok PUBLISHED; story 447370829 FB/IG PUBLISHED.",
+  "news_search": "Dawn 'PM Shehbaz departs on 4-day official visit to Russia' published 14:15:24 PKT, updated 15:16 PKT.",
+  "verification": "Read on Dawn: departed Lahore Monday, Nov 30-Dec 3 per FO, Putin invitation, Kremlin talks, Mishustin, St Petersburg, delegation names, business forum.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/faces.",
+  "card_check": "Feed card and story match approved layout (compared with 2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg); text correct.",
+  "publish": "Story scheduled 16:06 (447518548). Feed createScheduledPost blocked by permission check; not retried."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Bannu blast kills 2 children",
+   "reason": "violence/minors"
+  },
+  {
+   "headline": "Musakhel police station attack",
+   "reason": "violence"
+  }
+ ],
+ "errors": [
+  "createScheduledPost (feed: facebook+instagram+tiktok, 16:01 PKT) was blocked before reaching Metricool: 'Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions].' Not retried. Feed post NOT scheduled; only the Story (id 447518548, 16:06) was scheduled."
+ ]
+}
