@@ -17007,5 +17007,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T22:00:00+05:00",
+  "request_id": "2026-11-30-ihc-bari-imam-house-appeal",
+  "layout": "bold",
+  "headline": "The Islamabad High Court on Monday dismissed an intra-court appeal against the CDA's sealing of the Bari Imam House-related property in Islamabad, ruling that the ownership dispute must first be decided by the Capital Development Authority, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048132/bari-imam-house-case-ihc-dismisses-appeal-against-sealing-of-property",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048132/bari-imam-house-case-ihc-dismisses-appeal-against-sealing-of-property",
+    "published_at": "2026-11-30T20:06:27+05:00"
+   }
+  ],
+  "published": "2026-11-30T20:06:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 772918485,
+  "image": "posts/2026-11-30-ihc-bari-imam-house-appeal.jpg",
+  "story": "posts/2026-11-30-ihc-bari-imam-house-appeal-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 22:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
