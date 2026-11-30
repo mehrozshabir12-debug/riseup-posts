@@ -17049,5 +17049,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T23:00:00+05:00",
+  "request_id": "2026-11-30-karachi-baloch-colony-rescue-ends",
+  "layout": "bold",
+  "headline": "The rescue operation at the site of the building collapse in Karachi's Baloch Colony concluded on Monday after nearly 122 hours, with 16 bodies recovered and 15 people rescued alive, Dawn reports.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048150/rescue-operation-at-site-of-building-collapse-in-karachis-baloch-colony-concludes",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048150/rescue-operation-at-site-of-building-collapse-in-karachis-baloch-colony-concludes",
+    "published_at": "2026-11-30T22:27:26+05:00"
+   }
+  ],
+  "published": "2026-11-30T22:27:26+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 856065336,
+  "image": "posts/2026-11-30-karachi-baloch-colony-rescue-ends.jpg",
+  "story": "posts/2026-11-30-karachi-baloch-colony-rescue-ends-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

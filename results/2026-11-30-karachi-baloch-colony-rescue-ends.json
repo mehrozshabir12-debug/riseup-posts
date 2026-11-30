@@ -1,0 +1,105 @@
+{
+ "id": "2026-11-30-karachi-baloch-colony-rescue-ends",
+ "revision": 1,
+ "request": "requests/2026-11-30-karachi-baloch-colony-rescue-ends.json",
+ "type": "news",
+ "headline": "The rescue operation at the site of the building collapse in Karachi's Baloch Colony concluded on Monday after nearly 122 hours, with 16 bodies recovered and 15 people rescued alive, Dawn reports.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-11-30; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-11-30T23:00:00+05:00",
+ "target_slot": "2026-11-30T23:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-karachi-baloch-colony-rescue-ends.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-karachi-baloch-colony-rescue-ends-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-30-karachi-baloch-colony-rescue-ends.jpg",
+  "story": "posts/2026-11-30-karachi-baloch-colony-rescue-ends-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 856065336,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi imarat hadsa: 122 ghante baad rescue operation khatam 📌\nDawn ke mutabiq Karachi ki Baloch Colony ki Admin Society mein girne wali zer-e-tameer imarat par rescue operation Monday ko taqreeban 122 ghante baad khatam ho gaya. Sindh ke Chief Minister ke mushir Giyan Chand Essrani ke mutabiq malbe se 16 laashein nikali gayin aur 15 logon ko zinda bachaya gaya. Yeh imarat Wednesday ko giri thi. Tipu Sultan police station mein FIR darj ki gayi hai, jis mein imarat ke 4 malikaan, builder, architect, structural engineer aur contractors namzad hain.\nAap ke khayal mein aise hadsaat kaise roke ja sakte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #BalochColony #BuildingCollapse #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-karachi-baloch-colony-rescue-ends.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-karachi-baloch-colony-rescue-ends-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-30T22:54:42+05:00"
+}
