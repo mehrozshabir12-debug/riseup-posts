@@ -1,0 +1,38 @@
+{
+ "id": "2026-11-30-karachi-baloch-colony-rescue-ends",
+ "type": "news",
+ "headline": "The rescue operation at the site of the building collapse in Karachi's Baloch Colony concluded on Monday after nearly 122 hours, with 16 bodies recovered and 15 people rescued alive, Dawn reports.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2048150/rescue-operation-at-site-of-building-collapse-in-karachis-baloch-colony-concludes",
+   "published_at": "2026-11-30T22:27:26+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7d22d9bb-1aa9-4661-a6ed-b01bcfe71a55/ecb0d9b5-b2b6-47dd-982d-2cb6e5d9debb/Realistic_news_photo__rescue_workers_in_orange_uniforms_and_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWU1Y2Y4Zjc0NjgyZWUzNSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjIxMzc1MX0.yeWrc5zkAidjrOLgrWr-svYZ-Pm1oth_UCkrHDOhsnY",
+  "head1": "Karachi Imarat Hadsa",
+  "head2_hl": "16 Jaanein",
+  "head2": "Gayin",
+  "kicker": "Rescue Operation Mukammal",
+  "desc": "Taqreeban 122 ghante baad operation khatam, 15 zinda bachaye gaye",
+  "source": "Dawn",
+  "date": "30 NOV 2026"
+ },
+ "caption": "Karachi imarat hadsa: 122 ghante baad rescue operation khatam 📌\nDawn ke mutabiq Karachi ki Baloch Colony ki Admin Society mein girne wali zer-e-tameer imarat par rescue operation Monday ko taqreeban 122 ghante baad khatam ho gaya. Sindh ke Chief Minister ke mushir Giyan Chand Essrani ke mutabiq malbe se 16 laashein nikali gayin aur 15 logon ko zinda bachaya gaya. Yeh imarat Wednesday ko giri thi. Tipu Sultan police station mein FIR darj ki gayi hai, jis mein imarat ke 4 malikaan, builder, architect, structural engineer aur contractors namzad hain.\nAap ke khayal mein aise hadsaat kaise roke ja sakte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #BalochColony #BuildingCollapse #PakistanNews",
+ "tiktok_title": "Karachi imarat hadsa: rescue operation khatam, 16 jaanein gayin, 15 zinda bachaye gaye",
+ "publish": {
+  "slot": "2026-11-30T23:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
