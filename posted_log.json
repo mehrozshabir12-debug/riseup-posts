@@ -16766,5 +16766,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T14:00:00+05:00",
+  "request_id": "2026-11-30-pakistan-shrimp-exports-plan",
+  "layout": "bold",
+  "headline": "Pakistan unveiled a plan on Monday to raise shrimp exports by 73 percent to $107.5 million over two years, targeting China, Gulf countries and Malaysia first, Maritime Affairs Minister Junaid Anwar Chaudhry said, Arab News reports.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-targets-gulf-asian-markets-in-push-to-lift-shrimp-exports-73-percent-3008491",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-targets-gulf-asian-markets-in-push-to-lift-shrimp-exports-73-percent-3008491",
+    "published_at": "2026-11-30T12:19:29+05:00"
+   }
+  ],
+  "published": "2026-11-30T12:19:29+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 231136296,
+  "image": "posts/2026-11-30-pakistan-shrimp-exports-plan.jpg",
+  "story": "posts/2026-11-30-pakistan-shrimp-exports-plan-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 14:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
