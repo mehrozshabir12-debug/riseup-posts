@@ -1,0 +1,114 @@
+{
+ "id": "2026-11-30-pta-netflix-indian-content",
+ "revision": 1,
+ "request": "requests/2026-11-30-pta-netflix-indian-content.json",
+ "type": "news",
+ "headline": "The Pakistan Telecommunication Authority on Monday asked Netflix to immediately suspend access to Indian-origin content in Pakistan and not add new Indian content until further communication, after reports that Netflix will not release its Pakistani series Jo Bachay Hain Sang Samait Lo in India, giving Netflix three working days to respond, Express Tribune reports.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-11-30T20:01:00+05:00",
+ "target_slot": "2026-11-30T20:00:00+05:00",
+ "riseup_day": "2026-11-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pta-netflix-indian-content.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pta-netflix-indian-content-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-11-30-pta-netflix-indian-content.jpg",
+  "story": "posts/2026-11-30-pta-netflix-indian-content-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 609419350,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T20:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PTA ne Netflix se Pakistan mein Indian content band karne ko kaha! 📺\nExpress Tribune ke mutabiq Pakistan Telecommunication Authority (PTA) ne Monday ko Netflix se kaha ke Pakistan mein Indian films, dramas, web series aur documentaries fauran band ki jayen, aur agle hukm tak naya Indian content na laya jaye. Yeh qadam un reports ke baad uthaya gaya jin ke mutabiq Netflix apni Pakistani series \"Jo Bachay Hain Sang Samait Lo\" India mein release nahi karega. PTA ne kaha ke aisa ghair barabar sulook barabari ke usool par sawal uthata hai, aur Netflix se 3 working days mein apna agla qadam batane ko kaha hai.\nKya aap PTA ke is faisle se mutafiq hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PTA #Netflix #JoBachayHainSangSamaitLo #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pta-netflix-indian-content.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PTA ka Netflix se mutalba: Pakistan mein Indian content band karein",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-11-30T20:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-11-30-pta-netflix-indian-content-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-11-30T19:55:52+05:00"
+}

@@ -16922,5 +16922,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "2026-11-30T20:00:00+05:00",
+  "request_id": "2026-11-30-pta-netflix-indian-content",
+  "layout": "bold",
+  "headline": "The Pakistan Telecommunication Authority on Monday asked Netflix to immediately suspend access to Indian-origin content in Pakistan and not add new Indian content until further communication, after reports that Netflix will not release its Pakistani series Jo Bachay Hain Sang Samait Lo in India, giving Netflix three working days to respond, Express Tribune reports.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2643162/pta-urges-netflix-to-suspend-indian-content-in-pakistan-over-jo-bachay-hain-sang-samait-lo-ban",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643162/pta-urges-netflix-to-suspend-indian-content-in-pakistan-over-jo-bachay-hain-sang-samait-lo-ban",
+    "published_at": "2026-11-30T18:16:16+05:00"
+   }
+  ],
+  "published": "2026-11-30T18:16:16+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 609419350,
+  "image": "posts/2026-11-30-pta-netflix-indian-content.jpg",
+  "story": "posts/2026-11-30-pta-netflix-indian-content-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-11-30 20:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
