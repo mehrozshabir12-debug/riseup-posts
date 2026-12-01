@@ -1,1 +1,73 @@
-{"slot": "2026-12-01T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T22:46:50+05:00"}
+{
+ "slot": "2026-12-01T23:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T22:46:50+05:00",
+ "run_finished_pkt": "2026-12-01T22:54:35+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Ogra reduced high-speed diesel by Re1 per litre to Rs340 from Wednesday, December 2, keeping petrol unchanged at Rs310 per litre (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged",
+    "published_at": "2026-12-01T22:34:05+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-01-diesel-re1-cut-petrol-unchanged",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-diesel-re1-cut-petrol-unchanged.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (readable brand lettering on truck grille)",
+   "model": "nano-banana-2-lite",
+   "task_id": "022359e7-c454-4251-b53c-ebbfb30361d5"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "2be39510-fecc-45ae-b5b1-72f13ffd41ce"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 449819284,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2409721710580448292",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 449819317,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3185486149093012528",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "windows 2026-11-29T22:00..2026-12-02T11:00 all succeeded; no non-Story post at 23:00; today 9 news feed posts before this (10,12,14,16,18,19,20,21,22), 7 with TikTok -> this is news #10 (daily cap reached after this)",
+  "previous_slot_check": "22:00 feed 449731012 FB/IG/TikTok PUBLISHED; story 449731047 FB/IG PUBLISHED",
+  "news_search": "Dawn diesel Re1 cut / petrol unchanged, published 22:34 (2h window) chosen; no fuel-price post in last 48h on Metricool or runs logs.",
+  "verification": "Single approved outlet Dawn, article:published_time 2026-12-01T22:34:05+05:00 read from page; Ogra, Re1 cut, HSD Rs340 from Dec 2 (Wednesday), petrol Rs310 unchanged, taxes Rs114 petrol / Rs100 diesel checked against article",
+  "image": "Runway nano-banana-2-lite, 2 images (attempt 1 had readable lettering on truck); final: night fuel station, anonymous attendant from behind, unmarked pickup",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Pipeline skipped TikTok (pacing: 7 allowed by 23:00). Feed 23:00 (FB+IG) + Story 23:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PIA resumes direct Birmingham flights (Arab News 14:33)",
+   "reason": "older; fresher fuel price story chosen"
+  },
+  {
+   "headline": "PM Shehbaz meets Putin (Dawn/Arab News)",
+   "reason": "less direct impact on ordinary people; fuel story fresher"
+  }
+ ],
+ "errors": []
+}
