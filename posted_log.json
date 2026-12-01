@@ -17348,5 +17348,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T20:00:00+05:00",
+  "request_id": "2026-12-01-wheat-price-rs164-per-kg",
+  "layout": "bold",
+  "headline": "Pakistan Flour Mills Association leaders blamed delayed imports for soaring wheat prices, saying wheat rose from about Rs98/kg in May 2026 to Rs164/kg; a TCP tender for 1.5 million tonnes opens on December 3 (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451568/flour-millers-blame-import-delays-for-soaring-wheat-prices",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451568/flour-millers-blame-import-delays-for-soaring-wheat-prices",
+    "published_at": "2026-12-01T19:30:52+05:00"
+   }
+  ],
+  "published": "2026-12-01T19:30:52+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 878264975,
+  "image": "posts/2026-12-01-wheat-price-rs164-per-kg.jpg",
+  "story": "posts/2026-12-01-wheat-price-rs164-per-kg-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

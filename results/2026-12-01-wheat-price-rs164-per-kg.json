@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01-wheat-price-rs164-per-kg",
+ "revision": 1,
+ "request": "requests/2026-12-01-wheat-price-rs164-per-kg.json",
+ "type": "news",
+ "headline": "Pakistan Flour Mills Association leaders blamed delayed imports for soaring wheat prices, saying wheat rose from about Rs98/kg in May 2026 to Rs164/kg; a TCP tender for 1.5 million tonnes opens on December 3 (Business Recorder).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-01T20:00:00+05:00",
+ "target_slot": "2026-12-01T20:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-wheat-price-rs164-per-kg.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-wheat-price-rs164-per-kg-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-01-wheat-price-rs164-per-kg.jpg",
+  "story": "posts/2026-12-01-wheat-price-rs164-per-kg-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 878264975,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Gandum ki qeemat Rs98 se Rs164 fi kilo tak pahunch gayi! 🌾\nBusiness Recorder ke mutabiq Pakistan Flour Mills Association (PFMA) ke rehnumaon aur tijarati mahireen ka kehna hai ke May 2026 mein gandum taqreeban Rs98 fi kilo thi, jo ab Rs164 fi kilo ho gayi hai. Un ke mutabiq hukumat ko May 2026 hi mein 2.5 se 3 million ton gandum import karne ka mashwara diya gaya tha, lekin import der se hua. TCP ka 1.5 million ton gandum ka tender 3 December ko khulega, aur yeh gandum 10 January se 15 February ke darmiyan aane ki umeed hai.\nAap ke ilaqe mein atta kitne ka mil raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Wheat #Atta #Mehngai #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-wheat-price-rs164-per-kg.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Gandum Rs98 se Rs164 fi kilo, flour millers ne import mein der ko zimmedar kaha",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-wheat-price-rs164-per-kg-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-01T19:53:11+05:00"
+}
