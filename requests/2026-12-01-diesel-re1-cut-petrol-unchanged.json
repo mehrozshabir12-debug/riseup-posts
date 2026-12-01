@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-diesel-re1-cut-petrol-unchanged",
+  "type": "news",
+  "headline": "Ogra reduced the price of high-speed diesel by Re1 per litre to Rs340 from Wednesday, December 2, while keeping petrol unchanged at Rs310 per litre (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged",
+      "published_at": "2026-12-01T22:34:05+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2be39510-fecc-45ae-b5b1-72f13ffd41ce/28a1cca0-50d2-43f7-8267-4e4f432c26c9/Realistic_photo_of_a_fuel_station_forecourt_in_a_Pakistani_c.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiN2JmMGZiNzNlNmZhYTA1NCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjI1Nzc3OX0.9ugfJkm6-w7HCVf7N9dfiUgt5zrgBzhVFV5QuwarHdY",
+    "head1": "Diesel Sasta Hua",
+    "head2_hl": "Re1",
+    "head2": "Fi Litre",
+    "kicker": "Petrol Rs310 Par Barqarar",
+    "desc": "Ogra: 2 December se diesel Rs340 fi litre",
+    "source": "Dawn",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Diesel Re1 sasta, petrol ki qeemat wahi! ⛽\nDawn ke mutabiq Oil and Gas Regulatory Authority (Ogra) ne Tuesday ko diesel ki qeemat mein Re1 fi litre kami kar di, jab ke petrol ki qeemat mein koi tabdeeli nahi ki. Wednesday, 2 December se high-speed diesel Rs340 fi litre mein milega, aur petrol Rs310 fi litre par barqarar hai. Dawn ke mutabiq hukumat petrol par Rs114 aur diesel par Rs100 fi litre tax aur duties le rahi hai.\nKya petrol bhi sasta hona chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Ogra #PakistanNews",
+  "tiktok_title": "Diesel Re1 sasta, 2 December se Rs340 fi litre; petrol Rs310 par barqarar",
+  "publish": {
+    "slot": "2026-12-01T23:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
