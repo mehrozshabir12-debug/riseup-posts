@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-sugar-exports-1-2-billion",
+  "type": "news",
+  "headline": "Pakistan's sugar exports could reach about $1.2 billion by November 2027, with about 2.3 million tons exportable, Pakistan Sugar Mills Association senior vice chairman Muhammad Rafique told Arab News, while wholesale sugar fell to Rs127 per kg.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-sugar-mills-project-12-billion-in-exports-by-november-2027-3008588",
+      "published_at": "2026-12-01T09:28:22+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ba380189-3e80-467e-a259-ab4473569be2/6ee6c6f7-198f-47f7-8ff6-63606f483f52/Realistic_news_photo_of_a_busy_Pakistani_sugar_warehouse_at_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWRjNTdhYWM5YjhmOWY5ZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjI3MDUwOH0.jA2t-T_10b63ZfXU5S0N4Quor6Ic8RC_UXLR8hpQPMg",
+    "head1": "Cheeni Export Se",
+    "head2_hl": "$1.2 Billion",
+    "head2": "Ki Umeed",
+    "kicker": "November 2027 Tak Ka Andaza",
+    "desc": "PSMA ke mutabiq taqreeban 2.3 million ton cheeni export ho sakti hai",
+    "source": "Arab News",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Cheeni ki export se $1.2 billion kamane ki umeed! 🇵🇰\nArab News ke mutabiq Pakistan Sugar Mills Association ke senior vice chairman Muhammad Rafique ne kaha ke November 2027 tak taqreeban 2.3 million ton cheeni export ki ja sakti hai, aur $500 fi ton ke hisaab se is se agle saal $1.2 billion mil sakte hain. Economic Coordination Committee ne 20 November ko mazeed 416,000 ton cheeni export karne ki ijazat di thi. Arab News ke mutabiq wholesale mein cheeni ab Rs127 fi kilo hai, jo ek mahine pehle Rs140-141 thi.\nAap ke ilaqe mein cheeni kitne ki mil rahi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Sugar #Exports #Economy #PakistanNews",
+  "tiktok_title": "Cheeni export se $1.2 billion ki umeed, wholesale qeemat Rs127 fi kilo",
+  "publish": {
+    "slot": "2026-12-01T10:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
