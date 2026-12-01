@@ -1,1 +1,71 @@
-{"slot": "2026-12-01T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T20:46:49+05:00"}
+{
+ "slot": "2026-12-01T21:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T20:46:49+05:00",
+ "run_finished_pkt": "2026-12-01T20:53:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Terrorist attacks in Pakistan fell 12pc to 135 in November from 154 in October, but Khyber Pakhtunkhwa saw a 12pc increase to 86 attacks, according to a PICSS assessment (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+    "published_at": "2026-12-01T17:50:48+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h",
+ "request_id": "2026-12-01-picss-november-attacks-down-12pc",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-picss-november-attacks-down-12pc.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "69fcfd4c-2a56-4584-bbcc-66d7a73c94b3"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 449635993,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=775689907114232749",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 449636138,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5938146817987527333",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 20:00-22:00 + windows 2026-11-29T20:00..2026-12-02T09:00 all succeeded; no non-Story post at 21:00; today 7 news feed posts before this (10,12,14,16,18,19,20), 6 with TikTok -> this is news #8",
+  "previous_slot_check": "20:00 feed 449543597 FB/IG/TikTok PUBLISHED; story 449543631 FB/IG PUBLISHED",
+  "news_search": "No 2h/3h candidate passed: PM Shehbaz-Putin meeting first reported 13:27 (Arab News update 20:38 = same event); NA condemns sealing of Fazl's residence (Dawn 18:11, political/one-sided condemnation). PICSS report Dawn 17:50 chosen (4h window). No PICSS/security-stats post in last 48h.",
+  "verification": "Single approved outlet Dawn, article:published_time 2026-12-01T17:50:48+05:00 read from page; 135 vs 154 attacks (12pc), Balochistan 75->47, KP 77->86 (12pc), 50 security personnel, 39 civilians, quadcopter 11->21 all checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image: mountain road with barrier and guard hut, two anonymous men, no weapons/text/public figures",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Pipeline skipped TikTok (pacing: 6 allowed by 21:00). Feed 21:00 (FB+IG) + Story 21:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz meets Putin in Moscow, economic cooperation program to 2030 signed (Arab News 20:38 / Dawn 13:27)",
+   "reason": "event first reported 13:27; fresher PICSS story chosen"
+  },
+  {
+   "headline": "NA condemns sealing of Fazl's Islamabad residence (Dawn 18:11)",
+   "reason": "political condemnation, one-sided"
+  },
+  {
+   "headline": "Pakistan needs $5bn annual export increase (Arab News 09:48)",
+   "reason": "older"
+  }
+ ],
+ "errors": []
+}
