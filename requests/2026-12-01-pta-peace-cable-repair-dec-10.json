@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-01-pta-peace-cable-repair-dec-10",
+  "type": "news",
+  "headline": "The PTA said on Tuesday that repair work to fix a shunt fault on the PEACE submarine cable is expected to continue until December 10, and that operator Cybernet has arranged additional capacity on alternative submarine cables to maintain services (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+      "published_at": "2026-12-01T12:55:22+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/dc7a1493-71c6-4201-a955-d39b0e3e3f4a/b8b528c5-5818-4b88-bc96-baad5ef4ea7a/Realistic_news_photo_of_a_cable_repair_ship_at_sea_on_a_calm.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNjY4Y2U5ODI3ZTk3YmMxMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjI4MzY1MH0.w9iliOwKZzKtRsQfNbplKjPQSklaElFU_EtY-Tpd130",
+    "head1": "Ek Aur Internet Cable",
+    "head2_hl": "Mein Kharabi",
+    "head2": "",
+    "kicker": "10 December Tak Marammat",
+    "desc": "PTA ke mutabiq PEACE cable par repair kaam jari rahega",
+    "source": "Dawn",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Internet ki ek aur submarine cable mein kharabi! 🌐\nDawn ke mutabiq Pakistan Telecommunication Authority (PTA) ne Tuesday ko bataya ke PEACE submarine cable mein \"shunt fault\" (bijli ka short circuit) theek karne ka kaam 10 December tak jari rahega. PTA ke mutabiq cable chalane wali company Cybernet ne doosri submarine cables par izafi capacity ka intezam kiya hai, taake internet services chalti rahein. PEACE un 7 submarine cables mein se ek hai jin se Pakistan ko internet milta hai.\nKya aap ke ilaqe mein internet slow chal raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PTA #Internet #SubmarineCable #PakistanNews",
+  "tiktok_title": "PEACE submarine cable ki marammat 10 December tak jari rahegi: PTA",
+  "publish": {
+    "slot": "2026-12-01T14:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
