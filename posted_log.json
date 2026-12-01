@@ -17220,5 +17220,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T16:00:00+05:00",
+  "request_id": "2026-12-01-pmd-warmer-december-outlook",
+  "layout": "bold",
+  "headline": "The Pakistan Meteorological Department said on Tuesday that mean temperatures are likely to remain above normal across the country in December, with smog expected in the plains, fog in Punjab and adjoining Sindh, and warmer temperatures possibly extending the dengue season (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048333/pmd-forecasts-warmer-than-usual-december-warns-of-smog-fog-and-dengue-risks",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048333/pmd-forecasts-warmer-than-usual-december-warns-of-smog-fog-and-dengue-risks",
+    "published_at": "2026-12-01T14:55:20+05:00"
+   }
+  ],
+  "published": "2026-12-01T14:55:20+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 45647842,
+  "image": "posts/2026-12-01-pmd-warmer-december-outlook.jpg",
+  "story": "posts/2026-12-01-pmd-warmer-december-outlook-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
