@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01-sugar-exports-1-2-billion",
+ "revision": 1,
+ "request": "requests/2026-12-01-sugar-exports-1-2-billion.json",
+ "type": "news",
+ "headline": "Pakistan's sugar exports could reach about $1.2 billion by November 2027, with about 2.3 million tons exportable, Pakistan Sugar Mills Association senior vice chairman Muhammad Rafique told Arab News, while wholesale sugar fell to Rs127 per kg.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-01T10:01:00+05:00",
+ "target_slot": "2026-12-01T10:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-sugar-exports-1-2-billion.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-sugar-exports-1-2-billion-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-01-sugar-exports-1-2-billion.jpg",
+  "story": "posts/2026-12-01-sugar-exports-1-2-billion-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 547081920,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T10:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Cheeni ki export se $1.2 billion kamane ki umeed! 🇵🇰\nArab News ke mutabiq Pakistan Sugar Mills Association ke senior vice chairman Muhammad Rafique ne kaha ke November 2027 tak taqreeban 2.3 million ton cheeni export ki ja sakti hai, aur $500 fi ton ke hisaab se is se agle saal $1.2 billion mil sakte hain. Economic Coordination Committee ne 20 November ko mazeed 416,000 ton cheeni export karne ki ijazat di thi. Arab News ke mutabiq wholesale mein cheeni ab Rs127 fi kilo hai, jo ek mahine pehle Rs140-141 thi.\nAap ke ilaqe mein cheeni kitne ki mil rahi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Sugar #Exports #Economy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-sugar-exports-1-2-billion.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Cheeni export se $1.2 billion ki umeed, wholesale qeemat Rs127 fi kilo",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T10:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-sugar-exports-1-2-billion-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-01T09:56:01+05:00"
+}

@@ -17091,5 +17091,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T10:00:00+05:00",
+  "request_id": "2026-12-01-sugar-exports-1-2-billion",
+  "layout": "bold",
+  "headline": "Pakistan's sugar exports could reach about $1.2 billion by November 2027, with about 2.3 million tons exportable, Pakistan Sugar Mills Association senior vice chairman Muhammad Rafique told Arab News, while wholesale sugar fell to Rs127 per kg.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-sugar-mills-project-12-billion-in-exports-by-november-2027-3008588",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-sugar-mills-project-12-billion-in-exports-by-november-2027-3008588",
+    "published_at": "2026-12-01T09:28:22+05:00"
+   }
+  ],
+  "published": "2026-12-01T09:28:22+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 547081920,
+  "image": "posts/2026-12-01-sugar-exports-1-2-billion.jpg",
+  "story": "posts/2026-12-01-sugar-exports-1-2-billion-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 10:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
