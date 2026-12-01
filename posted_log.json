@@ -17177,5 +17177,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T14:00:00+05:00",
+  "request_id": "2026-12-01-pta-peace-cable-repair-dec-10",
+  "layout": "bold",
+  "headline": "The PTA said on Tuesday that repair work to fix a shunt fault on the PEACE submarine cable is expected to continue until December 10, and that operator Cybernet has arranged additional capacity on alternative submarine cables to maintain services (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+    "published_at": "2026-12-01T12:55:22+05:00"
+   }
+  ],
+  "published": "2026-12-01T12:55:22+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 590164382,
+  "image": "posts/2026-12-01-pta-peace-cable-repair-dec-10.jpg",
+  "story": "posts/2026-12-01-pta-peace-cable-repair-dec-10-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
