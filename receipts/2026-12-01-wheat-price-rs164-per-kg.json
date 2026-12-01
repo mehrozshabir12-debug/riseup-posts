@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-01-wheat-price-rs164-per-kg",
+  "scheduled": true,
+  "posts": {
+    "feed": {
+      "metricool_id": 449543597,
+      "status": {
+        "facebook": "PENDING",
+        "instagram": "PENDING",
+        "tiktok": "PENDING"
+      }
+    },
+    "story": {
+      "metricool_id": 449543631,
+      "status": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  }
+}

@@ -1,1 +1,68 @@
-{"slot": "2026-12-01T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T19:46:41+05:00"}
+{
+ "slot": "2026-12-01T20:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T19:46:41+05:00",
+ "run_finished_pkt": "2026-12-01T19:54:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan Flour Mills Association leaders blamed delayed imports for soaring wheat prices, saying wheat rose from about Rs98/kg in May 2026 to Rs164/kg; a TCP tender for 1.5 million tonnes opens on December 3 (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451568/flour-millers-blame-import-delays-for-soaring-wheat-prices",
+    "published_at": "2026-12-01T19:30:52+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-01-wheat-price-rs164-per-kg",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-wheat-price-rs164-per-kg.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "a9128286-6721-446c-b045-bdc41ca10d4a"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 449543597,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6796251565451489695",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 449543631,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2915472607663244598",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 19:00-21:00 + 10 six-hour windows 2026-11-29T19:00..2026-12-02T08:00 all succeeded; no non-Story post at 20:00; today 6 news feed posts before this (10,12,14,16,18,19), 5 with TikTok -> this is news #7, TikTok #6",
+  "previous_slot_check": "19:00 feed 449444032 FB/IG PUBLISHED; story 449444060 FB/IG PUBLISHED",
+  "news_search": "Business Recorder wheat-price story published 19:30 PKT (within 2h of T). No wheat/flour post in last 48h. Other candidates checked: PIA Birmingham flight (Dawn 14:38, older), PM Shehbaz-Putin Kremlin meeting (Dawn first published 13:27).",
+  "verification": "Single approved outlet (Business Recorder), article:published_time 2026-12-01T19:30:52+05:00 read from page; Rs98/kg in May 2026 -> Rs164/kg, advised in May 2026 to import 2.5-3 million tonnes, TCP 1.5 million tonne tender opens Dec 3, arrivals Jan 10-Feb 15 all checked against article; claims attributed to PFMA leaders/trade experts",
+  "image": "Runway nano-banana-2-lite, 1 image, wholesale grain market with wheat sacks and anonymous porters, no text/logos/public figures",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 20:00 (FB+IG+TikTok) + Story 20:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PIA resumes Birmingham flights after 6 years (Dawn/Arab News)",
+   "reason": "older (14:33-14:38 PKT); fresher wheat story chosen"
+  },
+  {
+   "headline": "PM Shehbaz meets Putin at Kremlin (Dawn)",
+   "reason": "first reported 13:27 PKT; wheat prices fresher and more relevant to ordinary people"
+  }
+ ],
+ "errors": []
+}
