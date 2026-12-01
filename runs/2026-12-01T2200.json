@@ -1,1 +1,68 @@
-{"slot": "2026-12-01T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T21:46:36+05:00"}
+{
+ "slot": "2026-12-01T22:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T21:46:36+05:00",
+ "run_finished_pkt": "2026-12-01T21:53:39+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PCB and Emirates Cricket Board signed a long-term strategic partnership in Dubai giving Pakistan's senior, junior and developmental teams free access to UAE training facilities; ILT20 recognised as PCB's overseas partner league in the GCC (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048356/pakistan-uae-sign-long-term-strategic-cricket-partnership",
+    "published_at": "2026-12-01T21:04:01+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-01-pcb-ecb-uae-cricket-partnership",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pcb-ecb-uae-cricket-partnership.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "b0233242-0322-41f1-ae69-25ae26d634ae"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 449731012,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3563223562625371321",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 449731047,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=542887354616072931",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 21:00-23:00 + windows 2026-11-29T21:00..2026-12-02T10:00 all succeeded; no non-Story post at 22:00; today 8 news feed posts before this (10,12,14,16,18,19,20,21), 6 with TikTok -> this is news #9, TikTok #7",
+  "previous_slot_check": "21:00 feed 449635993 FB/IG PUBLISHED; story 449636138 FB/IG PUBLISHED",
+  "news_search": "Dawn PCB-ECB partnership 21:04 (2h window) chosen; no cricket/UAE partnership post in last 48h.",
+  "verification": "Single approved outlet Dawn, article:published_time 2026-12-01T21:04:01+05:00 read from page; Mohsin Naqvi (PCB Chairman), Khalid Al Zarooni (ECB Vice Chairman), Dubai International Stadium, free training camps/matches for senior/junior/developmental teams, ILT20 as GCC partner league, 'second home' quote checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image: Dubai cricket stadium with practice nets, anonymous players at distance, no text/logos/public figures",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 22:00 (FB+IG+TikTok) + Story 22:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan taking measures against Israeli spyware threats, lawmaker says (Arab News 18:15)",
+   "reason": "anonymous lawmaker source; fresher cricket story chosen"
+  },
+  {
+   "headline": "PM Shehbaz meets Putin (Dawn/Arab News)",
+   "reason": "event first reported 13:27, older than 8h before slot"
+  }
+ ],
+ "errors": []
+}
