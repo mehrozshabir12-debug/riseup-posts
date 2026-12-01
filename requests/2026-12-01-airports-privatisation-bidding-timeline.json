@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-airports-privatisation-bidding-timeline",
+  "type": "news",
+  "headline": "Pakistan's Privatization Commission said on Tuesday it aims to invite bids for privatizing Islamabad International Airport in July next year, followed by Karachi and Lahore airports in December, as part of reforms under a $7 billion IMF loan program (Arab News).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-targets-july-bidding-to-privatize-islamabad-airport-december-for-karachi-and-lahore-3008627",
+      "published_at": "2026-12-01T17:13:03+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f72760a5-cdee-496f-b94f-d57066536ef5/1e5df7f7-5092-48d6-94be-dc43ff1b9181/Realistic_photo_of_a_modern_international_airport_terminal_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2M1Y2M5ZGZlODA3YjA3YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjI3Nzg1NX0.FH0n9llLaF1JJSr3vUR5CqMHAblCnlXzEixFfSybMWg",
+    "head1": "Islamabad Airport Ki",
+    "head2_hl": "Bidding July",
+    "head2": "Mein",
+    "kicker": "Karachi, Lahore Ki December Mein",
+    "desc": "Privatization Commission ne Tuesday ko airports ka plan bataya",
+    "source": "Arab News",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Islamabad Airport ki nijkari ke liye bidding July mein! ✈️\nArab News ke mutabiq Privatization Commission ne Tuesday ko bataya ke Islamabad International Airport ki nijkari ke liye agle saal July mein bids mangi jayengi, aur us ke baad December mein Karachi aur Lahore airports ki bari aayegi. Yeh qadam IMF ke $7 billion loan program ke tehat islahat ka hissa hai. Commission ke mutabiq nijkari ki list mein 17 transactions hain, jin mein bijli taqseem karne wali companiyan bhi shamil hain.\nKya airports private hone se musafiron ko behtar sahulat milegi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Privatisation #IslamabadAirport #Aviation #PakistanNews",
+  "tiktok_title": "Islamabad Airport ki nijkari: bidding July mein, Karachi aur Lahore December mein",
+  "publish": {
+    "slot": "2026-12-01T18:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
