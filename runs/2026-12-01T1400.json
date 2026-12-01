@@ -1,1 +1,68 @@
-{"slot": "2026-12-01T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T13:46:12+05:00"}
+{
+  "slot": "2026-12-01T14:00:00+05:00",
+  "riseup_day": "2026-12-01",
+  "run_started_pkt": "2026-12-01T13:46:12+05:00",
+  "run_finished_pkt": "2026-12-01T13:53:04+05:00",
+  "test_mode": false,
+  "outcome": "scheduled",
+  "story": {
+    "headline": "PTA: repair of a shunt fault on the PEACE submarine cable to continue until Dec 10; Cybernet arranged extra capacity on alternative cables (Dawn).",
+    "sources": [
+      {
+        "outlet": "Dawn",
+        "url": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+        "published_at": "2026-12-01T12:55:22+05:00"
+      }
+    ]
+  },
+  "freshness_window": "2h",
+  "request_id": "2026-12-01-pta-peace-cable-repair-dec-10",
+  "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pta-peace-cable-repair-dec-10.jpg",
+  "image_attempts": [
+    {
+      "attempt": 1,
+      "result": "ok",
+      "model": "nano-banana-2-lite",
+      "task_id": "dc7a1493-71c6-4201-a955-d39b0e3e3f4a"
+    }
+  ],
+  "metricool": {
+    "feed": {
+      "id": 449046379,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7032182401897247975",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING",
+        "tiktok": "PENDING"
+      }
+    },
+    "story": {
+      "id": 449046407,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8745072149885567906",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  },
+  "music": "none",
+  "stages": {
+    "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All windows 29 Nov 13:00 - 2 Dec 02:00 read OK. Slot 14:00 empty. Today before this run: 2 news posts, 2 TikTok.",
+    "previous_slot_check": "12:00 feed 448932983 FB/IG/TikTok PUBLISHED; story 448933009 FB/IG PUBLISHED.",
+    "news_search": "Searched Dawn, Tribune, Arab News, Geo, Brecorder. Chose Dawn PTA PEACE cable (12:55 PKT). Different cable/event from the SMW5 posts of 18 and 28 Nov.",
+    "verification": "Dawn article read; published 2026-12-01T12:55:22+05:00, modified 13:01:46. Facts: PEACE shunt fault, repairs until Dec 10, Cybernet extra capacity, one of 7 cables.",
+    "image": "Runway nano-banana-2-lite, 1 image, ok (cable ship, anonymous workers, no text).",
+    "publish": "Card + story rendered by workflow, compared with approved 2026-12-01 sugar card: same layout. Feed + story scheduled exactly from payloads."
+  },
+  "skipped_candidates": [
+    {
+      "headline": "FBR misses five-month FY27 target by Rs231bn (Geo, 12:49)",
+      "reason": "Valid; internet story picked as more relevant to ordinary people"
+    },
+    {
+      "headline": "Fresh polio case in Khyber, tally 11 (Dawn, 13:05)",
+      "reason": "Case about a minor child; skipped"
+    }
+  ],
+  "errors": []
+}
