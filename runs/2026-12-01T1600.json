@@ -1,1 +1,73 @@
-{"slot": "2026-12-01T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T15:46:32+05:00"}
+{
+ "slot": "2026-12-01T16:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T15:46:32+05:00",
+ "run_finished_pkt": "2026-12-01T15:53:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PMD: mean temperatures likely above normal across Pakistan in December; smog in plains, fog in Punjab and adjoining Sindh, dengue season may extend (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048333/pmd-forecasts-warmer-than-usual-december-warns-of-smog-fog-and-dengue-risks",
+    "published_at": "2026-12-01T14:55:20+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-01-pmd-warmer-december-outlook",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pmd-warmer-december-outlook.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "ba236d3f-11e9-4946-8da2-fa534a7221e3"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 449193093,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8291432140603833426",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 449193122,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8688962934862296012",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All 6h windows 29 Nov 15:00 - 2 Dec 04:00 read OK. Slot 16:00 empty. Today before this run: 3 news posts, 3 TikTok.",
+  "previous_slot_check": "14:00 feed 449046379 FB/IG/TikTok PUBLISHED; story 449046407 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Brecorder. Chose Dawn PMD December outlook (14:55 PKT, modified 15:42) as most relevant to ordinary people in 2h window. Not a duplicate: 29 Nov M4 fog closure was a different event.",
+  "verification": "Dawn article read; article:published_time 2026-12-01T14:55:20+05:00. Facts checked: above-normal temperatures nationwide, largest departure GB/AJK/KP (~2C in GB), smog in plains, fog in Punjab and adjoining Sindh, longer dengue season, near/above-normal rain in north.",
+  "image": "Runway nano-banana-2-lite, 1 image, ok (hazy city street, anonymous people, no readable text).",
+  "publish": "Pipeline awaiting_publish; card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical layout; story card standard. payloads.feed + payloads.story scheduled exactly as returned; verified PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Indus Motor (Toyota) 19-day plant shutdown Dec 10-29 (Business Recorder, 15:13)",
+   "reason": "Valid; weather outlook chosen as more relevant to ordinary people"
+  },
+  {
+   "headline": "PIA resumes Islamabad-Birmingham flights after six years (Arab News, 14:33)",
+   "reason": "Valid; weather outlook chosen"
+  },
+  {
+   "headline": "Sharif meets Putin, deals expected (Arab News, 11:45)",
+   "reason": "older, outside 2h window"
+  }
+ ],
+ "errors": []
+}
