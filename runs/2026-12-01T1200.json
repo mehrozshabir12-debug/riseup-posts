@@ -1,1 +1,73 @@
-{"slot": "2026-12-01T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-01T11:46:01+05:00"}
+{
+ "slot": "2026-12-01T12:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "run_started_pkt": "2026-12-01T11:46:01+05:00",
+ "run_finished_pkt": "2026-12-01T11:53:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Privatisation adviser Muhammad Ali met an IFC delegation led by Regional VP Imad Fakhoury on Tuesday, seeking IFC support to expand Pakistan's PPP pipeline and advance DISCO privatisation (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451511/pakistan-ifc-explore-collaboration-on-privatisation-infrastructure",
+    "published_at": "2026-12-01T10:59:29+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-01-pakistan-ifc-privatisation-talks",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pakistan-ifc-privatisation-talks.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "4c94ebc2-f47e-4352-9d20-68967f389772",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 448932983,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4712820784496228127",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 448933009,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8775082445872740271",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. All 6h windows 2026-11-29 11:00 .. 2026-12-02 00:00 read OK; slot 12:00 free; news posts today before this: 1 (10:00); TikTok today: 1.",
+  "previous_slot_check": "2026-12-01 10:00 feed 448854732 FB+IG+TikTok PUBLISHED; story 448854744 FB+IG PUBLISHED.",
+  "news_search": "2h window: Business Recorder Pakistan-IFC privatisation talks (10:59 PKT) chosen; Arab News Pakistan at UNSC on Gaza (10:10 PKT) rejected - Monday UN briefing likely first reported earlier by APP, first-report time not provable within 8h. Older (3h): Arab News Ahsan Iqbal $5bn export target (09:48), BR PSX intraday (09:55, stale by slot), Tribune K-P fog (09:46).",
+  "verification": "Single approved outlet (Business Recorder); article meta published 2026-12-01T10:59:29+05:00; all names (Muhammad Ali, Imad Fakhoury), IFC/PPP/DISCO facts checked against article.",
+  "image": "Runway 1 image (meeting room, anonymous officials seen from behind), no text/logos/public figures.",
+  "publish": "Pipeline status awaiting_publish; card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical layout; story card standard. payloads.feed + payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan demands Israeli withdrawal from Gaza at UNSC",
+   "reason": "Monday event, first report time uncertain (APP coverage likely earlier)"
+  },
+  {
+   "headline": "Pakistan needs $5bn annual export rise to end IMF reliance - Ahsan Iqbal",
+   "reason": "older (09:48) than chosen 2h-window story"
+  },
+  {
+   "headline": "PSX KSE-100 gains 500+ points",
+   "reason": "intraday update, stale by slot"
+  }
+ ],
+ "errors": []
+}
