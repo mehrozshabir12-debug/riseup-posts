@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01-pakistan-ifc-privatisation-talks",
+ "revision": 1,
+ "request": "requests/2026-12-01-pakistan-ifc-privatisation-talks.json",
+ "type": "news",
+ "headline": "Privatisation adviser Muhammad Ali met an IFC delegation led by Regional Vice President Imad Fakhoury on Tuesday, seeking IFC support to expand Pakistan's PPP pipeline and advance the privatisation of power distribution companies (DISCOs), Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-01T12:00:00+05:00",
+ "target_slot": "2026-12-01T12:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pakistan-ifc-privatisation-talks.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pakistan-ifc-privatisation-talks-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-01-pakistan-ifc-privatisation-talks.jpg",
+  "story": "posts/2026-12-01-pakistan-ifc-privatisation-talks-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 778106943,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan seeks IFC support for privatisation of power companies! ⚡\nAccording to Business Recorder, Muhammad Ali, Adviser to the Prime Minister on Privatisation and Chairman of the Privatisation Commission, met an IFC delegation led by Regional Vice President Imad Fakhoury on Tuesday. Pakistan sought support from the IFC, a World Bank Group member, to expand its public-private partnership (PPP) pipeline and advance the privatisation of power distribution companies (DISCOs). The talks also covered infrastructure and railway projects, and the proposed merger of the Privatisation Commission and the Public Private Partnership Authority.\nWill privatising DISCOs improve electricity service? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Privatisation #IFC #Electricity #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pakistan-ifc-privatisation-talks.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan seeks IFC support to privatise power distribution companies",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pakistan-ifc-privatisation-talks-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-01T11:51:55+05:00"
+}

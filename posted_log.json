@@ -17134,5 +17134,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T12:00:00+05:00",
+  "request_id": "2026-12-01-pakistan-ifc-privatisation-talks",
+  "layout": "bold",
+  "headline": "Privatisation adviser Muhammad Ali met an IFC delegation led by Regional Vice President Imad Fakhoury on Tuesday, seeking IFC support to expand Pakistan's PPP pipeline and advance the privatisation of power distribution companies (DISCOs), Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451511/pakistan-ifc-explore-collaboration-on-privatisation-infrastructure",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451511/pakistan-ifc-explore-collaboration-on-privatisation-infrastructure",
+    "published_at": "2026-12-01T10:59:29+05:00"
+   }
+  ],
+  "published": "2026-12-01T10:59:29+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 778106943,
+  "image": "posts/2026-12-01-pakistan-ifc-privatisation-talks.jpg",
+  "story": "posts/2026-12-01-pakistan-ifc-privatisation-talks-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
