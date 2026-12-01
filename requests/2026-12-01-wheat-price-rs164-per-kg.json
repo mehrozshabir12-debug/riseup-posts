@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-01-wheat-price-rs164-per-kg",
+  "type": "news",
+  "headline": "Pakistan Flour Mills Association leaders blamed delayed imports for soaring wheat prices, saying wheat rose from about Rs98/kg in May 2026 to Rs164/kg; a TCP tender for 1.5 million tonnes opens on December 3 (Business Recorder).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451568/flour-millers-blame-import-delays-for-soaring-wheat-prices",
+      "published_at": "2026-12-01T19:30:52+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a9128286-6721-446c-b045-bdc41ca10d4a/10e15cbe-1989-4bb3-92a6-da938f10b345/Realistic_photo_inside_a_busy_Pakistani_wholesale_grain_mark.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjg0ZTc3YWZhOGRjNTlkNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjIzNDI4N30.0sqMsoBLkGS7TUe1LCz6EiaP91Lqpk6_hLIMnqSvPsE",
+    "head1": "Gandum Ki Qeemat",
+    "head2_hl": "Rs164",
+    "head2": "Fi Kilo",
+    "kicker": "May Mein Qeemat Thi Rs98",
+    "desc": "Flour millers ne import mein der ko zimmedar thehraya",
+    "source": "Business Recorder",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Gandum ki qeemat Rs98 se Rs164 fi kilo tak pahunch gayi! 🌾\nBusiness Recorder ke mutabiq Pakistan Flour Mills Association (PFMA) ke rehnumaon aur tijarati mahireen ka kehna hai ke May 2026 mein gandum taqreeban Rs98 fi kilo thi, jo ab Rs164 fi kilo ho gayi hai. Un ke mutabiq hukumat ko May 2026 hi mein 2.5 se 3 million ton gandum import karne ka mashwara diya gaya tha, lekin import der se hua. TCP ka 1.5 million ton gandum ka tender 3 December ko khulega, aur yeh gandum 10 January se 15 February ke darmiyan aane ki umeed hai.\nAap ke ilaqe mein atta kitne ka mil raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Wheat #Atta #Mehngai #PakistanNews",
+  "tiktok_title": "Gandum Rs98 se Rs164 fi kilo, flour millers ne import mein der ko zimmedar kaha",
+  "publish": {
+    "slot": "2026-12-01T20:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
