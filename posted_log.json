@@ -17433,5 +17433,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T22:00:00+05:00",
+  "request_id": "2026-12-01-pcb-ecb-uae-cricket-partnership",
+  "layout": "bold",
+  "headline": "The Pakistan Cricket Board and the Emirates Cricket Board signed a long-term strategic partnership in Dubai on Tuesday, giving Pakistan's senior, junior and developmental teams free access to UAE training facilities and recognising the ILT20 as the PCB's overseas partner league in the GCC (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048356/pakistan-uae-sign-long-term-strategic-cricket-partnership",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048356/pakistan-uae-sign-long-term-strategic-cricket-partnership",
+    "published_at": "2026-12-01T21:04:01+05:00"
+   }
+  ],
+  "published": "2026-12-01T21:04:01+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 963413913,
+  "image": "posts/2026-12-01-pcb-ecb-uae-cricket-partnership.jpg",
+  "story": "posts/2026-12-01-pcb-ecb-uae-cricket-partnership-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

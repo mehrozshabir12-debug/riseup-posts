@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01-pcb-ecb-uae-cricket-partnership",
+ "revision": 1,
+ "request": "requests/2026-12-01-pcb-ecb-uae-cricket-partnership.json",
+ "type": "news",
+ "headline": "The Pakistan Cricket Board and the Emirates Cricket Board signed a long-term strategic partnership in Dubai on Tuesday, giving Pakistan's senior, junior and developmental teams free access to UAE training facilities and recognising the ILT20 as the PCB's overseas partner league in the GCC (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-01T22:00:00+05:00",
+ "target_slot": "2026-12-01T22:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pcb-ecb-uae-cricket-partnership.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pcb-ecb-uae-cricket-partnership-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-01-pcb-ecb-uae-cricket-partnership.jpg",
+  "story": "posts/2026-12-01-pcb-ecb-uae-cricket-partnership-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 963413913,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan aur UAE ke darmiyan cricket ka lamba muahida! 🏏\nDawn ke mutabiq Pakistan Cricket Board (PCB) aur Emirates Cricket Board ne Tuesday ko Dubai International Stadium mein ek long-term strategic partnership par dastakhat kiye. PCB Chairman Mohsin Naqvi aur ECB Vice Chairman Khalid Al Zarooni ne muahide par sign kiye. Is ke tehat Pakistan ki senior, junior aur developmental teams UAE mein muft training camps aur matches kar sakengi, aur ILT20 ko GCC mein PCB ki overseas partner league mana jayega. Mohsin Naqvi ne kaha ke UAE hamara \"second home\" raha hai.\nKya is se Pakistan cricket ko faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PCB #PakistanCricket #UAE #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pcb-ecb-uae-cricket-partnership.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PCB aur Emirates Cricket Board ka muahida, Pakistan teams ko UAE mein muft training",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-pcb-ecb-uae-cricket-partnership-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-01T21:52:22+05:00"
+}
