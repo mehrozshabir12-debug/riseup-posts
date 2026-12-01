@@ -17476,5 +17476,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T23:00:00+05:00",
+  "request_id": "2026-12-01-diesel-re1-cut-petrol-unchanged",
+  "layout": "bold",
+  "headline": "Ogra reduced the price of high-speed diesel by Re1 per litre to Rs340 from Wednesday, December 2, while keeping petrol unchanged at Rs310 per litre (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged",
+    "published_at": "2026-12-01T22:34:05+05:00"
+   }
+  ],
+  "published": "2026-12-01T22:34:05+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 363286797,
+  "image": "posts/2026-12-01-diesel-re1-cut-petrol-unchanged.jpg",
+  "story": "posts/2026-12-01-diesel-re1-cut-petrol-unchanged-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
