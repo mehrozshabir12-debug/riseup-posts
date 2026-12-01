@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-01-polio-case-khyber-tally-11",
+  "type": "news",
+  "headline": "The NEOC for Polio Eradication confirmed a new wild poliovirus type 1 case in Khyber district, Khyber Pakhtunkhwa, taking Pakistan's 2026 tally to 11, ahead of a nationwide vaccination campaign from December 12 to 18 targeting more than 45 million children (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {"outlet": "Dawn", "url": "https://www.dawn.com/news/2048312/fresh-polio-case-from-kps-khyber-district-takes-nationwide-tally-for-2026-to-11", "published_at": "2026-12-01T13:05:49+05:00"}
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f612a995-3a93-4392-81b0-99ac24e25d28/238c4c2f-4ed0-4a99-ae88-f0c7960f3b28/Realistic_photo_of_a_health_worker_in_a_plain_blue_vest_hold.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYWFmMGI0MGFhOGM3MWE0YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjI4MjI1MH0.Pjc06TEYx1YKH6f2SlpGrI9iLOjgl8trK76ai17OobY",
+    "head1": "Polio Ka Naya",
+    "head2_hl": "Case",
+    "head2": "Khyber Mein",
+    "kicker": "Is Saal Mulk Mein 11 Cases",
+    "desc": "12 se 18 December tak nationwide polio muhim hogi",
+    "source": "Dawn",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Polio ka ek aur case, is saal mulk mein tadaad 11 ho gayi! 📌\nDawn ke mutabiq National Emergency Operations Centre (NEOC) ne Khyber Pakhtunkhwa ke Khyber district mein wild poliovirus type 1 ke naye case ki tasdeeq ki hai. Programme ke ek afsar ke mutabiq yeh is saal Khyber district ka chautha aur KP ka nauwan case hai. Polio Eradication Initiative 12 se 18 December tak saal ki aakhri nationwide muhim chalayega, jis mein 45 million se zyada bachon ko polio ke qatre aur Vitamin A diye jayenge.\nKya aap apne bachon ko polio ke qatre zaroor pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #EndPolio #Health #PakistanNews",
+  "tiktok_title": "Polio ka naya case Khyber mein, is saal mulk mein 11 cases",
+  "publish": {"slot": "2026-12-01T19:00:00+05:00", "networks": ["facebook", "instagram", "tiktok"], "stories": true, "dry_run": false},
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
