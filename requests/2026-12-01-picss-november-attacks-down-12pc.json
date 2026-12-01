@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-01-picss-november-attacks-down-12pc",
+  "type": "news",
+  "headline": "Terrorist attacks in Pakistan fell 12pc to 135 in November from 154 in October, but Khyber Pakhtunkhwa saw a 12pc increase to 86 attacks, according to a PICSS assessment (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+      "published_at": "2026-12-01T17:50:48+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/69fcfd4c-2a56-4584-bbcc-66d7a73c94b3/311900a5-10b4-4c11-9fb2-ab419cd34b18/Realistic_photo_of_a_quiet_mountain_highway_in_northwest_Pak.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZGQyOWZjOTFjZTZjYjY4NyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjIzNzk2OX0.J28Y5zkOg6o_YVHTNygWkhW80T24PqsIzXMsHwcZnT8",
+    "head1": "Dehshatgard Hamlon Mein",
+    "head2_hl": "12% Kami",
+    "head2": "",
+    "kicker": "Lekin KP Mein 12% Izafa",
+    "desc": "PICSS: November mein 135 hamle, October mein 154 thay",
+    "source": "Dawn",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Mulk mein dehshatgard hamlon mein 12% kami, lekin KP mein 12% izafa! 📌\nDawn ke mutabiq Islamabad ke think tank PICSS ki report kehti hai ke November mein mulk bhar mein 135 dehshatgard hamle hue, jab ke October mein 154 hue thay. Balochistan mein hamle 75 se kam ho kar 47 reh gaye, lekin Khyber Pakhtunkhwa mein hamle 77 se barh kar 86 ho gaye. November mein 50 security ahalkar shaheed hue aur 39 aam shehri jaan se gaye. Quadcopter se hamle 11 se barh kar 21 ho gaye.\nAap ke khayal mein aman ke liye sab se zaroori qadam kya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PICSS #KhyberPakhtunkhwa #Security #PakistanNews",
+  "tiktok_title": "PICSS: November mein dehshatgard hamle 12% kam, lekin KP mein 12% izafa",
+  "publish": {
+    "slot": "2026-12-01T21:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
