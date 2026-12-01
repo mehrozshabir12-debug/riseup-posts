@@ -17391,5 +17391,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T21:00:00+05:00",
+  "request_id": "2026-12-01-picss-november-attacks-down-12pc",
+  "layout": "bold",
+  "headline": "Terrorist attacks in Pakistan fell 12pc to 135 in November from 154 in October, but Khyber Pakhtunkhwa saw a 12pc increase to 86 attacks, according to a PICSS assessment (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+    "published_at": "2026-12-01T17:50:48+05:00"
+   }
+  ],
+  "published": "2026-12-01T17:50:48+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 401745777,
+  "image": "posts/2026-12-01-picss-november-attacks-down-12pc.jpg",
+  "story": "posts/2026-12-01-picss-november-attacks-down-12pc-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
