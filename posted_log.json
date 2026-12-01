@@ -17263,5 +17263,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "2026-12-01T18:00:00+05:00",
+  "request_id": "2026-12-01-airports-privatisation-bidding-timeline",
+  "layout": "bold",
+  "headline": "Pakistan's Privatization Commission said on Tuesday it aims to invite bids for privatizing Islamabad International Airport in July next year, followed by Karachi and Lahore airports in December, as part of reforms under a $7 billion IMF loan program (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-targets-july-bidding-to-privatize-islamabad-airport-december-for-karachi-and-lahore-3008627",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-targets-july-bidding-to-privatize-islamabad-airport-december-for-karachi-and-lahore-3008627",
+    "published_at": "2026-12-01T17:13:03+05:00"
+   }
+  ],
+  "published": "2026-12-01T17:13:03+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 871458222,
+  "image": "posts/2026-12-01-airports-privatisation-bidding-timeline.jpg",
+  "story": "posts/2026-12-01-airports-privatisation-bidding-timeline-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-01 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
