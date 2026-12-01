@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-polio-case-khyber-tally-11",
+ "revision": 1,
+ "request": "requests/2026-12-01-polio-case-khyber-tally-11.json",
+ "type": "news",
+ "headline": "The NEOC for Polio Eradication confirmed a new wild poliovirus type 1 case in Khyber district, Khyber Pakhtunkhwa, taking Pakistan's 2026 tally to 11, ahead of a nationwide vaccination campaign from December 12 to 18 targeting more than 45 million children (Dawn).",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-01; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-01T19:00:00+05:00",
+ "target_slot": "2026-12-01T19:00:00+05:00",
+ "riseup_day": "2026-12-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-polio-case-khyber-tally-11.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-polio-case-khyber-tally-11-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-01-polio-case-khyber-tally-11.jpg",
+  "story": "posts/2026-12-01-polio-case-khyber-tally-11-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 732868711,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Polio ka ek aur case, is saal mulk mein tadaad 11 ho gayi! 📌\nDawn ke mutabiq National Emergency Operations Centre (NEOC) ne Khyber Pakhtunkhwa ke Khyber district mein wild poliovirus type 1 ke naye case ki tasdeeq ki hai. Programme ke ek afsar ke mutabiq yeh is saal Khyber district ka chautha aur KP ka nauwan case hai. Polio Eradication Initiative 12 se 18 December tak saal ki aakhri nationwide muhim chalayega, jis mein 45 million se zyada bachon ko polio ke qatre aur Vitamin A diye jayenge.\nKya aap apne bachon ko polio ke qatre zaroor pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #EndPolio #Health #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-polio-case-khyber-tally-11.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-01T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-01-polio-case-khyber-tally-11-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-01T18:50:48+05:00"
+}
