@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-pmd-warmer-december-outlook",
+  "type": "news",
+  "headline": "The Pakistan Meteorological Department said on Tuesday that mean temperatures are likely to remain above normal across the country in December, with smog expected in the plains, fog in Punjab and adjoining Sindh, and warmer temperatures possibly extending the dengue season (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048333/pmd-forecasts-warmer-than-usual-december-warns-of-smog-fog-and-dengue-risks",
+      "published_at": "2026-12-01T14:55:20+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ba236d3f-11e9-4946-8da2-fa534a7221e3/a2b36b5c-7939-4a45-888a-9c582466bd4a/Realistic_news_photo_of_a_wide_street_in_a_Pakistani_city_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNGVhZDM3MTQzNTU3NjE0NSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjIxMTQ3Nn0.MYvre8EfYppzXBK4MSAlEdW0WjB4a3rDzsiICloVR2w",
+    "head1": "December Rahega",
+    "head2_hl": "Mamool Se Zyada",
+    "head2": "Garam",
+    "kicker": "PMD Ka Mahana Forecast",
+    "desc": "Smog, dhund aur dengue ke khatre se khabardar rahein",
+    "source": "Dawn",
+    "date": "01 DEC 2026"
+  },
+  "caption": "Is saal December mamool se zyada garam rahega! 🌡️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne Tuesday ko kaha ke December mein poore mulk mein darja hararat mamool se zyada rehne ka imkaan hai. Sab se zyada farq Gilgit-Baltistan, AJK aur KP mein hoga, aur GB mein darja hararat taqreeban 2 degree Celsius zyada ho sakta hai. PMD ne maidani ilaqon mein smog, Punjab aur us se mile Sindh ke ilaqon mein dhund, aur garmi ki wajah se dengue ka mausam lamba hone ki warning bhi di hai. Shumali ilaqon mein mamool ya mamool se zyada barish ka imkaan hai.\nAap ke shehar mein is waqt mausam kaisa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PMD #Weather #Smog #PakistanNews",
+  "tiktok_title": "PMD: December mein darja hararat mamool se zyada rehne ka imkaan",
+  "publish": {
+    "slot": "2026-12-01T16:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
