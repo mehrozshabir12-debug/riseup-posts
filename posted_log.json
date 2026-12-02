@@ -17647,5 +17647,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T16:00:00+05:00",
+  "request_id": "2026-12-02-pakistan-medium-hdi-undp",
+  "layout": "bold",
+  "headline": "UNDP's latest Human Development Report moves Pakistan from the 'low' to the 'medium' human development category, with its HDI score rising from 0.544 to 0.560 and its rank improving from 168 to 166 among 193 nations (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-moves-up-two-places-in-undps-hdi-ranking",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-moves-up-two-places-in-undps-hdi-ranking",
+    "published_at": "2026-12-02T15:22:46+05:00"
+   }
+  ],
+  "published": "2026-12-02T15:22:46+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 867066720,
+  "image": "posts/2026-12-02-pakistan-medium-hdi-undp.jpg",
+  "story": "posts/2026-12-02-pakistan-medium-hdi-undp-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
