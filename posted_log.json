@@ -17518,5 +17518,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T10:00:00+05:00",
+  "request_id": "2026-12-02-multan-most-polluted-november",
+  "layout": "bold",
+  "headline": "Multan recorded Pakistan's highest average PM2.5 in November 2026 at 223 µg/m³, followed by Gujranwala (205) and Lahore (201), with Punjab holding the seven highest readings, according to PAQI's Hawanama Monthly Review (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2643455/air-pollution-rises-sharply-across-s-punjab",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643455/air-pollution-rises-sharply-across-s-punjab",
+    "published_at": "2026-12-02T08:35:18+05:00"
+   }
+  ],
+  "published": "2026-12-02T08:35:18+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 240458834,
+  "image": "posts/2026-12-02-multan-most-polluted-november.jpg",
+  "story": "posts/2026-12-02-multan-most-polluted-november-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
