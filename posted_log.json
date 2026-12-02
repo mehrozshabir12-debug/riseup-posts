@@ -17717,7 +17717,16 @@
   "reel_kind": "none",
   "scheduled": "2026-12-02 18:00 PKT",
   "music": null,
-  "publish_status": "awaiting_publish",
-  "metricool_ids": {}
+  "publish_status": "scheduled",
+  "metricool_ids": {
+   "story": 450940427
+  },
+  "network_status": {
+   "feed": {},
+   "story": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
  }
 ]
