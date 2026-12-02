@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-pakistan-medium-hdi-undp",
+  "type": "news",
+  "headline": "UNDP's latest Human Development Report moves Pakistan from the 'low' to the 'medium' human development category, with its HDI score rising from 0.544 to 0.560 and its rank improving from 168 to 166 among 193 nations (Dawn).",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-moves-up-two-places-in-undps-hdi-ranking",
+      "published_at": "2026-12-02T15:22:46+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3f0e903a-012a-4938-adf7-66b2a43a3ad1/f11b70a7-25a2-470c-93af-9d75f05078a4/Realistic_photo_of_young_adult_university_students_walking_a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTEwMmRkMDg5MTA2ZWMzYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjM2MzUyOH0.RRkLILZqtFF3ysSUenB7CKLy-eZ-N3QNkueQnF0MBTg",
+    "head1": "Pakistan Moves Up To",
+    "head2_hl": "Medium HDI",
+    "head2": "Category",
+    "kicker": "UNDP Human Development Report",
+    "desc": "Rank improves from 168 to 166 among 193 nations",
+    "source": "Dawn",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Pakistan moves up to 'medium' human development! 📌\nAccording to Dawn, Pakistan's Human Development Index (HDI) score rose from 0.544 to 0.560 in UNDP's latest Human Development Report, moving the country from the 'low' to the 'medium' category. Pakistan also moved up two places, from 168th to 166th among 193 nations. The report says 38.3% of the population still lives in multidimensional poverty. UNDP Resident Representative Dr Samuel Rizk said: \"Pakistan's progress is real but cannot be taken for granted.\"\nWhat should be the next priority: education, health or jobs? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #UNDP #HumanDevelopment #Pakistan #PakistanNews",
+  "tiktok_title": "UNDP: Pakistan moves up to medium human development, rank 168 to 166",
+  "publish": {
+    "slot": "2026-12-02T16:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
