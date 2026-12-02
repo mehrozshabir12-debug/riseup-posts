@@ -17812,5 +17812,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T21:00:00+05:00",
+  "request_id": "2026-12-02-punjab-lg-polls-first-phase-feb7",
+  "layout": "bold",
+  "headline": "The Election Commission of Pakistan announced on Wednesday the schedule for the first phase of Punjab's local government elections, with polling on February 7, 2027 in 21 districts including Lahore and Rawalpindi (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/693539-ecp-announces-schedule-for-first-phase-of-lg-polls-in-punjab",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693539-ecp-announces-schedule-for-first-phase-of-lg-polls-in-punjab",
+    "published_at": "2026-12-02T19:07:00+05:00"
+   }
+  ],
+  "published": "2026-12-02T19:07:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 228707481,
+  "image": "posts/2026-12-02-punjab-lg-polls-first-phase-feb7.jpg",
+  "story": "posts/2026-12-02-punjab-lg-polls-first-phase-feb7-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
