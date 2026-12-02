@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-islamabad-antibiotics-prescription-only",
+  "type": "news",
+  "headline": "Islamabad's District Health Office has directed pharmacies and medical stores in the federal capital to stop selling antibiotics without a valid prescription from a registered medical practitioner, under the ICT Drug Sale Rules 2013 (Dawn).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription",
+      "published_at": "2026-12-02T20:59:42+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/71deb1be-e16e-4523-b401-2094c37a357b/05f9187d-4bd5-4b45-8cf1-35921570881c/Realistic_photo_inside_a_small_neighbourhood_pharmacy_in_Isl.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzMyMDkyNTY1YmE5NjEwMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjM4NDg1NH0.efsHYba-lStqXvna2a_E82lIpr4k2oML8wFPfK5spN8",
+    "head1": "Bina Nuskhe",
+    "head2_hl": "Antibiotic",
+    "head2": "Band",
+    "kicker": "Islamabad Mein Nayi Pabandi",
+    "desc": "Medical stores sirf doctor ke nuskhe par antibiotic denge",
+    "source": "Dawn",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Islamabad mein ab bina nuskhe antibiotic nahi milegi! 💊\nDawn ke mutabiq Islamabad ke District Health Office ne pharmacies aur medical stores ko hukam diya hai ke registered doctor ke durust nuskhe ke baghair antibiotic dawai na bechi jaye. Yeh hukam ICT Drug Sale Rules 2013 ke tehat diya gaya hai, taake antibiotic ka zaroorat se zyada istemal aur antimicrobial resistance (AMR) roka ja sake. Inspectors nigrani karenge aur khilaf warzi par qanooni karrawai hogi. Dawn ke mutabiq NIH aur WHO ke mahireen ke andaze mein AMR se Pakistan mein har saal 200,000 se zyada amwaat hoti hain.\nKya yeh pabandi poore mulk mein honi chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Antibiotics #Islamabad #Health #PakistanNews",
+  "tiktok_title": "Islamabad mein bina doctor ke nuskhe antibiotic bechne par pabandi",
+  "publish": {
+    "slot": "2026-12-02T22:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
