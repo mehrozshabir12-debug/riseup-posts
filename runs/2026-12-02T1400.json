@@ -1,1 +1,69 @@
-{"slot": "2026-12-02T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T13:46:38+05:00"}
+{
+  "slot": "2026-12-02T14:00:00+05:00",
+  "riseup_day": "2026-12-02",
+  "run_started_pkt": "2026-12-02T13:46:38+05:00",
+  "run_finished_pkt": "2026-12-02T13:52:48+05:00",
+  "test_mode": false,
+  "outcome": "scheduled",
+  "story": {
+    "headline": "PM Shehbaz Sharif said Pakistan's inflation would have been 3% without the Gulf war; PBS CPI inflation was 9.7% in November 2026 (Business Recorder).",
+    "sources": [
+      {
+        "outlet": "Business Recorder",
+        "url": "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+        "published_at": "2026-12-02T11:10:57+05:00"
+      }
+    ]
+  },
+  "request_id": "2026-12-02-pm-inflation-3pc-without-gulf-war",
+  "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pm-inflation-3pc-without-gulf-war.jpg",
+  "freshness_window": "3h",
+  "image_attempts": [
+    {
+      "attempt": 1,
+      "result": "ok",
+      "model": "nano-banana-2-lite",
+      "task_id": "bdb33c58-519c-47bb-b0a4-24a7299b3528",
+      "credits_remaining_before": 1863
+    }
+  ],
+  "metricool": {
+    "feed": {
+      "id": 450642258,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3270818469130452346",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING",
+        "tiktok": "PENDING"
+      }
+    },
+    "story": {
+      "id": 450642278,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7482320901520669716",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  },
+  "music": "none",
+  "stages": {
+    "metricool_read": "All 6h windows NOW-48h..NOW+12h read OK; slot 14:00 free; today news posts 2 before this (10:00, 12:00), TikTok 2 today.",
+    "previous_slot_check": "12:00 feed 450538804 FB/IG/TikTok PUBLISHED; story 450538813 FB/IG PUBLISHED.",
+    "news_search": "No suitable story found within 2h; BR PM Shehbaz inflation remarks published 11:10 PKT (2h50m before T). Not a duplicate (no CPI/inflation post in last 48h).",
+    "verification": "Single approved outlet (Business Recorder); timestamp read from article (published 11:10:57, updated 11:59 PKT); all figures checked.",
+    "image": "Runway nano-banana-2-lite, 1 image, no text/logos/public figures.",
+    "publish": "Card and story rendered by workflow; compared with approved 2026-12-02-gallup card: identical layout. Feed + Story scheduled as returned (reel none)."
+  },
+  "skipped_candidates": [
+    {
+      "headline": "16 militants killed in Balochistan IBOs (ISPR)",
+      "reason": "security/violence story; inflation story more relevant to ordinary people"
+    },
+    {
+      "headline": "Another batch of double-decker buses arrives in Karachi (Dawn)",
+      "reason": "published 07:07 PKT, older than chosen story"
+    }
+  ],
+  "errors": []
+}
