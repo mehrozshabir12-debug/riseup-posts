@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-02-pm-inflation-3pc-without-gulf-war",
+  "type": "news",
+  "headline": "PM Shehbaz Sharif told Pakistani students in Moscow that Pakistan's inflation would have been 3% if the Gulf war had not started; PBS data showed CPI inflation at 9.7% in November 2026 (Business Recorder).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+      "published_at": "2026-12-02T11:10:57+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/bdb33c58-519c-47bb-b0a4-24a7299b3528/6c7d8080-23b1-4e2d-ab0d-62006822a36a/Realistic_photo_of_a_busy_grocery_and_vegetable_market_stree.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjg0ZWI4ZmI1ZjIxMWMyNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjMzNzQwM30.3XpYrpyZ16yFXPFtQBWQLSW_7qZRrKVdw5mAsQbfLvY",
+    "head1": "Gulf Jang Na Hoti",
+    "head2_hl": "Mehngai 3%",
+    "head2": "Hoti",
+    "kicker": "PM Shehbaz Ka Bayan",
+    "desc": "PBS: November mein mehngai 9.7% rahi",
+    "source": "Business Recorder",
+    "date": "02 DEC 2026"
+  },
+  "caption": "PM Shehbaz: Gulf jang na hoti to mehngai sirf 3% hoti! 📌\nBusiness Recorder ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Moscow mein Pakistani students se baat karte hue kaha ke agar Gulf mein jang shuru na hoti to Pakistan mein mehngai 3% hoti. Un ka kehna tha ke tel ki qeematein barhne se mehngai barhi, aur tel sasta hone par is mein kami aayegi. Pakistan Bureau of Statistics ke mutabiq November 2026 mein mehngai 9.7% rahi, jo October mein 9.6% thi. Wazir-e-Azam ne yeh bhi bataya ke taqreeban 20 million logon ko Rs50 billion se zyada ki fuel subsidy di gayi hai.\nAap ke ghar ke budget par mehngai ka kitna asar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #ShehbazSharif #PakistanNews",
+  "tiktok_title": "PM Shehbaz: Gulf jang na hoti to mehngai 3% hoti, November mein 9.7% rahi",
+  "publish": {
+    "slot": "2026-12-02T14:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
