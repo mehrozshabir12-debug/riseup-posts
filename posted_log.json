@@ -17770,5 +17770,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T20:00:00+05:00",
+  "request_id": "2026-12-02-punjab-schools-winter-holidays-dec24",
+  "layout": "bold",
+  "headline": "Punjab's School Education Department notified on Wednesday that all public and private schools in the province will close for winter holidays from December 24 to January 15, 2027; Education Minister Rana Sikandar Hayat said on X the break runs until January 17, which Dawn says includes the weekend.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048551/minister-says-schools-in-punjab-to-observe-winter-holidays-from-dec-24-to-jan-17",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048551/minister-says-schools-in-punjab-to-observe-winter-holidays-from-dec-24-to-jan-17",
+    "published_at": "2026-12-02T17:29:18+05:00"
+   }
+  ],
+  "published": "2026-12-02T17:29:18+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 727403977,
+  "image": "posts/2026-12-02-punjab-schools-winter-holidays-dec24.jpg",
+  "story": "posts/2026-12-02-punjab-schools-winter-holidays-dec24-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
