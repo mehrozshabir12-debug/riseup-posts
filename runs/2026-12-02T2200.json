@@ -1,1 +1,69 @@
-{"slot": "2026-12-02T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T21:47:18+05:00"}
+{
+ "slot": "2026-12-02T22:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T21:46:54+05:00",
+ "run_finished_pkt": "2026-12-02T21:52:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Islamabad District Health Office directs pharmacies and medical stores to stop selling antibiotics without a valid prescription, under ICT Drug Sale Rules 2013 (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription",
+    "published_at": "2026-12-02T20:59:42+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h (Dawn 20:59 PKT)",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-02-islamabad-antibiotics-prescription-only",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-islamabad-antibiotics-prescription-only.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "71deb1be-e16e-4523-b401-2094c37a357b",
+   "credits_remaining_after": 1839
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 451293042,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2664847268584442008",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 451293075,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7448199375083817474",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows Dec 1 15:00 - Dec 2 23:00 PKT OK (earlier 48h windows covered by 21:00 run); no non-Story post at 22:00 (owner reel at 22:14 is a different time)",
+  "previous_slot_check": "21:00 feed 451202143 FB+IG PUBLISHED; 21:05 story 451202187 FB+IG PUBLISHED",
+  "news_search": "Dawn, Geo, Tribune searched. Picked Islamabad antibiotics prescription-only order (not posted in 48h). Other candidates: Bannu IED blast (violence, skipped), ADB $150m Sindh loan (less relevant). TikTok omitted: RiseUp day already at 8 TikTok posts.",
+  "verification": "Dawn article read: meta published 2026-12-02T20:59:42+05:00 by Ikram Junaidi; rules, NIH/WHO 200,000 figure checked.",
+  "image": "Pharmacy counter, prescription handed over, anonymous people, no readable text; ok",
+  "publish": "feed + story scheduled from payloads; card compared with approved 2026-11-13 Ivanhoe card: same layout"
+ },
+ "daily_counts": {
+  "news_feed_posts_incl_this": 8,
+  "tiktok": 8
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Bannu IED blast kills 3",
+   "reason": "violence/casualties"
+  }
+ ],
+ "errors": []
+}
