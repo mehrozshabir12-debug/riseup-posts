@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-gold-price-drops-rs2000-tola",
+  "type": "news",
+  "headline": "Gold price in Pakistan fell by Rs2,000 per tola on Wednesday to Rs384,936, with 10 grams down Rs1,715 to Rs330,020, in line with a $20 fall in the international price to $3,624 per ounce, according to APGJSA rates reported by Business Recorder.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451744/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+      "published_at": "2026-12-02T16:01:28+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/36fad716-4097-43ee-b14c-8f5383e7e065/e4f291c7-b07f-420b-ad74-2b54e9b1913f/Realistic_photo_of_a_traditional_jewellery_shop_counter_in_a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjdkMjhkZTc2MDAwZTkwNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjMyMTUxMX0.rraUVtLJbUE4JxJ8YPGJb9-yupUD2FM7cHq7ceYKwYc",
+    "head1": "Sona Hua",
+    "head2_hl": "Rs2,000",
+    "head2": "Sasta",
+    "kicker": "Fi Tola Qeemat Mein Kami",
+    "desc": "Ek tola sona ab Rs384,936 ka ho gaya",
+    "source": "Business Recorder",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Sone ki qeemat mein Rs2,000 fi tola kami! 📌\nBusiness Recorder ke mutabiq Wednesday ko Pakistan mein sone ki qeemat Rs2,000 kam ho kar Rs384,936 fi tola ho gayi. 10 gram sona Rs1,715 sasta ho kar Rs330,020 ka ho gaya. Yeh rates All-Pakistan Gems and Jewellers Sarafa Association (APGJSA) ne jari kiye. Aalami market mein bhi sona $20 sasta ho kar $3,624 fi ounce par aa gaya.\nKya aap is waqt sona khareedna pasand karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #Sona #Sarafa #PakistanNews",
+  "tiktok_title": "Sona Rs2,000 fi tola sasta, nayi qeemat Rs384,936",
+  "publish": {
+    "slot": "2026-12-02T18:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
