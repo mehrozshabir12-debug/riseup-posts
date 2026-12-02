@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-gallup-business-confidence-negative",
+  "type": "news",
+  "headline": "Gallup Pakistan's Q3 2026 Business Confidence Index found business conditions still negative (net -6%), 68% of businesses saying the country is heading in the wrong direction and 46% naming inflation as their main concern (Business Recorder).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451723/business-conditions-in-pakistan-remain-negative-outlook-and-national-direction-weaken-gallup-survey",
+      "published_at": "2026-12-02T11:37:00+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/710a4882-f15a-4bc0-9542-979a01b2122a/6ca8db44-2821-4436-a4fb-a7af7d54b229/Realistic_photo_of_a_quiet_wholesale_market_street_in_a_Paki.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWQ4NzBkMjEzNDhkZGIxMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjMxNDc4NX0.p00XadMvG8mUWw8vQNHomJvnKMvyMeTyKI_v1yNueIo",
+    "head1": "Karobari Halaat",
+    "head2_hl": "Ab Bhi Manfi",
+    "head2": "",
+    "kicker": "68% Ke Mutabiq Ghalat Simt",
+    "desc": "Gallup survey: 46% karobaron ke liye mehngai sab se bara masla",
+    "source": "Business Recorder",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Karobari log mulk ki simt se pareshan! 📌\nBusiness Recorder ke mutabiq Gallup Pakistan ke Q3 2026 Business Confidence survey mein 68% karobaron ne kaha ke mulk ghalat simt mein ja raha hai. 46% karobaron ne hukumat se mehngai par qaboo pane ka mutalba kiya, jab ke pichli sehmahi mein yeh tadaad 34% thi. 59% ne bataya ke un ki sales pichle saal se kam hain, aur 46% ne pichle 3 mahine mein staff kam kiya. Survey 10 se 20 November tak 533 karobaron se phone par kiya gaya.\nAap ke khayal mein karobar ke liye sab se bara masla kya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Gallup #Business #Mehngai #PakistanNews",
+  "tiktok_title": "Gallup survey: 68% karobar kehte hain mulk ghalat simt mein, mehngai sab se bara masla",
+  "publish": {
+    "slot": "2026-12-02T12:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
