@@ -1,1 +1,81 @@
-{"slot": "2026-12-02T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T20:46:45+05:00"}
+{
+ "slot": "2026-12-02T21:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T20:46:45+05:00",
+ "run_finished_pkt": "2026-12-02T20:52:48+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "ECP announced the schedule for the first phase of Punjab local government elections: polling on February 7, 2027 in 21 districts incl. Lahore and Rawalpindi; nominations Dec 14-18, symbols Jan 11 (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693539-ecp-announces-schedule-for-first-phase-of-lg-polls-in-punjab",
+    "published_at": "2026-12-02T19:07:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h (Geo article 19:07 PKT; first report of the event noted by previous run as Dawn 17:35 PKT)",
+ "language": "English",
+ "request_id": "2026-12-02-punjab-lg-polls-first-phase-feb7",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-punjab-lg-polls-first-phase-feb7.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "3ac5ce49-9277-438e-8600-26bad913867e",
+   "credits_remaining_after": 1843
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 451202143,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4211561657747291690",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 451202187,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-995967555433905578",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "7 windows Nov 30 20:00 - Dec 3 09:00 PKT all OK; no non-Story post at 21:00 (owner reel at 21:15 and 22:14 are other times)",
+  "previous_slot_check": "20:00 feed 451109346 FB+IG PUBLISHED; 20:05 story 451109387 FB+IG PUBLISHED",
+  "news_search": "Dawn, Tribune, Brecorder, Geo, Arab News searched. Picked ECP Punjab LG polls schedule (not posted in 48h). TikTok omitted: RiseUp day already at 8 TikTok posts.",
+  "verification": "Geo article read: meta published 19:07 PKT; all dates and 21 districts checked against it.",
+  "image": "Polling hall with ballot boxes, two anonymous staff from behind, no text; ok",
+  "publish": "feed + story scheduled from payloads; card compared with approved 2026-11-13 Ivanhoe card: same layout"
+ },
+ "daily_counts": {
+  "news_feed_posts_incl_this": 7,
+  "tiktok": 8
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Russia to help build modern steel plant at PSM site (BR 15:21)",
+   "reason": "same PM Russia visit already covered today"
+  },
+  {
+   "headline": "ADB $150m loan for Sindh WASH (Dawn 16:04)",
+   "reason": "less directly relevant; older than ECP story"
+  },
+  {
+   "headline": "Bannu IED blast kills 3 incl. children",
+   "reason": "violence/minors"
+  },
+  {
+   "headline": "Four traffic cops injured in Khyber drone attack",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
