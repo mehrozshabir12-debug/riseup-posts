@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02-first-space-samples-from-china",
+  "type": "news",
+  "headline": "SUPARCO confirmed on Wednesday that Pakistan received the first batch of samples from joint space experiments with China, conducted by astronaut Muhammad Zeeshan Ali aboard the Tiangong space station (Arab News).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-receives-first-batch-of-samples-from-joint-space-experiments-with-china-3008794",
+      "published_at": "2026-12-02T22:27:30+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7138b6a0-23f2-45ce-9d47-cb370072ab96/23b13120-59bd-4d2e-98ed-2718716a6160/Realistic_photo_inside_a_modern_space_research_laboratory__a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWEyYTZmMzQ1YTBlZTYzMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjMzMjU5Nn0.0yP9HYw3AAPNoWkNl7EN3bB5Ml92YRwvwCDAcE601Mc",
+    "head1": "Pakistan Gets First",
+    "head2_hl": "Space Samples",
+    "head2": "",
+    "kicker": "SUPARCO Confirms Handover",
+    "desc": "Grown aboard China's Tiangong station during Zeeshan Ali's mission",
+    "source": "Arab News",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Pakistan ko khala se pehle samples mil gaye! 🚀\nArab News ke mutabiq SUPARCO ne Wednesday ko tasdeeq ki ke China ke saath kiye gaye khalai tajurbon ke pehle samples Pakistan ke hawale kar diye gaye hain. Pakistan ke pehle khala-baaz Muhammad Zeeshan Ali ne China ke Tiangong space station par 4 mushtarka Pakistani-Chinese tajurbe kiye. Woh taqreeban 5 din khala mein rahe aur Monday ko zameen par wapas aaye. Ek tajurbe mein aise chhote jaandar ugaye gaye jo roshni se oxygen banate hain, aur lambe khalai safar mein oxygen ka zariya ban sakte hain. Baqi samples agle 2 saal mein aane wale Shenzhou missions ke zariye wapas aayenge.\nKya Pakistan ko apna khalai program aur barhana chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SUPARCO #ZeeshanAli #Space #PakistanNews",
+  "tiktok_title": "Pakistan ko China ke saath khalai tajurbon ke pehle samples mil gaye",
+  "publish": {
+    "slot": "2026-12-02T23:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
