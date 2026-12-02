@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-02-pmd-rain-snow-upper-parts-till-sunday",
+ "revision": 1,
+ "request": "requests/2026-12-02-pmd-rain-snow-upper-parts-till-sunday.json",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department said on Wednesday that a westerly wave will reach the upper parts of the country on Thursday evening and last until Sunday morning, December 6, bringing rain, strong winds and thunderstorms, with snowfall likely over the hills, according to Dawn.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-02; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-02T19:00:00+05:00",
+ "target_slot": "2026-12-02T19:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday.jpg",
+  "story": "posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 184086105,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Thursday se mulk ke upri ilaqon mein barish aur barfbari ka imkaan! 🌧️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne Wednesday ko bataya ke maghribi hawaon ka ek silsila Thursday ki shaam mulk ke upri ilaqon mein dakhil hoga aur Sunday, 6 December ki subah tak rahega. Is dauran Khyber Pakhtunkhwa, Gilgit-Baltistan, Azad Kashmir, Islamabad, Murree aur Potohar mein barish, tez hawa aur garaj chamak ka imkaan hai, aur pahaaron par barfbari ho sakti hai. Lahore, Faisalabad aur Gujranwala mein badal aur halki barish ka imkaan hai, jab ke Sindh mein mausam zyada tar khushk rahega. PMD ke mutabiq din ka darja hararat 3 se 5 degree tak gir sakta hai, aur sayyahon ko barfbari wale ilaqon mein ehtiyat karne ka mashwara diya gaya hai.\nKya aap ke shehar mein bhi barish ka intezar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Weather #Barish #PMD #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pmd-rain-snow-upper-parts-till-sunday-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-02T18:51:28+05:00"
+}
