@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-02-first-space-samples-from-china",
+ "revision": 1,
+ "request": "requests/2026-12-02-first-space-samples-from-china.json",
+ "type": "news",
+ "headline": "SUPARCO confirmed on Wednesday that Pakistan received the first batch of samples from joint space experiments with China, conducted by astronaut Muhammad Zeeshan Ali aboard the Tiangong space station (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-02T23:00:00+05:00",
+ "target_slot": "2026-12-02T23:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-first-space-samples-from-china.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-first-space-samples-from-china-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-02-first-space-samples-from-china.jpg",
+  "story": "posts/2026-12-02-first-space-samples-from-china-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 672112139,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan ko khala se pehle samples mil gaye! 🚀\nArab News ke mutabiq SUPARCO ne Wednesday ko tasdeeq ki ke China ke saath kiye gaye khalai tajurbon ke pehle samples Pakistan ke hawale kar diye gaye hain. Pakistan ke pehle khala-baaz Muhammad Zeeshan Ali ne China ke Tiangong space station par 4 mushtarka Pakistani-Chinese tajurbe kiye. Woh taqreeban 5 din khala mein rahe aur Monday ko zameen par wapas aaye. Ek tajurbe mein aise chhote jaandar ugaye gaye jo roshni se oxygen banate hain, aur lambe khalai safar mein oxygen ka zariya ban sakte hain. Baqi samples agle 2 saal mein aane wale Shenzhou missions ke zariye wapas aayenge.\nKya Pakistan ko apna khalai program aur barhana chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SUPARCO #ZeeshanAli #Space #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-first-space-samples-from-china.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-first-space-samples-from-china-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-02T22:51:13+05:00"
+}
