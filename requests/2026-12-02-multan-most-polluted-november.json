@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-02-multan-most-polluted-november",
+  "type": "news",
+  "headline": "Multan recorded Pakistan's highest average PM2.5 in November 2026 at 223 µg/m³, followed by Gujranwala (205) and Lahore (201), with Punjab holding the seven highest readings, according to PAQI's Hawanama Monthly Review (Express Tribune).",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Express Tribune",
+      "url": "https://tribune.com.pk/story/2643455/air-pollution-rises-sharply-across-s-punjab",
+      "published_at": "2026-12-02T08:35:18+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/b434f48a-a762-48ff-9ac4-128a0e86c226/719e2a11-c8ba-4608-b0f9-e678998a5d72/Realistic_photo_of_a_busy_road_in_a_city_in_southern_Punjab_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTZhNGQzZjRlNmM0YTFhYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjMwNzQ0NH0.xHKbBj41W0MN8Vn7llrlpahSyNHAZaNOK15KhsjuAKQ",
+    "head1": "Multan Ki Hawa",
+    "head2_hl": "Sab Se Aaloda",
+    "head2": "",
+    "kicker": "November Mein PM2.5 223",
+    "desc": "Gujranwala 205, Lahore 201; top 7 shehar Punjab ke",
+    "source": "Express Tribune",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Multan ki hawa November mein mulk mein sab se aaloda rahi! 🌫️\nExpress Tribune ke mutabiq Pakistan Air Quality Initiative (PAQI) ki November 2026 ki report mein Multan mein PM2.5 ki ausat miqdar 223 µg/m³ rahi, jo mulk mein sab se zyada thi. Gujranwala mein 205 aur Lahore mein 201 µg/m³ record hui, aur sab se zyada aaludgi wale 7 shehar Punjab ke thay. Pichle saal November ke muqable mein Multan mein aaludgi 37% aur Bahawalpur mein 43% barh gayi. Lahore mein 30 November ko yeh 285 µg/m³ tak pahunch gayi, jab ke qaumi 24 ghante ki had 35 µg/m³ hai.\nAap smog se bachne ke liye kya ehtiyat karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Smog #AirQuality #Multan #PakistanNews",
+  "tiktok_title": "PAQI report: November mein Multan ki hawa mulk mein sab se aaloda, PM2.5 223",
+  "publish": {
+    "slot": "2026-12-02T10:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
