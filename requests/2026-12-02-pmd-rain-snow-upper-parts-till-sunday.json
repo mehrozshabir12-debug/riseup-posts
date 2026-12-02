@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-pmd-rain-snow-upper-parts-till-sunday",
+  "type": "news",
+  "headline": "The Pakistan Meteorological Department said on Wednesday that a westerly wave will reach the upper parts of the country on Thursday evening and last until Sunday morning, December 6, bringing rain, strong winds and thunderstorms, with snowfall likely over the hills, according to Dawn.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048552/pmd-forecasts-rain-thunderstorms-in-upper-parts-of-country-between-till-weeks-end",
+      "published_at": "2026-12-02T18:00:54+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/71cf3433-cd42-47cd-a995-33a25d1571f6/c894f42e-e01a-403a-b67c-a4bd7ca501fd/Realistic_photo_of_a_hill_town_street_in_northern_Pakistan_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODAyZDViZWU3NGFkZGU0MCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjM4OTEwMn0.OznDB1_SQgEhhElO_gLCDbGq-nZoA3gOst3OmRLZtV4",
+    "head1": "Barish Aur Barfbari",
+    "head2_hl": "Ka Imkaan",
+    "head2": "",
+    "kicker": "Thursday Se Sunday Tak",
+    "desc": "PMD ke mutabiq upri ilaqon mein Sunday subah tak barish",
+    "source": "Dawn",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Thursday se mulk ke upri ilaqon mein barish aur barfbari ka imkaan! 🌧️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne Wednesday ko bataya ke maghribi hawaon ka ek silsila Thursday ki shaam mulk ke upri ilaqon mein dakhil hoga aur Sunday, 6 December ki subah tak rahega. Is dauran Khyber Pakhtunkhwa, Gilgit-Baltistan, Azad Kashmir, Islamabad, Murree aur Potohar mein barish, tez hawa aur garaj chamak ka imkaan hai, aur pahaaron par barfbari ho sakti hai. Lahore, Faisalabad aur Gujranwala mein badal aur halki barish ka imkaan hai, jab ke Sindh mein mausam zyada tar khushk rahega. PMD ke mutabiq din ka darja hararat 3 se 5 degree tak gir sakta hai, aur sayyahon ko barfbari wale ilaqon mein ehtiyat karne ka mashwara diya gaya hai.\nKya aap ke shehar mein bhi barish ka intezar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Weather #Barish #PMD #PakistanNews",
+  "tiktok_title": "PMD: Thursday se Sunday tak upri ilaqon mein barish aur barfbari ka imkaan",
+  "publish": {
+    "slot": "2026-12-02T19:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
