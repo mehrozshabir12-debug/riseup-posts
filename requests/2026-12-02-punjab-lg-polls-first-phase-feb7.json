@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-02-punjab-lg-polls-first-phase-feb7",
+  "type": "news",
+  "headline": "The Election Commission of Pakistan announced on Wednesday the schedule for the first phase of Punjab's local government elections, with polling on February 7, 2027 in 21 districts including Lahore and Rawalpindi (Geo News).",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Geo News",
+      "url": "https://www.geo.tv/latest/693539-ecp-announces-schedule-for-first-phase-of-lg-polls-in-punjab",
+      "published_at": "2026-12-02T19:07:00+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3ac5ce49-9277-438e-8600-26bad913867e/cece66d2-d98e-4979-b3ca-278844821a3f/Realistic_photo_inside_a_simple_government_school_hall_in_Pu.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzNhMjcxNGQ5YWJjMTk1MSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjM3OTg1M30.U-PPH-A9OYGeLHxDxmpzXwZ41NQCz2eVsQ1JXiqz--c",
+    "head1": "Punjab Local Polls",
+    "head2_hl": "Feb 7",
+    "head2": "Polling Day",
+    "kicker": "ECP Announces First Phase",
+    "desc": "Voting in 21 districts including Lahore and Rawalpindi",
+    "source": "Geo News",
+    "date": "02 DEC 2026"
+  },
+  "caption": "Punjab local government elections: polling on February 7! 🗳️\nAccording to Geo News, the Election Commission of Pakistan (ECP) on Wednesday announced the schedule for the first phase of local government elections in Punjab. Polling will be held on February 7, 2027 in 21 districts, including Lahore, Rawalpindi, Sialkot, Bahawalpur and Sargodha. Nomination papers will be filed from December 14 to 18, and election symbols will be allotted on January 11. Punjab's last local government polls were held in 2015.\nWill you vote in your local government election? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ECP #LocalGovernment #Punjab #PakistanNews",
+  "tiktok_title": "ECP: Punjab local government polls first phase on Feb 7 in 21 districts",
+  "publish": {
+    "slot": "2026-12-02T21:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
