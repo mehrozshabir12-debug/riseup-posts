@@ -1,1 +1,68 @@
-{"slot": "2026-12-02T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T11:47:25+05:00"}
+{
+ "slot": "2026-12-02T12:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T11:47:25+05:00",
+ "run_finished_pkt": "2026-12-02T11:52:28+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gallup Pakistan Q3 2026 Business Confidence Index: business conditions still negative (net -6%), 68% say country heading in wrong direction, 46% want inflation addressed (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451723/business-conditions-in-pakistan-remain-negative-outlook-and-national-direction-weaken-gallup-survey",
+    "published_at": "2026-12-02T11:37:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-02-gallup-business-confidence-negative",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-gallup-business-confidence-negative.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "710a4882-f15a-4bc0-9542-979a01b2122a"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 450538804,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2759954215450424784",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 450538813,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4212337165759984754",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; windows 2026-11-30T11:00..2026-12-03T00:00 all succeeded; no post at 12:00; RiseUp day 2026-12-02: 1 news, 1 TikTok before this (this = news #2/10, TikTok #2/8)",
+  "previous_slot_check": "2026-12-02 10:00 feed 450466041 FB/IG/TikTok PUBLISHED; story 450466057 FB/IG PUBLISHED",
+  "news_search": "Business Recorder Gallup business confidence survey 11:37 PKT chosen in 2h window; not a duplicate of last 48h.",
+  "verification": "Single approved outlet Business Recorder, published_time 2026-12-02T11:37+05:00 read from page; net -6% (from -10%), 68% wrong direction, 46% inflation (34% last quarter), 59% weaker sales, 46% cut staff, 533 businesses, 10-20 Nov survey checked.",
+  "image": "Runway nano-banana-2-lite, 1 image: anonymous worried shopkeeper in a quiet market store, no readable text",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 12:00 (FB+IG+TikTok) + Story 12:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz: inflation would have been 3% without Gulf war (BR 11:10)",
+   "reason": "Gallup survey chosen as more newsworthy for ordinary people; PM remark partly overlaps Russia-visit coverage"
+  },
+  {
+   "headline": "Inflation stays at 9.7% (Tribune)",
+   "reason": "PBS data released Tuesday 1 Dec, older than 8h"
+  }
+ ],
+ "errors": []
+}
