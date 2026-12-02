@@ -1,1 +1,76 @@
-{"slot": "2026-12-02T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T19:47:19+05:00"}
+{
+ "slot": "2026-12-02T20:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T19:47:19+05:00",
+ "run_finished_pkt": "2026-12-02T19:52:49+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Punjab schools (public and private) closed for winter holidays from Dec 24 to Jan 15, 2027 per School Education Department notification; minister says till Jan 17 incl. weekend (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048551/minister-says-schools-in-punjab-to-observe-winter-holidays-from-dec-24-to-jan-17",
+    "published_at": "2026-12-02T17:29:18+05:00",
+    "updated_at": "2026-12-02T18:40:18+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h (Dawn substantively updated 18:40 PKT with notification dates; first report 17:29 PKT)",
+ "request_id": "2026-12-02-punjab-schools-winter-holidays-dec24",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-punjab-schools-winter-holidays-dec24.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "b27c25c6-40a3-4de7-8e2e-00c38be506db",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 451109346,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1809915451278471412",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 451109387,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6944409895259519839",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6 windows Nov 30 19:00 - Dec 3 08:00 PKT all OK; no non-Story post at 20:00 (owner reel at 20:17 is a different time)",
+  "previous_slot_check": "19:00 feed 451019512 FB+IG PUBLISHED; 19:05 story 451019554 FB+IG PUBLISHED",
+  "news_search": "Picked Punjab winter holidays (ordinary people, school families). TikTok omitted: RiseUp day already has 8 TikTok posts incl. scheduled (4 news + 4 owner reels).",
+  "verification": "Dawn article read: notification Dec 24 - Jan 15 2027, minister said till Jan 17 (weekend), last year Dec 23 - Jan 10 extended one week. Tribune (18:35 PKT) consistent. No duplicate in 48h.",
+  "image": "Empty classroom, no text/people; ok",
+  "publish": "feed + story scheduled; card compared with approved 2026-11-13 Ivanhoe card: same layout"
+ },
+ "daily_counts": {
+  "news_feed_posts_incl_this": 6,
+  "tiktok": 8
+ },
+ "skipped_candidates": [
+  {
+   "headline": "ECP: Punjab LG elections first phase Feb 7 (Dawn 17:35)",
+   "reason": "less directly relevant than school holidays; can be used later"
+  },
+  {
+   "headline": "Bannu IED blast kills 3 incl. children",
+   "reason": "violence/minors"
+  },
+  {
+   "headline": "PM Shehbaz-Russian PM agree $5b trade target (Tribune)",
+   "reason": "same Russia visit already covered today (14:00)"
+  }
+ ],
+ "errors": []
+}
