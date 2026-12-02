@@ -1,1 +1,74 @@
-{"slot": "2026-12-02T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T15:47:09+05:00"}
+{
+  "slot": "2026-12-02T16:00:00+05:00",
+  "riseup_day": "2026-12-02",
+  "run_started_pkt": "2026-12-02T15:47:09+05:00",
+  "run_finished_pkt": "2026-12-02T15:53:22+05:00",
+  "test_mode": false,
+  "outcome": "scheduled",
+  "story": {
+    "headline": "UNDP's latest Human Development Report moves Pakistan from the 'low' to the 'medium' human development category; HDI 0.544 -> 0.560, rank 168 -> 166 of 193 (Dawn).",
+    "sources": [
+      {
+        "outlet": "Dawn",
+        "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-moves-up-two-places-in-undps-hdi-ranking",
+        "published_at": "2026-12-02T15:22:46+05:00"
+      }
+    ]
+  },
+  "request_id": "2026-12-02-pakistan-medium-hdi-undp",
+  "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pakistan-medium-hdi-undp.jpg",
+  "freshness_window": "2h",
+  "language": "English",
+  "image_attempts": [
+    {
+      "attempt": 1,
+      "result": "ok",
+      "model": "nano-banana-2-lite",
+      "task_id": "3f0e903a-012a-4938-adf7-66b2a43a3ad1",
+      "credits_remaining_after": 1859
+    }
+  ],
+  "metricool": {
+    "feed": {
+      "id": 450783946,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7122409339857844375",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING",
+        "tiktok": "PENDING"
+      }
+    },
+    "story": {
+      "id": 450783966,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4619227334060425600",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  },
+  "music": "none",
+  "stages": {
+    "metricool_read": "Brand settings OK (FB/IG/TikTok connected). All 6h windows NOW-48h..NOW+12h read OK; slot 16:00 free; news posts today before this: 3 (10:00, 12:00, 14:00); TikTok today: 3.",
+    "previous_slot_check": "14:00 feed 450642258 FB/IG/TikTok PUBLISHED; story 450642278 FB/IG PUBLISHED.",
+    "news_search": "Dawn UNDP HDI story published 15:22 PKT (38 min before T). Not a duplicate of last 48h.",
+    "verification": "Single approved outlet (Dawn); timestamp from article metadata 2026-12-02T15:22:46+05:00; all figures/quote checked against article.",
+    "image": "Runway nano-banana-2-lite, 1 image (university campus, anonymous adults), no readable text/logos/public figures.",
+    "publish": "Workflow rendered card + story (awaiting_publish). Compared with approved 2026-12-02-pm-inflation card: identical layout. Feed + Story scheduled exactly as returned (reel none)."
+  },
+  "skipped_candidates": [
+    {
+      "headline": "Pakistan, Russia in talks to build steel plant at PSM (BR 15:21)",
+      "reason": "HDI story more relevant/national; Russia visit already covered at 14:00"
+    },
+    {
+      "headline": "Six ANF personnel martyred in Washuk ambush (Geo)",
+      "reason": "violence/security story"
+    },
+    {
+      "headline": "Westerly rain from Dec 3 (Geo, PMD)",
+      "reason": "published 1 Dec 17:26, older than 8h"
+    }
+  ],
+  "errors": []
+}
