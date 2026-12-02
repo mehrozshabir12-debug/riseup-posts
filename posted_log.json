@@ -17604,5 +17604,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T14:00:00+05:00",
+  "request_id": "2026-12-02-pm-inflation-3pc-without-gulf-war",
+  "layout": "bold",
+  "headline": "PM Shehbaz Sharif told Pakistani students in Moscow that Pakistan's inflation would have been 3% if the Gulf war had not started; PBS data showed CPI inflation at 9.7% in November 2026 (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+    "published_at": "2026-12-02T11:10:57+05:00"
+   }
+  ],
+  "published": "2026-12-02T11:10:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 356037113,
+  "image": "posts/2026-12-02-pm-inflation-3pc-without-gulf-war.jpg",
+  "story": "posts/2026-12-02-pm-inflation-3pc-without-gulf-war-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

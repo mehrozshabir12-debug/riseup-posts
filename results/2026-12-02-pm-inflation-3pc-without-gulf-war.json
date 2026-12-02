@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-02-pm-inflation-3pc-without-gulf-war",
+ "revision": 1,
+ "request": "requests/2026-12-02-pm-inflation-3pc-without-gulf-war.json",
+ "type": "news",
+ "headline": "PM Shehbaz Sharif told Pakistani students in Moscow that Pakistan's inflation would have been 3% if the Gulf war had not started; PBS data showed CPI inflation at 9.7% in November 2026 (Business Recorder).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-02T14:00:00+05:00",
+ "target_slot": "2026-12-02T14:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pm-inflation-3pc-without-gulf-war.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pm-inflation-3pc-without-gulf-war-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-02-pm-inflation-3pc-without-gulf-war.jpg",
+  "story": "posts/2026-12-02-pm-inflation-3pc-without-gulf-war-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 356037113,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PM Shehbaz: Gulf jang na hoti to mehngai sirf 3% hoti! 📌\nBusiness Recorder ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Moscow mein Pakistani students se baat karte hue kaha ke agar Gulf mein jang shuru na hoti to Pakistan mein mehngai 3% hoti. Un ka kehna tha ke tel ki qeematein barhne se mehngai barhi, aur tel sasta hone par is mein kami aayegi. Pakistan Bureau of Statistics ke mutabiq November 2026 mein mehngai 9.7% rahi, jo October mein 9.6% thi. Wazir-e-Azam ne yeh bhi bataya ke taqreeban 20 million logon ko Rs50 billion se zyada ki fuel subsidy di gayi hai.\nAap ke ghar ke budget par mehngai ka kitna asar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #ShehbazSharif #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pm-inflation-3pc-without-gulf-war.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PM Shehbaz: Gulf jang na hoti to mehngai 3% hoti, November mein 9.7% rahi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-02T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-pm-inflation-3pc-without-gulf-war-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-02T13:51:52+05:00"
+}
