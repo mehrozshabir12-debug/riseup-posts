@@ -17854,5 +17854,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "2026-12-02T22:00:00+05:00",
+  "request_id": "2026-12-02-islamabad-antibiotics-prescription-only",
+  "layout": "bold",
+  "headline": "Islamabad's District Health Office has directed pharmacies and medical stores in the federal capital to stop selling antibiotics without a valid prescription from a registered medical practitioner, under the ICT Drug Sale Rules 2013 (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription",
+    "published_at": "2026-12-02T20:59:42+05:00"
+   }
+  ],
+  "published": "2026-12-02T20:59:42+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 935398718,
+  "image": "posts/2026-12-02-islamabad-antibiotics-prescription-only.jpg",
+  "story": "posts/2026-12-02-islamabad-antibiotics-prescription-only-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-02 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
