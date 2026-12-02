@@ -1,1 +1,72 @@
-{"slot": "2026-12-02T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T09:46:58+05:00"}
+{
+ "slot": "2026-12-02T10:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T09:46:58+05:00",
+ "run_finished_pkt": "2026-12-02T09:54:51+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Multan recorded Pakistan's highest average PM2.5 in November 2026 at 223 µg/m³, followed by Gujranwala (205) and Lahore (201); Punjab held the seven highest readings (PAQI Hawanama review, Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643455/air-pollution-rises-sharply-across-s-punjab",
+    "published_at": "2026-12-02T08:35:18+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-02-multan-most-polluted-november",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-multan-most-polluted-november.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "b434f48a-a762-48ff-9ac4-128a0e86c226"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 450466041,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-295210294790174355",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 450466057,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=153968810850667698",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; windows 2026-11-30T09:00..2026-12-02T22:00 all succeeded; no post at 10:00; RiseUp day 2026-12-02: 0 news, 0 TikTok before this (this = news #1/10)",
+  "previous_slot_check": "2026-12-01 23:00 feed 449819284 FB/IG PUBLISHED; story 449819317 FB/IG PUBLISHED",
+  "news_search": "Tribune S Punjab air pollution (PAQI November review) 08:35 PKT chosen in 2h window; no earlier report of this review found; not a duplicate (16:00 Dec 1 PMD December forecast is a different event).",
+  "verification": "Single approved outlet Express Tribune, article:published_time 2026-12-02T03:35:18Z read from page; Multan 223, Gujranwala 205, Lahore 201, Punjab top 7, Multan +37%, Bahawalpur +43% vs Nov 2025, Lahore 285 on Nov 30, benchmark 35 µg/m³ checked.",
+  "image": "Runway nano-banana-2-lite, 1 image: smoggy street, anonymous masked commuters, no readable text",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 10:00 (FB+IG+TikTok) + Story 10:05 scheduled from payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan-Russia $5bn trade target, 16 agreements (APP 09:20)",
+   "reason": "event first reported 1 Dec ~20:38 PKT, older than 8h"
+  },
+  {
+   "headline": "PARCO $6bn refinery upgrade snag (Arab News 08:28)",
+   "reason": "core claim from anonymous officials"
+  },
+  {
+   "headline": "SECP record 5,450 firms in November (Dawn 07:00)",
+   "reason": "less fresh (3h window); fresher story chosen"
+  }
+ ],
+ "errors": []
+}
