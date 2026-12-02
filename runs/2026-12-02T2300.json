@@ -1,1 +1,77 @@
-{"slot": "2026-12-02T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-02T22:46:12+05:00"}
+{
+ "slot": "2026-12-02T23:00:00+05:00",
+ "riseup_day": "2026-12-02",
+ "run_started_pkt": "2026-12-02T22:46:12+05:00",
+ "run_finished_pkt": "2026-12-02T22:52:11+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "SUPARCO confirmed Pakistan received the first batch of samples from joint space experiments with China, conducted by astronaut Muhammad Zeeshan Ali aboard Tiangong (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-receives-first-batch-of-samples-from-joint-space-experiments-with-china-3008794",
+    "published_at": "2026-12-02T22:27:30+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h (Arab News 22:27 PKT)",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-02-first-space-samples-from-china",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-02-first-space-samples-from-china.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "7138b6a0-23f2-45ce-9d47-cb370072ab96",
+   "credits_remaining_after": 1835
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 451378486,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3000227798265082128",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 451378520,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4779195617518533507",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows Dec 2 16:00 - Dec 3 11:00 PKT OK (earlier 48h covered by previous runs + posted_log); no non-Story post at 23:00",
+  "previous_slot_check": "22:00 feed 451293042 FB+IG PUBLISHED; 22:05 story 451293075 FB+IG PUBLISHED",
+  "news_search": "Dawn, Geo, Tribune, The News, Brecorder, Arab News, APP searched. Picked first space-experiment samples handover (new development after astronaut's return; not posted). TikTok omitted: RiseUp day already at 8 TikTok posts.",
+  "verification": "Arab News article read: published 2026-12-02T17:27:30Z (22:27 PKT) by Naimat Khan; SUPARCO handover, 4 experiments, ~5 days in space, return Monday, remaining samples over next two years checked.",
+  "image": "Lab scientist (face not visible) holding green microalgae flask; no readable text; ok",
+  "publish": "feed + story scheduled from payloads; card compared with approved 2026-11-13 Ivanhoe card: same layout"
+ },
+ "daily_counts": {
+  "news_feed_posts_incl_this": 9,
+  "tiktok": 8
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan-Russia $5bn trade target by 2030 (Brecorder 20:26)",
+   "reason": "Russia visit already covered 30 Nov; less relevant to ordinary people"
+  },
+  {
+   "headline": "Bannu/Miranshah IED blast kills 3 children",
+   "reason": "violence/casualties"
+  },
+  {
+   "headline": "Six officials martyred in Washuk attack",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
