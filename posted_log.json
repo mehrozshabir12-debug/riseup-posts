@@ -17938,5 +17938,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T10:00:00+05:00",
+  "request_id": "2026-12-03-ubl-uae-fincen-internal-probe",
+  "layout": "bold",
+  "headline": "United Bank Limited (UBL) told the Pakistan Stock Exchange it has launched an internal investigation after the US Treasury's FinCEN proposed restricting US dollar correspondent banking for UBL's UAE branches over alleged Iran sanctions evasion, according to Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations",
+    "published_at": "2026-12-03T09:30:14+05:00"
+   }
+  ],
+  "published": "2026-12-03T09:30:14+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 275279941,
+  "image": "posts/2026-12-03-ubl-uae-fincen-internal-probe.jpg",
+  "story": "posts/2026-12-03-ubl-uae-fincen-internal-probe-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 10:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
