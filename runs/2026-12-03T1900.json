@@ -1,1 +1,74 @@
-{"slot": "2026-12-03T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T18:47:24+05:00"}
+{
+ "slot": "2026-12-03T19:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T18:47:14+05:00",
+ "run_finished_pkt": "2026-12-03T18:55:02+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Pakistan Telecommunication Authority has proposed national roaming inter-operator rate ceilings of Rs2.50 per minute for voice, Rs2 per SMS and Rs3 per MB for data to improve coverage on motorways, highways and USF-funded projects (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451931/pta-proposes-rs250-a-minute-ceiling-for-national-roaming-calls",
+    "published_at": "2026-12-03T17:35:06+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-03-pta-national-roaming-rate-ceiling",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-pta-national-roaming-rate-ceiling.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "f8ab63df-5262-412f-a226-8df2d7a36a83"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 452588483,
+   "publication": "2026-12-03T19:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=793075191093608580",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 452588508,
+   "publication": "2026-12-03T19:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1640952884285650448",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 2026-12-01 18:00 .. 2026-12-04 07:00 all succeeded (plus 18:00-20:00 slot window); no post at 19:00; RiseUp day 2026-12-03 news 6/10 after this post, TikTok 5/8 (pipeline skipped TikTok for this slot by its pacing rule)",
+  "previous_slot_check": "2026-12-03 18:00 slot: feed 452512433 FB+IG+TikTok PUBLISHED; story 452512467 (18:09) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Arab News, Geo, Brecorder, The News, APP. Picked PTA national roaming rate ceilings (Brecorder 17:35 PKT, within 2h). No PTA/roaming post in last 48h.",
+  "verification": "Single approved outlet (Business Recorder) read directly; meta 2026-12-03T17:35:06+05:00; Rs2.50/min voice, Rs2/SMS, Rs3/MB data, inter-operator ceilings, motorways/highways/USF projects, consent/SMS consultation points all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: motorway with mobile tower seen from car, anonymous hand with phone, no text/logos/public figures",
+  "publish": "results awaiting_publish (TikTok skipped by pipeline pacing warning); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; payloads.feed (19:00) and payloads.story (19:05) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi traffic diversions for 22 Jamadi-us-Sani procession (Dawn 11:51 PKT)",
+   "reason": "over 7h old and procession (3pm) already under way; fresher story available"
+  },
+  {
+   "headline": "Saudi Arabia confers military award on Pakistan navy chief (Arab News)",
+   "reason": "less relevant to ordinary people"
+  },
+  {
+   "headline": "Man allegedly shoots son dead over poultry dispute (Tribune)",
+   "reason": "violent crime involving private individuals"
+  }
+ ],
+ "errors": []
+}
