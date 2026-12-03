@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-03-pta-national-roaming-rate-ceiling",
+  "type": "news",
+  "headline": "The Pakistan Telecommunication Authority has proposed national roaming inter-operator rate ceilings of Rs2.50 per minute for voice, Rs2 per SMS and Rs3 per MB for data to improve coverage on motorways, highways and USF-funded projects, according to Business Recorder.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451931/pta-proposes-rs250-a-minute-ceiling-for-national-roaming-calls",
+      "published_at": "2026-12-03T17:35:06+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f8ab63df-5262-412f-a226-8df2d7a36a83/3fcac9d8-1c96-4f8e-a760-320b60cb6d1c/Realistic_photo_of_a_wide_Pakistani_motorway_in_the_late_aft.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzFiYTk4ZTU5MzZmYmZjOSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQyNTQ0NX0.HrldvUBYK-Mi4doRKRm3KizwqYosslSb3xMy0YuHmp0",
+    "head1": "National Roaming",
+    "head2_hl": "Rs2.50",
+    "head2": "Per Minute",
+    "kicker": "PTA Proposes Rate Ceiling",
+    "desc": "Aim is better mobile coverage on motorways and highways",
+    "source": "Business Recorder",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Better mobile signals on motorways? 📶\nAccording to Business Recorder, the Pakistan Telecommunication Authority (PTA) has proposed maximum inter-operator rates for national roaming: Rs2.50 per minute for voice calls, Rs2 per SMS and Rs3 per MB for data. These rates would be paid by one mobile operator to the host operator, with the aim of ensuring seamless mobile coverage on motorways, highways and Universal Service Fund (USF)-funded projects. The consultation paper also asks whether users should get an SMS when they connect to another network, and proposes that roaming be activated only after the customer's explicit consent.\nDo you lose mobile signal while travelling on the motorway? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PTA #MobileNetwork #Telecom #PakistanNews",
+  "tiktok_title": "PTA proposes Rs2.50 per minute national roaming ceiling for motorway coverage",
+  "publish": {
+    "slot": "2026-12-03T19:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
