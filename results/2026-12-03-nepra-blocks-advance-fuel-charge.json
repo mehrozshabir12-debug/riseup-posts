@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-03-nepra-blocks-advance-fuel-charge",
+ "revision": 1,
+ "request": "requests/2026-12-03-nepra-blocks-advance-fuel-charge.json",
+ "type": "news",
+ "headline": "Nepra directed the Power Division to come back with revised policy guidelines for its proposed forward-looking fuel cost adjustment of Rs3.04 per unit in December to February bills, according to Dawn.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-03T12:13:00+05:00",
+ "target_slot": "2026-12-03T12:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-nepra-blocks-advance-fuel-charge.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-nepra-blocks-advance-fuel-charge-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-03-nepra-blocks-advance-fuel-charge.jpg",
+  "story": "posts/2026-12-03-nepra-blocks-advance-fuel-charge-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 366139691,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T12:13:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Bijli bill mein advance fuel charge ka plan filhal ruk gaya! ⚡\nDawn ke mutabiq Nepra ne Power Division ko hukam diya hai ke woh advance fuel cost adjustment ke liye nayi policy guidelines le kar aaye. Power Division chahti thi ke October, November aur December ke fuel charges ko barabar kar ke Rs3.04 fi unit December se February ke bills mein liye jayein, jis ka kul asar taqreeban Rs88 billion banta. Karobari logon ne is tareeqe ko \"bilkul na-qabil-e-qabool\" kaha.\nKya bijli ke bill mein har mahine naya charge theek hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Nepra #BijliBill #Electricity #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-nepra-blocks-advance-fuel-charge.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Nepra ne Rs3.04 fi unit advance fuel charge ka plan rok kar nayi guidelines maang lein",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T12:18:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-nepra-blocks-advance-fuel-charge-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-03T12:07:38+05:00"
+}

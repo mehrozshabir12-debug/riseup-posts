@@ -17981,5 +17981,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T12:00:00+05:00",
+  "request_id": "2026-12-03-nepra-blocks-advance-fuel-charge",
+  "layout": "bold",
+  "headline": "Nepra directed the Power Division to come back with revised policy guidelines for its proposed forward-looking fuel cost adjustment of Rs3.04 per unit in December to February bills, according to Dawn.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery",
+    "published_at": "2026-12-03T06:48:56+05:00"
+   }
+  ],
+  "published": "2026-12-03T06:48:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 366139691,
+  "image": "posts/2026-12-03-nepra-blocks-advance-fuel-charge.jpg",
+  "story": "posts/2026-12-03-nepra-blocks-advance-fuel-charge-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 12:13 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
