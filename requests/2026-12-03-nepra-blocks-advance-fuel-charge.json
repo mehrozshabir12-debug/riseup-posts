@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-03-nepra-blocks-advance-fuel-charge",
+  "type": "news",
+  "headline": "Nepra directed the Power Division to come back with revised policy guidelines for its proposed forward-looking fuel cost adjustment of Rs3.04 per unit in December to February bills, according to Dawn.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048668/nepra-blocks-advance-fuel-charge-recovery",
+      "published_at": "2026-12-03T06:48:56+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/20ac464a-eeb9-482c-8453-bf8e142918ea/7eba4a02-3ae8-489d-8640-f5715321ee77/Realistic_photo_of_a_Pakistani_residential_street_at_dusk__a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTI3MjNmN2E2NGQ0OGU3NCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjM4NjE3MH0.QDyTKl2asrksuh-PZmSlX4k-PLdIqT4Fh21Tc3I2un8",
+    "head1": "Nepra Ne Roka",
+    "head2_hl": "Rs3.04",
+    "head2": "Ka Plan",
+    "kicker": "Advance Fuel Charge Par Sawal",
+    "desc": "Power Division se nayi policy guidelines maang lein",
+    "source": "Dawn",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Bijli bill mein advance fuel charge ka plan filhal ruk gaya! ⚡\nDawn ke mutabiq Nepra ne Power Division ko hukam diya hai ke woh advance fuel cost adjustment ke liye nayi policy guidelines le kar aaye. Power Division chahti thi ke October, November aur December ke fuel charges ko barabar kar ke Rs3.04 fi unit December se February ke bills mein liye jayein, jis ka kul asar taqreeban Rs88 billion banta. Karobari logon ne is tareeqe ko \"bilkul na-qabil-e-qabool\" kaha.\nKya bijli ke bill mein har mahine naya charge theek hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Nepra #BijliBill #Electricity #PakistanNews",
+  "tiktok_title": "Nepra ne Rs3.04 fi unit advance fuel charge ka plan rok kar nayi guidelines maang lein",
+  "publish": {
+    "slot": "2026-12-03T12:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
