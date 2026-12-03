@@ -1,1 +1,36 @@
-{"slot": "2026-12-03T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T15:46:09+05:00"}
+{
+ "slot": "2026-12-03T16:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T15:46:09+05:00",
+ "run_finished_pkt": "2026-12-03T15:54:23+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gold price in Pakistan rose by Rs6,600 per tola on Thursday to Rs391,536; 10 grams up Rs5,659 to Rs335,679; international price up $66 to $3,690/oz (Business Recorder).",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40451915/gold-per-tola-gains-rs500", "published_at": "2026-12-03T15:10:12+05:00"}]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-03-gold-gains-rs6600-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-gold-gains-rs6600-tola.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "task_id": "eec2de4c-ac2b-4893-8abc-aa2c65a8fafb"}],
+ "metricool": {
+  "feed": {"id": 452348423, "publication": "2026-12-03T16:00:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4248263540737687190", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 452348450, "publication": "2026-12-03T16:05:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6332433163655794116", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings ok (FB/IG/TikTok connected, Asia/Karachi); 6h windows 2026-12-01 15:00 .. 2026-12-04 04:00 all succeeded; no post at 16:00; RiseUp day 2026-12-03 news 4/10, TikTok 4/8 after this post; last gold feed post was before 48h window (2026-12-02 18:00 gold-drop feed was never scheduled, only its Story) - today's Rs6,600 rise is a new development",
+  "previous_slot_check": "2026-12-03 14:00 slot: feed 452195125 FB+IG+TikTok PUBLISHED; story 452195141 (14:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Geo. Picked gold price rise (Brecorder 15:10, within 2h). Strong performer for ordinary people.",
+  "verification": "Single approved outlet (Business Recorder) read directly; meta published/updated 2026-12-03T15:10:12+05:00; figures Rs6,600, Rs391,536, Rs384,936 (Wed, -Rs2,000), 10g Rs335,679 (+Rs5,659, APGJSA), intl +$66 to $3,690/oz, silver +Rs211 to Rs5,049 all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: sarafa bazaar jewellery shop counter with gold bangles, anonymous people, no text/logos/public figures",
+  "publish": "results awaiting_publish; feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; payloads.feed (16:00) and payloads.story (16:05) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {"headline": "Air quality deteriorates across Punjab; Faisalabad tops list (Dawn 14:15)", "reason": "smog story already posted 2026-12-02 10:00 (Multan PAQI); gold fresher and higher interest"},
+  {"headline": "PTI to fully participate in Punjab LG polls (Dawn/Geo)", "reason": "political party statement; Punjab LG schedule already posted 2026-12-02"},
+  {"headline": "Karachi traffic diversions for religious procession (Dawn/Geo)", "reason": "local, lower impact"}
+ ],
+ "errors": []
+}
