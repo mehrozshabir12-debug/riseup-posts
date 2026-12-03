@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-03-ubl-uae-fincen-internal-probe",
+  "type": "news",
+  "headline": "United Bank Limited (UBL) told the Pakistan Stock Exchange it has launched an internal investigation after the US Treasury's FinCEN proposed restricting US dollar correspondent banking for UBL's UAE branches over alleged Iran sanctions evasion, according to Business Recorder.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations",
+      "published_at": "2026-12-03T09:30:14+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/508faab8-6024-4dfd-a590-d27abdc80331/2285ed91-f227-415b-9027-15e3afbd74b4/Realistic_photo_of_a_modern_bank_branch_interior_in_Dubai_wi.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTM0MTE1ZjJmNGFiOWM2NSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQyMzQxMH0.1FP5tcS4-jKPg3XgvefaioyQvlBr3Dy9CzZX3YCEoOs",
+    "head1": "UBL Launches",
+    "head2_hl": "Internal Probe",
+    "head2": "",
+    "kicker": "US FinCEN Targets UAE Branches",
+    "desc": "Proposed rule applies only to UBL UAE, bank says",
+    "source": "Business Recorder",
+    "date": "03 DEC 2026"
+  },
+  "caption": "UBL launches internal investigation after US action on its UAE branches! 🏦\nAccording to Business Recorder, United Bank Limited (UBL) told the Pakistan Stock Exchange that it has started an internal investigation after the US Treasury's Financial Crimes Enforcement Network (FinCEN) on Wednesday proposed restricting US dollar correspondent banking services for UBL's UAE branches. The Treasury accused the branches of facilitating hundreds of millions of dollars in transactions that helped Iran evade sanctions. UBL said the proposed rule is not final, applies only to UBL UAE, and that it will cooperate with the State Bank of Pakistan, the Central Bank of the UAE and US authorities.\nWhat do you think this means for Pakistan's banking sector? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #UBL #Banking #Business #PakistanNews",
+  "tiktok_title": "UBL starts internal probe after US FinCEN proposes curbs on its UAE branches",
+  "publish": {
+    "slot": "2026-12-03T10:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
