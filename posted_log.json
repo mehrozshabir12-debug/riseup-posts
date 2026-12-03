@@ -18266,5 +18266,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T22:00:00+05:00",
+  "request_id": "2026-12-03-pakistan-china-mobile-5g-digital-infrastructure",
+  "layout": "bold",
+  "headline": "Pakistan and China agreed to strengthen cooperation and increase investment in digital infrastructure after a China Mobile (CMCC) delegation met IT Minister Shaza Fatima Khawaja, who said 5G services are running in 24 cities with over 2 million subscribers, according to Arab News.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-china-agree-to-further-cooperation-increase-investment-in-digital-infrastructure-3008891",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-china-agree-to-further-cooperation-increase-investment-in-digital-infrastructure-3008891",
+    "published_at": "2026-12-03T20:50:42+05:00"
+   }
+  ],
+  "published": "2026-12-03T20:50:42+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 590281787,
+  "image": "posts/2026-12-03-pakistan-china-mobile-5g-digital-infrastructure.jpg",
+  "story": "posts/2026-12-03-pakistan-china-mobile-5g-digital-infrastructure-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
