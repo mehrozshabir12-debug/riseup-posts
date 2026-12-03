@@ -18224,5 +18224,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T21:00:00+05:00",
+  "request_id": "2026-12-03-karachi-water-supply-friday-dhabeji-nek",
+  "layout": "bold",
+  "headline": "KWSC said water supply to parts of Karachi will be affected on Friday because K-Electric's annual maintenance will cut power to the Dhabeji pumping station from 10am to midnight and the NEK pumping station from 10am to 8pm, causing a shortfall of about 150 million gallons, according to Dawn.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048784/karachi-water-supply-to-be-affected-on-friday-due-to-electricity-suspension-at-dhabeji-nek-kwsc",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048784/karachi-water-supply-to-be-affected-on-friday-due-to-electricity-suspension-at-dhabeji-nek-kwsc",
+    "published_at": "2026-12-03T19:52:09+05:00"
+   }
+  ],
+  "published": "2026-12-03T19:52:09+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 822971029,
+  "image": "posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek.jpg",
+  "story": "posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

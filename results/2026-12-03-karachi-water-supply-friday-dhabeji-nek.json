@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-03-karachi-water-supply-friday-dhabeji-nek",
+ "revision": 1,
+ "request": "requests/2026-12-03-karachi-water-supply-friday-dhabeji-nek.json",
+ "type": "news",
+ "headline": "KWSC said water supply to parts of Karachi will be affected on Friday because K-Electric's annual maintenance will cut power to the Dhabeji pumping station from 10am to midnight and the NEK pumping station from 10am to 8pm, causing a shortfall of about 150 million gallons, according to Dawn.",
+ "warnings": [
+  "TikTok skipped: 6 TikTok posts on RiseUp day 2026-12-03; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-03T21:00:00+05:00",
+ "target_slot": "2026-12-03T21:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek.jpg",
+  "story": "posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 822971029,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi walon, Friday ko pani ki supply mutasir hogi! 🚰\nDawn ke mutabiq KWSC ne bataya ke K-Electric ki salana maintenance ki wajah se Friday ko Dhabeji pumping station ki bijli subah 10 baje se raat 12 baje tak (14 ghante) aur North East Karachi (NEK) pumping station ki bijli subah 10 baje se raat 8 baje tak (10 ghante) band rahegi. Is se rozana taqreeban 650 million gallon mein se lagbhag 150 million gallon pani kam milega. Sohrab Goth, New Karachi aur Surjani Town mein supply mukammal band rahegi. Landhi, Korangi, Malir, Shah Faisal, Gulshan, Clifton, Saddar, Lyari, Chanesar, Nazimabad, Liaqatabad, North Karachi aur Gulberg mein bhi supply kam hogi. Landhi aur Sherpao hydrants bhi band rahenge. KWSC ke mutabiq bijli bahal hone ke baad supply aahista aahista maamool par aa jayegi.\nKya aap ne pani jama kar liya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #KarachiWater #KWSC #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-03T20:52:20+05:00"
+}
