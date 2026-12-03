@@ -18053,5 +18053,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T16:00:00+05:00",
+  "request_id": "2026-12-03-gold-gains-rs6600-tola",
+  "layout": "bold",
+  "headline": "Gold price in Pakistan rose by Rs6,600 per tola on Thursday to Rs391,536, with 10 grams up Rs5,659 to Rs335,679, as the international price rose $66 to $3,690 per ounce, according to Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451915/gold-per-tola-gains-rs500",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451915/gold-per-tola-gains-rs500",
+    "published_at": "2026-12-03T15:10:12+05:00"
+   }
+  ],
+  "published": "2026-12-03T15:10:12+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 400905087,
+  "image": "posts/2026-12-03-gold-gains-rs6600-tola.jpg",
+  "story": "posts/2026-12-03-gold-gains-rs6600-tola-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
