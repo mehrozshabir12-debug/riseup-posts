@@ -1,1 +1,38 @@
-{"slot": "2026-12-03T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T21:46:10+05:00"}
+{
+ "slot": "2026-12-03T22:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T21:46:10+05:00",
+ "run_finished_pkt": "2026-12-03T21:54:31+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan and China agreed to strengthen cooperation and increase investment in digital infrastructure after a China Mobile (CMCC) delegation met IT Minister Shaza Fatima Khawaja; 5G running in 24 cities, 2,300+ sites, over 2 million subscribers (Arab News).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-china-agree-to-further-cooperation-increase-investment-in-digital-infrastructure-3008891", "published_at": "2026-12-03T20:50:42+05:00"}]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-03-pakistan-china-mobile-5g-digital-infrastructure",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-pakistan-china-mobile-5g-digital-infrastructure.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "task_id": "520a1d30-fbee-4549-8853-b8b84ef7727d"}],
+ "metricool": {
+  "feed": {"id": 452867576, "publication": "2026-12-03T22:00:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7791388525435766344", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 452867598, "publication": "2026-12-03T22:05:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5437914128160213757", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Six-hour windows 2026-12-01 21:00 .. 2026-12-04 10:00 all succeeded (slot window 21:00-23:00 included). No non-Story post at 22:00 (owner Jaya Kishori reel at 22:05 FB+TikTok PENDING, untouched). RiseUp day 2026-12-03 news 9/10 after this post.",
+  "previous_slot_check": "2026-12-03 21:00 slot: feed 452774633 FB+IG PUBLISHED; story 452774665 (21:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, APP. Picked Pakistan-China Mobile digital infrastructure/5G talks (Arab News 20:50 PKT, within 2h). Not a duplicate: PTA roaming (19:00) and UNICEF online safety (18:04) are different events.",
+  "verification": "Single approved outlet (Arab News) read directly; article:published_time 2026-12-03T15:50:42Z = 20:50:42 PKT. CMCC delegation, Shaza Fatima Khawaja, 5G 24 cities / 2,300+ sites / 2m+ subscribers, OFC 820 km to 10 Tbps, Tier III/IV data centres, affordable 5G handsets - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: rooftop telecom tower with anonymous engineers, young men with phones, city at sunset; no text/logos/public figures",
+  "publish": "results awaiting_publish, no warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. payloads.feed (22:00, FB+IG+TikTok) and payloads.story (22:05) scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan's first Netflix original series premieres Friday (Arab News 19:24)", "reason": "related Netflix/Jo Bachay Hain story already in posted_log"},
+  {"headline": "Pakistan, China open Green Channel at Khunjerab (Dawn 06:48)", "reason": "older than 8 hours"},
+  {"headline": "National Physical Disability T20: Peshawar beat Multan (Dawn 19:14)", "reason": "less important than 5G/digital story"},
+  {"headline": "Rahat Fateh Ali Khan booked over alleged fraud (Tribune)", "reason": "controversy/allegation"},
+  {"headline": "Naqvi calls PM Shehbaz linchpin (Brecorder/Dawn)", "reason": "political statement"}
+ ],
+ "errors": []
+}
