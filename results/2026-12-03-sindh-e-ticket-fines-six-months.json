@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-03-sindh-e-ticket-fines-six-months",
+ "revision": 1,
+ "request": "requests/2026-12-03-sindh-e-ticket-fines-six-months.json",
+ "type": "news",
+ "headline": "Sindh's cabinet has approved new traffic fine rules giving citizens up to six months to pay accumulated e-ticket fines, with separate fines for motorcycles, cars, public service vehicles and light and heavy transport, Sindh Senior Minister Sharjeel Inam Memon announced, according to Dawn.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-03T20:00:00+05:00",
+ "target_slot": "2026-12-03T20:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-sindh-e-ticket-fines-six-months.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-sindh-e-ticket-fines-six-months-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-03-sindh-e-ticket-fines-six-months.jpg",
+  "story": "posts/2026-12-03-sindh-e-ticket-fines-six-months-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 857667397,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "E-challan ke jurmane bharne ke liye ab 6 mahine ki mohlat! 📌\nDawn ke mutabiq Sindh ke Senior Minister Sharjeel Inam Memon ne Thursday ko Karachi mein bataya ke Sindh cabinet ne traffic jurmanon ke naye qawaid manzoor kar liye hain. Shehri jama shuda e-ticket jurmane 6 mahine tak ada kar sakenge. Pehle sab ke liye ek jaisa jurmana tha, ab motorcycle, car, public service gariyon aur light aur heavy transport ke jurmane alag alag honge. Pehle e-ticket ka jurmana doosri khilaf warzi ke jurmane ke saath wasool hoga. Ek martaba ki sahulat ke taur par, asal jurmana ada karne par late fee maaf hogi. Naye schedule mein driving ki 59 aur parking ki 15 khilaf warziyan shamil hain.\nKya aap ko bhi kabhi e-challan mila hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #EChallan #Karachi #Sindh #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-sindh-e-ticket-fines-six-months.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sindh: e-challan ke jurmane bharne ke liye 6 mahine, gariyon ke jurmane alag alag",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-sindh-e-ticket-fines-six-months-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-03T19:52:12+05:00"
+}

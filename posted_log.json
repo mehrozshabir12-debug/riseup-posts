@@ -18181,5 +18181,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T20:00:00+05:00",
+  "request_id": "2026-12-03-sindh-e-ticket-fines-six-months",
+  "layout": "bold",
+  "headline": "Sindh's cabinet has approved new traffic fine rules giving citizens up to six months to pay accumulated e-ticket fines, with separate fines for motorcycles, cars, public service vehicles and light and heavy transport, Sindh Senior Minister Sharjeel Inam Memon announced, according to Dawn.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048771/sindh-govt-allows-citizens-six-months-to-pay-accumulated-e-ticket-fines",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048771/sindh-govt-allows-citizens-six-months-to-pay-accumulated-e-ticket-fines",
+    "published_at": "2026-12-03T18:50:39+05:00"
+   }
+  ],
+  "published": "2026-12-03T18:50:39+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 857667397,
+  "image": "posts/2026-12-03-sindh-e-ticket-fines-six-months.jpg",
+  "story": "posts/2026-12-03-sindh-e-ticket-fines-six-months-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
