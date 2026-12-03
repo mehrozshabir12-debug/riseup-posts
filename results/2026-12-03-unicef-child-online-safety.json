@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-03-unicef-child-online-safety",
+ "revision": 1,
+ "request": "requests/2026-12-03-unicef-child-online-safety.json",
+ "type": "news",
+ "headline": "Pakistan will partner with UNICEF to strengthen online safety for children, IT Minister Shaza Fatima Khawaja said at the Pakistan Digital Safety Summit in Islamabad on Thursday, according to Arab News.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-03T18:04:00+05:00",
+ "target_slot": "2026-12-03T18:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-unicef-child-online-safety.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-unicef-child-online-safety-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-03-unicef-child-online-safety.jpg",
+  "story": "posts/2026-12-03-unicef-child-online-safety-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 122215460,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T18:04:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Bachon ki online hifazat ke liye Pakistan aur UNICEF saath! 📌\nArab News ke mutabiq IT Minister Shaza Fatima Khawaja ne Thursday ko Islamabad mein Pakistan Digital Safety Summit mein bataya ke Pakistan bachon ki online hifazat ke liye UNICEF ke saath mil kar kaam karega. UNICEF ki sifarishat par PTA, SMPRA, NCRC aur UNICEF par mushtamil ek committee banegi jo plan aur roadmap tayyar karegi. Minister ke mutabiq PTA bachon ke ghalat mawad wali 5,000 se zyada websites block kar chuki hai. Unhon ne tech companies aur social media platforms se hukumat ke saath kaam karne ki apeel ki.\nAap apne bachon ko online mehfooz rakhne ke liye kya karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #OnlineSafety #UNICEF #PTA #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-unicef-child-online-safety.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Bachon ki online hifazat: Pakistan aur UNICEF mil kar roadmap banayenge",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-03T18:09:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-unicef-child-online-safety-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-03T17:59:03+05:00"
+}
