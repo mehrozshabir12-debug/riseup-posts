@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-03-karachi-water-supply-friday-dhabeji-nek",
+  "type": "news",
+  "headline": "KWSC said water supply to parts of Karachi will be affected on Friday because K-Electric's annual maintenance will cut power to the Dhabeji pumping station from 10am to midnight and the NEK pumping station from 10am to 8pm, causing a shortfall of about 150 million gallons, according to Dawn.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048784/karachi-water-supply-to-be-affected-on-friday-due-to-electricity-suspension-at-dhabeji-nek-kwsc",
+      "published_at": "2026-12-03T19:52:09+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3b69c325-a5ae-470c-a5c6-8278f22f5e94/0858b1f6-2e4d-486a-9c91-b295e7ab7da1/Realistic_news_photo_of_a_large_municipal_water_pumping_stat.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDBkYTYzMDkzOTUzZTJiNSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQ0NzYyNX0.5kFCsCu_jy5EXsi49oESsPbYHQMnCkvZzvSgrV3u0oE",
+    "head1": "Karachi Mein Friday Ko",
+    "head2_hl": "Pani Ki Supply",
+    "head2": "Mutasir",
+    "kicker": "Dhabeji Aur NEK Ki Bijli Band",
+    "desc": "Sohrab Goth, New Karachi aur Surjani Town mein supply mukammal band",
+    "source": "Dawn",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Karachi walon, Friday ko pani ki supply mutasir hogi! 🚰\nDawn ke mutabiq KWSC ne bataya ke K-Electric ki salana maintenance ki wajah se Friday ko Dhabeji pumping station ki bijli subah 10 baje se raat 12 baje tak (14 ghante) aur North East Karachi (NEK) pumping station ki bijli subah 10 baje se raat 8 baje tak (10 ghante) band rahegi. Is se rozana taqreeban 650 million gallon mein se lagbhag 150 million gallon pani kam milega. Sohrab Goth, New Karachi aur Surjani Town mein supply mukammal band rahegi. Landhi, Korangi, Malir, Shah Faisal, Gulshan, Clifton, Saddar, Lyari, Chanesar, Nazimabad, Liaqatabad, North Karachi aur Gulberg mein bhi supply kam hogi. Landhi aur Sherpao hydrants bhi band rahenge. KWSC ke mutabiq bijli bahal hone ke baad supply aahista aahista maamool par aa jayegi.\nKya aap ne pani jama kar liya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #KarachiWater #KWSC #PakistanNews",
+  "tiktok_title": "Karachi: Friday ko Dhabeji aur NEK ki bijli band, pani ki supply mutasir hogi",
+  "publish": {
+    "slot": "2026-12-03T21:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
