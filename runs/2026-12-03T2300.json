@@ -1,1 +1,38 @@
-{"slot": "2026-12-03T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T22:46:07+05:00"}
+{
+ "slot": "2026-12-03T23:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T22:46:07+05:00",
+ "run_finished_pkt": "2026-12-03T22:55:41+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Ogra cut petrol by Re1 to Rs311 per litre and raised high-speed diesel by Rs2 to Rs342 per litre, effective Friday, December 4, 2026 (Business Recorder).",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40451950/govt-cuts-petrol-price-by-re1-increases-diesel-rate-rs2-per-litre", "published_at": "2026-12-03T22:26:46+05:00"}]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-03-petrol-re1-cut-diesel-rs2-up",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-petrol-re1-cut-diesel-rs2-up.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "task_id": "7865a188-32f5-4c00-9b72-2cd0a260bf6d"}],
+ "metricool": {
+  "feed": {"id": 452968583, "publication": "2026-12-03T23:01:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5698482284933760510", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 452968660, "publication": "2026-12-03T23:06:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8778498112555008508", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Six-hour windows 2026-12-01 22:00 .. 2026-12-04 11:00 all succeeded (slot window 22:00-24:00 included). No non-Story post at 23:00 (owner IG reel at 23:10 untouched). RiseUp day 2026-12-03 news 10/10 after this post. TikTok already at cap (owner reels + news), request sent FB+IG only; pipeline also skipped TikTok.",
+  "previous_slot_check": "2026-12-03 22:00 slot: feed 452867576 FB+IG+TikTok PUBLISHED; story 452867598 (22:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Arab News, Brecorder. Picked Ogra petrol/diesel price revision for 4 Dec (Brecorder 22:26 PKT, within 2h). Not a duplicate: last fuel post was 1 Dec (diesel Re1 cut for 2 Dec); this is a new revision.",
+  "verification": "Single approved outlet (Business Recorder) read directly; published 2026-12-03T22:26:46+05:00, updated 22:29:56. Petrol -Re1 to Rs311, HSD +Rs2 to Rs342, effective Friday 4 Dec 2026; Wednesday petrol +Rs2 to Rs312, HSD unchanged Rs340 - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: night fuel station forecourt, attendant fuelling a motorbike, white car, street traffic; no readable text/logos/public figures",
+  "publish": "results awaiting_publish (warning: TikTok skipped). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Run reached publish at 22:55, so 23:00 was under 5 min away; per runbook feed scheduled at NOW+5 (23:01) and story at 23:06, otherwise payloads exactly as returned."
+ },
+ "skipped_candidates": [
+  {"headline": "SBP reserves rise $11mn to $21.61bn (Brecorder)", "reason": "less important than fuel prices"},
+  {"headline": "PM Shehbaz to attend ECO summit in Tehran (Tribune/Brecorder)", "reason": "less relevant to ordinary people than fuel prices"},
+  {"headline": "Lahore AQI 458, Punjab air quality worsens (Tribune/Dawn)", "reason": "smog covered recently; fuel story fresher"},
+  {"headline": "Rahat Fateh Ali Khan booked over alleged fraud (Tribune)", "reason": "controversy/allegation"},
+  {"headline": "Naqvi calls PM Shehbaz linchpin (Tribune)", "reason": "political statement"}
+ ],
+ "errors": []
+}
