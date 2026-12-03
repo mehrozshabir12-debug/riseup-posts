@@ -18017,5 +18017,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T14:00:00+05:00",
+  "request_id": "2026-12-03-psx-kse100-plunges-3134-points",
+  "layout": "bold",
+  "headline": "The KSE-100 index of the Pakistan Stock Exchange fell 3,134.07 points, or 1.77pc, to 173,960.81 at 12:26pm on Thursday during intraday trade, according to Dawn.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2048742/psx-plunges-by-over-3000-points-during-intraday-trade",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048742/psx-plunges-by-over-3000-points-during-intraday-trade",
+    "published_at": "2026-12-03T11:29:23+05:00"
+   }
+  ],
+  "published": "2026-12-03T11:29:23+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 369374637,
+  "image": "posts/2026-12-03-psx-kse100-plunges-3134-points.jpg",
+  "story": "posts/2026-12-03-psx-kse100-plunges-3134-points-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
