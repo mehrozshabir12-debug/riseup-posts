@@ -18139,5 +18139,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T19:00:00+05:00",
+  "request_id": "2026-12-03-pta-national-roaming-rate-ceiling",
+  "layout": "bold",
+  "headline": "The Pakistan Telecommunication Authority has proposed national roaming inter-operator rate ceilings of Rs2.50 per minute for voice, Rs2 per SMS and Rs3 per MB for data to improve coverage on motorways, highways and USF-funded projects, according to Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451931/pta-proposes-rs250-a-minute-ceiling-for-national-roaming-calls",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451931/pta-proposes-rs250-a-minute-ceiling-for-national-roaming-calls",
+    "published_at": "2026-12-03T17:35:06+05:00"
+   }
+  ],
+  "published": "2026-12-03T17:35:06+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 175701581,
+  "image": "posts/2026-12-03-pta-national-roaming-rate-ceiling.jpg",
+  "story": "posts/2026-12-03-pta-national-roaming-rate-ceiling-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
