@@ -1,1 +1,87 @@
-{"slot": "2026-12-03T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T17:47:09+05:00"}
+{
+ "slot": "2026-12-03T18:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T17:47:09+05:00",
+ "run_finished_pkt": "2026-12-03T18:00:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan will partner with UNICEF to strengthen online safety for children, IT Minister Shaza Fatima Khawaja said at the Pakistan Digital Safety Summit in Islamabad on Thursday (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-to-team-up-with-unicef-to-boost-child-online-safety-minister-says-3008859",
+    "published_at": "2026-12-03T16:03:14+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-03-unicef-child-online-safety",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-unicef-child-online-safety.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "0ed148d2-0188-4fc4-80e9-d9107efa9052"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 452512433,
+   "publication": "2026-12-03T18:04:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4465871775711906727",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 452512467,
+   "publication": "2026-12-03T18:09:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1128572321433173745",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings ok (FB/IG/TikTok connected, Asia/Karachi); 6h windows 2026-12-01 17:00 .. 2026-12-04 06:00 all succeeded; no post at 18:00; RiseUp day 2026-12-03 news 5/10, TikTok 5/8 after this post",
+  "previous_slot_check": "2026-12-03 16:00 slot: feed 452348423 FB+IG+TikTok PUBLISHED; story 452348450 (16:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News. Picked Pakistan-UNICEF child online safety (Arab News 16:03 PKT, within 2h); policy story, no individual minor.",
+  "verification": "Single approved outlet (Arab News) read directly; meta published 2026-12-03T11:03:14Z (16:03 PKT), modified 17:22 PKT; minister name, summit, committee members (PTA, SMPRA, NCRC, UNICEF), 5,000+ websites blocked all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: family living room, adult hands with smartphone and tablet, background figures blurred, no text/logos/public figures",
+  "publish": "results awaiting_publish (slot 18:04 set by pipeline); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; payloads.feed (18:04) and payloads.story (18:09) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Jul-Nov FY27 trade deficit widens 22.09pc (Brecorder 04:56 PKT)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "FBR uses AI to target the wealthy (Tribune 02:57 PKT)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "Karachi likely to see drizzle on Saturday (Tribune 13:36 PKT)",
+   "reason": "weaker; PMD rain forecast already posted 2026-12-02 19:00"
+  },
+  {
+   "headline": "PSX sheds nearly 3,000 points / KSE-100 settles 1.6% lower",
+   "reason": "duplicate of 14:00 PSX post"
+  },
+  {
+   "headline": "PTI to contest Punjab LG elections (Tribune)",
+   "reason": "party political statement; LG schedule posted 2026-12-02"
+  },
+  {
+   "headline": "Lahore AQI hits 458 (Tribune)",
+   "reason": "smog posted 2026-12-02 10:00"
+  }
+ ],
+ "errors": []
+}
