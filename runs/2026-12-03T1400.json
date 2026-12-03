@@ -1,1 +1,78 @@
-{"slot": "2026-12-03T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T13:46:25+05:00"}
+{
+ "slot": "2026-12-03T14:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T13:46:25+05:00",
+ "run_finished_pkt": "2026-12-03T13:52:58+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The KSE-100 index fell 3,134.07 points (1.77pc) to 173,960.81 at 12:26pm on Thursday during intraday trade (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048742/psx-plunges-by-over-3000-points-during-intraday-trade",
+    "published_at": "2026-12-03T11:29:23+05:00",
+    "updated_at": "2026-12-03T12:46:21+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-03-psx-kse100-plunges-3134-points",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-psx-kse100-plunges-3134-points.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "d66585ab-902c-4f7c-ac8c-3dd3a89fb77e"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 452195125,
+   "publication": "2026-12-03T14:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6187750304613155964",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 452195141,
+   "publication": "2026-12-03T14:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4024336556939299142",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings ok (FB/IG/TikTok connected, Asia/Karachi); 6h windows 2026-12-01 12:00 .. 2026-12-04 02:00 all succeeded; no post at 14:00; RiseUp day 2026-12-03 news 3/10, TikTok 3/8 after this post; no PSX/KSE-100 story in last 48h",
+  "previous_slot_check": "2026-12-03 12:00 slot: feed 452104248 (12:13) FB+IG+TikTok PUBLISHED; story 452104262 (12:18) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Geo, Arab News, APP, The News. Picked PSX intraday plunge (Dawn, substantively updated 12:46 with new figures).",
+  "verification": "Single approved outlet (Dawn) read directly; meta published 11:29:23, modified 12:46:21 PKT; figures 3,134.07 pts, 1.77pc, 173,960.81 at 12:26pm, prev close 177,094.88, Wednesday -486, Topline quote all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: PSX-style trading floor, anonymous men, red abstract charts, no readable text/logos/public figures",
+  "publish": "results awaiting_publish; feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; payloads.feed (14:00) and payloads.story (14:05) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PTA draft NOC for foreign airlines' in-flight satellite broadband (Brecorder 13:32)",
+   "reason": "niche, draft proposal; less important for ordinary people than market plunge"
+  },
+  {
+   "headline": "Aurangzeb meets US Treasury Secretary Bessent (Geo 11:54)",
+   "reason": "official meeting, less impact than PSX plunge"
+  },
+  {
+   "headline": "3 children martyred in IED blast (Brecorder)",
+   "reason": "violence involving minors"
+  }
+ ],
+ "errors": [
+  "WebFetch brecorder.com/news/40451887: client_error (used Dawn instead)"
+ ]
+}
