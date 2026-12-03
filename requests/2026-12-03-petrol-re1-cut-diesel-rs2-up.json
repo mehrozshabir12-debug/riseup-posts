@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-03-petrol-re1-cut-diesel-rs2-up",
+  "type": "news",
+  "headline": "Ogra cut the petrol price by Re1 to Rs311 per litre and raised high-speed diesel by Rs2 to Rs342 per litre, effective Friday, December 4, 2026, according to Business Recorder.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451950/govt-cuts-petrol-price-by-re1-increases-diesel-rate-rs2-per-litre",
+      "published_at": "2026-12-03T22:26:46+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7865a188-32f5-4c00-9b72-2cd0a260bf6d/a6eba225-03a4-47cc-a86e-951652cebefd/Realistic_news_photo_of_a_busy_roadside_fuel_station_in_a_Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNTEzMjhhZmFiM2Y3YTNkYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQyNjg3NH0.4zb_MgYVtMFirqxZ6u1sm8yxBHnG02QPvLSOB5IFb88",
+    "head1": "Petrol Sasta Hua",
+    "head2_hl": "Re1",
+    "head2": "Fi Litre",
+    "kicker": "Diesel Rs2 Mehnga",
+    "desc": "Ogra: 4 December ko petrol Rs311, diesel Rs342",
+    "source": "Business Recorder",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Petrol Re1 sasta, diesel Rs2 mehnga! ⛽\nBusiness Recorder ke mutabiq Oil and Gas Regulatory Authority (Ogra) ne Thursday ko petrol ki qeemat Re1 fi litre kam kar ke Rs311 kar di, jab ke high-speed diesel Rs2 mehnga ho kar Rs342 fi litre ho gaya. Nayi qeematein Friday, 4 December ke liye lagu hain. Wednesday ko petrol Rs2 mehnga ho kar Rs312 fi litre hua tha, aur diesel Rs340 par barqarar tha.\nKya aap ko is tabdeeli se koi farq parega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Ogra #PakistanNews",
+  "tiktok_title": "Petrol Re1 sasta ho kar Rs311, diesel Rs2 mehnga ho kar Rs342 fi litre",
+  "publish": {
+    "slot": "2026-12-03T23:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
