@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-03-psx-kse100-plunges-3134-points",
+  "type": "news",
+  "headline": "The KSE-100 index of the Pakistan Stock Exchange fell 3,134.07 points, or 1.77pc, to 173,960.81 at 12:26pm on Thursday during intraday trade, according to Dawn.",
+  "language": "English",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2048742/psx-plunges-by-over-3000-points-during-intraday-trade",
+      "published_at": "2026-12-03T11:29:23+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d66585ab-902c-4f7c-ac8c-3dd3a89fb77e/37bfa825-f951-48e6-9800-61b51f8be1a9/Realistic_photo_of_a_stock_exchange_trading_floor_in_Karachi.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzI2ODNmYzc4Njg4ZmJkNCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQwMTA5NX0.YQ1xHqI8EDspsT_g2-x5RYt-ooPRxn8r8EIgm0t_CPQ",
+    "head1": "PSX Plunges",
+    "head2_hl": "3,134 Points",
+    "head2": "",
+    "kicker": "KSE-100 Down 1.77pc Intraday",
+    "desc": "Index at 173,960.81 at 12:26pm on Thursday",
+    "source": "Dawn",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Heavy selling at the Pakistan Stock Exchange! 📉\nAccording to Dawn, the KSE-100 index of the Pakistan Stock Exchange (PSX) fell 3,134.07 points, or 1.77%, to 173,960.81 at 12:26pm on Thursday during intraday trade, from the previous close of 177,094.88. The index had also closed 486 points lower on Wednesday, which Topline Securities linked to profit-taking amid elevated international oil prices and a lack of fresh market catalysts.\nDo you invest in the stock market? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #KSE100 #StockMarket #PakistanNews",
+  "tiktok_title": "PSX: KSE-100 falls 3,134 points intraday to 173,960.81 at 12:26pm",
+  "publish": {
+    "slot": "2026-12-03T14:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
