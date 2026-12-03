@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-03-unicef-child-online-safety",
+  "type": "news",
+  "headline": "Pakistan will partner with UNICEF to strengthen online safety for children, IT Minister Shaza Fatima Khawaja said at the Pakistan Digital Safety Summit in Islamabad on Thursday, according to Arab News.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-to-team-up-with-unicef-to-boost-child-online-safety-minister-says-3008859",
+      "published_at": "2026-12-03T16:03:14+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/0ed148d2-0188-4fc4-80e9-d9107efa9052/33bad2c5-6669-42c4-8096-22e10302d03e/Realistic_photo_of_a_cozy_Pakistani_family_living_room_in_th.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWE2NWRmZGZhYTc1ZDM5OSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQyNjQ2M30.yOtFwZYRb3SzOAtv3tMRWhz6QM44SbfN0zr64cFhCpc",
+    "head1": "Bachon Ki Online",
+    "head2_hl": "Hifazat",
+    "head2": "Ke Liye",
+    "kicker": "Pakistan Aur UNICEF Ka Ishtirak",
+    "desc": "PTA, SMPRA, NCRC aur UNICEF ki committee roadmap banayegi",
+    "source": "Arab News",
+    "date": "03 DEC 2026"
+  },
+  "caption": "Bachon ki online hifazat ke liye Pakistan aur UNICEF saath! 📌\nArab News ke mutabiq IT Minister Shaza Fatima Khawaja ne Thursday ko Islamabad mein Pakistan Digital Safety Summit mein bataya ke Pakistan bachon ki online hifazat ke liye UNICEF ke saath mil kar kaam karega. UNICEF ki sifarishat par PTA, SMPRA, NCRC aur UNICEF par mushtamil ek committee banegi jo plan aur roadmap tayyar karegi. Minister ke mutabiq PTA bachon ke ghalat mawad wali 5,000 se zyada websites block kar chuki hai. Unhon ne tech companies aur social media platforms se hukumat ke saath kaam karne ki apeel ki.\nAap apne bachon ko online mehfooz rakhne ke liye kya karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #OnlineSafety #UNICEF #PTA #PakistanNews",
+  "tiktok_title": "Bachon ki online hifazat: Pakistan aur UNICEF mil kar roadmap banayenge",
+  "publish": {
+    "slot": "2026-12-03T18:00:00+05:00",
+    "networks": [
+      "facebook",
+      "instagram",
+      "tiktok"
+    ],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {
+    "type": "none"
+  },
+  "ai_generated": true
+}
