@@ -1,1 +1,75 @@
-{"slot": "2026-12-03T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T19:46:36+05:00"}
+{
+ "slot": "2026-12-03T20:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T19:46:36+05:00",
+ "run_finished_pkt": "2026-12-03T19:52:48+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Sindh's cabinet approved new traffic fine rules: up to six months to pay accumulated e-ticket fines, separate fines by vehicle type, first e-ticket fine collected with the second offence, one-time late fee waiver, 59 driving and 15 parking violations (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048771/sindh-govt-allows-citizens-six-months-to-pay-accumulated-e-ticket-fines",
+    "published_at": "2026-12-03T18:50:39+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-03-sindh-e-ticket-fines-six-months",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-sindh-e-ticket-fines-six-months.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "4db84ee7-45d9-49f0-9f3b-436e3a19aa81"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 452672689,
+   "publication": "2026-12-03T20:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4964208957180131491",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 452672725,
+   "publication": "2026-12-03T20:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=187729841851287675",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 2026-12-01 18:00 .. 2026-12-04 08:00 all succeeded (plus 19:00-21:00 slot window); no post at 20:00 (owner reel Dr Israr at 20:36, untouched); RiseUp day 2026-12-03 news 7/10 after this post; TikTok news 6 (pipeline allowed TikTok)",
+  "previous_slot_check": "2026-12-03 19:00 slot: feed 452588483 FB+IG PUBLISHED; story 452588508 (19:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News. Picked Sindh e-ticket fine rules (Dawn 18:50 PKT, within 2h). No traffic/e-challan post in last 48h.",
+  "verification": "Single approved outlet (Dawn) read directly; meta 2026-12-03T18:50:39+05:00; six months, vehicle-category fines, first e-ticket collected with second, one-time late fee waiver, 59 driving / 15 parking violations, Sharjeel Inam Memon all from article. Geo (19:25) confirms same facts.",
+  "image": "Runway nano-banana-2-lite 1 image: Karachi road at dusk with traffic signal and camera, bus, motorcycles, anonymous commuters; no readable text/logos/public figures",
+  "publish": "results awaiting_publish, no warnings; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout; payloads.feed (20:00) and payloads.story (20:05) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "3 children martyred, 10 injured in IED blast (Brecorder)",
+   "reason": "violence involving minors"
+  },
+  {
+   "headline": "PM Shehbaz to attend ECO summit in Tehran (Tribune/Brecorder)",
+   "reason": "less relevant to ordinary people"
+  },
+  {
+   "headline": "JUI-F protests across Sindh (Dawn)",
+   "reason": "political, less useful"
+  }
+ ],
+ "errors": []
+}
