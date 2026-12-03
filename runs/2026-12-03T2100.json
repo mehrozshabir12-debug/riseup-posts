@@ -1,1 +1,78 @@
-{"slot": "2026-12-03T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-03T20:46:35+05:00"}
+{
+ "slot": "2026-12-03T21:00:00+05:00",
+ "riseup_day": "2026-12-03",
+ "run_started_pkt": "2026-12-03T20:46:35+05:00",
+ "run_finished_pkt": "2026-12-03T20:53:53+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "KWSC: water supply to parts of Karachi affected on Friday as K-Electric annual maintenance cuts power to Dhabeji (10am-midnight) and NEK (10am-8pm) pumping stations; shortfall about 150 million gallons of ~650 MGD (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048784/karachi-water-supply-to-be-affected-on-friday-due-to-electricity-suspension-at-dhabeji-nek-kwsc",
+    "published_at": "2026-12-03T19:52:09+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-03-karachi-water-supply-friday-dhabeji-nek",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-03-karachi-water-supply-friday-dhabeji-nek.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "3b69c325-a5ae-470c-a5c6-8278f22f5e94"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 452774633,
+   "publication": "2026-12-03T21:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=92267166077177430",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 452774665,
+   "publication": "2026-12-03T21:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4765404531028964717",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Windows 2026-12-01 20:00 .. 2026-12-04 09:00 all succeeded (slot window 20:00-22:00 included). No non-Story post at 21:00 (owner reel Umer Butt at 21:20, untouched). RiseUp day 2026-12-03 news 8/10 after this post.",
+  "previous_slot_check": "2026-12-03 20:00 slot: feed 452672689 FB+IG+TikTok PUBLISHED; story 452672725 (20:05) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder. Picked Karachi water supply cut on Friday (Dawn 19:52 PKT, within 2h). Previous Dhabeji water post was 12 Nov (different event); no water post in last 48h.",
+  "verification": "Single approved outlet (Dawn) read directly; article:published_time 2026-12-03T19:52:09+05:00. Dhabeji 10am-midnight (14h), NEK 10am-8pm (10h), ~150 of ~650 million gallons, fully suspended Sohrab Goth/New Karachi/Surjani Town, partially affected areas list, Landhi and Sherpao hydrants closed - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: water pumping station with blue pipelines, anonymous workers, residents with water cans; no text/logos/public figures",
+  "publish": "results awaiting_publish; warning: TikTok skipped by pipeline (6 TikTok by 21:00 quota). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. payloads.feed (21:00) and payloads.story (21:05) scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Air quality deteriorates across Punjab, Faisalabad tops list (Dawn)",
+   "reason": "similar air quality post on 2 Dec"
+  },
+  {
+   "headline": "FIA arrests agent linked to Libya boat tragedy (Tribune)",
+   "reason": "tragedy/crime; less useful than Karachi water alert"
+  },
+  {
+   "headline": "Naqvi calls PM Shehbaz linchpin (Dawn/Tribune)",
+   "reason": "political statement"
+  },
+  {
+   "headline": "PTI demands suspension of Punjab LG polls (Dawn)",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
