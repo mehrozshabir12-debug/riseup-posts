@@ -18309,5 +18309,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2026-12-03T23:00:00+05:00",
+  "request_id": "2026-12-03-petrol-re1-cut-diesel-rs2-up",
+  "layout": "bold",
+  "headline": "Ogra cut the petrol price by Re1 to Rs311 per litre and raised high-speed diesel by Rs2 to Rs342 per litre, effective Friday, December 4, 2026, according to Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40451950/govt-cuts-petrol-price-by-re1-increases-diesel-rate-rs2-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40451950/govt-cuts-petrol-price-by-re1-increases-diesel-rate-rs2-per-litre",
+    "published_at": "2026-12-03T22:26:46+05:00"
+   }
+  ],
+  "published": "2026-12-03T22:26:46+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 751998314,
+  "image": "posts/2026-12-03-petrol-re1-cut-diesel-rs2-up.jpg",
+  "story": "posts/2026-12-03-petrol-re1-cut-diesel-rs2-up-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-03 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
