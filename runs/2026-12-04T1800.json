@@ -1,1 +1,71 @@
-{"slot": "2026-12-04T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T17:47:48+05:00"}
+{
+ "slot": "2026-12-04T18:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T17:47:48+05:00",
+ "run_finished_pkt": "2026-12-04T17:54:30+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "NEOC reported a new polio case in Bannu, KP, taking Pakistan's 2026 tally to 12 (10 KP, 2 Sindh); final national campaign 12-18 Dec in 167 districts targeting 45 million children (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+    "published_at": "2026-12-04T16:43:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-polio-case-bannu-tally-12",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-polio-case-bannu-tally-12.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "4ed09eb9-9b16-4b82-acaf-6901bc342459"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 454071420,
+   "publication": "2026-12-04T18:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9015798151054509981",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 454071457,
+   "publication": "2026-12-04T18:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5294710284580993829",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-02 17:00 .. 2026-12-05 06:00 all succeeded. Slot 18:00 empty (owner Speed reel at 18:30 is a different time, untouched). RiseUp day 2026-12-04: news 5/10 after this post; TikTok 8/8 after this post (news 10/12/14/16, owner reels 16:14, 17:25, 18:30, this post) - no TikTok left for later slots today.",
+  "previous_slot_check": "16:00 slot: feed 453912620 FB+IG+TikTok PUBLISHED; story 453912659 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, The News. Picked Bannu polio case (Dawn 16:43 PKT, updated 16:52). Not a duplicate: last polio post was 1 Dec (Khyber case, tally 11), >48h ago and this is a new case. Child is anonymous, card/caption carry only official statistics and the campaign dates.",
+  "verification": "Single approved outlet (Dawn) read directly: published 2026-12-04 16:43 PKT. NEOC statement Friday; 4th Bannu case; national 12; KP 10 (Bannu 4, Khyber 4, Karak 1, N. Waziristan 1); Sindh 2; campaign 12-18 Dec, 167 districts, 45 million children - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: gloved hands holding a vaccine vial beside a cool box in a mud-brick courtyard; no faces, text or logos",
+  "publish": "results awaiting_publish, no warnings/errors. Feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "FO criticises India over reported block on Pakistani Netflix series",
+   "reason": "diplomatic row; polio story more useful for ordinary people"
+  },
+  {
+   "headline": "PM in Tehran for ECO summit",
+   "reason": "protocol visit, less useful for ordinary people"
+  }
+ ],
+ "errors": []
+}
