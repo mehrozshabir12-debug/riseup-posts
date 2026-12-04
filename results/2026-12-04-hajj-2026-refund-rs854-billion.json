@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-04-hajj-2026-refund-rs854-billion",
+ "revision": 1,
+ "request": "requests/2026-12-04-hajj-2026-refund-rs854-billion.json",
+ "type": "news",
+ "headline": "Religious Affairs Minister Sardar Muhammad Yousaf announced on Friday that Rs8.54 billion ($30.9 million) in Hajj 2026 refunds will go to more than 115,000 government-scheme pilgrims, credited automatically through Habib Bank Limited to the bank accounts given in their Hajj applications, according to Arab News.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-04; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-04T19:00:00+05:00",
+ "target_slot": "2026-12-04T19:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-hajj-2026-refund-rs854-billion.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-hajj-2026-refund-rs854-billion-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-hajj-2026-refund-rs854-billion.jpg",
+  "story": "posts/2026-12-04-hajj-2026-refund-rs854-billion-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 527494769,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Hajj 2026 ke hujjaj ke liye khushkhabri: Rs8.54 billion wapas milenge! 🕋\nArab News ke mutabiq Wazir-e-Mazhabi Umoor Sardar Muhammad Yousaf ne Friday ko Islamabad mein elaan kiya ke sarkari scheme ke 115,000 se zyada hujjaj ko Rs8.54 billion ($30.9 million) refund kiye jayenge. Har hajji ko Rs20,000 se Rs110,000 tak wapas milenge, jab ke 2,899 hujjaj ko koi refund nahi milega kyun ke un ke kharchon mein koi bachat nahi hui. Raqam Habib Bank Limited ke zariye Hajj application mein diye gaye bank account mein khud aa jayegi. Jin ka account band ya tabdeel ho chuka hai, woh nayi tafseelat digital tareeqe se jama karwayein.\nKya aap ke ghar mein kisi ne is saal Hajj kiya? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Hajj2026 #HajjRefund #Hujjaj #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-hajj-2026-refund-rs854-billion.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-hajj-2026-refund-rs854-billion-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T18:54:29+05:00"
+}

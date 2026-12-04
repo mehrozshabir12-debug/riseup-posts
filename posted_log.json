@@ -18566,5 +18566,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T19:00:00+05:00",
+  "request_id": "2026-12-04-hajj-2026-refund-rs854-billion",
+  "layout": "bold",
+  "headline": "Religious Affairs Minister Sardar Muhammad Yousaf announced on Friday that Rs8.54 billion ($30.9 million) in Hajj 2026 refunds will go to more than 115,000 government-scheme pilgrims, credited automatically through Habib Bank Limited to the bank accounts given in their Hajj applications, according to Arab News.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-announces-309-million-in-refunds-for-over-115000-hajj-pilgrims-3008977",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-announces-309-million-in-refunds-for-over-115000-hajj-pilgrims-3008977",
+    "published_at": "2026-12-04T18:14:27+05:00"
+   }
+  ],
+  "published": "2026-12-04T18:14:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 527494769,
+  "image": "posts/2026-12-04-hajj-2026-refund-rs854-billion.jpg",
+  "story": "posts/2026-12-04-hajj-2026-refund-rs854-billion-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
