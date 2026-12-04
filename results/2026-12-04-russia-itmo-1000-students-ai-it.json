@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-04-russia-itmo-1000-students-ai-it",
+ "revision": 1,
+ "request": "requests/2026-12-04-russia-itmo-1000-students-ai-it.json",
+ "type": "news",
+ "headline": "Pakistan signed an MoU with Russia's ITMO University to send 1,000 students to study artificial intelligence and information technology, with the government covering all educational expenses, the Prime Minister's Office said, according to Arab News.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-04T14:00:00+05:00",
+ "target_slot": "2026-12-04T14:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-russia-itmo-1000-students-ai-it.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-russia-itmo-1000-students-ai-it-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-russia-itmo-1000-students-ai-it.jpg",
+  "story": "posts/2026-12-04-russia-itmo-1000-students-ai-it-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 444729159,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "1,000 Pakistani students Russia mein AI aur IT parhenge! 🎓\nArab News ke mutabiq Prime Minister's Office (PMO) ne bataya ke Pakistan ne Russia ki ITMO University ke saath MoU sign kiya hai, jis ke tehat 1,000 Pakistani students artificial intelligence aur information technology ki taleem hasil karenge. PMO ke mutabiq students ke tamam taleemi akhrajat hukumat uthayegi. Yeh MoU Wazir-e-Azam Shehbaz Sharif ke Russia ke 4 din ke daure mein sign hua, aur unhon ne Thursday ko St. Petersburg mein ITMO University ka daura kiya. PMO ke mutabiq is daure mein Pakistan aur Russia ne mukhtalif shobon mein 16 muahidon aur MoUs ka tabadla kiya.\nKya aap bhi AI parhne ke liye bahar jana chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #AI #Students #Russia #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-russia-itmo-1000-students-ai-it.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "1,000 Pakistani students Russia ki ITMO University mein AI aur IT parhenge",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-russia-itmo-1000-students-ai-it-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T13:52:31+05:00"
+}
