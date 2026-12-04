@@ -18480,5 +18480,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T16:00:00+05:00",
+  "request_id": "2026-12-04-sindh-winter-vacations-dec19-jan3",
+  "layout": "bold",
+  "headline": "The Sindh School Education and Literacy Department announced 16-day winter vacations for all public and private educational institutions in the province from December 19, 2026 to January 3, 2027, with schools expected to reopen on January 4, 2027, according to The Express Tribune.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2643890/sindh-announces-school-winter-vacations-from-december-19-to-january-3",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643890/sindh-announces-school-winter-vacations-from-december-19-to-january-3",
+    "published_at": "2026-12-04T14:45:29+05:00"
+   }
+  ],
+  "published": "2026-12-04T14:45:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 988392636,
+  "image": "posts/2026-12-04-sindh-winter-vacations-dec19-jan3.jpg",
+  "story": "posts/2026-12-04-sindh-winter-vacations-dec19-jan3-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
