@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-drap-recall-preva-ferris-batches",
+  "type": "news",
+  "headline": "DRAP ordered an immediate recall of six batches of Preva-28F tablets by Areez Pharmaceuticals and two batches of Ferris 100mg Injection by Hudson Pharma after they failed quality tests at the Central Drug Laboratory Karachi, according to The Express Tribune.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Express Tribune",
+      "url": "https://tribune.com.pk/story/2643839/contraceptives-anaemia-shots-fail-quality-tests-drap-orders-recall",
+      "published_at": "2026-12-04T09:34:38+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/96f928d4-a2c6-4f13-938d-ef037a37c2df/bc7a5658-6f10-49a1-b6d2-14f131d465bc/Realistic_news_photo_inside_a_small_Pakistani_pharmacy__a_ph.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDcyYjFjOTQxMGY3YTQwMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQ3NzIwNH0.PlPrreiggfaYSPAju3TlhaRcFukHy4rAy3zfMb4h7ao",
+    "head1": "DRAP Ka Recall Hukum",
+    "head2_hl": "8 Batches",
+    "head2": "Wapas",
+    "kicker": "Goliyan Aur Iron Injection",
+    "desc": "Lab test mein fail, farokht foran band karne ka hukum",
+    "source": "Express Tribune",
+    "date": "04 DEC 2026"
+  },
+  "caption": "Do dawaiyon ke 8 batches wapas mangwa liye gaye! 💊\nExpress Tribune ke mutabiq Drug Regulatory Authority of Pakistan (DRAP) ne Central Drug Laboratory Karachi ki testing ke baad foran recall ka hukum diya hai. Areez Pharmaceuticals, Peshawar ki Preva-28F goliyon ke 6 batches (8177, 8178, 8179, 8182, 8183, 8184) substandard qarar diye gaye. Hudson Pharma, Karachi ke Ferris 100mg Injection ke 2 batches (26G041, 25M032) pH test mein fail hue. DRAP ne pharmacies aur medical stores ko in batches ki farokht band kar ke stock wapas karne ka hukum diya hai.\nKya aap dawa khareedte waqt batch number dekhte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #DRAP #Medicine #Health #PakistanNews",
+  "tiktok_title": "DRAP: Preva-28F aur Ferris injection ke 8 batches substandard, recall ka hukum",
+  "publish": {
+    "slot": "2026-12-04T12:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
