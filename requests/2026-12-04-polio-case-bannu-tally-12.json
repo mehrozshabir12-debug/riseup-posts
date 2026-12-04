@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-polio-case-bannu-tally-12",
+  "type": "news",
+  "headline": "The NEOC for Polio Eradication reported a new polio case in Bannu, Khyber Pakhtunkhwa, taking Pakistan's 2026 tally to 12 (10 in KP, 2 in Sindh), ahead of the final national campaign from December 12 to 18 targeting 45 million children, according to Dawn.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+      "published_at": "2026-12-04T16:43:00+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/4ed09eb9-9b16-4b82-acaf-6901bc342459/a753a986-166b-444d-b00b-6aca845a3a53/Realistic_news_photo__a_health_worker_s_gloved_hands_holding.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYTgyY2U0YzcwNGZmYWJlZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjU1MTIzOX0.MR2y5cc-U8d0juZLroQ_yhRL1gHYNZxyC9JZ9N5Hyfc",
+    "head1": "Polio Ka Naya Case",
+    "head2_hl": "Bannu",
+    "head2": "Se",
+    "kicker": "Is Saal Ab Tak 12 Cases",
+    "desc": "12 se 18 December tak mulk bhar mein polio muhim",
+    "source": "Dawn",
+    "date": "04 DEC 2026"
+  },
+  "caption": "Pakistan mein is saal polio ke cases 12 ho gaye! 💉\nDawn ke mutabiq National Emergency Operations Centre (NEOC) ne Friday ko bataya ke Khyber Pakhtunkhwa ke district Bannu se polio ka naya case samne aaya hai. Yeh is saal Bannu ka 4th case hai. 2026 mein ab tak KP se 10 aur Sindh se 2 cases aa chuke hain. NEOC ke mutabiq saal ki aakhri national polio muhim 12 se 18 December tak 167 districts mein chalegi, jis mein 45 million bachon ko qatre pilaye jayenge.\nKya aap apne bachon ko har muhim mein polio ke qatre pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #PolioFreePakistan #Health #PakistanNews",
+  "tiktok_title": "Bannu se polio ka naya case, is saal Pakistan mein 12 cases; muhim 12-18 December",
+  "publish": {
+    "slot": "2026-12-04T18:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
