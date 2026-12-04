@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-04-petrol-up-rs2-diesel-down-re1",
+ "revision": 1,
+ "request": "requests/2026-12-04-petrol-up-rs2-diesel-down-re1.json",
+ "status": "rejected",
+ "errors": [
+  "duplicate: same story as 'Ogra cut the petrol price by Re1 to Rs311 per litre and raised high-speed diesel' (posted_log.json, similarity 0.67)"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-04T22:54:29+05:00"
+}
