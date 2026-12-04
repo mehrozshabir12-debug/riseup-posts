@@ -1,1 +1,24 @@
-{"slot": "2026-12-04T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T20:46:49+05:00"}
+{
+ "slot": "2026-12-04T21:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T20:46:49+05:00",
+ "run_finished_pkt": "2026-12-04T20:47:11+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "window 20:00..22:00 read: non-Story post 453946459 (owner's IShowSpeed chai Instagram REEL, PENDING, created 16:19 by owner account) scheduled at 21:05 inside the 21:00 slot -> slot taken, stop. Owner's post untouched.",
+  "previous_slot_check": "20:00 slot: feed 454246047 (20:01) FB PUBLISHED https://facebook.com/122185478282855502/posts/122192664092855502, IG PUBLISHED https://www.instagram.com/p/DgiB04DiPto/; story 454246073 (20:06) FB+IG PUBLISHED",
+  "news_search": "not run (slot taken)",
+  "verification": "not run",
+  "image": "not run (no Runway credits used)",
+  "publish": "nothing scheduled"
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
