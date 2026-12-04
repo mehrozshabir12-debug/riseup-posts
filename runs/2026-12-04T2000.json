@@ -1,1 +1,78 @@
-{"slot": "2026-12-04T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T19:46:28+05:00"}
+{
+ "slot": "2026-12-04T20:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T19:46:28+05:00",
+ "run_finished_pkt": "2026-12-04T19:56:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "At the 18th ECO summit in Tehran on Friday, PM Shehbaz Sharif renewed Pakistan's offer to host US-Iran peace talks in Islamabad, after meeting Iranian President Masoud Pezeshkian (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/at-tehran-summit-pakistan-offers-to-host-fresh-us-iran-peace-talks-in-islamabad-3008987",
+    "published_at": "2026-12-04T19:35:42+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-04-pakistan-offers-host-us-iran-talks-eco",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "325d9b9b-39ef-4b02-9b08-84c1f810def5"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 454246047,
+   "publication": "2026-12-04T20:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8148353429843259661",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 454246073,
+   "publication": "2026-12-04T20:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2674934732704532767",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Windows 2026-12-02 18:00 .. 2026-12-05 08:00 all succeeded. Slot 20:00 empty (owner IG reels at 21:05 and 22:05 untouched). RiseUp day 2026-12-04 news 7/10 after this post; TikTok already 8/8 so FB+IG only.",
+  "previous_slot_check": "19:00 slot: feed 454158066 FB+IG PUBLISHED; story 454158099 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, The News/APP. Newest qualifying story: Arab News 19:35 PKT, PM offers to host US-Iran talks at ECO summit. No US-Iran hosting post in last 48h on Metricool or requests/.",
+  "verification": "Single approved outlet (Arab News) read directly: published 2026-12-04T14:35:42Z = 19:35 PKT. ECO 18th summit Tehran, Friday; 'be very happy to play host'; met President Masoud Pezeshkian, agreed to stay in close contact; June truce brokered by Pakistan collapsed; four ECO cooperation areas - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: empty conference hall with long negotiating table, Islamabad view through windows; no people, text, logos or flags",
+  "publish": "results awaiting_publish, no warnings/errors. Feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "SPI short-term inflation 9.91% YoY, 4th weekly fall (Dawn 16:09)",
+   "reason": "older (4h window) than the 19:35 story; article inconsistent on previous week's YoY figure"
+  },
+  {
+   "headline": "Pakistan seeks UNSC action against Houthis (Tribune)",
+   "reason": "published 05:20 PKT, older than 8h"
+  },
+  {
+   "headline": "Punjab 190-day school calendar proposal (Tribune)",
+   "reason": "published 06:04 PKT, older than 8h"
+  },
+  {
+   "headline": "German FM to visit Pakistan Dec 5-6 (Dawn 17:19)",
+   "reason": "older and less important"
+  }
+ ],
+ "errors": []
+}
