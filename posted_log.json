@@ -18523,5 +18523,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T18:00:00+05:00",
+  "request_id": "2026-12-04-polio-case-bannu-tally-12",
+  "layout": "bold",
+  "headline": "The NEOC for Polio Eradication reported a new polio case in Bannu, Khyber Pakhtunkhwa, taking Pakistan's 2026 tally to 12 (10 in KP, 2 in Sindh), ahead of the final national campaign from December 12 to 18 targeting 45 million children, according to Dawn.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+    "published_at": "2026-12-04T16:43:00+05:00"
+   }
+  ],
+  "published": "2026-12-04T16:43:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 769892157,
+  "image": "posts/2026-12-04-polio-case-bannu-tally-12.jpg",
+  "story": "posts/2026-12-04-polio-case-bannu-tally-12-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

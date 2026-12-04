@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-04-polio-case-bannu-tally-12",
+ "revision": 1,
+ "request": "requests/2026-12-04-polio-case-bannu-tally-12.json",
+ "type": "news",
+ "headline": "The NEOC for Polio Eradication reported a new polio case in Bannu, Khyber Pakhtunkhwa, taking Pakistan's 2026 tally to 12 (10 in KP, 2 in Sindh), ahead of the final national campaign from December 12 to 18 targeting 45 million children, according to Dawn.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-04T18:00:00+05:00",
+ "target_slot": "2026-12-04T18:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-polio-case-bannu-tally-12.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-polio-case-bannu-tally-12-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-polio-case-bannu-tally-12.jpg",
+  "story": "posts/2026-12-04-polio-case-bannu-tally-12-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 769892157,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan mein is saal polio ke cases 12 ho gaye! 💉\nDawn ke mutabiq National Emergency Operations Centre (NEOC) ne Friday ko bataya ke Khyber Pakhtunkhwa ke district Bannu se polio ka naya case samne aaya hai. Yeh is saal Bannu ka 4th case hai. 2026 mein ab tak KP se 10 aur Sindh se 2 cases aa chuke hain. NEOC ke mutabiq saal ki aakhri national polio muhim 12 se 18 December tak 167 districts mein chalegi, jis mein 45 million bachon ko qatre pilaye jayenge.\nKya aap apne bachon ko har muhim mein polio ke qatre pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #PolioFreePakistan #Health #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-polio-case-bannu-tally-12.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Bannu se polio ka naya case, is saal Pakistan mein 12 cases; muhim 12-18 December",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-polio-case-bannu-tally-12-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T17:53:48+05:00"
+}
