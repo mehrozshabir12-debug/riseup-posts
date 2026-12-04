@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-04-iran-bus-pakistani-pilgrims-30-injured",
+ "revision": 1,
+ "request": "requests/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.json",
+ "type": "news",
+ "headline": "A bus carrying Pakistani pilgrims veered off a road in Iran's northern Semnan province on Thursday, injuring 30 people, all reported in stable condition with no deaths, according to Arab News citing Iranian state media.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-04T10:00:00+05:00",
+ "target_slot": "2026-12-04T10:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.jpg",
+  "story": "posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 15148583,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Iran mein Pakistani zaireen ki bus hadse ka shikar, 30 zakhmi 🤍\nArab News ne Iran ke sarkari media ke hawale se bataya ke Thursday ko Iran ke shumali suba Semnan mein Pakistani zaireen ki bus sadak se utar gayi, jis mein 30 log zakhmi hue. Bus mein 28 Pakistani musafir aur 3 Irani driver sawar thay, aur yeh Mashhad se Qom ja rahi thi. Iran ke sarkari media ke mutabiq barish ki wajah se sadak par phislan thi. Zakhmiyon ko Semnan ke hospital pahunchaya gaya; IRNA ke mutabiq sab ki halat mustehkam hai aur koi maut nahi hui.\nZakhmi zaireen ki jald sehatyabi ke liye dua karein 🤲 Aap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Iran #Zaireen #Pilgrims #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Iran mein Pakistani zaireen ki bus sadak se utar gayi, 30 zakhmi, koi maut nahi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T09:52:20+05:00"
+}

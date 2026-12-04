@@ -18351,5 +18351,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T10:00:00+05:00",
+  "request_id": "2026-12-04-iran-bus-pakistani-pilgrims-30-injured",
+  "layout": "bold",
+  "headline": "A bus carrying Pakistani pilgrims veered off a road in Iran's northern Semnan province on Thursday, injuring 30 people, all reported in stable condition with no deaths, according to Arab News citing Iranian state media.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/30-injured-in-northern-iran-as-bus-carrying-pakistani-pilgrims-veers-off-road-3008939",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/30-injured-in-northern-iran-as-bus-carrying-pakistani-pilgrims-veers-off-road-3008939",
+    "published_at": "2026-12-04T09:37:11+05:00"
+   }
+  ],
+  "published": "2026-12-04T09:37:11+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 15148583,
+  "image": "posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.jpg",
+  "story": "posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
