@@ -1,1 +1,74 @@
-{"slot": "2026-12-04T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T18:47:44+05:00"}
+{
+ "slot": "2026-12-04T19:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T18:47:44+05:00",
+ "run_finished_pkt": "2026-12-04T18:55:13+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Religious Affairs Minister Sardar Muhammad Yousaf announced Rs8.54 billion ($30.9 million) Hajj 2026 refunds for more than 115,000 government-scheme pilgrims, paid automatically via HBL (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-announces-309-million-in-refunds-for-over-115000-hajj-pilgrims-3008977",
+    "published_at": "2026-12-04T18:14:27+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-hajj-2026-refund-rs854-billion",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-hajj-2026-refund-rs854-billion.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "ec7aa7c8-9f3a-4285-a0e3-aad0687d2c40"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 454158066,
+   "publication": "2026-12-04T19:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=258787628338922068",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 454158099,
+   "publication": "2026-12-04T19:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8392917097500358357",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-02 18:00 .. 2026-12-05 07:00 all succeeded. Slot 19:00 empty. RiseUp day 2026-12-04: news 6/10 after this post (10/12/14/16/18/19); TikTok already 8/8 today, so this post is FB+IG only (pipeline also skipped TikTok).",
+  "previous_slot_check": "18:00 slot: feed 454071420 FB+IG+TikTok PUBLISHED; story 454071457 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, The News, Arab News. Picked Hajj refund (Arab News 18:14 PKT). No Hajj refund post in last 48h on Metricool or requests/.",
+  "verification": "Single approved outlet (Arab News) read directly: published/modified 2026-12-04 13:14:27 UTC = 18:14 PKT. Minister Sardar Muhammad Yousaf, Friday, Islamabad; Rs8.54bn ($30.9m); >115,000 pilgrims; slabs Rs20,000-Rs110,000; 2,899 no refund; HBL auto-credit to accounts in Hajj applications; closed/changed accounts submit details digitally - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: elderly man from behind on charpai with phone, ihram cloth and prayer mat; no faces, readable text or logos",
+  "publish": "results awaiting_publish, warning only TikTok skipped (daily limit), no errors. Feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Unesco adds 4 Sindh sites to world heritage tentative list",
+   "reason": "less direct impact on ordinary people than Hajj refunds"
+  },
+  {
+   "headline": "PM Shehbaz addresses ECO summit in Tehran",
+   "reason": "protocol/diplomatic story"
+  },
+  {
+   "headline": "FO: troop deployment in Saudi Arabia won't compromise facilitator role",
+   "reason": "diplomatic statement, less useful for ordinary people"
+  }
+ ],
+ "errors": []
+}
