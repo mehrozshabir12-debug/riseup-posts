@@ -1,1 +1,75 @@
-{"slot": "2026-12-04T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T15:46:16+05:00"}
+{
+ "slot": "2026-12-04T16:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T15:46:16+05:00",
+ "run_finished_pkt": "2026-12-04T15:52:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Sindh announced 16-day winter vacations for all public and private educational institutions from December 19, 2026 to January 3, 2027; schools expected to reopen January 4, 2027 (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643890/sindh-announces-school-winter-vacations-from-december-19-to-january-3",
+    "published_at": "2026-12-04T14:45:29+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-sindh-winter-vacations-dec19-jan3",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-sindh-winter-vacations-dec19-jan3.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "c086ce8e-b444-42e1-8cb9-3779a454a1ce"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 453912620,
+   "publication": "2026-12-04T16:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5609307809037436106",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 453912659,
+   "publication": "2026-12-04T16:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2247826530241761137",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-02 15:00 .. 2026-12-05 04:00 all succeeded (slot window 15:00-17:00 empty). No non-Story post at 16:00. RiseUp day 2026-12-04: news 4/10 and TikTok 4/8 after this post.",
+  "previous_slot_check": "14:00 slot: feed 453773564 FB+IG+TikTok PUBLISHED; story 453773583 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News. Picked Sindh winter vacations (Tribune 14:45 PKT; Geo 15:04 PKT). Not a duplicate: Punjab holidays posted 2 Dec is a different province/announcement; no Sindh vacation post in last 48h.",
+  "verification": "Single approved outlet (Express Tribune) read directly; published 2026-12-04T09:45:29Z = 14:45 PKT. Dates 19 Dec 2026 - 3 Jan 2027, 16 days, public and private institutions, reopen Mon 4 Jan 2027, last year 22-31 Dec 2025 - all from article. Geo News (15:04 PKT) matches dates.",
+  "image": "Runway nano-banana-2-lite 1 image: empty school classroom, desks and bags, two small anonymous figures seen from behind far away; no text/logos/public figures",
+  "publish": "results awaiting_publish, no warnings/errors. Feed and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz arrives in Tehran for ECO summit (Dawn/Geo)",
+   "reason": "political travel; lower public interest; ECO visit item already considered at 14:00"
+  },
+  {
+   "headline": "Lahore AQI drops to 304 (Tribune)",
+   "reason": "lower priority than school holidays for wide audience"
+  },
+  {
+   "headline": "Pakistan's first Netflix original premieres (Dawn)",
+   "reason": "showbiz; news story available"
+  }
+ ],
+ "errors": []
+}
