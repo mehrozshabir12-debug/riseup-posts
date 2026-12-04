@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-sindh-winter-vacations-dec19-jan3",
+  "type": "news",
+  "headline": "The Sindh School Education and Literacy Department announced 16-day winter vacations for all public and private educational institutions in the province from December 19, 2026 to January 3, 2027, with schools expected to reopen on January 4, 2027, according to The Express Tribune.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Express Tribune",
+      "url": "https://tribune.com.pk/story/2643890/sindh-announces-school-winter-vacations-from-december-19-to-january-3",
+      "published_at": "2026-12-04T14:45:29+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/c086ce8e-b444-42e1-8cb9-3779a454a1ce/e18539c2-5588-4b76-90c2-a1b35eb4d3ee/Realistic_news_photo__an_empty_government_school_classroom_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWY2MmUxZmE0ODA4ODJlMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjQ5MjkyMn0.apet2XD_4cqz98Vi4_CbV2c5PcHqeUgbN2yj1WdTpmY",
+    "head1": "Sindh Mein Chuttiyan",
+    "head2_hl": "16 Din",
+    "head2": "Ki",
+    "kicker": "Sardi Ki Chuttiyan",
+    "desc": "19 December se 3 January tak schools band",
+    "source": "Express Tribune",
+    "date": "04 DEC 2026"
+  },
+  "caption": "Sindh ke schools mein sardi ki chuttiyan 19 December se! ❄️\nExpress Tribune ke mutabiq Sindh ke School Education and Literacy Department ne Friday ko notification jari kiya hai ke suba bhar ke tamam sarkari aur private taleemi idare 19 December 2026 se 3 January 2027 tak band rahenge. Yeh 16 din ki chuttiyan hongi, aur schools Monday, 4 January 2027 ko dobara khulne ki tawaqqo hai. Pichle saal Sindh mein sardi ki chuttiyan 22 December se 31 December 2025 tak thin.\nAap ke bachon ke liye itni chuttiyan kaafi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #WinterVacations #Sindh #Schools #PakistanNews",
+  "tiktok_title": "Sindh: schools mein sardi ki chuttiyan 19 December se 3 January 2027 tak",
+  "publish": {
+    "slot": "2026-12-04T16:00:00+05:00",
+    "networks": ["facebook", "instagram", "tiktok"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
