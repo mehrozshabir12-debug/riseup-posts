@@ -1,1 +1,38 @@
-{"slot": "2026-12-04T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T09:46:02+05:00"}
+{
+ "slot": "2026-12-04T10:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T09:46:02+05:00",
+ "run_finished_pkt": "2026-12-04T09:53:25+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "A bus carrying Pakistani pilgrims veered off a road in Iran's northern Semnan province on Thursday, injuring 30 people, all in stable condition with no deaths (Arab News, citing Iranian state media).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/30-injured-in-northern-iran-as-bus-carrying-pakistani-pilgrims-veers-off-road-3008939", "published_at": "2026-12-04T09:37:11+05:00"}]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-iran-bus-pakistani-pilgrims-30-injured",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-iran-bus-pakistani-pilgrims-30-injured.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "task_id": "e8c3dfc1-b0ba-485f-b15d-3e935182722f"}],
+ "metricool": {
+  "feed": {"id": 453594066, "publication": "2026-12-04T10:00:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2638692310559836229", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 453594088, "publication": "2026-12-04T10:05:00+05:00", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4164312480261650575", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-02 10:00 .. 2026-12-04 16:00 all succeeded (slot window 09:00-11:00 empty). No non-Story post at 10:00. RiseUp day 2026-12-04: news 1/10 and TikTok 1/8 after this post.",
+  "previous_slot_check": "2026-12-03 23:00 slot: feed 452968583 (23:01) FB+IG PUBLISHED; story 452968660 (23:06) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Arab News, Geo. Picked Arab News bus accident (published 09:37 PKT, within 2h). Not a duplicate of the last 48h.",
+  "verification": "Single approved outlet (Arab News) read directly; published 2026-12-04T09:37:11+05:00. Semnan province, Thursday, 30 injured, 28 Pakistani passengers + 3 Iranian drivers, Mashhad to Qom, slippery rain conditions, Semnan hospital, all stable and no deaths (IRNA, Mostafa Khatami) - all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: white coach off a wet mountain road, ambulance, anonymous rescue workers; no readable text/logos/public figures/injuries",
+  "publish": "results awaiting_publish, no warnings. Feed and story cards compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Payloads scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan condemns Houthi attack on Riyadh (Geo 22:59 PKT 3 Dec)", "reason": "older than 8h before slot"},
+  {"headline": "Kissan Ittehad urges probe into flour price hike (Dawn print 05:03)", "reason": "Thursday press conference; weaker and less fresh"},
+  {"headline": "Balochistan to train 2,500 youths by June 2027 (Dawn)", "reason": "Thursday meeting; less fresh"},
+  {"headline": "Export Facilitation Scheme reforms (Brecorder 04:51)", "reason": "Thursday meeting; less relevant to ordinary people"},
+  {"headline": "SBP/UAE: UBL domestic operations unaffected", "reason": "duplicate of 3 Dec UBL story"}
+ ],
+ "errors": []
+}
