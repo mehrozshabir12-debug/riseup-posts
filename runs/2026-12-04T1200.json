@@ -1,1 +1,79 @@
-{"slot": "2026-12-04T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T11:46:56+05:00"}
+{
+ "slot": "2026-12-04T12:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T11:46:56+05:00",
+ "run_finished_pkt": "2026-12-04T11:56:13+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "DRAP ordered an immediate recall of six batches of Preva-28F tablets (Areez Pharmaceuticals, Peshawar) and two batches of Ferris 100mg Injection (Hudson Pharma, Karachi) after they failed quality tests at the Central Drug Laboratory Karachi (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643839/contraceptives-anaemia-shots-fail-quality-tests-drap-orders-recall",
+    "published_at": "2026-12-04T09:34:38+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-drap-recall-preva-ferris-batches",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-drap-recall-preva-ferris-batches.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "96f928d4-a2c6-4f13-938d-ef037a37c2df"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 453672205,
+   "publication": "2026-12-04T12:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2897781514552102154",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 453672216,
+   "publication": "2026-12-04T12:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1701902544228468087",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB, IG, TikTok connected, Asia/Karachi). Windows 2026-12-02 11:00 .. 2026-12-04 23:59 all succeeded; slot window 11:00-13:00 empty. RiseUp day 2026-12-04: news 2/10 and TikTok 2/8 after this post.",
+  "previous_slot_check": "2026-12-04 10:00 slot: feed 453594066 FB+IG+TikTok PUBLISHED; story 453594088 FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, Brecorder, Arab News, APP. Nothing first-reported within 2h passed; DRAP recall (Tribune 09:34 PKT) chosen in 3h window. Not a duplicate of last 48h.",
+  "verification": "Single approved outlet (Express Tribune) read directly; published 2026-12-04T04:34:38Z = 09:34:38 PKT. Product names, manufacturers, cities, batch numbers (8177, 8178, 8179, 8182, 8183, 8184; 26G041, 25M032), pH test failure, Central Drug Laboratory Karachi and required actions all from article.",
+  "image": "Runway nano-banana-2-lite 1 image: pharmacist's hands packing plain medicine boxes into a return carton, ampoules on counter; no faces, text, logos",
+  "publish": "results awaiting_publish, no warnings. Feed and story cards compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Results arrived 11:55 PKT (under T-5), so feed scheduled at 12:01 and story 12:06 (only publicationDate changed), payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Aurangzeb meets IMF's Dan Katz ahead of Dec 11 board vote (Brecorder 10:00)",
+   "reason": "event first reported by Dawn at 07:45 PKT, less fresh; less direct for ordinary people"
+  },
+  {
+   "headline": "PM Shehbaz arrives in Tehran for ECO summit",
+   "reason": "no approved-outlet article with timestamp for arrival found"
+  },
+  {
+   "headline": "Sindh okays additional wheat import (Dawn 08:56)",
+   "reason": "older first report (Thursday cabinet meeting), less fresh"
+  },
+  {
+   "headline": "UAE says UBL operations unaffected (Geo)",
+   "reason": "duplicate of 3 Dec UBL story"
+  }
+ ],
+ "errors": []
+}
