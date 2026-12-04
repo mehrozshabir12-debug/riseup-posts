@@ -1,1 +1,79 @@
-{"slot": "2026-12-04T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-04T13:46:07+05:00"}
+{
+ "slot": "2026-12-04T14:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "run_started_pkt": "2026-12-04T13:46:07+05:00",
+ "run_finished_pkt": "2026-12-04T13:53:22+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan signed an MoU with Russia's ITMO University to send 1,000 students to study AI and IT, with the government covering all educational expenses (PMO, via Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-signs-mou-with-russian-university-to-send-1000-students-for-ai-it-studies-3008954",
+    "published_at": "2026-12-04T13:17:06+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-04-russia-itmo-1000-students-ai-it",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-russia-itmo-1000-students-ai-it.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "b8d0987f-18ee-40da-8463-1ffed62b7ee3"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 453773564,
+   "publication": "2026-12-04T14:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1956211813969840623",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 453773583,
+   "publication": "2026-12-04T14:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7699603445161017927",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Six-hour windows 2026-12-02 13:00 .. 2026-12-05 03:00 all succeeded (slot window 13:00-15:00 empty). No non-Story post at 14:00. RiseUp day 2026-12-04: news 3/10 and TikTok 3/8 after this post.",
+  "previous_slot_check": "12:00 slot: feed 453672205 (12:01) FB+IG+TikTok PUBLISHED; story 453672216 (12:06) FB+IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Arab News, Geo. Picked Arab News ITMO MoU (published 13:17 PKT, within 2h of slot). No Russia/ITMO story in last 48h on Metricool or logs.",
+  "verification": "Single approved outlet (Arab News) read directly; published 2026-12-04T08:17:06Z = 13:17 PKT. 1,000 students, AI and IT, ITMO University, govt covers all educational expenses, PM's four-day Russia visit, ITMO visit in St Petersburg on Thursday, 16 agreements/MoUs exchanged - all from article (PMO statement).",
+  "image": "Runway nano-banana-2-lite 1 image: anonymous students (faces softened) walking in a snowy old university courtyard; no text/logos/public figures",
+  "publish": "results awaiting_publish, no warnings/errors. Feed and story cards compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Aurangzeb meets IMF's Dan Katz ahead of Dec 11 board vote (Brecorder/Geo)",
+   "reason": "routine meeting; less relevant to ordinary people"
+  },
+  {
+   "headline": "PM Shehbaz to visit Tehran for ECO summit (Arab News)",
+   "reason": "political travel item; lower public interest than education story"
+  },
+  {
+   "headline": "Lok Virsa crafts festival (Arab News)",
+   "reason": "weaker news value"
+  },
+  {
+   "headline": "Govt assures goods transporters of truck parking at ports (Brecorder)",
+   "reason": "niche business item"
+  }
+ ],
+ "errors": []
+}
