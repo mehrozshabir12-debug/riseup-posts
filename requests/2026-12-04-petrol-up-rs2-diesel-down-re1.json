@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-petrol-up-rs2-diesel-down-re1",
+  "type": "news",
+  "headline": "OGRA raised the petrol price by Rs2 to Rs313 per litre and cut high-speed diesel by Re1 to Rs341 per litre, with the new prices effective till Monday, December 7, 2026, according to Business Recorder.",
+  "language": "Roman Urdu",
+  "sources": [
+    {
+      "outlet": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40452116/petrol-up-rs2-diesel-sees-re1-decline-per-litre",
+      "published_at": "2026-12-04T22:16:20+05:00"
+    }
+  ],
+  "card": {
+    "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/57a08446-48a3-4a03-93d4-7115fa852747/7f0d4300-1fae-4287-b787-bfe5fe1ee460/Realistic_night_photo_at_a_busy_fuel_station_in_a_Pakistani_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiN2U2ZjEwZjU0Y2QxZjEzZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjUxNjg1M30.YsnXxDpKqB_rrKfXPX6SECg_K_XzmGqHIkyBllVvcjU",
+    "head1": "Petrol Phir Mehnga",
+    "head2_hl": "Rs2",
+    "head2": "Ka Izafa",
+    "kicker": "Petrol Ab Rs313 Fi Litre",
+    "desc": "Diesel Re1 sasta ho kar Rs341 fi litre ho gaya",
+    "source": "Business Recorder",
+    "date": "04 DEC 2026"
+  },
+  "caption": "Petrol Rs2 mehnga, diesel Re1 sasta! ⛽\nBusiness Recorder ke mutabiq Oil and Gas Regulatory Authority (Ogra) ne Friday ko petrol ki qeemat Rs2 barha kar Rs313 fi litre kar di, jab ke high-speed diesel Re1 sasta ho kar Rs341 fi litre ho gaya. Nayi qeematein Monday, 7 December tak lagu rahengi. Thursday ko petrol Re1 sasta ho kar Rs311 aur diesel Rs2 mehnga ho kar Rs342 fi litre hua tha.\nKya aap ko is tabdeeli se koi farq parega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Ogra #PakistanNews",
+  "tiktok_title": "Petrol Rs2 mehnga ho kar Rs313, diesel Re1 sasta ho kar Rs341 fi litre",
+  "publish": {
+    "slot": "2026-12-04T23:00:00+05:00",
+    "networks": ["facebook", "instagram"],
+    "stories": true,
+    "dry_run": false
+  },
+  "reel": {"type": "none"},
+  "ai_generated": true
+}
