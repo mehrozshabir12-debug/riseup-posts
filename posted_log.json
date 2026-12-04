@@ -18394,5 +18394,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T12:00:00+05:00",
+  "request_id": "2026-12-04-drap-recall-preva-ferris-batches",
+  "layout": "bold",
+  "headline": "DRAP ordered an immediate recall of six batches of Preva-28F tablets by Areez Pharmaceuticals and two batches of Ferris 100mg Injection by Hudson Pharma after they failed quality tests at the Central Drug Laboratory Karachi, according to The Express Tribune.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2643839/contraceptives-anaemia-shots-fail-quality-tests-drap-orders-recall",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2643839/contraceptives-anaemia-shots-fail-quality-tests-drap-orders-recall",
+    "published_at": "2026-12-04T09:34:38+05:00"
+   }
+  ],
+  "published": "2026-12-04T09:34:38+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 79849362,
+  "image": "posts/2026-12-04-drap-recall-preva-ferris-batches.jpg",
+  "story": "posts/2026-12-04-drap-recall-preva-ferris-batches-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

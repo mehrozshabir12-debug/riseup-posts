@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-04-drap-recall-preva-ferris-batches",
+ "revision": 1,
+ "request": "requests/2026-12-04-drap-recall-preva-ferris-batches.json",
+ "type": "news",
+ "headline": "DRAP ordered an immediate recall of six batches of Preva-28F tablets by Areez Pharmaceuticals and two batches of Ferris 100mg Injection by Hudson Pharma after they failed quality tests at the Central Drug Laboratory Karachi, according to The Express Tribune.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-04T12:00:00+05:00",
+ "target_slot": "2026-12-04T12:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-drap-recall-preva-ferris-batches.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-drap-recall-preva-ferris-batches-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-drap-recall-preva-ferris-batches.jpg",
+  "story": "posts/2026-12-04-drap-recall-preva-ferris-batches-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 79849362,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Do dawaiyon ke 8 batches wapas mangwa liye gaye! 💊\nExpress Tribune ke mutabiq Drug Regulatory Authority of Pakistan (DRAP) ne Central Drug Laboratory Karachi ki testing ke baad foran recall ka hukum diya hai. Areez Pharmaceuticals, Peshawar ki Preva-28F goliyon ke 6 batches (8177, 8178, 8179, 8182, 8183, 8184) substandard qarar diye gaye. Hudson Pharma, Karachi ke Ferris 100mg Injection ke 2 batches (26G041, 25M032) pH test mein fail hue. DRAP ne pharmacies aur medical stores ko in batches ki farokht band kar ke stock wapas karne ka hukum diya hai.\nKya aap dawa khareedte waqt batch number dekhte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #DRAP #Medicine #Health #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-drap-recall-preva-ferris-batches.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "DRAP: Preva-28F aur Ferris injection ke 8 batches substandard, recall ka hukum",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-drap-recall-preva-ferris-batches-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T11:54:45+05:00"
+}
