@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-04-pakistan-offers-host-us-iran-talks-eco",
+ "revision": 1,
+ "request": "requests/2026-12-04-pakistan-offers-host-us-iran-talks-eco.json",
+ "type": "news",
+ "headline": "At the 18th ECO summit in Tehran on Friday, Prime Minister Shehbaz Sharif renewed Pakistan's offer to host US-Iran peace talks in Islamabad, after meeting Iranian President Masoud Pezeshkian, according to Arab News.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-04T20:01:00+05:00",
+ "target_slot": "2026-12-04T20:00:00+05:00",
+ "riseup_day": "2026-12-04",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco.jpg",
+  "story": "posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 27327121,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T20:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan offers to host US-Iran peace talks in Islamabad! 🕊️\nAccording to Arab News, Prime Minister Shehbaz Sharif on Friday renewed Pakistan's offer to host peace talks between the United States and Iran, speaking at the 18th Economic Cooperation Organization (ECO) summit in Tehran. He said Pakistan would \"be very happy to play host\" and invited both sides to Islamabad. Before the summit, he met Iranian President Masoud Pezeshkian, and both agreed to stay in close contact. Arab News reports that a June truce brokered by Pakistan later collapsed. At the summit, Sharif also proposed ECO cooperation in four areas: climate resilience, connectivity, trade and investment, and human capital development.\nDo you think Islamabad can help bring peace to the region? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ECOSummit #PeaceTalks #Islamabad #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-04T20:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-04T19:55:22+05:00"
+}

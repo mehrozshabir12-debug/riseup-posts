@@ -18608,5 +18608,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2026-12-04T20:00:00+05:00",
+  "request_id": "2026-12-04-pakistan-offers-host-us-iran-talks-eco",
+  "layout": "bold",
+  "headline": "At the 18th ECO summit in Tehran on Friday, Prime Minister Shehbaz Sharif renewed Pakistan's offer to host US-Iran peace talks in Islamabad, after meeting Iranian President Masoud Pezeshkian, according to Arab News.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/at-tehran-summit-pakistan-offers-to-host-fresh-us-iran-peace-talks-in-islamabad-3008987",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/at-tehran-summit-pakistan-offers-to-host-fresh-us-iran-peace-talks-in-islamabad-3008987",
+    "published_at": "2026-12-04T19:35:42+05:00"
+   }
+  ],
+  "published": "2026-12-04T19:35:42+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 27327121,
+  "image": "posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco.jpg",
+  "story": "posts/2026-12-04-pakistan-offers-host-us-iran-talks-eco-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-04 20:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
