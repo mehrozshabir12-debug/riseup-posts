@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-sc-delay-death-sentence-ruling",
+ "type": "news",
+ "headline": "The Supreme Court ruled that a prolonged delay or long incarceration cannot by itself justify commuting a death sentence, as a three-judge bench headed by Justice Muhammad Ali Mazhar rejected two review petitions in a 2012 double murder case (Dawn).",
+ "language": "English",
+ "sources": [
+  {"outlet": "Dawn", "url": "https://www.dawn.com/news/2049216/prolonged-delay-or-incarceration-does-not-justify-commutation-of-death-sentence-sc-rules", "published_at": "2026-12-05T17:37:15+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a83fc8a8-e776-4c24-bc87-612bf34a083c/f9aa9a04-4921-4637-9a0e-d593d33b21f1/Realistic_photo_of_a_grand_white_stone_court_building_with_t.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZmQyZWQxZGNiYWQ4MjQ2MSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjYyMjQyOH0.MrcoGItBLs32O___gilxXdC5543zg6KUE0lyqHu6Hqg",
+  "head1": "Delay Alone Not Enough",
+  "head2_hl": "Death Sentence",
+  "head2": "Stays",
+  "kicker": "Supreme Court Ruling",
+  "desc": "Three-judge bench rejects review pleas in 2012 double murder case",
+  "source": "Dawn",
+  "date": "05 DEC 2026"
+ },
+ "caption": "Long delay alone won't change a death sentence, rules Supreme Court ⚖️\nAccording to Dawn, the Supreme Court has ruled that a prolonged delay or long imprisonment cannot by itself justify commuting a death sentence; courts must also weigh the gravity of the crime and the suffering of the victim's family. A three-judge bench headed by Justice Muhammad Ali Mazhar rejected two review petitions against the court's January 12, 2023 verdict upholding death sentences in a 2012 double murder case. The judgment also stressed the need for timely trials, appeals and better case management.\nShould court cases in Pakistan be decided faster? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SupremeCourt #Justice #Law #PakistanNews",
+ "tiktok_title": "Supreme Court: long delay alone can't justify commuting a death sentence",
+ "publish": {
+  "slot": "2026-12-05T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
