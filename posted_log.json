@@ -18736,5 +18736,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T14:00:00+05:00",
+  "request_id": "2026-12-05-gold-crosses-rs400000-tola",
+  "layout": "bold",
+  "headline": "Gold price in Pakistan rose Rs14,500 on Saturday to Rs401,936 per tola, crossing Rs400,000, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452203/gold-price-crosses-rs400000-per-tola-after-sharp-gain-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452203/gold-price-crosses-rs400000-per-tola-after-sharp-gain-in-pakistan",
+    "published_at": "2026-12-05T13:26:33+05:00"
+   }
+  ],
+  "published": "2026-12-05T13:26:33+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 462522997,
+  "image": "posts/2026-12-05-gold-crosses-rs400000-tola.jpg",
+  "story": "posts/2026-12-05-gold-crosses-rs400000-tola-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
