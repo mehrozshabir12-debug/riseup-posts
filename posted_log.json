@@ -18865,5 +18865,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T19:00:00+05:00",
+  "request_id": "2026-12-05-sc-delay-death-sentence-ruling",
+  "layout": "bold",
+  "headline": "The Supreme Court ruled that a prolonged delay or long incarceration cannot by itself justify commuting a death sentence, as a three-judge bench headed by Justice Muhammad Ali Mazhar rejected two review petitions in a 2012 double murder case (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2049216/prolonged-delay-or-incarceration-does-not-justify-commutation-of-death-sentence-sc-rules",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049216/prolonged-delay-or-incarceration-does-not-justify-commutation-of-death-sentence-sc-rules",
+    "published_at": "2026-12-05T17:37:15+05:00"
+   }
+  ],
+  "published": "2026-12-05T17:37:15+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 885133881,
+  "image": "posts/2026-12-05-sc-delay-death-sentence-ruling.jpg",
+  "story": "posts/2026-12-05-sc-delay-death-sentence-ruling-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
