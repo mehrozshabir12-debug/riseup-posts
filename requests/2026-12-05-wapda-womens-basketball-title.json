@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-wapda-womens-basketball-title",
+ "type": "news",
+ "headline": "Pakistan Wapda won the women's final of the National Basketball Championship, beating Lahore 71-46 at Liaquat Gymnasium, Pakistan Sports Complex, Islamabad, with Kainat Zafar scoring 30 points (APP).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "APP", "url": "https://www.app.com.pk/sports/wapda-clinches-national-womens-basketball-championship/", "published_at": "2026-12-05T19:00:00+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/350ad976-5f8e-4604-9175-4a1c68ca16ab/d8b2a734-5ffd-4455-95eb-40ee90d1a9a9/Realistic_photo_of_a_women_s_basketball_match_inside_an_indo.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWQ1N2M4MjJkOGRmZTY4NiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjYzNTU1NH0.a_AVIh8fEmtUbyYAQGk5rxXHX3n2Z06z8Vn3ANpkXTM",
+  "head1": "Wapda Ne Final",
+  "head2_hl": "71-46",
+  "head2": "Se Jeeta",
+  "kicker": "National Women Basketball",
+  "desc": "Lahore ko haraya, Kainat Zafar ke 30 points",
+  "source": "APP",
+  "date": "05 DEC 2026"
+ },
+ "caption": "Wapda ki women basketball team bani national champion! 🏀\nAPP ke mutabiq Islamabad ke Liaquat Gymnasium mein National Basketball Championship ke women final mein Pakistan Wapda ne Lahore ko 71-46 se hara diya. Wapda ki Kainat Zafar ne sab se zyada 30 points banaye, jabke teesri position ke match mein Pakistan Navy ne Karachi ko 53-27 se haraya.\nKya Pakistan mein women sports ko aur support milna chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Basketball #WomenInSports #Islamabad #PakistanSports",
+ "tiktok_title": "Wapda ne women basketball final mein Lahore ko 71-46 se hara diya",
+ "publish": {
+  "slot": "2026-12-05T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
