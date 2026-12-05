@@ -1,1 +1,87 @@
-{"slot": "2026-12-05T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T17:46:00+05:00"}
+{
+ "slot": "2026-12-05T18:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "run_started_pkt": "2026-12-05T17:46:00+05:00",
+ "run_finished_pkt": "2026-12-05T17:54:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The third edition of the Zalmi Women's Cricket League, with eight teams from different districts of Khyber Pakhtunkhwa, opened at Governor House Peshawar on Saturday, where KP Governor Faisal Karim Kundi said the opening ceremony and two matches of the 12th PSL would be held in Peshawar (APP).",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/kp/governor-says-sports-curb-extremism-as-zalmi-womens-cricket-league-opens/",
+    "published_at": "2026-12-05T17:37:12+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-05-zalmi-womens-cricket-league-peshawar",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-zalmi-womens-cricket-league-peshawar.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (nano-banana-2-lite, task e2662a79-f652-4f43-8f60-152558eb5cd6)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 455363530,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2726018743746212158",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 455363543,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2487978989848475195",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 17:00-19:00 empty. Windows 2026-12-03T17:00..2026-12-06T06:00 all succeeded. Today's news count before this post: 4 (10,12,14,16), TikTok 4.",
+  "previous_slot_check": "16:00 feed 455270928 PUBLISHED on facebook/instagram/tiktok; story 455270944 PUBLISHED on facebook/instagram.",
+  "news_search": "Searched Dawn (latest-news page stale cache, newest 04:53, ignored), Tribune, Geo, The News, Arab News, APP, Business Recorder. Most indexed items were before 10:00 PKT (outside 8h). Picked APP Zalmi Women's Cricket League opening (17:37 PKT), 2h window.",
+  "verification": "Single approved outlet (APP), meta article:published_time 2026-12-05T17:37:12+05:00. Checked: third edition, Governor House Peshawar, eight teams from KP districts, Governor Faisal Karim Kundi, opening ceremony and two matches of 12th PSL in Peshawar, tri-series at Arbab Niaz Cricket Stadium in January.",
+  "image": "Runway nano-banana-2-lite, 1 image: women's cricket match at a ground with mountains and crowd, plain kits, no readable text/logos, no identifiable faces.",
+  "publish": "Card compared with approved posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg: identical layout. Feed scheduled 18:00, story 18:05 exactly as returned; reel type none."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan enlists eight universities for Saudi skilled labour exports (Arab News 08:26)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Textile Asia exhibition in Karachi (Arab News 09:39)",
+   "reason": "first report older than 8h before T"
+  },
+  {
+   "headline": "Islamabad targets 1,000 hotel rooms for 2027 SCO summit (Arab News 08:48)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "2 killed as Karachi sees first winter rain (Dawn 12:13, upd 16:50)",
+   "reason": "same event as 10:00 Karachi rain post; victims are private individuals"
+  },
+  {
+   "headline": "Rana Mashhood announces Rs200m support for women, minorities (APP 16:14)",
+   "reason": "lower interest; contains political remarks"
+  },
+  {
+   "headline": "Reko Diq mining camp attack",
+   "reason": "active security/hostage situation"
+  },
+  {
+   "headline": "Tourists advised to avoid hilly areas (Dawn 05:22)",
+   "reason": "older than 8h before T"
+  }
+ ],
+ "errors": []
+}
