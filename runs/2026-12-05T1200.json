@@ -1,1 +1,33 @@
-{"slot": "2026-12-05T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T11:53:05+05:00"}
+{
+ "slot": "2026-12-05T12:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "run_started_pkt": "2026-12-05T11:52:55+05:00",
+ "run_finished_pkt": "2026-12-05T11:59:42+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Deputy Prime Minister and Foreign Minister Ishaq Dar left Lahore for Doha on Saturday to attend the 24th Doha Forum at the invitation of the Qatari government, according to the Foreign Office (Dawn).",
+           "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2049185/fm-dar-departs-for-qatar-to-attend-doha-forum-present-pakistans-perspective-on-regional-global-issues", "published_at": "2026-12-05T11:02:30+05:00"}]},
+ "request_id": "2026-12-05-dar-doha-forum-qatar",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-dar-doha-forum-qatar.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [{"attempt": 1, "result": "ok (nano-banana-2-lite, task ac6f685e-5f35-4494-b252-0e27487e0553)"}],
+ "metricool": {
+  "feed": {"id": 455119642, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4614456567755617065", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 455119651, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1726447820921914523", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 11:00-13:00 empty before scheduling; 6-hour windows 2026-12-03T11:00..2026-12-06T00:00 all succeeded. Today's news count before this post: 1 (10:00), TikTok 1.",
+  "previous_slot_check": "10:00 feed 455058284 PUBLISHED on facebook/instagram/tiktok; story 455058296 PUBLISHED on facebook/instagram.",
+  "news_search": "Searched Dawn, Geo, Business Recorder. Picked Dawn 'FM Dar departs for Qatar to attend Doha Forum' (11:02 PKT).",
+  "verification": "Single approved outlet (Dawn), timestamp from article metadata 2026-12-05T11:02:30+05:00; all names/facts checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image, generic conference hall, no text/real people.",
+  "publish": "Card compared with approved posts/2026-12-05-karachi-first-winter-showers.jpg: identical layout. Feed scheduled 12:04, story 12:09 as returned by pipeline; reel type none."
+ },
+ "skipped_candidates": [
+  {"headline": "Petrol up Rs2 to Rs313, diesel down Re1 to Rs341 (Business Recorder 2026-12-04 22:16 PKT)", "reason": "older than 8 hours before slot"},
+  {"headline": "Terrorists attack Reko Diq mining camp, take hostages (Dawn/Geo)", "reason": "active security/hostage situation, facts changing; already rejected at 10:00"}
+ ],
+ "errors": []
+}
