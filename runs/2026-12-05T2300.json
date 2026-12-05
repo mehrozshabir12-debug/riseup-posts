@@ -1,1 +1,17 @@
-{"slot": "2026-12-05T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T22:46:16+05:00"}
+{"slot": "2026-12-05T23:00:00+05:00", "riseup_day": "2026-12-05", "run_started_pkt": "", "run_finished_pkt": "2026-12-05T22:46:32+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {"metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; window 22:00..00:00 read: non-Story owner reel 455537867 ('Surround yourself with people who won't let you fail', FB REEL + IG REEL + TikTok, PENDING) already at 23:00 - slot taken, not touched",
+            "previous_slot_check": "22:00 feed 455576722 FB PUBLISHED https://facebook.com/122185478282855502/posts/122192777066855502, IG PUBLISHED https://www.instagram.com/p/DgkyRBDCNLb/; 22:05 story 455576745 FB+IG PUBLISHED; owner reel 455537845 at 22:15 PUBLISHED on FB/IG/TikTok",
+            "news_search": "not run - slot taken",
+            "verification": "not run",
+            "image": "not generated (no Runway credits used)",
+            "publish": "nothing scheduled"},
+ "skipped_candidates": [],
+ "errors": []}
