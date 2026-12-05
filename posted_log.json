@@ -18650,5 +18650,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T10:00:00+05:00",
+  "request_id": "2026-12-05-karachi-first-winter-showers",
+  "layout": "bold",
+  "headline": "Karachi received its first winter showers on Saturday morning, with light drizzle in several areas due to a western weather system and a minimum temperature of 16.5°C, Geo News reports citing the PMD.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/693911-karachi-receives-first-winter-showers-as-drizzle-reported-across-several-areas",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693911-karachi-receives-first-winter-showers-as-drizzle-reported-across-several-areas",
+    "published_at": "2026-12-05T08:51:00+05:00"
+   }
+  ],
+  "published": "2026-12-05T08:51:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 895037373,
+  "image": "posts/2026-12-05-karachi-first-winter-showers.jpg",
+  "story": "posts/2026-12-05-karachi-first-winter-showers-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
