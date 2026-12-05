@@ -18779,5 +18779,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T16:00:00+05:00",
+  "request_id": "2026-12-05-major-akram-shaheed-55th-anniversary",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif on Saturday paid tribute to Major Muhammad Akram Shaheed, Nishan-e-Haider, on his 55th martyrdom anniversary, recalling his bravery in the Hilli Sector of East Pakistan in the 1971 war (APP).",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/pm-pays-tribute-to-maj-akram-shaheed-on-55th-martyrdom-anniversary/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/pm-pays-tribute-to-maj-akram-shaheed-on-55th-martyrdom-anniversary/",
+    "published_at": "2026-12-05T10:44:12+05:00"
+   }
+  ],
+  "published": "2026-12-05T10:44:12+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 153907156,
+  "image": "posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg",
+  "story": "posts/2026-12-05-major-akram-shaheed-55th-anniversary-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

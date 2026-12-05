@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-05-major-akram-shaheed-55th-anniversary",
+ "revision": 1,
+ "request": "requests/2026-12-05-major-akram-shaheed-55th-anniversary.json",
+ "type": "news",
+ "headline": "Prime Minister Shehbaz Sharif on Saturday paid tribute to Major Muhammad Akram Shaheed, Nishan-e-Haider, on his 55th martyrdom anniversary, recalling his bravery in the Hilli Sector of East Pakistan in the 1971 war (APP).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-05T16:00:00+05:00",
+ "target_slot": "2026-12-05T16:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-major-akram-shaheed-55th-anniversary-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg",
+  "story": "posts/2026-12-05-major-akram-shaheed-55th-anniversary-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 153907156,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Major Muhammad Akram Shaheed (Nishan-e-Haider) ki 55wi barsi! 🇵🇰\nAPP ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Saturday ko Major Muhammad Akram Shaheed ko un ki barsi par kharaj-e-tehseen pesh kiya. Unhon ne kaha ke 1971 ki jang mein Major Akram ne Mashriqi Pakistan ke Hilli sector mein bahaduri aur qayadat dikhayi, aur shadeed zakhmi hone ke bawajood apne jawanon ki qayadat karte rahe. Woh 5 December 1971 ko shaheed hue. Wazir-e-Azam ne kaha ke un ki qurbani aane wali naslon ke liye hosla aur misaal rahegi.\nAap apne shaheedon ko kaise yaad karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #MajorAkramShaheed #NishanEHaider #Shaheed #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Major Muhammad Akram Shaheed Nishan-e-Haider ki 55wi barsi, Wazir-e-Azam ka salam",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-major-akram-shaheed-55th-anniversary-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-05T15:54:52+05:00"
+}
