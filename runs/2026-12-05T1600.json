@@ -1,1 +1,36 @@
-{"slot": "2026-12-05T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T15:46:07+05:00"}
+{
+ "slot": "2026-12-05T16:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "run_started_pkt": "2026-12-05T15:46:07+05:00",
+ "run_finished_pkt": "2026-12-05T15:55:56+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Prime Minister Shehbaz Sharif on Saturday paid tribute to Major Muhammad Akram Shaheed, Nishan-e-Haider, on his 55th martyrdom anniversary, recalling his bravery in the Hilli Sector of East Pakistan in the 1971 war (APP).",
+           "sources": [{"outlet": "APP", "url": "https://www.app.com.pk/national/pm-pays-tribute-to-maj-akram-shaheed-on-55th-martyrdom-anniversary/", "published_at": "2026-12-05T10:44:12+05:00"}]},
+ "request_id": "2026-12-05-major-akram-shaheed-55th-anniversary",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-major-akram-shaheed-55th-anniversary.jpg",
+ "freshness_window": "6h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok (nano-banana-2-lite, task 0a9c4869-3e12-47cb-9ce4-71ef97a59c6e)"}],
+ "metricool": {
+  "feed": {"id": 455270928, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5344560664112614458", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 455270944, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7142356826353810852", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 15:00-17:00 empty (no post at 16:00). Windows 2026-12-03T15:00..2026-12-06T05:00 all succeeded. Today's news count before this post: 3 (10:00, 12:00, 14:00), TikTok 3.",
+  "previous_slot_check": "14:00 feed 455186934 PUBLISHED on facebook/instagram/tiktok; story 455186942 PUBLISHED on facebook/instagram.",
+  "news_search": "Searched Dawn latest, Geo, Tribune, Business Recorder (latest-news page was a stale Dec 2025 cache, ignored), APP, Arab News. 2h-4h windows had only duplicates, active security stories or low-value items (see skipped). Picked APP PM tribute to Major Akram Shaheed (10:44 PKT) in the 6h window.",
+  "verification": "Single approved outlet (APP), meta published_time 2026-12-05T10:44:12+05:00; checked: 55th martyrdom anniversary, Nishan-e-Haider, Hilli Sector of East Pakistan, 1971 war, severe injuries yet kept leading, martyred December 5, 1971, Saturday.",
+  "image": "Runway nano-banana-2-lite, 1 image: stone memorial with flower wreath and Pakistan flag, no people, no readable text/logos.",
+  "publish": "Card compared with approved posts/2026-12-05-gold-crosses-rs400000-tola.jpg: identical layout. Results arrived 15:54:52, under T-5 min, so feed scheduled 16:02 and story 16:07 (payloads otherwise exactly as returned); reel type none."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan's UN envoy seeks developing countries' greater say in global institutions (Dawn 15:02)", "reason": "first reported by APP at 10:06; lower interest for ordinary people than chosen story"},
+  {"headline": "Reko Diq mining camp attack - clearance operation underway (Dawn updated 15:41)", "reason": "active security/hostage situation, casualty facts changing"},
+  {"headline": "Dar meets Egypt FM at Doha Forum (Dawn 15:26)", "reason": "duplicate of 12:00 Dar Doha Forum post, no major new development"},
+  {"headline": "CTD arrests 22 suspected terrorists across Punjab (Dawn 13:19)", "reason": "routine security arrests, low value for ordinary people"},
+  {"headline": "Punjab eases winter uniform colour rules (Express Tribune 11:35)", "reason": "notification date not stated; first-report time could not be established"}
+ ],
+ "errors": []
+}
