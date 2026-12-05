@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-05-zalmi-womens-cricket-league-peshawar",
+ "revision": 1,
+ "request": "requests/2026-12-05-zalmi-womens-cricket-league-peshawar.json",
+ "type": "news",
+ "headline": "The third edition of the Zalmi Women's Cricket League, with eight teams from different districts of Khyber Pakhtunkhwa, opened at Governor House Peshawar on Saturday, where KP Governor Faisal Karim Kundi said the opening ceremony and two matches of the 12th PSL would be held in Peshawar (APP).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-05T18:00:00+05:00",
+ "target_slot": "2026-12-05T18:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-zalmi-womens-cricket-league-peshawar.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-zalmi-womens-cricket-league-peshawar-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-05-zalmi-womens-cricket-league-peshawar.jpg",
+  "story": "posts/2026-12-05-zalmi-womens-cricket-league-peshawar-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 77944697,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Peshawar mein Zalmi Women's Cricket League shuru! 🏏\nAPP ke mutabiq Saturday ko Governor House Peshawar mein Zalmi Women's Cricket League ke teesre season ka aaghaz hua, jis mein Khyber Pakhtunkhwa ke mukhtalif districts ki 8 teams hissa le rahi hain. Governor Faisal Karim Kundi ne kaha ke PSL ke 12th edition ki opening ceremony aur 2 matches Peshawar mein honge, aur January mein Arbab Niaz Cricket Stadium mein ek tri-series bhi hogi.\nKya aap Peshawar mein PSL ka match dekhne jayenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #WomensCricket #Peshawar #PSL #PakistanCricket",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-zalmi-womens-cricket-league-peshawar.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Peshawar mein Zalmi Women's Cricket League shuru, 8 teams maidan mein",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-zalmi-womens-cricket-league-peshawar-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-05T17:52:59+05:00"
+}

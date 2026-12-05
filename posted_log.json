@@ -18822,5 +18822,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T18:00:00+05:00",
+  "request_id": "2026-12-05-zalmi-womens-cricket-league-peshawar",
+  "layout": "bold",
+  "headline": "The third edition of the Zalmi Women's Cricket League, with eight teams from different districts of Khyber Pakhtunkhwa, opened at Governor House Peshawar on Saturday, where KP Governor Faisal Karim Kundi said the opening ceremony and two matches of the 12th PSL would be held in Peshawar (APP).",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/kp/governor-says-sports-curb-extremism-as-zalmi-womens-cricket-league-opens/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/kp/governor-says-sports-curb-extremism-as-zalmi-womens-cricket-league-opens/",
+    "published_at": "2026-12-05T17:37:12+05:00"
+   }
+  ],
+  "published": "2026-12-05T17:37:12+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 77944697,
+  "image": "posts/2026-12-05-zalmi-womens-cricket-league-peshawar.jpg",
+  "story": "posts/2026-12-05-zalmi-womens-cricket-league-peshawar-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
