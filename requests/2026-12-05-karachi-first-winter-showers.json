@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-karachi-first-winter-showers",
+ "type": "news",
+ "headline": "Karachi received its first winter showers on Saturday morning, with light drizzle in several areas due to a western weather system and a minimum temperature of 16.5°C, Geo News reports citing the PMD.",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "Geo News", "url": "https://www.geo.tv/latest/693911-karachi-receives-first-winter-showers-as-drizzle-reported-across-several-areas", "published_at": "2026-12-05T08:51:00+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/66fe60d3-0115-4a0a-87a5-30b9c57b47cb/663f41ed-b892-45e6-aca1-6bd764c4a820/Realistic_photo_of_a_busy_street_in_Karachi__Pakistan_on_an_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNGYxMzc0ZmNjYTY2Y2VkYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjYwNDc5Nn0.d1OZKE4BzdIdN_-xFRNhnBEQdXbchl_G7ivNLWWbeD0",
+  "head1": "Karachi Mein Sardi Ki",
+  "head2_hl": "Pehli Barish",
+  "head2": "",
+  "kicker": "Kai Ilaqon Mein Boonda Bandi",
+  "desc": "Kam se kam darja hararat 16.5 degree record hua",
+  "source": "Geo News",
+  "date": "05 DEC 2026"
+ },
+ "caption": "Karachi mein sardi ki pehli barish! 🌧️\nGeo News ke mutabiq Saturday subah Karachi mein sardi ki pehli halki barish hui. PMD ke mutabiq western weather system ki wajah se shehar mein kahin halki aur kahin tez phuwar pari. Clifton, Nazimabad, Saddar, II Chundrigar Road, Nipa Chowrangi, Lasbela, Garden, Keamari, Shah Faisal, Shahrah-e-Faisal aur Defence mein boonda bandi hui, aur mausam thanda ho gaya. Kam se kam darja hararat 16.5°C record hua. Din mein mausam juzvi tor par abr aalood rahega aur kahin kahin boonda bandi ho sakti hai, jab ke raat thandi hogi.\nAap ke ilaqe mein barish hui? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #KarachiRain #KarachiWeather #Karachi #PakistanNews",
+ "tiktok_title": "Karachi mein sardi ki pehli barish, kai ilaqon mein boonda bandi",
+ "publish": {
+  "slot": "2026-12-05T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
