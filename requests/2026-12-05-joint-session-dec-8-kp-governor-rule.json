@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-joint-session-dec-8-kp-governor-rule",
+ "type": "news",
+ "headline": "President Asif Ali Zardari summoned a joint sitting of Parliament on December 8 at 2pm to approve an extension of governor's rule in Khyber Pakhtunkhwa, whose current period expires on December 11 (Dawn).",
+ "language": "English",
+ "sources": [
+  {"outlet": "Dawn", "url": "https://www.dawn.com/news/2049235/president-zardari-summons-joint-session-of-parliament-on-dec-8", "published_at": "2026-12-05T20:21:00+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/95b34bc2-41d8-4355-a057-566ca084cae3/de5410b7-dd3c-414f-ab5b-e3f49280522e/Realistic_photo_of_a_large_modern_white_parliament_building_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzY4OGYyYzJhZWY2OWRjNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjY1NjcwNn0.8NBq5nSAzdZWobAG_KSz0yIPib3trBXigbQr-fQwEsg",
+  "head1": "Joint Session Called",
+  "head2_hl": "December 8",
+  "head2": "",
+  "kicker": "Governor's Rule In KP",
+  "desc": "Parliament to vote on extending KP governor's rule",
+  "source": "Dawn",
+  "date": "05 DEC 2026"
+ },
+ "caption": "President calls joint session of Parliament on December 8 🏛️\nAccording to Dawn, President Asif Ali Zardari has summoned a joint sitting of Parliament on Tuesday, December 8, at 2pm to approve an extension of governor's rule in Khyber Pakhtunkhwa. Governor's rule and an emergency were imposed in KP on October 11, and the current period expires on December 11. Under the Constitution, a joint sitting can extend it by up to two months at a time, for a maximum of six months.\nWhat do you think about this decision? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Parliament #KhyberPakhtunkhwa #JointSession #PakistanNews",
+ "tiktok_title": "Joint session of Parliament on Dec 8 to extend governor's rule in KP",
+ "publish": {
+  "slot": "2026-12-05T22:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
