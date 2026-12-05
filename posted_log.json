@@ -18907,5 +18907,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T20:00:00+05:00",
+  "request_id": "2026-12-05-wapda-womens-basketball-title",
+  "layout": "bold",
+  "headline": "Pakistan Wapda won the women's final of the National Basketball Championship, beating Lahore 71-46 at Liaquat Gymnasium, Pakistan Sports Complex, Islamabad, with Kainat Zafar scoring 30 points (APP).",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/sports/wapda-clinches-national-womens-basketball-championship/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/sports/wapda-clinches-national-womens-basketball-championship/",
+    "published_at": "2026-12-05T19:00:00+05:00"
+   }
+  ],
+  "published": "2026-12-05T19:00:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 841832369,
+  "image": "posts/2026-12-05-wapda-womens-basketball-title.jpg",
+  "story": "posts/2026-12-05-wapda-womens-basketball-title-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
