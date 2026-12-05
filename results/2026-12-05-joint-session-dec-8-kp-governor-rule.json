@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-05-joint-session-dec-8-kp-governor-rule",
+ "revision": 1,
+ "request": "requests/2026-12-05-joint-session-dec-8-kp-governor-rule.json",
+ "type": "news",
+ "headline": "President Asif Ali Zardari summoned a joint sitting of Parliament on December 8 at 2pm to approve an extension of governor's rule in Khyber Pakhtunkhwa, whose current period expires on December 11 (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-05T22:00:00+05:00",
+ "target_slot": "2026-12-05T22:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-joint-session-dec-8-kp-governor-rule.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-joint-session-dec-8-kp-governor-rule-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-05-joint-session-dec-8-kp-governor-rule.jpg",
+  "story": "posts/2026-12-05-joint-session-dec-8-kp-governor-rule-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 833908813,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "President calls joint session of Parliament on December 8 🏛️\nAccording to Dawn, President Asif Ali Zardari has summoned a joint sitting of Parliament on Tuesday, December 8, at 2pm to approve an extension of governor's rule in Khyber Pakhtunkhwa. Governor's rule and an emergency were imposed in KP on October 11, and the current period expires on December 11. Under the Constitution, a joint sitting can extend it by up to two months at a time, for a maximum of six months.\nWhat do you think about this decision? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Parliament #KhyberPakhtunkhwa #JointSession #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-joint-session-dec-8-kp-governor-rule.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-05T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-joint-session-dec-8-kp-governor-rule-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-05T21:52:40+05:00"
+}

@@ -18992,5 +18992,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T22:00:00+05:00",
+  "request_id": "2026-12-05-joint-session-dec-8-kp-governor-rule",
+  "layout": "bold",
+  "headline": "President Asif Ali Zardari summoned a joint sitting of Parliament on December 8 at 2pm to approve an extension of governor's rule in Khyber Pakhtunkhwa, whose current period expires on December 11 (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2049235/president-zardari-summons-joint-session-of-parliament-on-dec-8",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049235/president-zardari-summons-joint-session-of-parliament-on-dec-8",
+    "published_at": "2026-12-05T20:21:00+05:00"
+   }
+  ],
+  "published": "2026-12-05T20:21:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 833908813,
+  "image": "posts/2026-12-05-joint-session-dec-8-kp-governor-rule.jpg",
+  "story": "posts/2026-12-05-joint-session-dec-8-kp-governor-rule-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
