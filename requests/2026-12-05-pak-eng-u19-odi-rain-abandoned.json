@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-pak-eng-u19-odi-rain-abandoned",
+ "type": "news",
+ "headline": "The first Youth ODI between Pakistan Under-19 and England Under-19 at Rawalpindi Cricket Stadium was abandoned due to rain after Pakistan scored 239/4 in 40 overs, with Hamza Zahoor 81 not out (APP).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "APP", "url": "https://www.app.com.pk/sports/pakistan-england-under-19-first-odi-abandoned-due-to-rain/", "published_at": "2026-12-05T18:51:21+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d0a7683e-3f28-4df5-b1e4-61966a189cc6/ca819f34-70a5-4225-8a4c-47f29671f26f/Realistic_photo_of_an_empty_outdoor_cricket_stadium_in_Pakis.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzlmOWYwMjRhODNlNGM4YyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjY0MDY3Nn0.H75pzhlAMHoLt8bYkpah7FRlhhXltc3xolSv5tuMq10",
+  "head1": "Barish Ne Match",
+  "head2_hl": "Dho Diya",
+  "head2": "",
+  "kicker": "Pakistan U19 vs England U19",
+  "desc": "Pakistan ne 40 overs mein 239/4 banaye, phir barish aa gayi",
+  "source": "APP",
+  "date": "05 DEC 2026"
+ },
+ "caption": "Barish ne Pakistan U19 aur England U19 ka match dho diya! 🌧️🏏\nAPP ke mutabiq Rawalpindi Cricket Stadium mein pehla Youth ODI barish ki wajah se khatam kar diya gaya. Late start ki wajah se match 40 overs ka tha. Pakistan ne pehle batting karte hue 239/4 banaye; Hamza Zahoor 81 par not out rahe aur Hasnain Abbas Dar ne 59 runs banaye. England ko 28 overs mein 218 ka DLS target mila, magar 4 overs mein 16/1 par barish aa gayi aur ground mein pani bhar gaya. Doosra match 7 December ko Rawalpindi mein hoga.\nAap ke khayal mein Pakistan agla match jeetega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanU19 #PAKvENG #Cricket #Rawalpindi",
+ "tiktok_title": "Barish ne Pakistan U19 aur England U19 ka pehla match dho diya",
+ "publish": {
+  "slot": "2026-12-05T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
