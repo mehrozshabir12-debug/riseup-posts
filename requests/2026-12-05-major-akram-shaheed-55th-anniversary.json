@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-major-akram-shaheed-55th-anniversary",
+ "type": "news",
+ "headline": "Prime Minister Shehbaz Sharif on Saturday paid tribute to Major Muhammad Akram Shaheed, Nishan-e-Haider, on his 55th martyrdom anniversary, recalling his bravery in the Hilli Sector of East Pakistan in the 1971 war (APP).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "APP", "url": "https://www.app.com.pk/national/pm-pays-tribute-to-maj-akram-shaheed-on-55th-martyrdom-anniversary/", "published_at": "2026-12-05T10:44:12+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/0a9c4869-3e12-47cb-9ce4-71ef97a59c6e/f6d927c0-e681-4e28-b0b5-85ae899dd949/Realistic_photo_of_a_solemn_military_memorial_monument_in_Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNjViYjEwNTAxZGM4Y2M0YyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjYxNDIyNH0.bJVvNFL3ECbkUR1Gyo39fp1K-tzdNYvVMaEtRy1t6KE",
+  "head1": "Major Akram Shaheed",
+  "head2_hl": "Nishan-e-Haider",
+  "head2": "",
+  "kicker": "55wi Barsi Par Salam",
+  "desc": "1971 ki jang mein Hilli sector mein shaheed hue",
+  "source": "APP",
+  "date": "05 DEC 2026"
+ },
+ "caption": "Major Muhammad Akram Shaheed (Nishan-e-Haider) ki 55wi barsi! 🇵🇰\nAPP ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Saturday ko Major Muhammad Akram Shaheed ko un ki barsi par kharaj-e-tehseen pesh kiya. Unhon ne kaha ke 1971 ki jang mein Major Akram ne Mashriqi Pakistan ke Hilli sector mein bahaduri aur qayadat dikhayi, aur shadeed zakhmi hone ke bawajood apne jawanon ki qayadat karte rahe. Woh 5 December 1971 ko shaheed hue. Wazir-e-Azam ne kaha ke un ki qurbani aane wali naslon ke liye hosla aur misaal rahegi.\nAap apne shaheedon ko kaise yaad karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #MajorAkramShaheed #NishanEHaider #Shaheed #PakistanNews",
+ "tiktok_title": "Major Muhammad Akram Shaheed Nishan-e-Haider ki 55wi barsi, Wazir-e-Azam ka salam",
+ "publish": {
+  "slot": "2026-12-05T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
