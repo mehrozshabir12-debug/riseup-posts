@@ -1,1 +1,70 @@
-{"slot": "2026-12-05T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T09:47:06+05:00"}
+{
+ "slot": "2026-12-05T10:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "run_started_pkt": "2026-12-05T09:47:06+05:00",
+ "run_finished_pkt": "2026-12-05T09:54:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Karachi received its first winter showers on Saturday morning, with light drizzle in several areas due to a western weather system and a minimum temperature of 16.5°C (Geo News, citing PMD).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/693911-karachi-receives-first-winter-showers-as-drizzle-reported-across-several-areas",
+    "published_at": "2026-12-05T08:51:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-05-karachi-first-winter-showers",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-karachi-first-winter-showers.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (nano-banana-2-lite, task 66fe60d3-0115-4a0a-87a5-30b9c57b47cb)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 455058284,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-817853529742095656",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 455058296,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6156053228442071470",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 09:00-11:00 empty. All 6h windows Dec 3 09:00 .. Dec 5 22:00 read OK. RiseUp day 2026-12-05 news count 0/10 before this post, TikTok 0/8.",
+  "previous_slot_check": "No post at 09:00. Last own news post Dec 4 20:01 feed 454246047 + 20:06 story 454246073 all PUBLISHED; 23:00 slot was rejected by pipeline (nothing scheduled). Owner reels Dec 4 21:05/22:05 IG PUBLISHED, untouched.",
+  "news_search": "Searched Dawn, Tribune, Arab News, Business Recorder, Geo, The News, APP. Picked Geo 'Karachi receives first winter showers' (08:51 PKT, updated 09:23).",
+  "verification": "Geo article read; published 2026-12-05T08:51:00+05:00 from meta; areas, 16.5°C minimum, PMD western system, forecast checked. Not a duplicate (Dec 2 post was a PMD forecast for upper parts; Dec 3 Karachi post was water supply).",
+  "image": "1 image, nano-banana-2-lite; no readable text, no real public figures",
+  "publish": "results awaiting_publish; feed card compared with approved 2026-11-13 ivanhoe card - identical layout; payloads.feed and payloads.story scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Terrorists attack Reko Diq mining camp, take people hostage (Dawn 08:27 PKT)",
+   "reason": "active hostage/security operation with facts changing by the hour, attribution claims; not safe for an unattended post"
+  },
+  {
+   "headline": "Fog hits flights; rain, snowfall disrupt road travel (Dawn 05:19, upd 08:33)",
+   "reason": "older first report than the Karachi story; few concrete figures"
+  },
+  {
+   "headline": "Islamabad targets 1,000 additional hotel rooms ahead of 2027 SCO summit (Arab News 08:48)",
+   "reason": "less relevant to ordinary people than the Karachi weather story"
+  }
+ ],
+ "errors": []
+}
