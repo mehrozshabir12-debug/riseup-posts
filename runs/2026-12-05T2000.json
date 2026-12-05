@@ -1,1 +1,87 @@
-{"slot": "2026-12-05T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-05T19:46:20+05:00"}
+{
+ "slot": "2026-12-05T20:00:00+05:00",
+ "riseup_day": "2026-12-05",
+ "run_started_pkt": "2026-12-05T19:46:20+05:00",
+ "run_finished_pkt": "2026-12-05T19:54:49+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan Wapda won the women's final of the National Basketball Championship, beating Lahore 71-46 at Liaquat Gymnasium, Islamabad, with Kainat Zafar scoring 30 points (APP).",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/sports/wapda-clinches-national-womens-basketball-championship/",
+    "published_at": "2026-12-05T19:00:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-05-wapda-womens-basketball-title",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-05-wapda-womens-basketball-title.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (nano-banana-2-lite, task 350ad976-5f8e-4604-9175-4a1c68ca16ab)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 455463942,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-838768957542871311",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 455463959,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3428984764149380839",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 20:00 free (19:00-21:00 window); 13:00-19:00 and 21:00-08:00 windows read; earlier 48h covered by run logs + posted_log (no basketball story). Today news feed posts before this: 7 (10:00,12:00,14:00,16:00,18:00,19:00 + this = 7); cap 10.",
+  "previous_slot_check": "19:00 feed 455413160 FB+IG PUBLISHED; story 455413177 FB+IG PUBLISHED.",
+  "news_search": "Picked APP 19:00 story (1h before T).",
+  "verification": "APP article read; article:published_time 2026-12-05T19:00:00+05:00; score 71-46, Kainat Zafar 30, Navy 53-27 Karachi, Liaquat Gymnasium verified.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos/public figures.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout. Feed + Story scheduled from payloads exactly; no reel."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan vs England U19 1st Youth ODI abandoned due to rain (APP 18:51)",
+   "reason": "story about U19 players (minors rule) - skipped for safety"
+  },
+  {
+   "headline": "Terrorist attack on Reko Diq mining camp",
+   "reason": "violence/casualties, hostage situation"
+  },
+  {
+   "headline": "Fog hits flights; rain, snowfall disrupt travel (Dawn 05:19)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Govt to expand telecom infrastructure, NA told (Brecorder 05:10)",
+   "reason": "first reported Friday, older than 8h"
+  },
+  {
+   "headline": "Rana Sanaullah calls for debate on new provinces (Geo 4 Dec 23:30)",
+   "reason": "older than 8h, political"
+  },
+  {
+   "headline": "Rana Mashhood announces Rs200m support (APP 16:14)",
+   "reason": "weaker, partly political content"
+  },
+  {
+   "headline": "German FM visit 5-6 Dec",
+   "reason": "no approved-outlet arrival report with fresh timestamp found"
+  }
+ ],
+ "errors": []
+}
