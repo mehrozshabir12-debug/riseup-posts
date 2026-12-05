@@ -18693,5 +18693,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "2026-12-05T12:00:00+05:00",
+  "request_id": "2026-12-05-dar-doha-forum-qatar",
+  "layout": "bold",
+  "headline": "Deputy Prime Minister and Foreign Minister Ishaq Dar left Lahore for Doha on Saturday to attend the 24th Doha Forum at the invitation of the Qatari government, according to the Foreign Office (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2049185/fm-dar-departs-for-qatar-to-attend-doha-forum-present-pakistans-perspective-on-regional-global-issues",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049185/fm-dar-departs-for-qatar-to-attend-doha-forum-present-pakistans-perspective-on-regional-global-issues",
+    "published_at": "2026-12-05T11:02:30+05:00"
+   }
+  ],
+  "published": "2026-12-05T11:02:30+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 900282224,
+  "image": "posts/2026-12-05-dar-doha-forum-qatar.jpg",
+  "story": "posts/2026-12-05-dar-doha-forum-qatar-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-05 12:04 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
