@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-06-army-mens-basketball-title",
+ "revision": 1,
+ "request": "requests/2026-12-06-army-mens-basketball-title.json",
+ "type": "news",
+ "headline": "Pakistan Army won the men's final of the National Basketball Championship, beating Pakistan Air Force 62-51 at the Pakistan Sports Complex, Islamabad, on Sunday, with Muhammad Shahid scoring 23 points (APP).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-06T16:00:00+05:00",
+ "target_slot": "2026-12-06T16:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-army-mens-basketball-title.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-army-mens-basketball-title-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-06-army-mens-basketball-title.jpg",
+  "story": "posts/2026-12-06-army-mens-basketball-title-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 749274636,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan Army bani men's basketball ki national champion! 🏀\nAPP ke mutabiq Sunday ko Islamabad ke Pakistan Sports Complex mein National Basketball Championship ke men's final mein Pakistan Army ne Pakistan Air Force ko 62-51 se hara diya. Half time par Army 29-21 se aage thi. Army ke Muhammad Shahid ne 23 aur Shiraz Aslam ne 12 points banaye, jab ke PAF ki taraf se Ahmed Jan ne 17 points banaye. Teesri position ke match mein Lahore ne Wapda ko 78-76 se haraya.\nAap ka pasandeeda khel kaun sa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Basketball #PakistanArmy #Islamabad #PakistanSports",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-army-mens-basketball-title.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan Army ne basketball final mein PAF ko 62-51 se hara diya",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-army-mens-basketball-title-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-06T15:53:33+05:00"
+}
