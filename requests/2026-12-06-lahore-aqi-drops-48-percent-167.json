@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-06-lahore-aqi-drops-48-percent-167",
+ "type": "news",
+ "headline": "Lahore's AQI dropped to 167 at 9am on Sunday, December 6, from 322 at the same hour a day earlier, a 48% improvement, Punjab Senior Minister Marriyum Aurangzeb said, while warning it could rise to 280 late at night (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2644160/lahore-records-48-improvement-in-air-quality-as-aqi-drops-to-167", "published_at": "2026-12-06T11:28:48+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2b7659f1-bb99-4b2d-a70d-5c6356f6dcda/9b3c7f12-6968-47e1-9bb7-13cfb67b4b0d/Realistic_photo_of_a_busy_Lahore_city_street_on_a_winter_mor.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDVjM2I2NWRjZDZmN2ZlMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjY4MTMwOX0.bhIffavbVzxOWlU6NNKYrKMFrNqU6DTGBsIZguWO9MU",
+  "head1": "Lahore Ki Hawa",
+  "head2_hl": "48%",
+  "head2": "Behtar",
+  "kicker": "AQI 322 Se 167",
+  "desc": "Raat ko AQI 280 tak ja sakta hai, mask pehnein",
+  "source": "Express Tribune",
+  "date": "06 DEC 2026"
+ },
+ "caption": "Lahore walon ke liye thori rahat, hawa 48% behtar! 🌤️\nExpress Tribune ke mutabiq Punjab ki Senior Minister Marriyum Aurangzeb ne bataya ke Itwar subah 9 baje Lahore ka AQI 167 tha, jo ek din pehle isi waqt 322 tha. Hawa aur dhoop ki wajah se aaloodgi kam hui, lekin raat 10 se 11 baje ke darmiyan AQI 280 tak ja sakta hai. Shaam ke baad bahar kam niklein aur mask pehnein.\nAap ke sheher mein aaj hawa kaisi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Smog #AirQuality #Pakistan",
+ "tiktok_title": "Lahore ki hawa 48% behtar, AQI 322 se 167 par aa gaya",
+ "publish": {
+  "slot": "2026-12-06T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
