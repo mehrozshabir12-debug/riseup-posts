@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-06-rawalakot-jaac-sit-in-ends",
+ "revision": 1,
+ "request": "requests/2026-12-06-rawalakot-jaac-sit-in-ends.json",
+ "type": "news",
+ "headline": "The banned Jammu Kashmir Joint Awami Action Committee (JAAC) said on Sunday, December 6, it was ending its six-month sit-in in Rawalakot, Azad Kashmir, citing successful talks with authorities, with public transport set to resume Monday (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-06T23:00:00+05:00",
+ "target_slot": "2026-12-06T23:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-rawalakot-jaac-sit-in-ends.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-rawalakot-jaac-sit-in-ends-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-06-rawalakot-jaac-sit-in-ends.jpg",
+  "story": "posts/2026-12-06-rawalakot-jaac-sit-in-ends-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 624330598,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Rawalakot mein 6 maah se jaari dharna khatam! 📌\nArab News ke mutabiq Itwar ko Jammu Kashmir Joint Awami Action Committee (JAAC), jis par pabandi hai, ne Azad Kashmir ke shehar Rawalakot mein June se jaari dharna khatam karne ka elaan kiya. JAAC ke core committee member Sardar Umar Nazir ne kaha ke hukaam se muzakrat kamyab rahe, tamam mutalibat par baat hui aur yaqeen dehani di gayi. Ilaqe mein public transport Monday se dobara chalegi. Mediation committee ke chairman aur sabiq AJK Sadr Sardar Masood Khan ne kaha ke masail qanooni aur aaini tareeqe se qadam ba qadam hal kiye ja rahe hain.\nKya masail ka hal baat cheet se hi nikalta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #AzadKashmir #Rawalakot #AJK #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-rawalakot-jaac-sit-in-ends.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-rawalakot-jaac-sit-in-ends-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-06T22:54:33+05:00"
+}

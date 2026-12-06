@@ -19277,5 +19277,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T23:00:00+05:00",
+  "request_id": "2026-12-06-rawalakot-jaac-sit-in-ends",
+  "layout": "bold",
+  "headline": "The banned Jammu Kashmir Joint Awami Action Committee (JAAC) said on Sunday, December 6, it was ending its six-month sit-in in Rawalakot, Azad Kashmir, citing successful talks with authorities, with public transport set to resume Monday (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/banned-azad-kashmir-group-ends-six-month-long-protest-citing-successful-talks-3009180",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/banned-azad-kashmir-group-ends-six-month-long-protest-citing-successful-talks-3009180",
+    "published_at": "2026-12-06T21:27:49+05:00"
+   }
+  ],
+  "published": "2026-12-06T21:27:49+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 624330598,
+  "image": "posts/2026-12-06-rawalakot-jaac-sit-in-ends.jpg",
+  "story": "posts/2026-12-06-rawalakot-jaac-sit-in-ends-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-06 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
