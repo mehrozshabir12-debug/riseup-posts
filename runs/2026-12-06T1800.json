@@ -1,1 +1,12 @@
-{"slot": "2026-12-06T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T17:46:07+05:00"}
+{"slot": "2026-12-06T18:00:00+05:00", "riseup_day": "2026-12-06", "run_started_pkt": "2026-12-06T17:46:07+05:00", "run_finished_pkt": "2026-12-06T17:52:49+05:00",
+ "test_mode": false, "outcome": "scheduled", "freshness_window": "3h",
+ "story": {"headline": "HEC announced 160 scholarships under the first batch of the Undergraduate Semester Exchange Programme of the Allama Muhammad Iqbal Scholarships; last date to apply December 31, 2026 (Geo News).",
+   "sources": [{"outlet": "Geo News", "url": "https://geo.tv/latest/694049-hec-offers-160-semester-exchange-scholarships-for-pakistani-students-abroad", "published_at": "2026-12-06T15:37:41+05:00"}]},
+ "request_id": "2026-12-06-hec-160-semester-exchange-scholarships", "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-hec-160-semester-exchange-scholarships.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 456357269, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1058470104301257662", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+   "story": {"id": 456357293, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2665617493324351017", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "getScheduledPosts 17:00-19:00 and 19:00-06:00 empty; slot 18:00 free; duplicate check via posted_log.json and runs of 4-6 Dec (no HEC/scholarship story)", "previous_slot_check": "16:00 posts no longer in scheduled list (published); not re-checked in detail due to tight slot timing", "news_search": "Reko Diq stories already covered 5-6 Dec; picked HEC scholarships (Geo 15:37 PKT)", "verification": "Geo article read; all figures from article", "image": "Runway nano-banana-2-lite, 1 attempt, no text", "publish": "card compared with approved 2026-12-06-army-mens-basketball-title.jpg: same layout; feed + story scheduled as returned"},
+ "skipped_candidates": [{"headline": "Naqvi warns police officers refusing Balochistan postings (Geo 12:26)", "reason": "older than HEC story; less relevant to ordinary people"}, {"headline": "Lahore AQI drops 48% to 167 (Tribune 11:28)", "reason": "older (6.5h)"}],
+ "errors": []}
