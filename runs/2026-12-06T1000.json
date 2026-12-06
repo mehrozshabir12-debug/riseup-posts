@@ -1,1 +1,66 @@
-{"slot": "2026-12-06T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T09:46:04+05:00"}
+{
+ "slot": "2026-12-06T10:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "run_started_pkt": "2026-12-06T09:46:04+05:00",
+ "run_finished_pkt": "2026-12-06T09:53:10+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Karachi traffic police announced road closures and diversions on Sunday for Sindh Culture Day, including Press Club Chowk, both tracks of Sharea Faisal at Nursery and the road from 45 Congress to PP Chowrangi near Mazar-e-Quaid (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+    "published_at": "2026-12-06T08:57:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-06-sindh-culture-day-karachi-road-closures",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-sindh-culture-day-karachi-road-closures.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 456056001,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6798214994670340840",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 456056014,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8369859310917103661",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; all six-hour windows 2026-12-04T09:45..2026-12-06T21:45 read OK; no post at 10:00; news today 0 before this post (now 1/10); TikTok today 0 before this post (now 1/8)",
+  "previous_slot_check": "23:00 slot skipped (owner reel); last news 22:00 feed 455576722 FB+IG PUBLISHED (https://www.instagram.com/p/DgkyRBDCNLb/), 22:05 story 455576745 FB+IG PUBLISHED; owner reels 22:15/23:00 PUBLISHED (not touched)",
+  "news_search": "Geo Sindh Culture Day traffic plan (08:57 PKT) chosen within 2h window",
+  "verification": "Geo article read: published 6 Dec 2026 08:57 PKT, modified 09:00; Karachi traffic police, Press Club Chowk, Sharea Faisal both tracks at Nursery, 45 Congress-PP Chowrangi near Mazar-e-Quaid, PIDC->Clifton diversion via Awari Signal/Cantt Station Road/Qayyumabad Expressway, heavy vehicles barred Bilawal Chowrangi->Boat Basin - all checked",
+  "image": "Runway nano-banana-2-lite, 1 image, task ffa71c20-1fd2-4016-8606-e73873c7ebed, no readable text/public figures",
+  "publish": "card and story checked against posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout; feed + story scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq mine attack / hostage crisis",
+   "reason": "violence, ongoing hostage situation, changing casualty figures"
+  },
+  {
+   "headline": "EPZA: 15 firms incl. YKK expand exports (Arab News 09:30)",
+   "reason": "less relevant to ordinary people than Karachi road closures today"
+  }
+ ],
+ "errors": []
+}
