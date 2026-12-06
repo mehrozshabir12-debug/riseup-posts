@@ -19077,5 +19077,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T12:00:00+05:00",
+  "request_id": "2026-12-06-karachi-epz-exports-600m-ykk",
+  "layout": "bold",
+  "headline": "Fifteen firms in Karachi's Export Processing Zone, including Japan's YKK Corporation, have expanded into garments and accessories and have exported $325 million since July 1, with EPZA expecting $500-600 million by June (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-eyes-up-to-600-million-in-exports-as-japanese-giant-among-15-firms-expand-portfolio-3009132",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-eyes-up-to-600-million-in-exports-as-japanese-giant-among-15-firms-expand-portfolio-3009132",
+    "published_at": "2026-12-06T09:30:43+05:00"
+   }
+  ],
+  "published": "2026-12-06T09:30:43+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 314454260,
+  "image": "posts/2026-12-06-karachi-epz-exports-600m-ykk.jpg",
+  "story": "posts/2026-12-06-karachi-epz-exports-600m-ykk-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-06 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
