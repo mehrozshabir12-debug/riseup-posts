@@ -1,1 +1,8 @@
-{"slot": "2026-12-06T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T20:46:22+05:00"}
+{"slot": "2026-12-06T21:00:00+05:00", "riseup_day": "2026-12-06", "run_started_pkt": "2026-12-06T20:46:22+05:00", "run_finished_pkt": "2026-12-06T20:47:12+05:00",
+ "test_mode": false, "outcome": "skipped_slot_taken",
+ "story": null, "request_id": null, "card_url": null, "image_attempts": [],
+ "metricool": {}, "music": "none",
+ "stages": {"metricool_read": "getScheduledPosts 20:00-22:00 (blogId 7305396, Asia/Karachi) succeeded. Non-Story post already at T: owner reel id 456433419 'Rahat Fateh Ali Khan breaks silence on fraud allegations' (FB POST + IG REEL + TikTok, PENDING, created 19:16). Slot skipped; owner post not touched.",
+            "previous_slot_check": "20:00 owner reel 456447809 PUBLISHED on facebook (https://facebook.com/reel/2302623003998092), instagram (https://www.instagram.com/reel/DgnJG2stnps/) and tiktok (https://www.tiktok.com/@riseuppakistan2025/video/7716208694454734087). No errors, no retry needed.",
+            "news_search": "not run (slot taken)", "verification": "not run", "image": "not generated (no Runway credits used)", "publish": "nothing scheduled"},
+ "skipped_candidates": [], "errors": []}
