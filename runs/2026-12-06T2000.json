@@ -1,1 +1,8 @@
-{"slot": "2026-12-06T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T19:46:15+05:00"}
+{"slot": "2026-12-06T20:00:00+05:00", "riseup_day": "2026-12-06", "run_started_pkt": "2026-12-06T19:46:15+05:00", "run_finished_pkt": "2026-12-06T19:47:27+05:00",
+ "test_mode": false, "outcome": "skipped_slot_taken",
+ "story": null, "request_id": null, "card_url": null, "image_attempts": [],
+ "metricool": {}, "music": "none",
+ "stages": {"metricool_read": "getScheduledPosts 09:00-15:00, 15:00-18:55, 18:55-21:00, 21:00-08:00 (blogId 7305396, Asia/Karachi) all succeeded. Non-Story post already at T: owner reel id 456447809 'Imran Khan's simple and relaxed style' (FB REEL + IG REEL + TikTok, PENDING, created 19:30). Slot skipped; owner post not touched.",
+            "previous_slot_check": "19:00 feed 456410447 PUBLISHED on facebook (https://facebook.com/122185478282855502/posts/122192870372855502) and instagram (https://www.instagram.com/p/DgnB5LMlFSi/); 19:05 story 456410469 PUBLISHED on facebook and instagram. No errors, no retry needed.",
+            "news_search": "not run (slot taken)", "verification": "not run", "image": "not generated (no Runway credits used)", "publish": "nothing scheduled"},
+ "skipped_candidates": [], "errors": []}
