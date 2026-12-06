@@ -19113,5 +19113,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T14:00:00+05:00",
+  "request_id": "2026-12-06-germany-pakistan-wadephul-islamabad",
+  "layout": "bold",
+  "headline": "German Foreign Minister Johann Wadephul said in Islamabad on Sunday that Germany wants closer cooperation with Pakistan to help end conflicts including the US-Iran war, thanking Pakistan for acting as a communication channel (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/germany-seeks-closer-cooperation-with-pakistan-to-end-us-iran-war-other-conflicts-3009146",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/germany-seeks-closer-cooperation-with-pakistan-to-end-us-iran-war-other-conflicts-3009146",
+    "published_at": "2026-12-06T13:42:54+05:00"
+   }
+  ],
+  "published": "2026-12-06T13:42:54+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 867520130,
+  "image": "posts/2026-12-06-germany-pakistan-wadephul-islamabad.jpg",
+  "story": "posts/2026-12-06-germany-pakistan-wadephul-islamabad-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-06 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

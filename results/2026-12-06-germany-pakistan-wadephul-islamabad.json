@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-06-germany-pakistan-wadephul-islamabad",
+ "revision": 1,
+ "request": "requests/2026-12-06-germany-pakistan-wadephul-islamabad.json",
+ "type": "news",
+ "headline": "German Foreign Minister Johann Wadephul said in Islamabad on Sunday that Germany wants closer cooperation with Pakistan to help end conflicts including the US-Iran war, thanking Pakistan for acting as a communication channel (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-06T14:00:00+05:00",
+ "target_slot": "2026-12-06T14:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-germany-pakistan-wadephul-islamabad.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-germany-pakistan-wadephul-islamabad-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-06-germany-pakistan-wadephul-islamabad.jpg",
+  "story": "posts/2026-12-06-germany-pakistan-wadephul-islamabad-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 867520130,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Germany wants closer cooperation with Pakistan to end the US-Iran war! 🇵🇰🇩🇪\nAccording to Arab News, German Foreign Minister Johann Wadephul said in Islamabad on Sunday that Germany wants to work more closely with Pakistan to help defuse conflicts, including the US-Iran war. He thanked Pakistan for serving as a communication channel between the two sides and said Europe as a whole is suffering from the de facto blockade of the Strait of Hormuz. Foreign Minister Ishaq Dar proposed structured follow-up and periodic progress reviews. Wadephul is on a two-day visit as the two countries mark 75 years of diplomatic relations; bilateral trade reached €3.3 billion in 2024.\nCan Pakistan help bring peace to the region? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanGermany #Diplomacy #Islamabad #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-germany-pakistan-wadephul-islamabad.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Germany seeks closer cooperation with Pakistan to end the US-Iran war",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-06T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-germany-pakistan-wadephul-islamabad-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-06T13:53:38+05:00"
+}
