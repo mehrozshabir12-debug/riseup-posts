@@ -1,1 +1,78 @@
-{"slot": "2026-12-06T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T11:46:09+05:00"}
+{
+ "slot": "2026-12-06T12:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "run_started_pkt": "2026-12-06T11:46:09+05:00",
+ "run_finished_pkt": "2026-12-06T11:54:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "Fifteen firms in Karachi's Export Processing Zone, including Japan's YKK Corporation, have expanded into garments and accessories and have exported $325 million since July 1, with EPZA expecting $500-600 million by June (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-eyes-up-to-600-million-in-exports-as-japanese-giant-among-15-firms-expand-portfolio-3009132",
+    "published_at": "2026-12-06T09:30:43+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-06-karachi-epz-exports-600m-ykk",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-karachi-epz-exports-600m-ykk.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "brand-like text on sewing machines (task b59ec811-2036-42a0-bbe8-5101f8af7b3d)"
+  },
+  {
+   "attempt": 2,
+   "result": "ok (task 30a1508a-8592-4b33-bfe5-e39d2937e068)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 456118855,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6167614983275069228",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 456118866,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3679499786003591204",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 11:00-13:00 empty; all six-hour windows 2026-12-04T11:45..2026-12-06T23:45 read OK; news today 1 before this post (now 2/10); TikTok today 1 before (now 2/8)",
+  "previous_slot_check": "10:00 feed 456056001 FB/IG/TikTok PUBLISHED (https://www.instagram.com/p/DgmDnv0iAC0/), 10:05 story 456056014 FB+IG PUBLISHED",
+  "news_search": "Nothing suitable in 2h window (10:00-12:00); 3h window: Arab News EPZ exports story (09:30 PKT) chosen",
+  "verification": "Arab News article read: published 2026-12-06T04:30:43Z = 09:30 PKT; YKK among 15 Karachi EPZ firms, $325m since July 1, Tarar quote $500-600m by June, 4 zones $1.12bn -> $1.4bn (~25%) by June 2027 - all checked",
+  "image": "Runway nano-banana-2-lite, 2 images (one retry for text on machines); final has no text/public figures",
+  "publish": "feed card and story checked against posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout; feed + story scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack / Barrick suspends operations",
+   "reason": "violence, casualty story"
+  },
+  {
+   "headline": "Sindhi Culture Day greetings / Bilawal speech",
+   "reason": "same event as 10:00 post; political speech"
+  },
+  {
+   "headline": "GB snow cuts roads (Dawn 08:17)",
+   "reason": "older than chosen 3h-window story"
+  },
+  {
+   "headline": "Murree snowfall (Dawn, first published 04:32)",
+   "reason": "older first report"
+  }
+ ],
+ "errors": []
+}
