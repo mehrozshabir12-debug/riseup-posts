@@ -19192,5 +19192,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T18:00:00+05:00",
+  "request_id": "2026-12-06-hec-160-semester-exchange-scholarships",
+  "layout": "bold",
+  "headline": "HEC announced 160 scholarships under the first batch of the Undergraduate Semester Exchange Programme of the Allama Muhammad Iqbal Scholarships, letting students spend one semester at universities abroad; the last date to apply is December 31, 2026 (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://geo.tv/latest/694049-hec-offers-160-semester-exchange-scholarships-for-pakistani-students-abroad",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://geo.tv/latest/694049-hec-offers-160-semester-exchange-scholarships-for-pakistani-students-abroad",
+    "published_at": "2026-12-06T15:37:41+05:00"
+   }
+  ],
+  "published": "2026-12-06T15:37:41+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 966612596,
+  "image": "posts/2026-12-06-hec-160-semester-exchange-scholarships.jpg",
+  "story": "posts/2026-12-06-hec-160-semester-exchange-scholarships-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-06 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
