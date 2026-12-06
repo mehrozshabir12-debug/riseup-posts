@@ -1,1 +1,70 @@
-{"slot": "2026-12-06T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-06T15:46:07+05:00"}
+{
+ "slot": "2026-12-06T16:00:00+05:00",
+ "riseup_day": "2026-12-06",
+ "run_started_pkt": "2026-12-06T15:46:07+05:00",
+ "run_finished_pkt": "2026-12-06T15:54:34+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan Army won the men's final of the National Basketball Championship, beating Pakistan Air Force 62-51 at the Pakistan Sports Complex, Islamabad, on Sunday (APP).",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/sports/pakistan-army-clinches-mens-national-basketball-championship-title/",
+    "published_at": "2026-12-06T15:09:54+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-06-army-mens-basketball-title",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-06-army-mens-basketball-title.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task f94c8160-3198-44c1-b207-4dbc91d75b09)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 456265762,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9016304452401083371",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 456265775,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-560160727962532015",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: windows 2026-12-04T15:00 .. 2026-12-07T04:00 all succeeded; slot 16:00 free; today news 3 before this (cap 10), TikTok 3 (cap 8)",
+  "previous_slot_check": "14:00 feed 456184500 FB/IG/TikTok PUBLISHED; story 456184517 FB/IG PUBLISHED",
+  "news_search": "APP men's basketball final published 15:09 PKT (within 2h). Different event from the 5 Dec women's final post. Lahore AQI (Tribune 11:28) older window; German FM/Dar already posted; Reko Diq skipped (violence).",
+  "verification": "APP article read; teams, score 62-51, halftime 29-21, scorers (Shahid 23, Aslam 12, Ahmed Jan 17), bronze Lahore 78-76 Wapda, venue checked",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos, anonymous players",
+  "publish": "results awaiting_publish; card compared with 2026-12-06-germany-pakistan-wadephul-islamabad card: identical layout; feed + story scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Lahore AQI drops 48% to 167 (Tribune)",
+   "reason": "published 11:28 PKT; a fresher 2h story was available"
+  },
+  {
+   "headline": "Reko Diq attack / international condemnation",
+   "reason": "violence and casualty story"
+  },
+  {
+   "headline": "FM Dar and German FM discuss ties (Tribune)",
+   "reason": "duplicate of 14:00 post"
+  }
+ ],
+ "errors": []
+}
