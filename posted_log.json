@@ -19034,5 +19034,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T10:00:00+05:00",
+  "request_id": "2026-12-06-sindh-culture-day-karachi-road-closures",
+  "layout": "bold",
+  "headline": "Karachi traffic police announced road closures and diversions on Sunday for Sindh Culture Day, including Press Club Chowk, both tracks of Sharea Faisal at Nursery and the road from 45 Congress to PP Chowrangi near Mazar-e-Quaid (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://geo.tv/latest/694024-sindh-culture-day-karachi-police-announce-traffic-diversions-road-closures",
+    "published_at": "2026-12-06T08:57:00+05:00"
+   }
+  ],
+  "published": "2026-12-06T08:57:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 168451638,
+  "image": "posts/2026-12-06-sindh-culture-day-karachi-road-closures.jpg",
+  "story": "posts/2026-12-06-sindh-culture-day-karachi-road-closures-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-06 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
