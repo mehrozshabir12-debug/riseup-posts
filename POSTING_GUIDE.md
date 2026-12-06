@@ -5,13 +5,21 @@
 > kicker, source + date, FB/IG/TikTok icons). The reel style is ONLY for real videos/Reels.
 > (Reason: on 29 Nov 2026 the "Zaryab tension" owner post went out as a drama still with a yellow reel border.)
 
+> ⛔ **7 Dec 2026 — owner's order: NO CONTROVERSIAL HASHTAGS, EVER.** TikTok removed #pakistanipolitics from a post,
+> and Meta restricted the 6 Dec Rawalakot post (#AzadKashmir #AJK) in India. On EVERY network, never use:
+> political tags (#PakistaniPolitics #Politics #PakistanPolitics), party tags (#PTI #PMLN #PPP ...), politician-name tags
+> (#ImranKhan #NawazSharif #ShehbazSharif ...), Kashmir/border-dispute tags (#AzadKashmir #AJK #Kashmir #KashmirBanegaPakistan),
+> army/military, religious-sect, protest/dharna, banned-group or India-vs-Pakistan rivalry tags.
+> For such stories use only neutral tags: #RiseUpPakistan #PakistanNews #Pakistan #BreakingNews (+ a neutral city tag if safe).
+> Check every caption's hashtags against this list before scheduling.
+
 > 🎯 **19 Nov 2026 — owner's order: MATURE, DECENT TONE in every caption.** Use only decent emojis (e.g. 🤍 📌 🎙️ 📝 👇 🇵🇰).
 > NEVER use laughing emojis (😂 🤣 😆 😅) or flexing/arm emojis (💪). Captions stay serious and respectful, even on light clips.
 
 > 🚀 **18 Nov 2026 — owner's order: EVERY reel gets viral hashtags and goes out at a peak-reach time.**
 > 1. **Hashtags (8–12 per reel):** #RiseUpPakistan first, then 2–3 about the person/topic (e.g. #SulemanSohail,
->    #ImranKhan), 2–3 Pakistan reach tags (#Pakistan #PakistanNews / #PakistaniDrama / #PakistaniYouTuber as fits),
->    2–3 topic tags (#Motivation #Politics #Cricket #Showbiz ...) and 1–2 broad tags (#Viral #Trending #ForYou on
+>    #JahangirJani), 2–3 Pakistan reach tags (#Pakistan #PakistanNews / #PakistaniDrama / #PakistaniYouTuber as fits),
+>    2–3 topic tags (#Motivation #Cricket #Showbiz ...) and 1–2 broad tags (#Viral #Trending #ForYou on
 >    TikTok, #ReelsPakistan on Instagram). Only tags that truly match the reel — no unrelated trending tags.
 >    Search "trending hashtags Pakistan this week" when a big trend is running and add the matching one.
 > 2. **Posting time (Metricool best-time data for this brand, PKT):** peak slots 10:00 AM, 12:00 PM, 6:00 PM;

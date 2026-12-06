@@ -191,7 +191,7 @@ Caption (Roman Urdu): first line a short hook that makes people stop (facts only
 "Sone ki qeemat mein Rs5,100 ki kami!"); then 1-2 short Roman Urdu sentences with the facts, naming the outlet
 (e.g. "Dawn ke mutabiq ..."); end with a short Roman Urdu question (e.g. "Aap ka kya khayal hai? Comment mein
 batayein 👇"); blank line; "Image: AI-generated illustration." (keep this line exactly, in English — the pipeline
-checks it); blank line; exactly 5 hashtags including #RiseUpPakistan. No links. tiktok_title in Roman Urdu, max 90
+checks it); blank line; exactly 5 hashtags including #RiseUpPakistan — NEVER controversial hashtags (political, party, politician-name, Kashmir/AJK, army, sect, protest; see POSTING_GUIDE.md 7 Dec rule). No links. tiktok_title in Roman Urdu, max 90
 characters.
 
 
