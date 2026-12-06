@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-06-army-mens-basketball-title",
+ "type": "news",
+ "headline": "Pakistan Army won the men's final of the National Basketball Championship, beating Pakistan Air Force 62-51 at the Pakistan Sports Complex, Islamabad, on Sunday, with Muhammad Shahid scoring 23 points (APP).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "APP", "url": "https://www.app.com.pk/sports/pakistan-army-clinches-mens-national-basketball-championship-title/", "published_at": "2026-12-06T15:09:54+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f94c8160-3198-44c1-b207-4dbc91d75b09/c736f7ab-f3f4-46e7-94d6-499a383f61a4/Realistic_photo_of_a_men_s_basketball_final_inside_a_large_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWQ3YTdhYjljYTcxNGIxNCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjY2MzA5N30.3_HmDqcA4P5ohnAM1bR5Cut7C4e4gtEopGLGTzznEDw",
+  "head1": "Pakistan Army Ne",
+  "head2_hl": "62-51",
+  "head2": "Se Jeeta",
+  "kicker": "National Men Basketball",
+  "desc": "Final mein PAF ko haraya, Muhammad Shahid ke 23 points",
+  "source": "APP",
+  "date": "06 DEC 2026"
+ },
+ "caption": "Pakistan Army bani men's basketball ki national champion! 🏀\nAPP ke mutabiq Sunday ko Islamabad ke Pakistan Sports Complex mein National Basketball Championship ke men's final mein Pakistan Army ne Pakistan Air Force ko 62-51 se hara diya. Half time par Army 29-21 se aage thi. Army ke Muhammad Shahid ne 23 aur Shiraz Aslam ne 12 points banaye, jab ke PAF ki taraf se Ahmed Jan ne 17 points banaye. Teesri position ke match mein Lahore ne Wapda ko 78-76 se haraya.\nAap ka pasandeeda khel kaun sa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Basketball #PakistanArmy #Islamabad #PakistanSports",
+ "tiktok_title": "Pakistan Army ne basketball final mein PAF ko 62-51 se hara diya",
+ "publish": {
+  "slot": "2026-12-06T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
