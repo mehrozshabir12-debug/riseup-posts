@@ -1,1 +1,77 @@
-{"slot": "2026-12-07T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T20:46:32+05:00"}
+{
+ "slot": "2026-12-07T21:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T20:46:32+05:00",
+ "run_finished_pkt": "2026-12-07T20:57:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The PMD forecasts rain, wind and snowfall over the hills in upper and central Pakistan on December 10 and 11 as a westerly wave enters northern Balochistan on December 9.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/rain-snowfall-over-hills-expected-in-upper-central-parts-of-country-from-dec-10-11/",
+    "published_at": "2026-12-07T17:42:41+05:00"
+   },
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049661/rain-snow-expected-in-countrys-upper-central-parts-on-dec-10-and-11-met-office",
+    "published_at": "2026-12-07T18:05:52+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h",
+ "request_id": "2026-12-07-pmd-rain-snow-dec-10-11",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pmd-rain-snow-dec-10-11.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (snowy valley road, anonymous people in shawls, car; no readable text)",
+   "runway_task": "32d22868-f5fa-4309-b2d1-74606d1cff7c",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457977707,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-55828647947844119",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457977862,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1902594435255191815",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 8,
+  "tiktok_news": 6,
+  "note": "TikTok skipped by pipeline: 6 TikTok posts, allowed by 21:00 = 6"
+ },
+ "stages": {
+  "metricool_read": "brand settings OK (FB/IG/TikTok connected); windows 2026-12-05T20:00..2026-12-08T09:00 all succeeded; 21:00 slot free (owner reel at 20:54 is a different topic)",
+  "previous_slot_check": "20:00 feed 457874219 (FB/IG/TikTok) and 20:05 story 457874245 showed PUBLISHING at 20:47; no ERROR; no longer listed as scheduled at 20:57",
+  "news_search": "2h/3h windows: only Reko Diq attack follow-ups (security/political, also covered in 20:00 PSX post) and minor rupee intraday; 4h window: PMD rain/snow forecast (APP 17:42) chosen. Not a duplicate of last 48h.",
+  "verification": "APP article read with its timestamp 17:42:41 PKT; dates, regions, 3-5C drop and valley list checked; Dawn 18:05 confirms",
+  "image": "Runway nano-banana-2-lite, 1 image, credits ~1663 left",
+  "publish": "payloads.feed (FB+IG POST, 21:01) and payloads.story (FB+IG STORY, 21:06) scheduled exactly as returned; card matches approved design"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack follow-ups (Naqvi, PM condolences, Khawaja warning)",
+   "reason": "violence/security and political statements; related event already in 20:00 post"
+  },
+  {
+   "headline": "Rupee intra-day gain",
+   "reason": "intraday only, minor"
+  }
+ ],
+ "errors": []
+}
