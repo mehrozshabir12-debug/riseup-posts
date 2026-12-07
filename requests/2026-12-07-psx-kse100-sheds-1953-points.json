@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-07-psx-kse100-sheds-1953-points",
+ "type": "news",
+ "headline": "The PSX benchmark KSE-100 index fell 1,953.65 points, or 1.12 percent, to close at 171,835.65 on Monday, 7 December 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/business/psx-remains-bearish-sheds-over-1953-points/",
+   "published_at": "2026-12-07T17:23:48+05:00"
+  },
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452416/psx-kse-100-falls-over-1-as-reko-diq-attack-rattles-investors",
+   "published_at": "2026-12-07T18:45:53+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ff8b8089-81c5-45a6-a3e2-b4bf2d2c9e1c/16163725-d03a-4a3b-bc26-e165a7db7959/Realistic_photo_inside_a_modern_stock_brokerage_office_in_Ka.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWI5ZjNhN2VlOTA3YTU4OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njc5Mzg1NH0.M9pF8tSMvEBc4OLrWnfHc8Q5modh9AZn1TqprzH_IpY",
+  "head1": "KSE-100 Index",
+  "head2_hl": "1,953.65 Points",
+  "head2": "Neeche",
+  "kicker": "Stock Market Mein Mandi",
+  "desc": "Index 171,835.65 par band, 348 companies ke shares gire",
+  "source": "APP",
+  "date": "07 DEC 2026"
+ },
+ "caption": "Stock market mein bari girawat, KSE-100 index 1,953.65 points neeche! 📉\nAPP ke mutabiq Monday ko Pakistan Stock Exchange (PSX) ka KSE-100 index 1,953.65 points (1.12 percent) gir kar 171,835.65 points par band hua. Pichle session mein yeh 173,789.31 points par tha. Aaj 494 companies ke shares ka len den hua: 122 ke shares barhe, 348 ke gire aur 24 ke rate wahi rahe. Business Recorder ke mutabiq hafte ke aakhir mein Reko Diq project par hone wale hamle ki wajah se investors pareshan rahe.\nKya aap stock market mein paisa lagate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #KSE100 #StockMarket #PakistanEconomy",
+ "tiktok_title": "PSX mein mandi: KSE-100 1,953.65 points gir kar 171,835.65 par band",
+ "publish": {
+  "slot": "2026-12-07T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
