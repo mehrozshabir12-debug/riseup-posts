@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-gold-drops-rs2600-tola",
+ "revision": 1,
+ "request": "requests/2026-12-07-gold-drops-rs2600-tola.json",
+ "type": "news",
+ "headline": "Gold price in Pakistan fell Rs2,600 per tola on Monday to Rs399,336, while 10-gram gold fell Rs2,229 to Rs342,366, according to APGJSA rates reported by Business Recorder.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-07T14:05:00+05:00",
+ "target_slot": "2026-12-07T14:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-gold-drops-rs2600-tola.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-gold-drops-rs2600-tola-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-07-gold-drops-rs2600-tola.jpg",
+  "story": "posts/2026-12-07-gold-drops-rs2600-tola-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 999807712,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sona Rs4 lakh se neeche aa gaya! 📌\nBusiness Recorder ke mutabiq aaj Monday ko Pakistan mein sone ki qeemat Rs2,600 kam ho kar Rs399,336 fi tola ho gayi. 10 gram sona Rs2,229 sasta ho kar Rs342,366 ka ho gaya. Saturday ko sona Rs14,500 barh kar Rs401,936 fi tola tak pahunch gaya tha. Aalmi market mein sone ki qeemat $26 kam ho kar $3,768 fi ounce ho gayi. Yeh rates All-Pakistan Gems and Jewellers Sarafa Association ne jari kiye.\nKya aap ke khayal mein sona aur sasta hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #Sona #GoldRate #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-gold-drops-rs2600-tola.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sona Rs2,600 sasta, fi tola qeemat Rs399,336 ho gayi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T14:10:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-gold-drops-rs2600-tola-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-07T13:59:46+05:00"
+}
