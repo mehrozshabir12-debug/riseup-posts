@@ -19717,5 +19717,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T23:00:00+05:00",
+  "request_id": "2026-12-07-petrol-up-rs2-rs315-dec-8",
+  "layout": "bold",
+  "headline": "OGRA raised the petrol price by Rs2 to Rs315 per litre for Tuesday, December 8, 2026, while keeping high speed diesel unchanged at Rs341 per litre.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452476/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452476/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+    "published_at": "2026-12-07T22:17:52+05:00"
+   }
+  ],
+  "published": "2026-12-07T22:17:52+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 486043214,
+  "image": "posts/2026-12-07-petrol-up-rs2-rs315-dec-8.jpg",
+  "story": "posts/2026-12-07-petrol-up-rs2-rs315-dec-8-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
