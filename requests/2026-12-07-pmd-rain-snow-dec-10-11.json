@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-07-pmd-rain-snow-dec-10-11",
+ "type": "news",
+ "headline": "The PMD forecasts rain, wind and snowfall over the hills in upper and central Pakistan on December 10 and 11 as a westerly wave enters northern Balochistan on December 9.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/national/rain-snowfall-over-hills-expected-in-upper-central-parts-of-country-from-dec-10-11/",
+   "published_at": "2026-12-07T17:42:41+05:00"
+  },
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2049661/rain-snow-expected-in-countrys-upper-central-parts-on-dec-10-and-11-met-office",
+   "published_at": "2026-12-07T18:05:52+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/32d22868-f5fa-4309-b2d1-74606d1cff7c/232ef128-e41a-433e-9c78-f7286ee0124d/Realistic_photo_of_a_snowy_mountain_valley_road_in_northern_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZGFmYmU3NGUwMGY4NWY2ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjgxNTQzOH0.Fg0WYkfGP3oiJMs-5Ctn5bysZmYmujigBT-s7JWRkds",
+  "head1": "Barish Aur Barfbari",
+  "head2_hl": "10-11 Dec",
+  "head2": "Ko",
+  "kicker": "Mausam Ka Naya Alert",
+  "desc": "Upper aur central Pakistan mein barish, pahaaron par barfbari",
+  "source": "APP",
+  "date": "07 DEC 2026"
+ },
+ "caption": "10 aur 11 December ko barish aur barfbari ka imkaan! 🌧️❄️\nAPP ke mutabiq Pakistan Meteorological Department (PMD) ne bataya hai ke ek westerly wave 9 December ko shumali Balochistan mein dakhil hogi. Is se 10 aur 11 December ko mulk ke upper aur central hisson mein barish, hawaon aur pahaaron par barfbari ka imkaan hai. Islamabad, Lahore, Faisalabad aur Punjab ke kai shehron mein bhi barish ho sakti hai, jab ke Sindh mein mausam zyada tar khushk rahega. Din ka darja hararat 3 se 5 degree Celsius tak gir sakta hai. Murree, Galiyat, Naran, Kaghan, Swat, Kalam, Chitral, Hunza, Skardu aur Neelum valley mein barfbari se sarkein phislan wali ho sakti hain, is liye sayyah ehtiyat karein.\nKya aap ke sheher mein bhi barish ka intezar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #WeatherUpdate #Barish #Snowfall #PakistanNews",
+ "tiktok_title": "10 aur 11 December ko upper aur central Pakistan mein barish aur barfbari ka imkaan",
+ "publish": {
+  "slot": "2026-12-07T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
