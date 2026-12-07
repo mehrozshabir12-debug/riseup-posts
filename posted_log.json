@@ -19448,5 +19448,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T16:00:00+05:00",
+  "request_id": "2026-12-07-industrial-power-tariff-9-cents",
+  "layout": "bold",
+  "headline": "Power Minister Awais Leghari said on Monday that Pakistan aims to cut the industrial electricity tariff from about 11.7 US cents to 9 cents per unit within two to three months, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452446/pakistan-targets-industrial-power-tariff-cut-to-9-cents-within-three-months-says-leghari",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452446/pakistan-targets-industrial-power-tariff-cut-to-9-cents-within-three-months-says-leghari",
+    "published_at": "2026-12-07T14:34:50+05:00"
+   }
+  ],
+  "published": "2026-12-07T14:34:50+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 938468352,
+  "image": "posts/2026-12-07-industrial-power-tariff-9-cents.jpg",
+  "story": "posts/2026-12-07-industrial-power-tariff-9-cents-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

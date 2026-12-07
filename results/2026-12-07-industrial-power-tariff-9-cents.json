@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-industrial-power-tariff-9-cents",
+ "revision": 1,
+ "request": "requests/2026-12-07-industrial-power-tariff-9-cents.json",
+ "type": "news",
+ "headline": "Power Minister Awais Leghari said on Monday that Pakistan aims to cut the industrial electricity tariff from about 11.7 US cents to 9 cents per unit within two to three months, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-07T16:00:00+05:00",
+ "target_slot": "2026-12-07T16:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-industrial-power-tariff-9-cents.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-industrial-power-tariff-9-cents-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-07-industrial-power-tariff-9-cents.jpg",
+  "story": "posts/2026-12-07-industrial-power-tariff-9-cents-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 938468352,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Factories ke liye bijli sasti karne ka plan! 📌\nBusiness Recorder ke mutabiq Wafaqi Wazir-e-Tawanai Awais Leghari ne Monday ko Islamabad mein kaha ke hukumat 2 se 3 maah mein sanati (industrial) bijli ka tariff 9 US cents fi unit tak lana chahti hai. Is waqt yeh tariff taqreeban 11.7 cents fi unit hai, jo pehle 17 cents se zyada tha. Unhon ne bataya ke bijli taqseem karne wali companiyon (DISCOs) ka nuqsan Rs591 arab se kam ho kar Rs326 arab reh gaya hai, aur circular debt Rs1.6 trillion par aa gaya hai.\nKya sasti bijli se mulk mein naukriyan barhengi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Bijli #ElectricityTariff #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-industrial-power-tariff-9-cents.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sanati bijli ka tariff 2-3 maah mein 9 cents fi unit karne ka hadaf",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-industrial-power-tariff-9-cents-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-07T15:52:36+05:00"
+}
