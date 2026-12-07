@@ -19527,5 +19527,39 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T19:00:00+05:00",
+  "request_id": "2026-12-07-pak-u19-beat-england-2nd-odi",
+  "layout": "bold",
+  "headline": "Pakistan U19 beat England U19 by five wickets in the second Youth ODI at Rawalpindi on Monday, with captain Farhan Yousaf scoring an unbeaten 101, to take a 1-0 series lead.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/sports/farhans-yousafs-unbeaten-knock-helps-pakistan-u19-to-five-wicket-win/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/sports/farhans-yousafs-unbeaten-knock-helps-pakistan-u19-to-five-wicket-win/",
+    "published_at": "2026-12-07T18:07:26+05:00"
+   },
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694158-pakistan-u19-book-victory-against-england-after-farhan-yousufs-impressive-century",
+    "published_at": "2026-12-07T16:45:00+05:00"
+   }
+  ],
+  "published": "2026-12-07T18:07:26+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 582756434,
+  "image": "posts/2026-12-07-pak-u19-beat-england-2nd-odi.jpg",
+  "story": "posts/2026-12-07-pak-u19-beat-england-2nd-odi-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 19:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
