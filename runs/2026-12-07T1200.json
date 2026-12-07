@@ -1,1 +1,80 @@
-{"slot": "2026-12-07T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T11:47:27+05:00"}
+{
+ "slot": "2026-12-07T12:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T11:47:27+05:00",
+ "run_finished_pkt": "2026-12-07T11:53:57+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "IT Minister Shaza Fatima Khawaja has arrived in Dubai to represent Pakistan at GITEX Global 2026 (December 7-11) to attract tech investors, after IT exports hit a record $4.6 billion in fiscal 2025-26 (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/it-minister-in-dubai-to-highlight-pakistans-tech-potential-at-gitex-global-2026-summit-3009215",
+    "published_at": "2026-12-07T11:15:05+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-07-it-minister-gitex-global-2026-dubai",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-it-minister-gitex-global-2026-dubai.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "71e1454b-ca30-49d7-875f-a1b6a780c994",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457279524,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2995788670734847413",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457279543,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8317251705882325329",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 2,
+  "tiktok_including_this": 2
+ },
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; windows 2026-12-05T11:00..2026-12-08T00:00 (6h each) all succeeded; slot 12:00 free (11:00-13:00 empty)",
+  "previous_slot_check": "previous slot 10:00 hockey feed (FB/IG/TikTok) + 10:05 story (FB/IG) all PUBLISHED",
+  "news_search": "Arab News GITEX story 11:15 PKT chosen (newest, within 2h); others older/less fresh",
+  "verification": "single approved outlet (Arab News), timestamp from article meta 2026-12-07T06:15:05Z; names, dates (Dec 7-11), $4.6bn / 20.5% / $3.81bn checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, exhibition hall, no text/logos/public figures",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors/warnings); card compared with 2026-11-13 Ivanhoe card: same layout; feed 12:00 + story 12:05 scheduled exactly as payloads, no reel/music"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM orders crackdown on wheat hoarding (Tribune)",
+   "reason": "published 06:26 PKT, older than GITEX story"
+  },
+  {
+   "headline": "PAA airports modernisation (Dawn)",
+   "reason": "published 05:21 PKT (update 09:33), less fresh"
+  },
+  {
+   "headline": "Haripur bus plunges into ravine, 2 killed",
+   "reason": "accident with casualties; fresher non-tragic story available"
+  },
+  {
+   "headline": "Reko Diq attack reactions",
+   "reason": "violence/casualties, already skipped at 10:00"
+  }
+ ],
+ "errors": []
+}
