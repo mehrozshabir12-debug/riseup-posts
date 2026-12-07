@@ -19574,5 +19574,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T20:00:00+05:00",
+  "request_id": "2026-12-07-psx-kse100-sheds-1953-points",
+  "layout": "bold",
+  "headline": "The PSX benchmark KSE-100 index fell 1,953.65 points, or 1.12 percent, to close at 171,835.65 on Monday, 7 December 2026.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/business/psx-remains-bearish-sheds-over-1953-points/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/business/psx-remains-bearish-sheds-over-1953-points/",
+    "published_at": "2026-12-07T17:23:48+05:00"
+   },
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452416/psx-kse-100-falls-over-1-as-reko-diq-attack-rattles-investors",
+    "published_at": "2026-12-07T18:45:53+05:00"
+   }
+  ],
+  "published": "2026-12-07T17:23:48+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 693101517,
+  "image": "posts/2026-12-07-psx-kse100-sheds-1953-points.jpg",
+  "story": "posts/2026-12-07-psx-kse100-sheds-1953-points-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
