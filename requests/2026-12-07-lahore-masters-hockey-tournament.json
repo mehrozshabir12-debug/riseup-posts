@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-07-lahore-masters-hockey-tournament",
+ "type": "news",
+ "headline": "The four-nation Masters Hockey Tournament, featuring two Pakistan teams, Belgium, Australia and Oman, begins on Monday, December 7, at the National Hockey Stadium in Lahore and runs until December 14, opening with Pakistan vs Belgium (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "Arab News", "url": "https://arabnews.pk/pakistan/pakistan-to-host-four-nation-hockey-tournament-featuring-oman-australia-from-today-3009209", "published_at": "2026-12-07T08:27:19+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a7e8268a-6dfb-4e57-93b9-cc98cc3c74fb/c3789dc3-dd1b-4d49-89e9-b3b80ed64895/Realistic_photo_of_a_men_s_field_hockey_match_on_a_blue_arti.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDY2N2ViYTA1NWRlMTkxNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjczMTU1Mn0.Tm3PIPi1Ahnx5TMVcloT8GgP09K4WW2bsiD7rNr064E",
+  "head1": "Lahore Mein Hockey",
+  "head2_hl": "4 Mulk",
+  "head2": "Maidan Mein",
+  "kicker": "Masters Hockey Tournament Shuru",
+  "desc": "Pakistan, Belgium, Australia aur Oman 14 December tak khelenge",
+  "source": "Arab News",
+  "date": "07 DEC 2026"
+ },
+ "caption": "Lahore mein aaj se 4 mulkon ka hockey tournament! 🏑\nArab News ke mutabiq Masters Hockey Tournament aaj Monday, 7 December se Lahore ke National Hockey Stadium mein shuru ho raha hai aur 14 December tak chalega. Is mein Pakistan ki 2 teams (Pakistan Green aur Pakistan White), Belgium, Australia aur Oman hissa le rahi hain. Pehla match Pakistan aur Belgium ke darmiyan hoga. Radio Pakistan ke mutabiq Shahbaz Senior, Tahir Zaman, Khalid Hameed aur Qamar Ibrahim jaise purane star khiladi bhi is mein shamil hain.\nKya aap stadium ja kar match dekhenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Hockey #PakistanHockey #Lahore #PakistanSports",
+ "tiktok_title": "Lahore mein aaj se 4 mulkon ka Masters Hockey Tournament shuru",
+ "publish": {
+  "slot": "2026-12-07T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
