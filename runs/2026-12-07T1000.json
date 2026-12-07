@@ -1,1 +1,16 @@
-{"slot": "2026-12-07T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T09:46:16+05:00"}
+{"slot": "2026-12-07T10:00:00+05:00", "riseup_day": "2026-12-07", "run_started_pkt": "2026-12-07T09:46:16+05:00", "run_finished_pkt": "2026-12-07T09:54:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "The four-nation Masters Hockey Tournament (two Pakistan teams, Belgium, Australia, Oman) begins on December 7 at the National Hockey Stadium, Lahore, and runs until December 14 (Arab News).",
+           "sources": [{"outlet": "Arab News", "url": "https://arabnews.pk/pakistan/pakistan-to-host-four-nation-hockey-tournament-featuring-oman-australia-from-today-3009209", "published_at": "2026-12-07T08:27:19+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-07-lahore-masters-hockey-tournament",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-lahore-masters-hockey-tournament.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "a7e8268a-6dfb-4e57-93b9-cc98cc3c74fb", "model": "nano-banana-2-lite"}],
+ "metricool": {"feed": {"id": 457201316, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5980319186354913333", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 457201325, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8949424772885820925", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "counts_riseup_day": {"news_including_this": 1, "tiktok_including_this": 1},
+ "stages": {"metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; 6h windows 2026-12-05T09:00..2026-12-07T22:00 all succeeded; slot 10:00 free", "previous_slot_check": "no post at 09:00 (first slot of day); last news post 2026-12-06 23:00 Rawalakot + story PUBLISHED on FB/IG", "news_search": "Arab News hockey tournament story 08:27 PKT chosen; Reko Diq attack skipped (violence/casualties, political accusations)", "verification": "single approved outlet (Arab News), timestamp from article metadata 2026-12-07T03:27:19Z; all names/dates checked", "image": "Runway nano-banana-2-lite, 1 image, no text/logos/public figures", "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors); card compared with 2026-11-13 Ivanhoe card: same layout; feed 10:00 + story 10:05 scheduled exactly as payloads"},
+ "skipped_candidates": [{"headline": "Reko Diq mine attack condemned / Pakistan blames RAW", "reason": "violence with casualties and one-sided political accusation"}, {"headline": "Standard Chartered restores digital banking after outage", "reason": "less relevant to most readers than the hockey tournament"}],
+ "errors": []}
