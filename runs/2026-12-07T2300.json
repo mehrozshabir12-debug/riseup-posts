@@ -1,1 +1,69 @@
-{"slot": "2026-12-07T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T22:46:12+05:00"}
+{
+ "slot": "2026-12-07T23:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T22:46:12+05:00",
+ "run_finished_pkt": "2026-12-07T22:54:36+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "OGRA raised the petrol price by Rs2 to Rs315 per litre for Tuesday, December 8, 2026, while keeping high speed diesel unchanged at Rs341 per litre.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452476/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+    "published_at": "2026-12-07T22:17:52+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-07-petrol-up-rs2-rs315-dec-8",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-petrol-up-rs2-rs315-dec-8.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 458164696,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3920443319973004037",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 458164717,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7879715100404107135",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand settings OK (FB/IG/TikTok connected); windows 2026-12-05T22:00..2026-12-08T11:00 all succeeded; 23:00 slot free (owner reel at 22:35 is a different topic)",
+  "previous_slot_check": "22:00 feed 458072488 FB/IG/TikTok PUBLISHED; 22:06 story 458072515 FB/IG PUBLISHING (no errors)",
+  "news_search": "Searched Dawn, Tribune, Arab News, APP, Geo, Business Recorder, The News. Picked newest pocket-impact story: OGRA petrol +Rs2 (BR 22:17 PKT). Not posted in last 48h.",
+  "verification": "Single approved outlet (Business Recorder) article read directly; timestamp 2026-12-07T22:17:52+05:00 from meta; Rs313->Rs315, HSD Rs341 unchanged, effective 8 Dec 2026 checked.",
+  "image": "Runway nano-banana-2-lite 4:3, task 5eb48077-21b5-4a61-a66f-f9f126a04e42, 1 attempt, credits remaining 1655",
+  "publish": "Card checked vs posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg: identical approved layout. Feed FB+IG POST 23:00, Story FB+IG 23:05. TikTok skipped (daily cap per pipeline; 3 owner reels also went to TikTok today)."
+ },
+ "counts": {
+  "news_today_including_this": 10,
+  "news_cap": 10
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Asim Khan, Noor Zaman into Sindh Open squash quarter-finals (Tribune 18:44 PKT)",
+   "reason": "older than the petrol story; lower public impact"
+  },
+  {
+   "headline": "Reko Diq attack follow-ups",
+   "reason": "violence/hostage deaths; weekend event"
+  }
+ ],
+ "errors": []
+}
