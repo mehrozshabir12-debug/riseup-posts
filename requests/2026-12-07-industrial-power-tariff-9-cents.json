@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-07-industrial-power-tariff-9-cents",
+ "type": "news",
+ "headline": "Power Minister Awais Leghari said on Monday that Pakistan aims to cut the industrial electricity tariff from about 11.7 US cents to 9 cents per unit within two to three months, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452446/pakistan-targets-industrial-power-tariff-cut-to-9-cents-within-three-months-says-leghari",
+   "published_at": "2026-12-07T14:34:50+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5d42a240-b272-4c44-838f-22fab8d7d73d/f3b38e95-c914-44f6-92b4-d68d98b62031/Realistic_photo_inside_a_large_Pakistani_textile_factory__ro.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOGM3Y2Y1OTg5NTUxOThiMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njc4MTk3Nn0.eZi1iRlGj0AI-GliEsjMd53lWIDcmk0xVJFxVzvomvs",
+  "head1": "Sanati Bijli Tariff",
+  "head2_hl": "9 Cents",
+  "head2": "Karne Ka Hadaf",
+  "kicker": "2 Se 3 Maah Mein",
+  "desc": "Abhi industrial tariff taqreeban 11.7 cents fi unit hai",
+  "source": "Business Recorder",
+  "date": "07 DEC 2026"
+ },
+ "caption": "Factories ke liye bijli sasti karne ka plan! 📌\nBusiness Recorder ke mutabiq Wafaqi Wazir-e-Tawanai Awais Leghari ne Monday ko Islamabad mein kaha ke hukumat 2 se 3 maah mein sanati (industrial) bijli ka tariff 9 US cents fi unit tak lana chahti hai. Is waqt yeh tariff taqreeban 11.7 cents fi unit hai, jo pehle 17 cents se zyada tha. Unhon ne bataya ke bijli taqseem karne wali companiyon (DISCOs) ka nuqsan Rs591 arab se kam ho kar Rs326 arab reh gaya hai, aur circular debt Rs1.6 trillion par aa gaya hai.\nKya sasti bijli se mulk mein naukriyan barhengi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Bijli #ElectricityTariff #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Sanati bijli ka tariff 2-3 maah mein 9 cents fi unit karne ka hadaf",
+ "publish": {
+  "slot": "2026-12-07T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
