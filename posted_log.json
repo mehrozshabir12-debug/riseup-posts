@@ -19622,5 +19622,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T21:00:00+05:00",
+  "request_id": "2026-12-07-pmd-rain-snow-dec-10-11",
+  "layout": "bold",
+  "headline": "The PMD forecasts rain, wind and snowfall over the hills in upper and central Pakistan on December 10 and 11 as a westerly wave enters northern Balochistan on December 9.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/rain-snowfall-over-hills-expected-in-upper-central-parts-of-country-from-dec-10-11/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/rain-snowfall-over-hills-expected-in-upper-central-parts-of-country-from-dec-10-11/",
+    "published_at": "2026-12-07T17:42:41+05:00"
+   },
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049661/rain-snow-expected-in-countrys-upper-central-parts-on-dec-10-and-11-met-office",
+    "published_at": "2026-12-07T18:05:52+05:00"
+   }
+  ],
+  "published": "2026-12-07T17:42:41+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 194950652,
+  "image": "posts/2026-12-07-pmd-rain-snow-dec-10-11.jpg",
+  "story": "posts/2026-12-07-pmd-rain-snow-dec-10-11-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 21:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
