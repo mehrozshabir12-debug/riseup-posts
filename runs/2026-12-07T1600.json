@@ -1,1 +1,34 @@
-{"slot": "2026-12-07T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T15:46:10+05:00"}
+{
+ "slot": "2026-12-07T16:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T15:46:10+05:00",
+ "run_finished_pkt": "2026-12-07T15:53:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Power Minister Awais Leghari said Pakistan aims to cut the industrial electricity tariff from about 11.7 US cents to 9 cents per unit within two to three months.",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40452446/pakistan-targets-industrial-power-tariff-cut-to-9-cents-within-three-months-says-leghari", "published_at": "2026-12-07T14:34:50+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-07-industrial-power-tariff-9-cents",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-industrial-power-tariff-9-cents.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "5d42a240-b272-4c44-838f-22fab8d7d73d", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 457530973, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=786476955307100886", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 457530992, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8048522639937418660", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "counts_riseup_day": {"news_including_this": 4, "tiktok_including_this": 4},
+ "stages": {
+  "metricool_read": "6h windows 2026-12-05T15:00..2026-12-08T04:00 all succeeded; 15:00-17:00 empty, no post at 16:00",
+  "previous_slot_check": "14:07 gold feed (FB/IG/TikTok) + 14:12 story (FB/IG) all PUBLISHED",
+  "news_search": "Business Recorder industrial power tariff story 14:34 PKT (within 2h of T); not covered in last 48h (power/tariff topic new). Arab News 13:55 same story.",
+  "verification": "single approved outlet Business Recorder, article:published_time 2026-12-07T14:34:50+05:00; 9 cents, 11.7 cents, >17 cents, Rs591bn->Rs326bn DISCO losses, circular debt Rs1.6tr checked (also matches Arab News)",
+  "image": "Runway nano-banana-2-lite, 1 image, textile factory looms with anonymous workers, no text/logos/public figures",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors/warnings); card compared with 2026-11-13 Ivanhoe card: same layout; payloads scheduled exactly as returned (feed 16:00, story 16:05), no reel/music"
+ },
+ "skipped_candidates": [
+  {"headline": "Reko Diq hostage crisis / RAW accusation", "reason": "violence/terror, accusation politics"},
+  {"headline": "UN monitors: Afghan Taliban arming TTP", "reason": "militancy/security, sensitive"},
+  {"headline": "Tank police compound drone attack", "reason": "violence"}
+ ],
+ "errors": []
+}
