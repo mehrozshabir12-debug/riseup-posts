@@ -1,1 +1,80 @@
-{"slot": "2026-12-07T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T18:46:48+05:00"}
+{
+ "slot": "2026-12-07T19:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T18:46:48+05:00",
+ "run_finished_pkt": "2026-12-07T18:56:22+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan U19 beat England U19 by five wickets in the second Youth ODI at Rawalpindi on Monday, with captain Farhan Yousaf scoring an unbeaten 101, to take a 1-0 series lead.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/sports/farhans-yousafs-unbeaten-knock-helps-pakistan-u19-to-five-wicket-win/",
+    "published_at": "2026-12-07T18:07:26+05:00"
+   },
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694158-pakistan-u19-book-victory-against-england-after-farhan-yousufs-impressive-century",
+    "published_at": "2026-12-07T16:45:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-07-pak-u19-beat-england-2nd-odi",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pak-u19-beat-england-2nd-odi.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (star emblem on shirt, tiny unreadable marks on bat/glove; generic player, no readable text)",
+   "runway_task": "e1ae06f1-5269-4df0-b676-78a462999240",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457786042,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3163084347819180733",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457786063,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5909877497013683807",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 6,
+  "tiktok_including_this": 5
+ },
+ "stages": {
+  "metricool_read": "windows 2026-12-05T18:00..2026-12-08T07:00 all succeeded; 18:00-20:00 had only 18:02 feed + 18:07 story, no post at 19:00",
+  "previous_slot_check": "18:02 feed (FB/IG/TikTok) + 18:07 story (FB/IG) all PUBLISHED",
+  "news_search": "Pakistan U19 beat England U19 by 5 wickets in 2nd Youth ODI (Geo 16:45, APP 18:07 PKT); 5 Dec post covered only the rained-off 1st match, so this is a new development",
+  "verification": "APP article:published_time 2026-12-07T18:07:26+05:00, Geo 16:45 PKT; Farhan Yousaf 101* off 86, England 210-8 in 45 overs, Hammad Aziz 3-23, Pakistan 213-5 in 37.1 overs, 1-0 lead, 3rd match Wed 9 Dec same venue checked against APP (Geo agrees)",
+  "image": "Runway nano-banana-2-lite, 1 image, batsman celebrating in stadium, anonymous, no readable text",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors); card compared with 2026-11-13 Ivanhoe card: same layout; payloads scheduled exactly as returned (feed 19:01 FB+IG, story 19:06 FB+IG); pipeline skipped TikTok (pacing: 5 allowed by 19:00); no reel/music"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan discusses Reko Diq mine attack with Canadian, EU envoys",
+   "reason": "violence/terror, accusation politics"
+  },
+  {
+   "headline": "SIFC and COMSTECH explore research-led investment",
+   "reason": "less relevant to ordinary people than cricket win"
+  },
+  {
+   "headline": "Pakistan hopes new UN leadership restores confidence in multilateral diplomacy",
+   "reason": "low public interest"
+  }
+ ],
+ "errors": []
+}
