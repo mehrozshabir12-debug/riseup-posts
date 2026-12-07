@@ -19319,5 +19319,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T10:00:00+05:00",
+  "request_id": "2026-12-07-lahore-masters-hockey-tournament",
+  "layout": "bold",
+  "headline": "The four-nation Masters Hockey Tournament, featuring two Pakistan teams, Belgium, Australia and Oman, begins on Monday, December 7, at the National Hockey Stadium in Lahore and runs until December 14, opening with Pakistan vs Belgium (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/pakistan-to-host-four-nation-hockey-tournament-featuring-oman-australia-from-today-3009209",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/pakistan-to-host-four-nation-hockey-tournament-featuring-oman-australia-from-today-3009209",
+    "published_at": "2026-12-07T08:27:19+05:00"
+   }
+  ],
+  "published": "2026-12-07T08:27:19+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 66985657,
+  "image": "posts/2026-12-07-lahore-masters-hockey-tournament.jpg",
+  "story": "posts/2026-12-07-lahore-masters-hockey-tournament-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
