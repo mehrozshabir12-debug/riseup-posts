@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-it-minister-gitex-global-2026-dubai",
+ "revision": 1,
+ "request": "requests/2026-12-07-it-minister-gitex-global-2026-dubai.json",
+ "type": "news",
+ "headline": "IT Minister Shaza Fatima Khawaja has arrived in Dubai to represent Pakistan at GITEX Global 2026 (December 7-11) to attract tech investors, after IT exports hit a record $4.6 billion in fiscal 2025-26 (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-07T12:00:00+05:00",
+ "target_slot": "2026-12-07T12:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-it-minister-gitex-global-2026-dubai.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-it-minister-gitex-global-2026-dubai-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-07-it-minister-gitex-global-2026-dubai.jpg",
+  "story": "posts/2026-12-07-it-minister-gitex-global-2026-dubai-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 171291500,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan takes its tech to GITEX Global 2026 in Dubai! 💻\nAccording to Arab News, IT Minister Shaza Fatima Khawaja has arrived in Dubai to represent Pakistan at the GITEX Global 2026 tech summit and exhibition, running from December 7 to 11. The ministry said she will showcase Pakistan's AI and digital public infrastructure and meet global tech leaders and investors, with the aim of attracting investment in Pakistan's IT sector. Several Pakistani tech companies are also showing their products. Pakistan's IT exports reached a record $4.6 billion in fiscal 2025-26, up 20.5% from $3.81 billion a year earlier.\nCan Pakistan's IT sector become the country's biggest export? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GITEX2026 #PakistanIT #Dubai #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-it-minister-gitex-global-2026-dubai.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan showcases its tech at GITEX Global 2026 in Dubai, IT exports at record $4.6bn",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-it-minister-gitex-global-2026-dubai-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-07T11:53:04+05:00"
+}

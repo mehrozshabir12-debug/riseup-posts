@@ -19362,5 +19362,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T12:00:00+05:00",
+  "request_id": "2026-12-07-it-minister-gitex-global-2026-dubai",
+  "layout": "bold",
+  "headline": "IT Minister Shaza Fatima Khawaja has arrived in Dubai to represent Pakistan at GITEX Global 2026 (December 7-11) to attract tech investors, after IT exports hit a record $4.6 billion in fiscal 2025-26 (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/it-minister-in-dubai-to-highlight-pakistans-tech-potential-at-gitex-global-2026-summit-3009215",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/it-minister-in-dubai-to-highlight-pakistans-tech-potential-at-gitex-global-2026-summit-3009215",
+    "published_at": "2026-12-07T11:15:05+05:00"
+   }
+  ],
+  "published": "2026-12-07T11:15:05+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 171291500,
+  "image": "posts/2026-12-07-it-minister-gitex-global-2026-dubai.jpg",
+  "story": "posts/2026-12-07-it-minister-gitex-global-2026-dubai-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
