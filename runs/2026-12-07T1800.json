@@ -1,1 +1,78 @@
-{"slot": "2026-12-07T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T17:46:17+05:00"}
+{
+ "slot": "2026-12-07T18:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T17:46:17+05:00",
+ "run_finished_pkt": "2026-12-07T17:57:12+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's National Institute of Health said on Monday that no case of the COVID-19 variant Perijove (PJ.2.1) has been detected in the country so far.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-no-case-of-covid-19-variant-perijove-detected-so-far-3009242",
+    "published_at": "2026-12-07T16:01:13+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-07-nih-no-perijove-covid-case",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-nih-no-perijove-covid-case.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (tiny unreadable brand mark on microscope; retry not used, one image per post)",
+   "runway_task": "5568d773-8812-41f8-b4e2-191ee74824a8",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457695373,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4634745137122853681",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457695446,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8753082861280736382",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 5,
+  "tiktok_including_this": 5
+ },
+ "stages": {
+  "metricool_read": "windows 2026-12-05T17:00..2026-12-08T06:00 all succeeded; 17:00-19:00 empty, no post at 18:00",
+  "previous_slot_check": "16:00 feed (FB/IG/TikTok) + 16:05 story (FB/IG) all PUBLISHED",
+  "news_search": "Arab News NIH Perijove story 16:01 PKT (within 2h of T); no Covid/Perijove post in last 48h",
+  "verification": "single approved outlet Arab News, article:published_time 2026-12-07T11:01:13Z (16:01 PKT); NIH, Dr Mumtaz Ali Khan, PJ.2.1, WHO low risk, variant under monitoring last month, 18 countries by Nov 8 checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, lab technician with test tubes, anonymous people, no public figures",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors/warnings); card compared with 2026-11-13 Ivanhoe card: same layout; payloads scheduled as returned except time 18:01->18:02 / 18:06->18:07 to keep the 5-minute minimum from NOW (17:56); no reel/music"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Hoechst Pakistan to buy Sante for Rs12.45bn (Business Recorder 15:53)",
+   "reason": "less relevant to ordinary people than health story"
+  },
+  {
+   "headline": "Reko Diq mine attack / RAW accusation",
+   "reason": "violence/terror, accusation politics"
+  },
+  {
+   "headline": "Court extends block on expulsion of Afghan medical students",
+   "reason": "sensitive/legal, less broad interest"
+  }
+ ],
+ "errors": [
+  "Runway retry for image (to avoid tiny microscope brand text) was denied by permission classifier; first image used"
+ ]
+}
