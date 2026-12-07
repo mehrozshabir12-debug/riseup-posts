@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-07-petrol-up-rs2-rs315-dec-8",
+ "type": "news",
+ "headline": "OGRA raised the petrol price by Rs2 to Rs315 per litre for Tuesday, December 8, 2026, while keeping high speed diesel unchanged at Rs341 per litre.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452476/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged",
+   "published_at": "2026-12-07T22:17:52+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5eb48077-21b5-4a61-a66f-f9f126a04e42/d068c78c-7ded-4cb2-a7f6-337c3df6f6b4/Realistic_news_photo_at_night_of_a_busy_petrol_station_in_a_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWVhYjIxODgwNzFlMGQxYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjgwNTc2OH0.1DWqRmlUiM5_aqIaCHZS5doxKyp1N7_wZVfhjeEEor8",
+  "head1": "Petrol Ki Qeemat",
+  "head2_hl": "Rs315",
+  "head2": "Fi Litre",
+  "kicker": "OGRA Ne Rs2 Barha Diye",
+  "desc": "Diesel Rs341 par barqarar, nayi qeemat 8 December ke liye",
+  "source": "Business Recorder",
+  "date": "07 DEC 2026"
+ },
+ "caption": "Petrol Rs2 mehnga, nayi qeemat Rs315 fi litre! ⛽\nBusiness Recorder ke mutabiq OGRA ne Monday ko petrol ki qeemat Rs2 barha kar Rs313 se Rs315 fi litre kar di hai. High Speed Diesel ki qeemat Rs341 fi litre par barqarar rakhi gayi hai. Nayi qeematein Tuesday, 8 December 2026 ke liye lagu hongi.\nPetrol mehnga hone se aap ka kharcha kitna barhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #OGRA #PakistanNews #Pakistan",
+ "tiktok_title": "Petrol Rs2 mehnga, nayi qeemat Rs315 fi litre, diesel Rs341 par barqarar",
+ "publish": {
+  "slot": "2026-12-07T23:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
