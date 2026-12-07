@@ -1,1 +1,81 @@
-{"slot": "2026-12-07T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T21:46:33+05:00"}
+{
+ "slot": "2026-12-07T22:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T21:46:33+05:00",
+ "run_finished_pkt": "2026-12-07T21:56:02+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The PTA announced scheduled maintenance of the TW1 international submarine cable system from December 8 to December 19, 2026, saying Transworld Associates has arranged additional capacity through alternative international links.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452466/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
+    "published_at": "2026-12-07T19:26:19+05:00"
+   },
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049670/pta-announces-maintenance-of-undersea-internet-cable-system-from-dec-8",
+    "published_at": "2026-12-07T20:00:04+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-07-pta-tw1-cable-maintenance-dec-8-19",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (cable ship deck, anonymous workers in orange suits from behind; no readable text)",
+   "runway_task": "5ec099e4-637b-4a50-a06c-94eb9151f15d",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 458072488,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4403248749492848784",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 458072515,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3736426375341454426",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 9,
+  "tiktok_news": 7
+ },
+ "stages": {
+  "metricool_read": "brand settings OK (FB/IG/TikTok connected); windows 2026-12-05T21:00..2026-12-08T10:00 all succeeded; 22:00 slot free (owner reel at 21:43 is a different topic)",
+  "previous_slot_check": "21:00 feed 457977707 (FB/IG) and 21:06 story 457977862 showed PUBLISHING at 21:47; no ERROR",
+  "news_search": "2h window: Reko Diq attack follow-ups (security/political), poverty 28.9% (Arab News 21:11, but figure first reported June 2026 - not fresh), Sindhi Culture Day arson cases (controversy), LHC Afghan students (skip). 3h window: PTA TW1 cable maintenance (Brecorder 19:26) chosen. Not a duplicate: Dec 1 post was the PEACE cable fault.",
+  "verification": "Business Recorder article read, published 2026-12-07T19:26:19+05:00; cable name, dates 8-19 Dec, Transworld extra capacity checked; Dawn 20:00:04 confirms",
+  "image": "Runway nano-banana-2-lite, 1 image, credits ~1655 left",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo, 22:01) and payloads.story (FB+IG STORY, 22:06) scheduled exactly as returned; card compared with posts/2026-12-07-pmd-rain-snow-dec-10-11.jpg - same approved design"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Poverty rate 28.9% (Ahsan Iqbal in NA)",
+   "reason": "figure first reported June 2026; not fresh"
+  },
+  {
+   "headline": "Reko Diq attack follow-ups",
+   "reason": "violence/security and political statements"
+  },
+  {
+   "headline": "Cases over arson/flag desecration at Sindhi Culture Day",
+   "reason": "controversy"
+  }
+ ],
+ "errors": []
+}
