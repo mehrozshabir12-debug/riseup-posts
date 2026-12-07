@@ -1,1 +1,76 @@
-{"slot": "2026-12-07T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T13:52:00+05:00"}
+{
+ "slot": "2026-12-07T14:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T13:52:00+05:00",
+ "run_finished_pkt": "2026-12-07T14:00:40+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gold price in Pakistan fell Rs2,600 per tola on Monday to Rs399,336; 10-gram gold fell Rs2,229 to Rs342,366 (APGJSA via Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452433/gold-price-drops-rs2600-per-tola-in-pakistan",
+    "published_at": "2026-12-07T12:52:10+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-07-gold-drops-rs2600-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-gold-drops-rs2600-tola.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "f73b859a-a9ca-453f-b95f-a765b4006361",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457395237,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2481135707711031470",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457395344,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2549896576344112977",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 3,
+  "tiktok_including_this": 3
+ },
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; 6h windows 2026-12-05T12:00..2026-12-08T02:00 all succeeded; no post at 14:00 (13:00-15:00 empty)",
+  "previous_slot_check": "12:00 GITEX feed (FB/IG/TikTok) + 12:05 story (FB/IG) all PUBLISHED",
+  "news_search": "Business Recorder gold drop 12:52 PKT chosen (newest, within 2h, prices story). Gold post of 5 Dec was Saturday's rise; today's fall is a new development.",
+  "verification": "single approved outlet (Business Recorder), article:published_time 2026-12-07T12:52:10+05:00; Rs2,600/Rs399,336, Rs2,229/Rs342,366, $26/$3,768, Saturday Rs401,936 checked and arithmetic consistent. Silver figure not used (inconsistent with earlier report).",
+  "image": "Runway nano-banana-2-lite, 1 image, jeweller's scale with gold bangles, no text/logos/public figures",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors/warnings); card compared with 2026-11-13 Ivanhoe card: same layout. Workflow finished 13:59:56, so slot T-5 had passed: feed scheduled 14:07 and story 14:12 (NOW+5 rule, within T+15); payloads otherwise exactly as returned, no reel/music"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Anti-polio campaign from Dec 12 (Arab News 10:31)",
+   "reason": "older than gold story; still a candidate for a later slot"
+  },
+  {
+   "headline": "KSE-100 down ~4,800 points (BR 09:39 intraday)",
+   "reason": "intraday/older; tied to Reko Diq attack coverage"
+  },
+  {
+   "headline": "Reko Diq camp attack follow-ups",
+   "reason": "violence/terror, accusation politics"
+  }
+ ],
+ "errors": []
+}

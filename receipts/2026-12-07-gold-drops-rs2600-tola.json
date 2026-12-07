@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-07-gold-drops-rs2600-tola",
+ "scheduled": true,
+ "posts": {
+  "feed": {
+   "metricool_id": 457395237,
+   "uuid": "2481135707711031470",
+   "publication": "2026-12-07T14:07:00+05:00",
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "metricool_id": 457395344,
+   "uuid": "-2549896576344112977",
+   "publication": "2026-12-07T14:12:00+05:00",
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ }
+}
