@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-pta-tw1-cable-maintenance-dec-8-19",
+ "revision": 1,
+ "request": "requests/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.json",
+ "type": "news",
+ "headline": "The PTA announced scheduled maintenance of the TW1 international submarine cable system from December 8 to December 19, 2026, saying Transworld Associates has arranged additional capacity through alternative international links.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-07T22:01:00+05:00",
+ "target_slot": "2026-12-07T22:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg",
+  "story": "posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 793873191,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T22:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Internet cable ki maintenance 8 se 19 December tak! 🌐\nBusiness Recorder ke mutabiq Pakistan Telecommunication Authority (PTA) ne bataya hai ke TW1 international submarine (samandari) cable ki maintenance 8 December se 19 December 2026 tak hogi. PTA ke mutabiq Transworld Associates ne mutabadil international links ke zariye izafi capacity ka intezam kiya hai, taake internet service zyada se zyada chalti rahe. PTA operators ke sath mil kar maintenance ke poore dauran surat-e-haal par nazar rakhegi.\nKya aap ke ilaqe mein internet theek chal raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Internet #PTA #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PTA: TW1 internet cable ki maintenance 8 se 19 December tak",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T22:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-07T21:55:27+05:00"
+}

@@ -19669,5 +19669,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T22:00:00+05:00",
+  "request_id": "2026-12-07-pta-tw1-cable-maintenance-dec-8-19",
+  "layout": "bold",
+  "headline": "The PTA announced scheduled maintenance of the TW1 international submarine cable system from December 8 to December 19, 2026, saying Transworld Associates has arranged additional capacity through alternative international links.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452466/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452466/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
+    "published_at": "2026-12-07T19:26:19+05:00"
+   },
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049670/pta-announces-maintenance-of-undersea-internet-cable-system-from-dec-8",
+    "published_at": "2026-12-07T20:00:04+05:00"
+   }
+  ],
+  "published": "2026-12-07T19:26:19+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 793873191,
+  "image": "posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19.jpg",
+  "story": "posts/2026-12-07-pta-tw1-cable-maintenance-dec-8-19-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 22:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
