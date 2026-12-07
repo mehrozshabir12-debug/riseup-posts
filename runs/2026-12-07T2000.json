@@ -1,1 +1,85 @@
-{"slot": "2026-12-07T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-07T19:46:05+05:00"}
+{
+ "slot": "2026-12-07T20:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "run_started_pkt": "2026-12-07T19:46:05+05:00",
+ "run_finished_pkt": "2026-12-07T19:53:25+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The PSX benchmark KSE-100 index fell 1,953.65 points, or 1.12 percent, to close at 171,835.65 on Monday, 7 December 2026.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/business/psx-remains-bearish-sheds-over-1953-points/",
+    "published_at": "2026-12-07T17:23:48+05:00"
+   },
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452416/psx-kse-100-falls-over-1-as-reko-diq-attack-rattles-investors",
+    "published_at": "2026-12-07T18:45:53+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-07-psx-kse100-sheds-1953-points",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-psx-kse100-sheds-1953-points.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (anonymous traders at monitors with abstract red charts, no readable text)",
+   "runway_task": "ff8b8089-81c5-45a6-a3e2-b4bf2d2c9e1c",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 457874219,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2661150749143221274",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 457874245,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1155312451998793910",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_riseup_day": {
+  "news_including_this": 7,
+  "tiktok_including_this": 6
+ },
+ "stages": {
+  "metricool_read": "6h windows 2026-12-05T18:00..2026-12-08T08:00 all succeeded; no post at 20:00",
+  "previous_slot_check": "19:01 feed (FB/IG) + 19:06 story (FB/IG) all PUBLISHED",
+  "news_search": "Dawn/Tribune/Geo/Arab News/APP/BR searched; PSX close report (APP 17:23 PKT) chosen; no PSX post in last 48h",
+  "verification": "APP article:published_time 2026-12-07T17:23:48+05:00: close 171,835.65, -1,953.65 (-1.12%), prev 173,789.31, 494 traded/122 up/348 down/24 same; BR (modified 18:45 PKT) agrees and gives Reko Diq attack as reason",
+  "image": "Runway nano-banana-2-lite, 1 image, credits remaining 1667",
+  "publish": "GitHub workflow rendered approved card+story (awaiting_publish, no errors/warnings); card compared with 2026-11-13 Ivanhoe card: same layout; payloads scheduled exactly as returned (feed 20:00 FB+IG+TikTok, story 20:05 FB+IG)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Haripur bus crash, 2 killed",
+   "reason": "casualty story, less relevant"
+  },
+  {
+   "headline": "Karachi school ceiling plaster injures 4 children",
+   "reason": "story about minors"
+  },
+  {
+   "headline": "Reko Diq attack diplomacy/condolences",
+   "reason": "violence/terror, political"
+  },
+  {
+   "headline": "US, Pakistan to resume dialogue",
+   "reason": "print story, older than window"
+  }
+ ],
+ "errors": []
+}
