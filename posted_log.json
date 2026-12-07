@@ -19491,5 +19491,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07T18:00:00+05:00",
+  "request_id": "2026-12-07-nih-no-perijove-covid-case",
+  "layout": "bold",
+  "headline": "Pakistan's National Institute of Health said on Monday that no case of the COVID-19 variant Perijove (PJ.2.1) has been detected in the country so far.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-says-no-case-of-covid-19-variant-perijove-detected-so-far-3009242",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-no-case-of-covid-19-variant-perijove-detected-so-far-3009242",
+    "published_at": "2026-12-07T16:01:13+05:00"
+   }
+  ],
+  "published": "2026-12-07T16:01:13+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 570965065,
+  "image": "posts/2026-12-07-nih-no-perijove-covid-case.jpg",
+  "story": "posts/2026-12-07-nih-no-perijove-covid-case-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-07 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

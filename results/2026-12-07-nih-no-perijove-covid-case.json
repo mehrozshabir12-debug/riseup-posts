@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-nih-no-perijove-covid-case",
+ "revision": 1,
+ "request": "requests/2026-12-07-nih-no-perijove-covid-case.json",
+ "type": "news",
+ "headline": "Pakistan's National Institute of Health said on Monday that no case of the COVID-19 variant Perijove (PJ.2.1) has been detected in the country so far.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-07T18:01:00+05:00",
+ "target_slot": "2026-12-07T18:00:00+05:00",
+ "riseup_day": "2026-12-07",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-nih-no-perijove-covid-case.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-nih-no-perijove-covid-case-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-07-nih-no-perijove-covid-case.jpg",
+  "story": "posts/2026-12-07-nih-no-perijove-covid-case-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 570965065,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T18:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Naye Covid variant 'Perijove' ka Pakistan mein abhi tak koi case nahi! 📌\nArab News ke mutabiq National Institute of Health (NIH) ne Monday ko bataya ke Covid-19 ke naye variant Perijove (PJ.2.1) ka mulk mein ab tak koi case samne nahi aaya. NIH ke spokesperson Dr Mumtaz Ali Khan ne kaha ke hum halaat par nazar rakhe hue hain. Un ke mutabiq WHO ne is variant ko \"low risk\" qarar diya hai aur is ki koi sangeen alamaat nahi hain. WHO ne pichle maheene ise \"variant under monitoring\" qarar diya tha, aur 8 November tak yeh 18 mulkon mein mil chuka tha.\nKya aap ab bhi Covid se bachne ke liye ehtiyat karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Covid19 #Health #NIH #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-nih-no-perijove-covid-case.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Naye Covid variant Perijove ka Pakistan mein abhi tak koi case nahi: NIH",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-07T18:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-07-nih-no-perijove-covid-case-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-07T17:55:34+05:00"
+}
