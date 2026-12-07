@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-07-pta-tw1-cable-maintenance-dec-8-19",
+ "type": "news",
+ "headline": "The PTA announced scheduled maintenance of the TW1 international submarine cable system from December 8 to December 19, 2026, saying Transworld Associates has arranged additional capacity through alternative international links.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452466/pta-announces-tw1-submarine-cable-maintenance-from-december-8-to-19",
+   "published_at": "2026-12-07T19:26:19+05:00"
+  },
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2049670/pta-announces-maintenance-of-undersea-internet-cable-system-from-dec-8",
+   "published_at": "2026-12-07T20:00:04+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5ec099e4-637b-4a50-a06c-94eb9151f15d/ce03c55e-1351-42e5-a80f-a7df6d9e57d0/Realistic_news_photo_of_a_thick_black_undersea_fibre_optic_c.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYjk2MDZkYmViZWRlNWUzYyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjgyNDUxMH0.Pt_39eAbWREXCJcDfZ7IhqkYU8FMshS6UoZGXZ7obRw",
+  "head1": "TW1 Internet Cable",
+  "head2_hl": "8-19 Dec",
+  "head2": "Maintenance",
+  "kicker": "PTA Ka Elaan",
+  "desc": "Transworld ne mutabadil links se izafi capacity ka intezam kiya",
+  "source": "Business Recorder",
+  "date": "07 DEC 2026"
+ },
+ "caption": "Internet cable ki maintenance 8 se 19 December tak! 🌐\nBusiness Recorder ke mutabiq Pakistan Telecommunication Authority (PTA) ne bataya hai ke TW1 international submarine (samandari) cable ki maintenance 8 December se 19 December 2026 tak hogi. PTA ke mutabiq Transworld Associates ne mutabadil international links ke zariye izafi capacity ka intezam kiya hai, taake internet service zyada se zyada chalti rahe. PTA operators ke sath mil kar maintenance ke poore dauran surat-e-haal par nazar rakhegi.\nKya aap ke ilaqe mein internet theek chal raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Internet #PTA #PakistanNews #Pakistan",
+ "tiktok_title": "PTA: TW1 internet cable ki maintenance 8 se 19 December tak",
+ "publish": {
+  "slot": "2026-12-07T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
