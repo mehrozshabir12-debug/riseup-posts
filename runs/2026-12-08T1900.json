@@ -1,1 +1,82 @@
-{"slot": "2026-12-08T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T18:45:42+05:00"}
+{
+ "slot": "2026-12-08T19:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T18:45:42+05:00",
+ "run_finished_pkt": "2026-12-08T18:54:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "The PCB has approved additional direct player signings for the eight HBL PSL franchises ahead of PSL 12, reversing its earlier one-signing-per-team limit, Dawn reported.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
+    "published_at": "2026-12-08T15:12:56+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-psl12-additional-direct-signings",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psl12-additional-direct-signings.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459347026,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8939404728420315253",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459347044,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2899247507547078045",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T18:00..2026-12-09T07:00 all succeeded; 19:00 slot free (only 18:01 feed + 18:06 story in 18:00-20:00)",
+  "previous_slot_check": "18:01 feed 459273460 FB/IG/TikTok PUBLISHED; 18:06 story 459273486 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder, APP, The News. 2h window: only political/security items (KP governor's rule, Reko Diq). 3h window: BR rupee intraday close +Re0.01 (16:35) rejected as negligible and market news already covered at 18:00. 4h window: Dawn PSL 12 additional direct signings (15:12) chosen. Previous PSL post (Oct) was about the original window; this is a new decision.",
+  "verification": "Dawn article read: published/modified 2026-12-08T15:12:56+05:00; PCB approved additional direct signings for 8 franchises at Monday late-night meeting chaired by Mohsin Naqvi; original window Oct 23-Nov 23 allowed one overseas marquee player; number of extra signings not yet announced; PSL 12 March 18-May 2; auction Jan 23.",
+  "image": "Runway nano-banana-2-lite 4:3, task d10b9755-8eaa-4c93-9a87-79d78242b43f, 1 attempt, empty floodlit stadium, no text/logos/public figures, credits remaining ~1631",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Feed FB+IG POST 19:00, Story FB+IG 19:05 as returned by pipeline. TikTok skipped by pipeline pacing (5 TikTok so far, allowed 5 by 19:00). No reel, no music. Caption Roman Urdu (cricket story, language mix)."
+ },
+ "counts": {
+  "news_today_including_this": 6,
+  "news_cap": 10,
+  "tiktok_today_including_this": 5
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Rupee closes at 276.31, up Re0.01 (Business Recorder 16:35)",
+   "reason": "negligible move; market news already posted at 18:00"
+  },
+  {
+   "headline": "Parliament approves extension of governor's rule in KP",
+   "reason": "political"
+  },
+  {
+   "headline": "Reko Diq attack follow-ups / strike in Afghanistan",
+   "reason": "violence/security"
+  },
+  {
+   "headline": "Pakistan hikes petrol prices (Arab News)",
+   "reason": "duplicate of 7 Dec 23:00 post"
+  },
+  {
+   "headline": "Indus Waters Treaty at UN conference",
+   "reason": "India-Pakistan dispute, sensitive"
+  }
+ ],
+ "errors": []
+}
