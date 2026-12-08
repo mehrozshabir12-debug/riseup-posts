@@ -1,1 +1,82 @@
-{"slot": "2026-12-08T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T20:45:54+05:00"}
+{
+ "slot": "2026-12-08T21:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T20:45:54+05:00",
+ "run_finished_pkt": "2026-12-08T20:53:18+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Fourth seed Noor Zaman beat compatriot Muhammad Asim Khan 3-1 in the quarter-finals of the Sindh Open International Squash Championship in Karachi on Tuesday to reach the semi-finals, Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644559/noor-zaman-reaches-sindh-open-semi-finals",
+    "published_at": "2026-12-08T17:05:46+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-noor-zaman-sindh-open-semis",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-noor-zaman-sindh-open-semis.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459517959,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5159128832401297103",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459517999,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6005003682842262774",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T20:00..2026-12-09T09:00 all succeeded; 21:00 slot free (only 20:00 feed + 20:05 story in 20:00-22:00)",
+  "previous_slot_check": "20:00 feed 459429353 FB/IG/TikTok PUBLISHED; 20:05 story 459429381 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder, APP, The News. 2h/3h windows: only political (KP governor's rule) and security/military (Reko Diq, Kurram) items - rejected. 4h window: Express Tribune Noor Zaman Sindh Open semi-final (17:05) chosen. Not posted on page in last 48h (was only a rejected candidate on 7 Dec 23:00 run, quarter-final stage).",
+  "verification": "Express Tribune article read: meta published 2026-12-08T12:05:46Z = 17:05:46 PKT, by Zubair Nazeer Khan. Fourth seed Noor Zaman (world No 28) beat Muhammad Asim Khan (No 67) 3-1 (11-8, 11-9, 11-13, 11-1) in 64 min at Defence Authority Creek Club, Karachi; prize fund $142,000; grandson of Qamar Zaman; aims to win title.",
+  "image": "Runway nano-banana-2-lite 4:3, task cec21e15-a269-49bb-bcc7-27fa6652aee1, 1 attempt, glass-back squash court with two anonymous players, no text/logos/public figures, credits remaining ~1623",
+  "publish": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, all text correct. Feed FB+IG POST 21:00, Story FB+IG 21:05 exactly as payloads returned. Pipeline skipped TikTok (warning: 6 TikTok posts, allowed by 21:00 = 6). No reel, no music. Caption Roman Urdu (sports story, language mix)."
+ },
+ "counts": {
+  "news_today_including_this": 8,
+  "news_cap": 10,
+  "tiktok_today_including_this": 6
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Parliament approves two-month extension of governor's rule in KP",
+   "reason": "political/contentious"
+  },
+  {
+   "headline": "Pakistan says it killed dozens in Afghanistan after Barrick/Reko Diq mine attack",
+   "reason": "military/violence"
+  },
+  {
+   "headline": "Four soldiers martyred, 11 terrorists killed in Kurram (ISPR)",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Pakistan to spotlight Indus Waters Treaty at UN water conference (Arab News 16:07)",
+   "reason": "India-Pakistan dispute angle, hashtag risk; older than chosen story"
+  },
+  {
+   "headline": "Hemani Group investing $500,000 in machinery (Arab News 08:34)",
+   "reason": "older than 8h"
+  }
+ ],
+ "errors": []
+}
