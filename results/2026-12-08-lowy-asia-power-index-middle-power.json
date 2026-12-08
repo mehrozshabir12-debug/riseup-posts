@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-lowy-asia-power-index-middle-power",
+ "revision": 1,
+ "request": "requests/2026-12-08-lowy-asia-power-index-middle-power.json",
+ "type": "news",
+ "headline": "Pakistan ranked 16th in the Lowy Institute's 2026 Asia Power Index with a score just above the 15-point middle-power threshold, as its diplomatic influence score rose 2.8 points to 35.6, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T20:00:00+05:00",
+ "target_slot": "2026-12-08T20:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-lowy-asia-power-index-middle-power.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-lowy-asia-power-index-middle-power-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-lowy-asia-power-index-middle-power.jpg",
+  "story": "posts/2026-12-08-lowy-asia-power-index-middle-power-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 383542853,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan is now a middle power in Asia, says Lowy Institute! 📌\nAccording to Business Recorder, Pakistan ranked 16th in the Lowy Institute's 2026 Asia Power Index, with a score just above 15 points, the threshold for middle powers. Its overall score rose 0.6 points, placing it ahead of North Korea (17th) and behind the Philippines (15th). Pakistan's biggest gain came in diplomatic influence, where its score rose 2.8 points to 35.6. The report said Pakistan \"punched above its weight in 2026.\"\nCan Pakistan keep rising in the rankings? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Pakistan #AsiaPowerIndex #Diplomacy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-lowy-asia-power-index-middle-power.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan ranked 16th in Lowy Asia Power Index, now a middle power",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-lowy-asia-power-index-middle-power-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T19:52:17+05:00"
+}

@@ -20016,5 +20016,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T20:00:00+05:00",
+  "request_id": "2026-12-08-lowy-asia-power-index-middle-power",
+  "layout": "bold",
+  "headline": "Pakistan ranked 16th in the Lowy Institute's 2026 Asia Power Index with a score just above the 15-point middle-power threshold, as its diplomatic influence score rose 2.8 points to 35.6, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452628/pakistan-becomes-middle-power-in-2026-as-diplomatic-influence-improves-lowy",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452628/pakistan-becomes-middle-power-in-2026-as-diplomatic-influence-improves-lowy",
+    "published_at": "2026-12-08T16:04:40+05:00"
+   }
+  ],
+  "published": "2026-12-08T16:04:40+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 383542853,
+  "image": "posts/2026-12-08-lowy-asia-power-index-middle-power.jpg",
+  "story": "posts/2026-12-08-lowy-asia-power-index-middle-power-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
