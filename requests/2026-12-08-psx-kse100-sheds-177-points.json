@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-08-psx-kse100-sheds-177-points",
+ "type": "news",
+ "headline": "The KSE-100 index of the Pakistan Stock Exchange lost 177.74 points (0.10 percent) on Tuesday to close at 171,657.92 points, APP reported.",
+ "language": "English",
+ "sources": [
+  {"outlet": "APP", "url": "https://www.app.com.pk/business/psx-stays-bearish-sheds-177-points/", "published_at": "2026-12-08T16:35:55+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/bd464eac-82ff-458f-aae9-8189071e79cc/d5c03806-0cd3-437a-999d-b0a60c379a79/Realistic_news_photo_of_a_calm_financial_district_street_in_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTU3MmU4OTJlNjRhODY4OSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjgyMTkwNn0.GQMFAOgAqGinp9Jz-Kl7B-q7nL1sK01_EZx4NjRP30E",
+  "head1": "KSE-100 Slips",
+  "head2_hl": "177.74 Points",
+  "head2": "",
+  "kicker": "Index Closes At 171,657.92",
+  "desc": "225 companies gained while 246 declined on Tuesday",
+  "source": "APP",
+  "date": "08 DEC 2026"
+ },
+ "caption": "PSX stays in the red for a second day 📉\nAccording to APP, the KSE-100 index of the Pakistan Stock Exchange lost 177.74 points (0.10 percent) on Tuesday to close at 171,657.92 points, down from 171,835.65 in the previous session. Shares of 502 companies were traded: 225 gained, 246 declined and 31 stayed unchanged. Trading volume fell to 451.53 million shares worth Rs16.986 billion, compared with 480.45 million shares worth Rs27.638 billion a day earlier.\nWill the market bounce back this week? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #KSE100 #StockMarket #PakistanNews",
+ "tiktok_title": "PSX: KSE-100 sheds 177.74 points to close at 171,657.92",
+ "publish": {"slot": "2026-12-08T18:00:00+05:00", "networks": ["facebook", "instagram", "tiktok"], "stories": true, "dry_run": false},
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
