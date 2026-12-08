@@ -1,1 +1,75 @@
-{"slot": "2026-12-08T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T11:45:45+05:00"}
+{
+ "slot": "2026-12-08T12:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T11:45:45+05:00",
+ "run_finished_pkt": "2026-12-08T11:54:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan raised Rs130 billion ($471 million) through its first rupee-denominated, US dollar-settled international sovereign bond, a three-year instrument with a 12.50% coupon, the Finance Ministry said.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452584/pakistan-raises-rs130bn-through-inaugural-rupee-denominated-international-bond",
+    "published_at": "2026-12-08T10:30:49+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-rupee-international-bond-rs130bn",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-rupee-international-bond-rs130bn.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 458915770,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1201939111759659171",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 458915786,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8935142281142384614",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T11:00..2026-12-08T23:59 all succeeded; 12:00 slot free (no posts 11:00-13:00)",
+  "previous_slot_check": "No 11:00 slot (owner's 10-slot schedule). Last news 10:02 feed 458840859 FB/IG/TikTok PUBLISHED; 10:07 story 458840877 FB/IG PUBLISHED",
+  "news_search": "Searched Arab News, Business Recorder, APP, Dawn/Tribune/Geo. Picked BR rupee-denominated international bond (10:30 PKT, within 2h of slot).",
+  "verification": "Single approved outlet (Business Recorder, citing Finance Ministry statement) read; published 2026-12-08T10:30:49+05:00, updated 10:57:21; Rs130bn ($471m), 12.50% coupon, 3-year, issue 11 Dec 2026, maturity 11 Dec 2029, LSE ISM listing checked.",
+  "image": "Runway nano-banana-2-lite 4:3, task fe2bbabb-692d-46e7-95f4-455c2411de48, 1 attempt, credits remaining ~1647",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Feed FB+IG+TikTok POST 12:00, Story FB+IG 12:05."
+ },
+ "counts": {
+  "news_today_including_this": 2,
+  "news_cap": 10,
+  "tiktok_today_including_this": 2
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Lower Kohistan vehicle plunges into ravine, at least nine dead (Dawn)",
+   "reason": "Casualty figure still 'at least', tragedy story; bond story fresher and fully verified"
+  },
+  {
+   "headline": "KP governor's rule extension / joint session",
+   "reason": "Political, partisan angle"
+  },
+  {
+   "headline": "Reko Diq attack follow-ups (UNSC, parliament)",
+   "reason": "Security/attack story, older"
+  }
+ ],
+ "errors": []
+}
