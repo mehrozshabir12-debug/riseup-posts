@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-apple-pay-launches-pakistan",
+ "revision": 1,
+ "request": "requests/2026-12-08-apple-pay-launches-pakistan.json",
+ "type": "news",
+ "headline": "Apple Pay has launched in Pakistan, with Faysal Bank, Meezan Bank, JazzCash and United Bank Limited among the first to offer it, and IT Minister Shaza Fatima Khawaja welcomed the launch on X.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T14:00:00+05:00",
+ "target_slot": "2026-12-08T14:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-apple-pay-launches-pakistan.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-apple-pay-launches-pakistan-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-apple-pay-launches-pakistan.jpg",
+  "story": "posts/2026-12-08-apple-pay-launches-pakistan-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 469220793,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Apple Pay ab Pakistan mein bhi aa gaya! 📱\nBusiness Recorder ke mutabiq Apple Pay Pakistan mein launch ho gaya hai. Faysal Bank, Meezan Bank, JazzCash aur United Bank Limited (UBL) yeh sahulat dene wale pehle idaron mein shamil hain. IT Minister Shaza Fatima Khawaja ne X par is launch ka khair maqdam kiya aur likha: \"Welcome to Pakistan, Apple Pay!\"\nKya aap mobile se payment karna pasand karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ApplePay #DigitalPayments #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-apple-pay-launches-pakistan.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Apple Pay Pakistan mein launch, Meezan, Faysal, UBL aur JazzCash shamil",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-apple-pay-launches-pakistan-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T13:53:28+05:00"
+}

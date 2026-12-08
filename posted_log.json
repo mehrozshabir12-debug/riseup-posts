@@ -19845,5 +19845,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T14:00:00+05:00",
+  "request_id": "2026-12-08-apple-pay-launches-pakistan",
+  "layout": "bold",
+  "headline": "Apple Pay has launched in Pakistan, with Faysal Bank, Meezan Bank, JazzCash and United Bank Limited among the first to offer it, and IT Minister Shaza Fatima Khawaja welcomed the launch on X.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+    "published_at": "2026-12-08T11:57:08+05:00"
+   }
+  ],
+  "published": "2026-12-08T11:57:08+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 469220793,
+  "image": "posts/2026-12-08-apple-pay-launches-pakistan.jpg",
+  "story": "posts/2026-12-08-apple-pay-launches-pakistan-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
