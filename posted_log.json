@@ -20144,5 +20144,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T23:00:00+05:00",
+  "request_id": "2026-12-08-diesel-cut-rs4-petrol-unchanged",
+  "layout": "bold",
+  "headline": "OGRA cut the price of high-speed diesel by Rs4 to Rs337 per litre and kept petrol unchanged at Rs315 per litre, effective Wednesday, December 9, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452655/govt-keeps-petrol-price-unchanged-cuts-diesel-by-rs4-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452655/govt-keeps-petrol-price-unchanged-cuts-diesel-by-rs4-per-litre",
+    "published_at": "2026-12-08T22:37:44+05:00"
+   }
+  ],
+  "published": "2026-12-08T22:37:44+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 709870941,
+  "image": "posts/2026-12-08-diesel-cut-rs4-petrol-unchanged.jpg",
+  "story": "posts/2026-12-08-diesel-cut-rs4-petrol-unchanged-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
