@@ -1,1 +1,71 @@
-{"slot": "2026-12-08T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T09:51:27+05:00"}
+{
+ "slot": "2026-12-08T10:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T09:51:27+05:00",
+ "run_finished_pkt": "2026-12-08T09:57:30+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan's meat exports rose nearly 49 percent from $355.64 million in FY2021-22 to $529.97 million in FY2025-26, Commerce Minister Jam Kamal Khan told parliament.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-meat-exports-climb-to-530-million-as-gulf-markets-drive-demand-3009300",
+    "published_at": "2026-12-08T08:47:06+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-meat-exports-530-million",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-meat-exports-530-million.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 458840859,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2567714382608353425",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 458840877,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8830525375120521847",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T09:00..2026-12-08T22:00 all succeeded; 10:00 slot free (no posts 09:00-11:00)",
+  "previous_slot_check": "2026-12-07 23:00 feed 458164696 FB/IG PUBLISHED; 23:05 story 458164717 FB/IG PUBLISHED",
+  "news_search": "Searched approved outlets (BR, Dawn, Tribune, Geo, The News, Arab News, APP). Picked Arab News meat exports (08:47 PKT, within 2h). Only older meat story Oct 11 (different event).",
+  "verification": "Single approved outlet (Arab News) article read; meta published 2026-12-08T03:47:06Z = 08:47 PKT; figures $355.64m -> $529.97m, ~49%, minister Jam Kamal Khan, destination list checked.",
+  "image": "Runway nano-banana-2-lite 4:3, task c70e2048-5227-470f-9498-dc25f7958061, 1 attempt, credits remaining ~1651",
+  "publish": "Card checked vs posts/2026-12-07-petrol-up-rs2-rs315-dec-8.jpg: identical approved layout. Feed FB+IG+TikTok POST 10:02 (pipeline slot), Story FB+IG 10:07."
+ },
+ "counts": {
+  "news_today_including_this": 1,
+  "news_cap": 10,
+  "tiktok_today_including_this": 1
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Balochistan push to send skilled workers to Saudi Arabia (Arab News 09:00 PKT)",
+   "reason": "Meat exports story chosen as clearer, stronger figures; this one has conflicting 'this month'/'last week' wording"
+  },
+  {
+   "headline": "Reko Diq attack follow-ups",
+   "reason": "Security/attack story, older than chosen story and political attribution angle"
+  }
+ ],
+ "errors": []
+}
