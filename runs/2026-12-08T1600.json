@@ -1,1 +1,75 @@
-{"slot": "2026-12-08T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T15:45:57+05:00"}
+{
+ "slot": "2026-12-08T16:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T15:45:57+05:00",
+ "run_finished_pkt": "2026-12-08T15:55:04+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Gold price in Pakistan rose Rs1,200 per tola on Tuesday to Rs400,536, while 10-gram gold rose Rs1,029 to Rs343,395, according to APGJSA rates reported by Business Recorder.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452622/gold-price-increases-rs1200-per-tola-in-pakistan",
+    "published_at": "2026-12-08T15:15:21+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-gold-up-rs1200-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-gold-up-rs1200-tola.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459134236,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3899199616219132427",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459134258,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3656035232744190247",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T15:45..2026-12-09T03:45 all succeeded (6h windows); 16:00 slot free",
+  "previous_slot_check": "14:00 feed 459010588 FB/IG/TikTok PUBLISHED; 14:05 story 459010609 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Arab News, Business Recorder, Tribune, Geo, APP. Newest suitable: BR gold rate (15:15 PKT). Yesterday's gold post (Rs2,600 drop, 7 Dec) is a different day's rate; today's rise is a new development.",
+  "verification": "Business Recorder article read: meta published 2026-12-08T15:15:21+05:00; gold Rs400,536/tola (+Rs1,200), 10g Rs343,395 (+Rs1,029), silver Rs5,056 unchanged, international $3,780/oz (+$12), APGJSA.",
+  "image": "Runway nano-banana-2-lite 4:3, task e2dbbbcd-b238-4bd7-a80e-6e336c95be77, 1 attempt, no readable text/logos, credits remaining ~1639",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Feed FB+IG+TikTok POST 16:00, Story FB+IG 16:05. No reel, no music."
+ },
+ "counts": {
+  "news_today_including_this": 4,
+  "news_cap": 10,
+  "tiktok_today_including_this": 4
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack follow-ups / Afghan strike",
+   "reason": "violence/security, politically sensitive"
+  },
+  {
+   "headline": "Kohistan wedding van ravine accident",
+   "reason": "tragic casualty story; chose consumer news"
+  },
+  {
+   "headline": "Parliament joint sitting on KP governor's rule",
+   "reason": "political, outcome pending"
+  }
+ ],
+ "errors": []
+}
