@@ -1,1 +1,65 @@
-{"slot": "2026-12-08T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T22:46:00+05:00"}
+{
+ "slot": "2026-12-08T23:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T22:45:45+05:00",
+ "run_finished_pkt": "2026-12-08T22:53:12+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "OGRA cut the price of high-speed diesel by Rs4 to Rs337 per litre and kept petrol unchanged at Rs315 per litre, effective Wednesday, December 9, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452655/govt-keeps-petrol-price-unchanged-cuts-diesel-by-rs4-per-litre",
+    "published_at": "2026-12-08T22:37:44+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-diesel-cut-rs4-petrol-unchanged",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-diesel-cut-rs4-petrol-unchanged.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459690599,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2875412490258369389",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459690628,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2253748960791148095",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (FB/IG/TikTok connected, Asia/Karachi). Windows 2026-12-06T22:00..2026-12-09T11:00 all succeeded; 23:00 slot free (owner reels at 22:21 and 22:49 are not at 23:00). News feed posts this RiseUp day: 9 before this one (cap 10). TikTok today: 7 news + 2 owner reels = 9, so no TikTok (pipeline also skipped TikTok).",
+  "previous_slot_check": "22:00 feed 459608054 FB/IG/TikTok PUBLISHED; 22:05 story 459608080 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, Business Recorder, APP, Arab News. 2h window: Business Recorder OGRA diesel cut (22:37) chosen - prices matter most to ordinary people. Not a duplicate: 7 Dec 23:00 post was the earlier petrol +Rs2 review; this is a new price review.",
+  "verification": "Business Recorder article read: published 2026-12-08T22:37:44+05:00, updated 22:39:52 (BR Web Desk). OGRA press release Tuesday: HSD cut Rs4 to Rs337/litre, petrol unchanged Rs315/litre, effective Wednesday 9 December; previous review petrol +Rs2 to Rs315, diesel Rs341. (Article also says 'Tuesday, December 9' once - typo; Dec 9 is Wednesday, card says 9 December.)",
+  "image": "Runway nano-banana-2-lite 4:3, task 0b26767b-07b6-42ed-ad3b-7eb6298061f9, 1 attempt, night roadside fuel station with decorated truck, anonymous attendant from behind, no text/logos/public figures; credits remaining ~1611",
+  "publish": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, text correct. Feed FB+IG POST 23:00, Story FB+IG 23:05 exactly as payloads returned. No reel, no music, no TikTok (daily limit). Caption Roman Urdu (fuel prices)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Parliament extends governor's rule in KP / Reko Diq attack follow-ups",
+   "reason": "political / security-violence; less relevant to ordinary people and Reko Diq already covered"
+  },
+  {
+   "headline": "Nine killed as wedding van plunges into ravine in Lower Kohistan",
+   "reason": "casualty story, older; prices story preferred"
+  }
+ ],
+ "errors": []
+}
