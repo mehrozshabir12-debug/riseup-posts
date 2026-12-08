@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-gold-up-rs1200-tola",
+ "revision": 1,
+ "request": "requests/2026-12-08-gold-up-rs1200-tola.json",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose Rs1,200 per tola on Tuesday to Rs400,536, while 10-gram gold rose Rs1,029 to Rs343,395, according to APGJSA rates reported by Business Recorder.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T16:00:00+05:00",
+ "target_slot": "2026-12-08T16:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-gold-up-rs1200-tola.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-gold-up-rs1200-tola-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-gold-up-rs1200-tola.jpg",
+  "story": "posts/2026-12-08-gold-up-rs1200-tola-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 788166931,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sona phir Rs4 lakh se upar chala gaya! 📌\nBusiness Recorder ke mutabiq aaj Tuesday ko Pakistan mein sone ki qeemat Rs1,200 barh kar Rs400,536 fi tola ho gayi. 10 gram sona Rs1,029 mehnga ho kar Rs343,395 ka ho gaya. Chandi ki qeemat Rs5,056 fi tola par barqarar rahi. Aalmi market mein sona $12 barh kar $3,780 fi ounce ho gaya. Yeh rates All-Pakistan Gems and Jewellers Sarafa Association ne jari kiye.\nKya aap ke khayal mein sona aur mehnga hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #Sona #GoldRate #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-gold-up-rs1200-tola.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sona Rs1,200 mehnga, fi tola qeemat Rs400,536 ho gayi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-gold-up-rs1200-tola-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T15:54:19+05:00"
+}
