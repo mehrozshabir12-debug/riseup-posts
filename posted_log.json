@@ -19802,5 +19802,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T12:00:00+05:00",
+  "request_id": "2026-12-08-rupee-international-bond-rs130bn",
+  "layout": "bold",
+  "headline": "Pakistan raised Rs130 billion ($471 million) through its first rupee-denominated, US dollar-settled international sovereign bond, a three-year instrument with a 12.50% coupon, the Finance Ministry said.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452584/pakistan-raises-rs130bn-through-inaugural-rupee-denominated-international-bond",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452584/pakistan-raises-rs130bn-through-inaugural-rupee-denominated-international-bond",
+    "published_at": "2026-12-08T10:30:49+05:00"
+   }
+  ],
+  "published": "2026-12-08T10:30:49+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 184214244,
+  "image": "posts/2026-12-08-rupee-international-bond-rs130bn.jpg",
+  "story": "posts/2026-12-08-rupee-international-bond-rs130bn-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

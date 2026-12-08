@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-rupee-international-bond-rs130bn",
+ "revision": 1,
+ "request": "requests/2026-12-08-rupee-international-bond-rs130bn.json",
+ "type": "news",
+ "headline": "Pakistan raised Rs130 billion ($471 million) through its first rupee-denominated, US dollar-settled international sovereign bond, a three-year instrument with a 12.50% coupon, the Finance Ministry said.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T12:00:00+05:00",
+ "target_slot": "2026-12-08T12:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-rupee-international-bond-rs130bn.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-rupee-international-bond-rs130bn-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-rupee-international-bond-rs130bn.jpg",
+  "story": "posts/2026-12-08-rupee-international-bond-rs130bn-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 184214244,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan raises Rs130 billion through its first rupee bond abroad! 📌\nAccording to Business Recorder, the Finance Ministry said on Tuesday that Pakistan raised Rs130 billion ($471 million) through its first rupee-denominated, US dollar-settled international sovereign bond. The three-year bond carries a 12.50% coupon and is expected to be issued on 11 December 2026, maturing on 11 December 2029. Because the debt stays in rupees, the government says it reduces direct exchange-rate risk compared with dollar Eurobonds. The bonds will trade on the London Stock Exchange's International Securities Market.\nIs borrowing in rupees better for Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanEconomy #Bonds #Finance #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-rupee-international-bond-rs130bn.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan raises Rs130bn via first rupee-denominated international bond at 12.50%",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-rupee-international-bond-rs130bn-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T11:53:45+05:00"
+}
