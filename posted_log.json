@@ -19931,5 +19931,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T18:00:00+05:00",
+  "request_id": "2026-12-08-psx-kse100-sheds-177-points",
+  "layout": "bold",
+  "headline": "The KSE-100 index of the Pakistan Stock Exchange lost 177.74 points (0.10 percent) on Tuesday to close at 171,657.92 points, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/business/psx-stays-bearish-sheds-177-points/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/business/psx-stays-bearish-sheds-177-points/",
+    "published_at": "2026-12-08T16:35:55+05:00"
+   }
+  ],
+  "published": "2026-12-08T16:35:55+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 39492727,
+  "image": "posts/2026-12-08-psx-kse100-sheds-177-points.jpg",
+  "story": "posts/2026-12-08-psx-kse100-sheds-177-points-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
