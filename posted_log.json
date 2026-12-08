@@ -20059,5 +20059,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T21:00:00+05:00",
+  "request_id": "2026-12-08-noor-zaman-sindh-open-semis",
+  "layout": "bold",
+  "headline": "Fourth seed Noor Zaman beat compatriot Muhammad Asim Khan 3-1 in the quarter-finals of the Sindh Open International Squash Championship in Karachi on Tuesday to reach the semi-finals, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2644559/noor-zaman-reaches-sindh-open-semi-finals",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644559/noor-zaman-reaches-sindh-open-semi-finals",
+    "published_at": "2026-12-08T17:05:46+05:00"
+   }
+  ],
+  "published": "2026-12-08T17:05:46+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 278063992,
+  "image": "posts/2026-12-08-noor-zaman-sindh-open-semis.jpg",
+  "story": "posts/2026-12-08-noor-zaman-sindh-open-semis-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
