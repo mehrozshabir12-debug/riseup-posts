@@ -1,1 +1,79 @@
-{"slot": "2026-12-08T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T13:45:45+05:00"}
+{
+ "slot": "2026-12-08T14:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T13:45:45+05:00",
+ "run_finished_pkt": "2026-12-08T13:54:30+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "Apple Pay has launched in Pakistan, with Faysal Bank, Meezan Bank, JazzCash and United Bank Limited among the first to offer it, and IT Minister Shaza Fatima Khawaja welcomed the launch on X.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+    "published_at": "2026-12-08T11:57:08+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-apple-pay-launches-pakistan",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-apple-pay-launches-pakistan.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459010588,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3238497277490905567",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459010609,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8977607650031481474",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T13:45..2026-12-09T01:45 (6h each) plus 13:00-15:00 slot check all succeeded; 14:00 slot free",
+  "previous_slot_check": "12:00 feed 458915770 FB/IG/TikTok PUBLISHED; 12:05 story 458915786 FB/IG PUBLISHED",
+  "news_search": "Searched Business Recorder, Arab News, APP, Dawn/Tribune/Geo. Nothing suitable within 2h (12:00-14:00); 3h window: Apple Pay launch (BR 11:57 PKT, Tribune 12:01 PKT, first reports). Not a duplicate of last 48h.",
+  "verification": "Single approved outlet (Business Recorder) read: published 2026-12-08T11:57:08+05:00, updated 12:01:58; Faysal Bank, Meezan Bank, JazzCash, UBL among first; minister's X post 'Welcome to Pakistan, Apple Pay!'. Tribune (12:01 PKT) confirms launch announced by IT minister on 8 Dec.",
+  "image": "Runway nano-banana-2-lite 4:3, task 695eeeb3-6b37-47a3-8ed2-dd9b3130e9de, 1 attempt, no text/logos, credits remaining ~1643",
+  "publish": "Card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Feed FB+IG+TikTok POST 14:00, Story FB+IG 14:05."
+ },
+ "counts": {
+  "news_today_including_this": 3,
+  "news_cap": 10,
+  "tiktok_today_including_this": 3
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack follow-ups (UNSC, parliament, PM-Australia call)",
+   "reason": "violence/security story, politically sensitive; ongoing coverage"
+  },
+  {
+   "headline": "Kohistan wedding van falls into ravine, 9 dead",
+   "reason": "casualty figures varied between outlets (3 vs 6 injured); tragic story, chose consumer news"
+  },
+  {
+   "headline": "Basant notification (APP)",
+   "reason": "article dated 29 Dec 2025, old"
+  },
+  {
+   "headline": "Joint session of Parliament / KP governor's rule",
+   "reason": "political, outcome pending"
+  }
+ ],
+ "errors": []
+}
