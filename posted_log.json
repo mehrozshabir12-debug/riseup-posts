@@ -19974,5 +19974,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T19:00:00+05:00",
+  "request_id": "2026-12-08-psl12-additional-direct-signings",
+  "layout": "bold",
+  "headline": "The PCB has approved additional direct player signings for the eight HBL PSL franchises ahead of PSL 12, reversing its earlier one-signing-per-team limit, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
+    "published_at": "2026-12-08T15:12:56+05:00"
+   }
+  ],
+  "published": "2026-12-08T15:12:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 89266290,
+  "image": "posts/2026-12-08-psl12-additional-direct-signings.jpg",
+  "story": "posts/2026-12-08-psl12-additional-direct-signings-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

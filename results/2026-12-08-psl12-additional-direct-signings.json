@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-08-psl12-additional-direct-signings",
+ "revision": 1,
+ "request": "requests/2026-12-08-psl12-additional-direct-signings.json",
+ "type": "news",
+ "headline": "The PCB has approved additional direct player signings for the eight HBL PSL franchises ahead of PSL 12, reversing its earlier one-signing-per-team limit, Dawn reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-08; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-08T19:00:00+05:00",
+ "target_slot": "2026-12-08T19:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psl12-additional-direct-signings.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psl12-additional-direct-signings-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-psl12-additional-direct-signings.jpg",
+  "story": "posts/2026-12-08-psl12-additional-direct-signings-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 89266290,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PSL 12 se pehle franchises ke liye bari khabar! 🏏\nDawn ke mutabiq PCB ne HBL PSL 12 ke liye aathon franchises ko mazeed direct signings ki ijazat de di hai. Pehle har team sirf ek overseas marquee player direct sign kar sakti thi. Yeh faisla Monday raat PCB chairman Mohsin Naqvi ki sadarat mein franchises ke sath meeting mein hua. PCB ne abhi yeh nahi bataya ke har team kitne mazeed players sign kar sakegi. PSL 12, 18 March se 2 May tak khela jayega, aur player auction 23 January ko hoga.\nAap ki team ko kaunsa naya player sign karna chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSL12 #HBLPSL #Cricket #PakistanCricket",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psl12-additional-direct-signings.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psl12-additional-direct-signings-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T18:53:03+05:00"
+}
