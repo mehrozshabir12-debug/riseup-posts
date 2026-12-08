@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-08-apple-pay-launches-pakistan",
+ "type": "news",
+ "headline": "Apple Pay has launched in Pakistan, with Faysal Bank, Meezan Bank, JazzCash and United Bank Limited among the first to offer it, and IT Minister Shaza Fatima Khawaja welcomed the launch on X.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+   "published_at": "2026-12-08T11:57:08+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/695eeeb3-6b37-47a3-8ed2-dd9b3130e9de/09984a0d-d73c-4693-b008-f707bb7ab785/Realistic_news_photo_inside_a_busy_modern_shop_in_Lahore__Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzhiMzM0MjU3YTkxOTUzYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njg2NTE4OX0.zYH2Tq87VUCWG2iQAW8XTmcKA67vi4dx15IPPP69O3M",
+  "head1": "Apple Pay Ab",
+  "head2_hl": "Pakistan",
+  "head2": "Mein",
+  "kicker": "Mobile Se Payment Shuru",
+  "desc": "Faysal Bank, Meezan Bank, UBL aur JazzCash pehle shamil",
+  "source": "Business Recorder",
+  "date": "08 DEC 2026"
+ },
+ "caption": "Apple Pay ab Pakistan mein bhi aa gaya! 📱\nBusiness Recorder ke mutabiq Apple Pay Pakistan mein launch ho gaya hai. Faysal Bank, Meezan Bank, JazzCash aur United Bank Limited (UBL) yeh sahulat dene wale pehle idaron mein shamil hain. IT Minister Shaza Fatima Khawaja ne X par is launch ka khair maqdam kiya aur likha: \"Welcome to Pakistan, Apple Pay!\"\nKya aap mobile se payment karna pasand karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ApplePay #DigitalPayments #PakistanNews #Pakistan",
+ "tiktok_title": "Apple Pay Pakistan mein launch, Meezan, Faysal, UBL aur JazzCash shamil",
+ "publish": {
+  "slot": "2026-12-08T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
