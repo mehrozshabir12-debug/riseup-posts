@@ -1,1 +1,83 @@
-{"slot": "2026-12-08T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T21:45:54+05:00"}
+{
+ "slot": "2026-12-08T22:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T21:45:54+05:00",
+ "run_finished_pkt": "2026-12-08T21:55:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "Pakistan's Petroleum Minister Ali Pervaiz Malik and Saudi Assistant Minister of Energy Mohammed bin Abdulrahman Al-Ibrahim discussed crude oil and LPG supplies in a virtual meeting on Tuesday, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/saudi-arabia-pakistan-discuss-enhanced-cooperation-in-petroleum-supply-amid-regional-disruptions-3009359",
+    "published_at": "2026-12-08T19:53:16+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-saudi-pakistan-oil-lpg-supply-talks",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459608054,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3712415320949636900",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459608080,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4249768619211799631",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (FB/IG/TikTok connected, Asia/Karachi). Windows 2026-12-06T21:00..2026-12-09T10:00 all succeeded; 22:00 slot free.",
+  "previous_slot_check": "21:00 feed 459517959 FB/IG PUBLISHED; 21:05 story 459517999 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder, APP, The News. No suitable item within 2h (after 20:00). 3h window: Arab News Saudi-Pakistan oil/LPG supply talks (19:53) chosen. Not a duplicate in Metricool 48h or posted_log.",
+  "verification": "Arab News article read: published 2026-12-08T14:53:16Z = 19:53:16 PKT, by Naimat Khan. Minister Ali Pervaiz Malik, Saudi Asst Minister Eng. Mohammed bin Abdulrahman Al-Ibrahim, virtual meeting on crude oil and LPG; Saudi side sought help for Aramco retail investment; Aramco owns 40% of GO Petroleum; Secretary Hamed Yaqoob Sheikh: $20 million PDCs paid.",
+  "image": "Runway nano-banana-2-lite 4:3, task e03f42db-6656-4d74-a0da-925a91c0ffe8, 1 attempt, oil tanker at terminal with storage tanks, anonymous distant workers, no text/logos/public figures; credits remaining ~1619",
+  "publish": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, text correct. Feed FB+IG POST+TikTok 22:00, Story FB+IG 22:05 exactly as payloads returned. No reel, no music. Caption English (energy/policy story, language mix)."
+ },
+ "counts": {
+  "news_today_including_this": 9,
+  "news_cap": 10,
+  "tiktok_today_including_this": 7
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Parliament approves two-month extension of governor's rule in KP",
+   "reason": "political/contentious"
+  },
+  {
+   "headline": "Four soldiers martyred, 11 terrorists killed in Kurram (ISPR)",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Pakistan strike on militant site / Reko Diq attack follow-ups",
+   "reason": "military/violence"
+  },
+  {
+   "headline": "Nine killed as wedding party vehicle plunges into ravine in Lower Kohistan (Business Recorder)",
+   "reason": "tragedy/casualty story; energy-supply story preferred for ordinary readers in same window"
+  },
+  {
+   "headline": "Senator detained under MPO released / MQM-P protest",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
