@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-08-gold-up-rs1200-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose Rs1,200 per tola on Tuesday to Rs400,536, while 10-gram gold rose Rs1,029 to Rs343,395, according to APGJSA rates reported by Business Recorder.",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40452622/gold-price-increases-rs1200-per-tola-in-pakistan", "published_at": "2026-12-08T15:15:21+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/e2dbbbcd-b238-4bd7-a80e-6e336c95be77/a5e10189-2380-462e-83e7-43023026c87f/Realistic_news_photo_of_a_traditional_gold_jewellery_shop_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOGIwNDQ2MTc4Mjc0OTJmOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njg5MjMxMX0.x_6UcFTBR9T-V6y5a-aWy4hnyp2jqUC1H1aaBxtt4O4",
+  "head1": "Sona Phir Mehnga",
+  "head2_hl": "Rs1,200",
+  "head2": "Fi Tola",
+  "kicker": "Ab Rs400,536 Fi Tola",
+  "desc": "10 gram sona Rs1,029 mehnga ho kar Rs343,395 ka",
+  "source": "Business Recorder",
+  "date": "08 DEC 2026"
+ },
+ "caption": "Sona phir Rs4 lakh se upar chala gaya! 📌\nBusiness Recorder ke mutabiq aaj Tuesday ko Pakistan mein sone ki qeemat Rs1,200 barh kar Rs400,536 fi tola ho gayi. 10 gram sona Rs1,029 mehnga ho kar Rs343,395 ka ho gaya. Chandi ki qeemat Rs5,056 fi tola par barqarar rahi. Aalmi market mein sona $12 barh kar $3,780 fi ounce ho gaya. Yeh rates All-Pakistan Gems and Jewellers Sarafa Association ne jari kiye.\nKya aap ke khayal mein sona aur mehnga hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #Sona #GoldRate #PakistanNews",
+ "tiktok_title": "Sona Rs1,200 mehnga, fi tola qeemat Rs400,536 ho gayi",
+ "publish": {"slot": "2026-12-08T16:00:00+05:00", "networks": ["facebook", "instagram", "tiktok"], "stories": true, "dry_run": false},
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
