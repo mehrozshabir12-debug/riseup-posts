@@ -1,1 +1,79 @@
-{"slot": "2026-12-08T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T19:45:37+05:00"}
+{
+ "slot": "2026-12-08T20:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T19:45:37+05:00",
+ "run_finished_pkt": "2026-12-08T19:53:45+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Pakistan ranked 16th in the Lowy Institute's 2026 Asia Power Index with a score just above the 15-point middle-power threshold, as its diplomatic influence score rose 2.8 points to 35.6, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452628/pakistan-becomes-middle-power-in-2026-as-diplomatic-influence-improves-lowy",
+    "published_at": "2026-12-08T16:04:40+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-08-lowy-asia-power-index-middle-power",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-lowy-asia-power-index-middle-power.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 459429353,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3640506014094871538",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 459429381,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3374300432405478064",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T18:00..2026-12-09T08:00 all succeeded; 20:00 slot free (only 19:00 feed + 19:05 story in 19:00-21:00)",
+  "previous_slot_check": "19:00 feed 459347026 FB/IG PUBLISHED; 19:05 story 459347044 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder, APP, The News. 2h/3h windows: only security/military (Kurram operation, Reko Diq strike in Afghanistan) and political (KP governor's rule extension) items - rejected. 4h window: Business Recorder Lowy Asia Power Index (16:04) chosen. Not covered on page in last 48h.",
+  "verification": "Business Recorder article read: published/updated 2026-12-08T16:04:40+05:00 (BR Web Desk). Pakistan 16th in Lowy 2026 Asia Power Index, score just above 15 (middle-power threshold), +0.6 points; ahead of North Korea (17th), behind Philippines (15th); diplomatic influence +2.8 to 35.6; quote 'punched above its weight in 2026'.",
+  "image": "Runway nano-banana-2-lite 4:3, task 3e0f86be-ea3c-4952-ab44-ea979808bd17, 1 attempt, conference hall with small Pakistan desk flags, anonymous delegates from behind, no text/logos/public figures, credits remaining ~1627",
+  "publish": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, all text correct. Feed FB+IG POST+TikTok photo 20:00, Story FB+IG 20:05 exactly as payloads returned. No reel, no music. Caption English (international/policy story, language mix)."
+ },
+ "counts": {
+  "news_today_including_this": 7,
+  "news_cap": 10,
+  "tiktok_today_including_this": 6
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Parliament approves two-month extension of governor's rule in KP",
+   "reason": "political/contentious"
+  },
+  {
+   "headline": "4 soldiers martyred, 11 terrorists killed in Kurram (ISPR)",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Pakistan says it struck site in Afghanistan linked to Reko Diq attack",
+   "reason": "military/violence"
+  },
+  {
+   "headline": "Nine killed as wedding party vehicle plunges into ravine in Lower Kohistan (BR 14:11)",
+   "reason": "older (6h window) than chosen story; route details conflicting in source"
+  }
+ ],
+ "errors": []
+}

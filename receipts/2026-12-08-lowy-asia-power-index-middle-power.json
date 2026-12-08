@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-08-lowy-asia-power-index-middle-power",
+ "scheduled": true,
+ "posts": {
+  "feed": {
+   "metricool_id": 459429353,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   },
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3640506014094871538"
+  },
+  "story": {
+   "metricool_id": 459429381,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   },
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3374300432405478064"
+  }
+ }
+}
