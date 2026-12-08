@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-saudi-pakistan-oil-lpg-supply-talks",
+ "revision": 1,
+ "request": "requests/2026-12-08-saudi-pakistan-oil-lpg-supply-talks.json",
+ "type": "news",
+ "headline": "Pakistan's Petroleum Minister Ali Pervaiz Malik and Saudi Assistant Minister of Energy Mohammed bin Abdulrahman Al-Ibrahim discussed crude oil and LPG supplies in a virtual meeting on Tuesday, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T22:00:00+05:00",
+ "target_slot": "2026-12-08T22:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks.jpg",
+  "story": "posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 960375104,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Saudi Arabia and Pakistan discuss oil and LPG supplies! ⛽\nAccording to Arab News, Pakistan's Petroleum Minister Ali Pervaiz Malik held a virtual meeting on Tuesday with Saudi Assistant Minister of Energy for Oil & Gas Eng. Mohammed bin Abdulrahman Al-Ibrahim to discuss crude oil and LPG supplies. The ministry said Malik acknowledged Saudi Arabia's preferential supplies to Pakistan. The Saudi official sought Pakistan's help on operational matters for Aramco's retail business investment in Pakistan. Saudi Aramco owns 40% of GO Petroleum, and Petroleum Secretary Hamed Yaqoob Sheikh said $20 million in Price Differential Claims has already been paid to the company.\nWill this help keep fuel supplies steady in Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SaudiArabia #Petroleum #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Saudi Arabia and Pakistan discuss crude oil and LPG supplies in virtual meeting",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-saudi-pakistan-oil-lpg-supply-talks-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T21:54:05+05:00"
+}
