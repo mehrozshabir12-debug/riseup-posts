@@ -1,1 +1,35 @@
-{"slot": "2026-12-08T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-08T17:45:41+05:00"}
+{
+ "slot": "2026-12-08T18:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "run_started_pkt": "2026-12-08T17:45:41+05:00",
+ "run_finished_pkt": "2026-12-08T17:56:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {"headline": "The KSE-100 index of the Pakistan Stock Exchange lost 177.74 points (0.10 percent) on Tuesday to close at 171,657.92 points, APP reported.",
+  "sources": [{"outlet": "APP", "url": "https://www.app.com.pk/business/psx-stays-bearish-sheds-177-points/", "published_at": "2026-12-08T16:35:55+05:00"}]},
+ "request_id": "2026-12-08-psx-kse100-sheds-177-points",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-psx-kse100-sheds-177-points.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 459273460, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=324066329436572477", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 459273486, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8964222842704740050", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-06T17:45..2026-12-09T05:45 all succeeded; 18:00 slot free (no posts 17:00-19:00)",
+  "previous_slot_check": "16:00 feed 459134236 FB/IG/TikTok PUBLISHED; 16:05 story 459134258 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder, APP. Newest suitable: APP PSX close (16:35 PKT). Yesterday's PSX post (7 Dec, -1,953.65) was a different session; today's close is a new development.",
+  "verification": "APP article read: article:published_time 2026-12-08T16:35:55+05:00; KSE-100 171,657.92 (-177.74, -0.10%), prev 171,835.65, 451,534,566 shares, Rs16.986bn, 502 companies: 225 up, 246 down, 31 unchanged.",
+  "image": "Runway nano-banana-2-lite 4:3, task bd464eac-82ff-458f-aae9-8189071e79cc, 1 attempt, no text/logos/public figures, credits remaining ~1635",
+  "publish": "Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Feed FB+IG+TikTok POST 18:01 (pipeline time; run was at 17:55), Story FB+IG 18:06. No reel, no music. Caption English (language mix)."
+ },
+ "counts": {"news_today_including_this": 5, "news_cap": 10, "tiktok_today_including_this": 5},
+ "skipped_candidates": [
+  {"headline": "SIFC meets Chaman traders amid Afghan border closure (Arab News)", "reason": "no concrete measures; border/security-sensitive"},
+  {"headline": "Joint sitting on KP governor's rule extension", "reason": "political, outcome pending"},
+  {"headline": "Reko Diq attack operation / Hangu terror plot", "reason": "violence/security"},
+  {"headline": "Pakistan to raise Indus Waters Treaty at UN water conference", "reason": "India-Pakistan dispute, politically sensitive"}
+ ],
+ "errors": []
+}
