@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-meat-exports-530-million",
+ "revision": 1,
+ "request": "requests/2026-12-08-meat-exports-530-million.json",
+ "type": "news",
+ "headline": "Pakistan's meat exports rose nearly 49 percent from $355.64 million in FY2021-22 to $529.97 million in FY2025-26, Commerce Minister Jam Kamal Khan told parliament.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-08T10:02:00+05:00",
+ "target_slot": "2026-12-08T10:00:00+05:00",
+ "riseup_day": "2026-12-08",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-meat-exports-530-million.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-meat-exports-530-million-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-08-meat-exports-530-million.jpg",
+  "story": "posts/2026-12-08-meat-exports-530-million-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 834620895,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T10:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan's meat exports climb to $530 million! 📌\nAccording to Arab News, Commerce Minister Jam Kamal Khan told parliament on Monday that meat exports rose nearly 49% from $355.64 million in FY2021-22 to $529.97 million in FY2025-26. The main buyers include the UAE, Saudi Arabia, Kuwait, Qatar, Uzbekistan, Bahrain, China, Oman, Vietnam and Kazakhstan. Bovine meat is the largest share, followed by sheep and goat meat.\nCan halal meat become one of Pakistan's top exports? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #MeatExports #HalalMeat #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-meat-exports-530-million.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan's meat exports climb nearly 49% to $530 million in FY2025-26",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-08T10:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-08-meat-exports-530-million-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-08T09:56:48+05:00"
+}

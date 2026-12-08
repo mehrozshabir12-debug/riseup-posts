@@ -19759,5 +19759,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T10:00:00+05:00",
+  "request_id": "2026-12-08-meat-exports-530-million",
+  "layout": "bold",
+  "headline": "Pakistan's meat exports rose nearly 49 percent from $355.64 million in FY2021-22 to $529.97 million in FY2025-26, Commerce Minister Jam Kamal Khan told parliament.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistans-meat-exports-climb-to-530-million-as-gulf-markets-drive-demand-3009300",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-meat-exports-climb-to-530-million-as-gulf-markets-drive-demand-3009300",
+    "published_at": "2026-12-08T08:47:06+05:00"
+   }
+  ],
+  "published": "2026-12-08T08:47:06+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 834620895,
+  "image": "posts/2026-12-08-meat-exports-530-million.jpg",
+  "story": "posts/2026-12-08-meat-exports-530-million-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-08 10:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
