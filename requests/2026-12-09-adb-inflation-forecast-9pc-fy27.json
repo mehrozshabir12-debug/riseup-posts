@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-09-adb-inflation-forecast-9pc-fy27",
+ "type": "news",
+ "headline": "The Asian Development Bank has raised its inflation forecast for Pakistan for fiscal year 2027 to 9% from 8.3% in September, citing elevated domestic price pressures and higher international energy prices, while keeping its growth projection at 3.7%, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452798/adb-sees-pakistan-inflation-rising-to-9-in-fy27-growth-at-37",
+   "published_at": "2026-12-09T12:45:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/591c9784-c1d6-4226-ab4e-df772812295e/0e02f2aa-a7cd-41d8-b457-9f43a54b0c57/Realistic_news_photograph_of_a_busy_local_grocery_and_vegeta.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDU3ZGJkNjNjNTdiMjUyMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjkzNjI5MX0.GN2yBcQsQWSHGvMpymt8M2klCg7CoJRbcjesAo5Q838",
+  "head1": "Mehngai Barhne Ka",
+  "head2_hl": "9%",
+  "head2": "Andaza",
+  "kicker": "ADB Ki Nayi Report",
+  "desc": "ADB ne FY27 ke liye mehngai ka andaza 8.3% se barhaya",
+  "source": "Business Recorder",
+  "date": "09 DEC 2026"
+ },
+ "caption": "Mehngai aur barh sakti hai, ADB ka naya andaza 9%! 📌\nBusiness Recorder ke mutabiq Asian Development Bank (ADB) ne maali saal 2027 (FY27) ke liye Pakistan mein mehngai ka andaza 8.3% se barha kar 9% kar diya hai. ADB ke mutabiq is ki wajah mulk mein qeematon ka musalsal dabao aur aalmi market mein energy ki zyada qeematein hain. Pakistan ki maeeshat ki growth ka andaza 3.7% par barqarar rakha gaya hai. Yeh andaze ADB ki December ki report mein Wednesday ko jari kiye gaye.\nKya aap ke ghar ka kharcha pichle saal se zyada ho gaya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #PakistanEconomy #PakistanNews",
+ "tiktok_title": "ADB ka andaza: Pakistan mein mehngai FY27 mein 9% tak ja sakti hai",
+ "publish": {
+  "slot": "2026-12-09T14:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
