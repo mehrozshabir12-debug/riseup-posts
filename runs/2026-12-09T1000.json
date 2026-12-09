@@ -1,1 +1,70 @@
-{"slot": "2026-12-09T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T09:46:16+05:00"}
+{
+ "slot": "2026-12-09T10:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T09:46:16+05:00",
+ "run_finished_pkt": "2026-12-09T09:53:31+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Dubai-based Mashreq Bank has launched a dedicated account-opening process for non-resident Pakistanis in the UAE, its global chief of digital Corey Neil Thompson told Arab News, as Pakistan expects $9 billion in worker remittances from the UAE by June next year.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/mashreq-launches-new-account-opening-process-for-pakistanis-in-uae-3009412",
+    "published_at": "2026-12-09T08:49:13+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-mashreq-uae-pakistanis-account-process",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-mashreq-uae-pakistanis-account-process.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 460319538,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7209117289980185910",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 460319552,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9016493183902793404",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blog 7305396, Asia/Karachi, FB/IG/TikTok connected). getScheduledPosts windows 2026-12-07T09:45..2026-12-09T22:00 all succeeded. 10:00 slot free. News posts this RiseUp day before this: 0 (cap 10); TikTok today: 0.",
+  "previous_slot_check": "23:00 feed 459690599 FB/IG PUBLISHED; 23:05 story 459690628 FB/IG PUBLISHED. Owner reels 23:20 and 23:50 PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, APP, Business Recorder, Arab News. 2h window: Arab News Mashreq/overseas Pakistanis (08:49 PKT) chosen. Not a duplicate of last 48h (Apple Pay, rupee bond, gold, PSX etc. are different events).",
+  "verification": "Arab News article read (byline Ismail Dilawar), published 2026-12-09T03:49:13Z = 08:49 PKT, modified 08:51. Facts: dedicated account-opening process for non-resident Pakistanis in UAE; Corey Neil Thompson, global chief of digital, Tuesday interview at The Future Summit Karachi; $9bn UAE remittances expected by June next year; Jul-Oct inflows +14% to $14.8bn (SBP), UAE $3.05bn.",
+  "image": "Runway nano-banana-2-lite 4:3, task c0f22a47-062b-491d-bf56-b24f4b5306f8, 1 attempt; anonymous man at bank desk with Dubai skyline, no readable text/logos/public figures; credits ~1607 after.",
+  "publish": "Feed card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, text correct. Feed FB+IG POST+TikTok photo 10:00, Story FB+IG 10:05, exactly as payloads returned. No reel, no music. Caption Roman Urdu."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Centre, Punjab to jointly address sugar sector crisis (Dawn 06:46)",
+   "reason": "older window (4h) and politically framed; newer 2h story available"
+  },
+  {
+   "headline": "Four soldiers martyred in Kurram (Geo)",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Pakistan warns India on shared rivers (Geo)",
+   "reason": "political/India rivalry"
+  }
+ ],
+ "errors": []
+}
