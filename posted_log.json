@@ -20272,5 +20272,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T14:00:00+05:00",
+  "request_id": "2026-12-09-adb-inflation-forecast-9pc-fy27",
+  "layout": "bold",
+  "headline": "The Asian Development Bank has raised its inflation forecast for Pakistan for fiscal year 2027 to 9% from 8.3% in September, citing elevated domestic price pressures and higher international energy prices, while keeping its growth projection at 3.7%, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452798/adb-sees-pakistan-inflation-rising-to-9-in-fy27-growth-at-37",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452798/adb-sees-pakistan-inflation-rising-to-9-in-fy27-growth-at-37",
+    "published_at": "2026-12-09T12:45:00+05:00"
+   }
+  ],
+  "published": "2026-12-09T12:45:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 559654587,
+  "image": "posts/2026-12-09-adb-inflation-forecast-9pc-fy27.jpg",
+  "story": "posts/2026-12-09-adb-inflation-forecast-9pc-fy27-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 14:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
