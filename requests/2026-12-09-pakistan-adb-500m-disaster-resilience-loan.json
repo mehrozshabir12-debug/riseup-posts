@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-09-pakistan-adb-500m-disaster-resilience-loan",
+ "type": "news",
+ "headline": "Pakistan and the Asian Development Bank signed a US$500 million loan agreement in Islamabad on Wednesday for Subprogram 2 of the Climate and Disaster Resilience Enhancement Programme, a contingent disaster financing facility for rapid disbursement after a disaster, APP reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/business/pakistan-adb-sign-us500-mln-loan-agreement-to-strengthen-climate-disaster-resilience/",
+   "published_at": "2026-12-09T16:36:34+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/684eb9b2-c028-4172-a300-d2116e0a423b/4d59367a-3579-4de0-9749-2cbe1f8fa770/Realistic_news_photograph_of_a_formal_loan_agreement_signing.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWM2ZjZmMTBmNTFhZDNjNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njk2MDQwMH0.4Enzg3pLxcqXIdWgT4dQ1YuEZhEuk6ttJaezm-MK2HE",
+  "head1": "Pakistan, ADB Sign",
+  "head2_hl": "$500 Million",
+  "head2": "Loan",
+  "kicker": "For Climate And Disaster Resilience",
+  "desc": "Pakistan's first contingent disaster financing facility, says ADB",
+  "source": "APP",
+  "date": "09 DEC 2026"
+ },
+ "caption": "Pakistan and ADB sign a $500 million disaster resilience loan! 📌\nAccording to APP, Pakistan and the Asian Development Bank (ADB) signed a US$500 million loan agreement in Islamabad on Wednesday under Subprogram 2 of the Climate and Disaster Resilience Enhancement Programme. It is a Contingent Disaster Financing Facility, designed to release money quickly if a disaster strikes. ADB Country Director Emma Fan called it Pakistan's first contingent disaster financing facility. The Economic Affairs Secretary noted that 2026 marks 60 years of the Pakistan-ADB partnership.\nWill this help Pakistan respond faster to floods and other disasters? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ADB #ClimateResilience #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Pakistan, ADB sign $500 million loan for climate and disaster resilience",
+ "publish": {
+  "slot": "2026-12-09T18:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
