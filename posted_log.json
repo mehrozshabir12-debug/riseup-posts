@@ -20398,5 +20398,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T20:00:00+05:00",
+  "request_id": "2026-12-09-punjab-green-tractor-phase5-9500-farmers",
+  "layout": "bold",
+  "headline": "Punjab Chief Minister Maryam Nawaz Sharif on Wednesday launched the fifth phase of the Green Tractor Programme in Lahore, under which 9,500 farmers will get subsidised tractors with a Rs1 million subsidy per tractor from a Rs9.5 billion allocation, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/punjab/cm-launches-fifth-phase-of-green-tractor-programme/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/punjab/cm-launches-fifth-phase-of-green-tractor-programme/",
+    "published_at": "2026-12-09T18:27:20+05:00"
+   }
+  ],
+  "published": "2026-12-09T18:27:20+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 251903434,
+  "image": "posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers.jpg",
+  "story": "posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

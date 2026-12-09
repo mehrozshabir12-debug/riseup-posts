@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-punjab-green-tractor-phase5-9500-farmers",
+ "revision": 1,
+ "request": "requests/2026-12-09-punjab-green-tractor-phase5-9500-farmers.json",
+ "type": "news",
+ "headline": "Punjab Chief Minister Maryam Nawaz Sharif on Wednesday launched the fifth phase of the Green Tractor Programme in Lahore, under which 9,500 farmers will get subsidised tractors with a Rs1 million subsidy per tractor from a Rs9.5 billion allocation, APP reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-09T20:00:00+05:00",
+ "target_slot": "2026-12-09T20:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers.jpg",
+  "story": "posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 251903434,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Punjab ke 9,500 kisanon ko subsidy par tractor milenge! 🚜\nAPP ke mutabiq Punjab ki Chief Minister Maryam Nawaz Sharif ne Wednesday ko Lahore mein Green Tractor Programme ke paanchwen phase ka aaghaz kiya aur digital balloting ki. Is phase mein 9,500 kisanon ko subsidy par tractor diye jayenge. Har tractor par Rs1 million subsidy hogi, aur is ke liye kul Rs9.5 billion rakhe gaye hain. Agriculture Secretary ke mutabiq 300,000 se zyada kisanon ne apply kiya tha, jin mein se 175,000 ehal qarar paye. Kamyab kisanon ko 50 se 125 horsepower tak ke tractor milenge. Pichle do saal mein 45,000 tractor diye ja chuke hain.\nKya is se chhote kisanon ki kheti behtar hogi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Kisan #Agriculture #Punjab #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-09T19:54:14+05:00"
+}
