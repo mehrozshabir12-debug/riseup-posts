@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-09-nepra-ffca-rs286-per-unit",
+ "type": "news",
+ "headline": "Nepra has approved a forward-looking fuel charges adjustment of Rs2.86 per unit for power consumers nationwide, including Karachi, to be charged in the December 2026 to February 2027 billing months, against the Power Division's request of Rs3.04, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/694380-nepra-approves-another-hike-in-power-tariffs-under-forward-looking-fuel-adjustment",
+   "published_at": "2026-12-09T11:22:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fcd07100-519f-4873-847b-b206daac7b01/bb714d5f-9fd8-49ff-8c71-8ca5c01fa6ed/Realistic_news_photograph_of_an_ordinary_Pakistani_household.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzVmNWRiNDFjZTRhOGY0MSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njk1NTIwMX0.NxKuJaAtol0aaoU-H0bYsg553MApLnLuHqf2nxF6LTM",
+  "head1": "Bijli Phir Mehngi",
+  "head2_hl": "Rs2.86",
+  "head2": "Fi Unit",
+  "kicker": "Nepra Ne Manzoori De Di",
+  "desc": "December se February tak bills mein alag charge hoga",
+  "source": "Geo News",
+  "date": "09 DEC 2026"
+ },
+ "caption": "Bijli ke bill phir barhenge, Rs2.86 fi unit izafa manzoor! 💡\nGeo News ke mutabiq Nepra ne fuel charges adjustment ke tor par Rs2.86 fi unit izafe ki manzoori de di hai. Yeh charge Karachi samet poore mulk ke sarifeen par December 2026 se February 2027 tak ke bills mein alag se lagega. Power Division ne Rs3.04 fi unit maange the. Is faisle ka kul asar taqreeban Rs87 arab hoga. Nepra ne faisla notification ke liye wafaqi hukumat ko bhej diya hai.\nKya aap ka bijli ka bill pehle hi zyada aa raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #BijliKaBill #Electricity #NEPRA #PakistanNews",
+ "tiktok_title": "Bijli phir mehngi: Nepra ne Rs2.86 fi unit izafa manzoor kar diya",
+ "publish": {
+  "slot": "2026-12-09T12:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
