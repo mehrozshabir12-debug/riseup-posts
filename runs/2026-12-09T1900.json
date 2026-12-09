@@ -1,1 +1,73 @@
-{"slot": "2026-12-09T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T18:48:15+05:00"}
+{
+ "slot": "2026-12-09T19:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T18:48:15+05:00",
+ "run_finished_pkt": "2026-12-09T18:56:18+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Prime Minister Shehbaz Sharif on Wednesday directed the SIFC and the Planning Ministry to devise a comprehensive strategy within 15 days to promote industrialisation and raise investment, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644734/pm-directs-sifc-planning-ministry-to-devise-industrialisation-investment-strategy-in-15-days",
+    "published_at": "2026-12-09T17:01:46+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-pm-industrialisation-investment-strategy-15-days",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pm-industrialisation-investment-strategy-15-days.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "1ec4c087-92ef-43c2-9836-dce913e83d69"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 460887509,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9074592075094704628",
+   "publication": "2026-12-09T19:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 460887543,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1504600674822277429",
+   "publication": "2026-12-09T19:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows 2026-12-07T18:00 .. 2026-12-10T07:00 read OK (6h windows). No non-Story post at 19:00 (owner reels at 18:30 and 19:30 untouched). News feed posts today before this: 4 (10:00, 12:00, 14:02, 18:03); this is #5 of 10. TikTok posts today already >= 8 (owner reels), so TikTok left out.",
+  "previous_slot_check": "18:03 ADB $500m loan feed FB+IG PUBLISHED; Story 18:08 FB+IG PUBLISHED.",
+  "news_search": "2h window: Express Tribune PM/SIFC industrialisation strategy (17:01 PKT) chosen. Also seen APP DPM Dar small traders tax scheme meeting (17:50, thin/no concrete decision), Brecorder gold -Rs2,100 (older), Reko Diq attack follow-ups / Orakzai checkpost attack (violence, skipped), political statements (skipped).",
+  "verification": "Tribune article read; meta article:published_time 2026-12-09T12:01:46Z = 17:01:46 PKT; 15-day deadline, SIFC, Planning Ministry, SEZ funding, Karachi Industrial Park nearing completion checked. Not a duplicate of last 48h.",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt, industrial park under construction, no text/logos/real people.",
+  "publish": "GitHub workflow results awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, white headline, yellow box, kicker, desc, source+date, icons); story card standard. Feed + story scheduled exactly as payloads (FB+IG, no Reel, no music)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "DPM Dar directs ministries to resolve small traders' concerns on tax scheme (APP 17:50)",
+   "reason": "meeting with no concrete decision; weaker for audience"
+  },
+  {
+   "headline": "Four terrorists killed in Orakzai checkpost attack (Tribune)",
+   "reason": "violence"
+  },
+  {
+   "headline": "Gold falls Rs2,100 per tola (Brecorder)",
+   "reason": "older than 2h window; newer story chosen"
+  }
+ ],
+ "errors": []
+}
