@@ -20476,5 +20476,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T22:00:00+05:00",
+  "request_id": "2026-12-09-pakistan-three-test-tour-australia-2027",
+  "layout": "bold",
+  "headline": "Pakistan will tour Australia for a three-Test series from December 2027 to January 2028, according to the international schedule Cricket Australia released on Wednesday, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://dawn.com/news/2050128/pakistan-to-tour-australia-for-three-test-series-late-next-year",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://dawn.com/news/2050128/pakistan-to-tour-australia-for-three-test-series-late-next-year",
+    "published_at": "2026-12-09T21:29:00+05:00"
+   }
+  ],
+  "published": "2026-12-09T21:29:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 404692001,
+  "image": "posts/2026-12-09-pakistan-three-test-tour-australia-2027.jpg",
+  "story": "posts/2026-12-09-pakistan-three-test-tour-australia-2027-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

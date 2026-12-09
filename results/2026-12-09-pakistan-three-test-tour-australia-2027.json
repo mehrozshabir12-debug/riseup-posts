@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-pakistan-three-test-tour-australia-2027",
+ "revision": 1,
+ "request": "requests/2026-12-09-pakistan-three-test-tour-australia-2027.json",
+ "type": "news",
+ "headline": "Pakistan will tour Australia for a three-Test series from December 2027 to January 2028, according to the international schedule Cricket Australia released on Wednesday, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-09T22:00:00+05:00",
+ "target_slot": "2026-12-09T22:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-three-test-tour-australia-2027.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-three-test-tour-australia-2027-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-09-pakistan-three-test-tour-australia-2027.jpg",
+  "story": "posts/2026-12-09-pakistan-three-test-tour-australia-2027-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 404692001,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan team agle saal Australia mein 3 Test khelegi! 🏏\nDawn ke mutabiq Cricket Australia ne Wednesday ko apna international schedule jari kiya, jis ke mutabiq Pakistan team December 2027 se January 2028 tak Australia mein teen Test matches ki series khelegi. Series ki tareekhein aur venues abhi tay nahi hue. Yeh series agle World Test Championship cycle ka hissa hogi. Pakistan ne pichli dafa 2023-24 mein Australia ka Test dora kiya tha, jab Australia ne series 3-0 se jeeti thi. PCB ne abhi is par baqaida jawab nahi diya.\nKya Pakistan is baar Australia mein Test series jeet sakta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanCricket #TestCricket #Cricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-three-test-tour-australia-2027.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-three-test-tour-australia-2027-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-09T21:54:12+05:00"
+}
