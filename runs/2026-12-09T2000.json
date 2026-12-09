@@ -1,1 +1,73 @@
-{"slot": "2026-12-09T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T19:47:50+05:00"}
+{
+ "slot": "2026-12-09T20:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T19:47:50+05:00",
+ "run_finished_pkt": "2026-12-09T19:54:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Punjab Chief Minister Maryam Nawaz Sharif on Wednesday launched the fifth phase of the Green Tractor Programme in Lahore, under which 9,500 farmers will get subsidised tractors with a Rs1 million subsidy per tractor from a Rs9.5 billion allocation, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/punjab/cm-launches-fifth-phase-of-green-tractor-programme/",
+    "published_at": "2026-12-09T18:27:20+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-punjab-green-tractor-phase5-9500-farmers",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-punjab-green-tractor-phase5-9500-farmers.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "60a94afe-dfab-480a-921d-12643ce00a0a"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 460974637,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-598151495750890959",
+   "publication": "2026-12-09T20:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 460974675,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2702199380903770582",
+   "publication": "2026-12-09T20:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6h-or-smaller windows 2026-12-07T19:00 .. 2026-12-10T08:00 read OK. No non-Story post at 20:00 (owner reels at 19:30 and 20:30 untouched). News feed posts today before this: 5 (10:00, 12:00, 14:02, 18:03, 19:01); this is #6 of 10. TikTok already >= 8 today (owner reels), so TikTok left out.",
+  "previous_slot_check": "19:01 PM industrialisation feed FB+IG PUBLISHED; Story 19:06 FB+IG PUBLISHED.",
+  "news_search": "2h window: APP Green Tractor Programme phase 5 (18:27 PKT) chosen as most relevant to ordinary people. Also seen: APP Aleem Khan Karachi-China motorway / ADB meeting (19:29, statements/plans), Geo Naqvi 'system reset' (political), Brecorder Kurram operation (violence), Geo Naseebo Lal family arrest (crime/firing).",
+  "verification": "APP article read; meta article:published_time 2026-12-09T18:27:20+05:00, byline Abdul Hanan, Lahore Dec 09. Checked: fifth phase, 9,500 farmers, Rs1 million subsidy per tractor, Rs9.5 billion allocation, 300,000+ applied, 175,000 eligible, 50-125 hp, 45,000 tractors in two years, digital balloting Wednesday. No duplicate in last 48h (Metricool, posted_log, celebrity_log).",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt: green tractors at wheat field edge with three anonymous farmers from behind; no text, logos or real people.",
+  "publish": "GitHub workflow result awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, scene, white headline + yellow box, yellow rules, kicker, desc, source/date line, FB/IG/TikTok icons). All text correct. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Aleem Khan: Karachi Port-to-China motorway gateway to Central Asia (APP 19:29)",
+   "reason": "plans/statement, less direct impact"
+  },
+  {
+   "headline": "Naqvi urges 'system reset', new provinces (Geo)",
+   "reason": "political"
+  },
+  {
+   "headline": "Four soldiers martyred in Kurram operation (Brecorder)",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
