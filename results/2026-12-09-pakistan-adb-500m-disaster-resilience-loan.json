@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-pakistan-adb-500m-disaster-resilience-loan",
+ "revision": 1,
+ "request": "requests/2026-12-09-pakistan-adb-500m-disaster-resilience-loan.json",
+ "type": "news",
+ "headline": "Pakistan and the Asian Development Bank signed a US$500 million loan agreement in Islamabad on Wednesday for Subprogram 2 of the Climate and Disaster Resilience Enhancement Programme, a contingent disaster financing facility for rapid disbursement after a disaster, APP reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-09T18:03:00+05:00",
+ "target_slot": "2026-12-09T18:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan.jpg",
+  "story": "posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 453762052,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T18:03:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan and ADB sign a $500 million disaster resilience loan! 📌\nAccording to APP, Pakistan and the Asian Development Bank (ADB) signed a US$500 million loan agreement in Islamabad on Wednesday under Subprogram 2 of the Climate and Disaster Resilience Enhancement Programme. It is a Contingent Disaster Financing Facility, designed to release money quickly if a disaster strikes. ADB Country Director Emma Fan called it Pakistan's first contingent disaster financing facility. The Economic Affairs Secretary noted that 2026 marks 60 years of the Pakistan-ADB partnership.\nWill this help Pakistan respond faster to floods and other disasters? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ADB #ClimateResilience #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T18:08:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-09T17:57:51+05:00"
+}

@@ -20314,5 +20314,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T18:00:00+05:00",
+  "request_id": "2026-12-09-pakistan-adb-500m-disaster-resilience-loan",
+  "layout": "bold",
+  "headline": "Pakistan and the Asian Development Bank signed a US$500 million loan agreement in Islamabad on Wednesday for Subprogram 2 of the Climate and Disaster Resilience Enhancement Programme, a contingent disaster financing facility for rapid disbursement after a disaster, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/business/pakistan-adb-sign-us500-mln-loan-agreement-to-strengthen-climate-disaster-resilience/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/business/pakistan-adb-sign-us500-mln-loan-agreement-to-strengthen-climate-disaster-resilience/",
+    "published_at": "2026-12-09T16:36:34+05:00"
+   }
+  ],
+  "published": "2026-12-09T16:36:34+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 453762052,
+  "image": "posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan.jpg",
+  "story": "posts/2026-12-09-pakistan-adb-500m-disaster-resilience-loan-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 18:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
