@@ -1,1 +1,74 @@
-{"slot": "2026-12-09T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T11:46:47+05:00"}
+{
+ "slot": "2026-12-09T12:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T11:46:47+05:00",
+ "run_finished_pkt": "2026-12-09T11:53:39+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Nepra has approved a forward-looking fuel charges adjustment of Rs2.86 per unit for power consumers nationwide, including Karachi, to be charged in the December 2026 to February 2027 billing months, against the Power Division's request of Rs3.04, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694380-nepra-approves-another-hike-in-power-tariffs-under-forward-looking-fuel-adjustment",
+    "published_at": "2026-12-09T11:22:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-nepra-ffca-rs286-per-unit",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-nepra-ffca-rs286-per-unit.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 460396759,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8787107071170661022",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 460396774,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1773576946122379178",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blog 7305396, Asia/Karachi, FB/IG/TikTok connected). getScheduledPosts windows 2026-12-07T11:00..2026-12-09T23:59 all succeeded. 12:00 slot free. News posts this RiseUp day before this: 1 (cap 10); TikTok today: 1.",
+  "previous_slot_check": "10:00 feed 460319538 FB/IG/TikTok PUBLISHED; 10:05 story 460319552 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, APP, Business Recorder, Arab News. 2h window: Geo News Nepra FFCA Rs2.86/unit (11:22 PKT) chosen. Not a duplicate of last 48h (7 Dec industrial tariff plan is a different event).",
+  "verification": "Geo News article read (Saif ur Rehman), published 2026-12-09T11:22:00+05:00, modified 11:23:25. Facts: FFCA Rs2.86/kWh for Oct-Dec 2026 fuel costs, charged in Dec 2026-Feb 2027 billing; nationwide incl. Karachi/K-Electric; shown separately on bills; Power Division sought Rs3.04; impact ~Rs87bn; sent to federal govt for notification.",
+  "image": "Runway nano-banana-2-lite 4:3, task fcd07100-519f-4873-847b-b206daac7b01, 1 attempt; anonymous man from behind holding blank paper, electricity meter on wall, no readable text/logos/public figures; credits ~1603 after.",
+  "publish": "Feed card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, text correct. Feed FB+IG POST+TikTok photo 12:00, Story FB+IG 12:05, exactly as payloads returned. No reel, no music. Caption Roman Urdu."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Drap to phase out commercial syringes by December 31 (Dawn 07:01)",
+   "reason": "older (6h window); newer 2h story available"
+  },
+  {
+   "headline": "Pakistan, UK elevate trade dialogue to JETCO (Dawn 07:00)",
+   "reason": "older (6h window); newer 2h story available"
+  },
+  {
+   "headline": "Pakistan vows justice for Barrick mine attack / Afghanistan strikes (Arab News)",
+   "reason": "security/conflict, violence"
+  },
+  {
+   "headline": "Rain, snowfall expected Wednesday (APP 08 Dec 21:45)",
+   "reason": "older than 8h and overlaps 7 Dec weather post"
+  }
+ ],
+ "errors": []
+}
