@@ -20440,5 +20440,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T21:00:00+05:00",
+  "request_id": "2026-12-09-hajj-passport-dual-nationals-clearance-waived",
+  "layout": "bold",
+  "headline": "Pakistan has waived the prior security clearance requirement for dual nationals seeking Pakistani passports to perform Hajj next year, Interior Minister Mohsin Naqvi said in a written reply, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-exempts-dual-nationals-seeking-passports-for-hajj-from-security-clearance-3009469",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-exempts-dual-nationals-seeking-passports-for-hajj-from-security-clearance-3009469",
+    "published_at": "2026-12-09T19:57:00+05:00"
+   }
+  ],
+  "published": "2026-12-09T19:57:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 43690978,
+  "image": "posts/2026-12-09-hajj-passport-dual-nationals-clearance-waived.jpg",
+  "story": "posts/2026-12-09-hajj-passport-dual-nationals-clearance-waived-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
