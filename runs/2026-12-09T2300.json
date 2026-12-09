@@ -1,1 +1,69 @@
-{"slot": "2026-12-09T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T22:47:46+05:00"}
+{
+ "slot": "2026-12-09T23:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T22:47:00+05:00",
+ "run_finished_pkt": "2026-12-09T22:55:17+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Finance Minister Muhammad Aurangzeb met a US delegation led by Under Secretary of State for Political Affairs Allison Hooker in Islamabad on Wednesday to discuss expanding bilateral trade and investment in energy, minerals and technology, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://brecorder.com/news/40452837/fm-aurangzeb-us-delegation-discuss-trade-and-investment",
+    "published_at": "2026-12-09T22:17:43+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-aurangzeb-us-delegation-trade-investment",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-aurangzeb-us-delegation-trade-investment.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "ea4702fb-068f-4aeb-9d7f-8473b3376aad"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 461244745,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3422969638128303066",
+   "publication": "2026-12-09T23:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 461244766,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7137833242412954286",
+   "publication": "2026-12-09T23:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-07T22:00 .. 2026-12-10T11:00 all read OK. No post at 23:00. News feed posts today before this: 8 (10:00, 12:00, 14:02, 18:03, 19:01, 20:00, 21:00, 22:01); this is #9 of 10. TikTok already >= 8 today (owner reels), so TikTok left out.",
+  "previous_slot_check": "22:01 Australia Test tour feed FB+IG PUBLISHED; Story 22:06 FB+IG PUBLISHED.",
+  "news_search": "2h window: Business Recorder 'FM Aurangzeb, US delegation discuss trade and investment' (22:17 PKT) chosen. Also seen: Tribune West Indies women beat Pakistan (10:46 PKT, older than 8h), Brecorder Naqvi on new provinces (political), Afghanistan strike claims / Reko Diq attack (conflict).",
+  "verification": "Business Recorder article read; meta published 2026-12-09 22:17:43 +05:00. Checked: Aurangzeb met delegation led by Allison Hooker, Under Secretary of State for Political Affairs, in Islamabad on Wednesday; focus energy, minerals, technology; export-led growth and jobs; welcomed US business. Not a duplicate in 48h Metricool or posted_log.",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt: conference room with small Pakistan and US desk flags, anonymous officials; no text or logos.",
+  "publish": "GitHub workflow result awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. All text correct. payloads.feed and payloads.story scheduled as returned; time moved to 23:01/23:06 because NOW (22:55) was at T-5 min."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "West Indies women beat Pakistan in T20I series opener (Tribune 10:46 PKT)",
+   "reason": "older than 8 hours"
+  },
+  {
+   "headline": "Political parties to decide on new provinces: Naqvi (Brecorder)",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
