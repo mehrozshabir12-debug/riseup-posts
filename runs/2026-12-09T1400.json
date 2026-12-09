@@ -1,1 +1,34 @@
-{"slot": "2026-12-09T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T13:47:11+05:00"}
+{
+ "slot": "2026-12-09T14:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T13:47:11+05:00",
+ "run_finished_pkt": "2026-12-09T13:57:31+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Asian Development Bank has raised its inflation forecast for Pakistan for fiscal year 2027 to 9% from 8.3% in September, citing elevated domestic price pressures and higher international energy prices, while keeping its growth projection at 3.7%, Business Recorder reported.",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40452798/adb-sees-pakistan-inflation-rising-to-9-in-fy27-growth-at-37", "published_at": "2026-12-09T12:45:00+05:00"}]
+ },
+ "request_id": "2026-12-09-adb-inflation-forecast-9pc-fy27",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-adb-inflation-forecast-9pc-fy27.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 460501939, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-443585913539310481", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 460501963, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6730693184371834928", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blog 7305396, Asia/Karachi, FB/IG/TikTok connected). getScheduledPosts windows 2026-12-07T13:00..2026-12-10T02:00 all succeeded. 14:00 slot free (owner reel at 14:30 untouched). News posts this RiseUp day before this: 2 (cap 10). TikTok: 10:00 + 12:00 news plus owner reels at 13:00, 14:30, 15:15, 16:00, 17:15, 18:30, 19:30, 20:30 already include TikTok (10 >= cap 8), so this post went to Facebook + Instagram only.",
+  "previous_slot_check": "12:00 feed 460396759 FB/IG/TikTok PUBLISHED; 12:05 story 460396774 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, APP, Business Recorder, Arab News. 2h window: Business Recorder ADB inflation forecast 9% FY27 (12:45 PKT) chosen as most relevant to ordinary people (mehngai). No ADB/inflation-forecast post in last 48h.",
+  "verification": "Business Recorder article read (Ali Ahmed), published/modified 2026-12-09T12:45:00+05:00. Facts: FY2027 inflation forecast raised to 9.0% from 8.3% (ADO September 2026); reason: persistently elevated domestic price pressures and higher international energy prices; growth projection 3.7% unchanged; ADO December released Wednesday. Dawn 12:25 PKT confirms 3.7% growth.",
+  "image": "Runway nano-banana-2-lite 4:3, task 591c9784-c1d6-4226-ab4e-df772812295e, 1 attempt; anonymous woman from behind at a vegetable/grain market stall, no readable text/logos/public figures; credits ~1599 after.",
+  "publish": "Pipeline set feed 14:02 / story 14:07 (run late vs T-5). Feed card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout, text correct. Scheduled exactly as payloads returned. No reel, no music. Caption Roman Urdu."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan, UK launch JETCO to deepen trade cooperation", "reason": "less relevant to ordinary people than inflation forecast"},
+  {"headline": "Pakistan seeks global safeguards against unilateral suspension of water treaties", "reason": "diplomatic/sensitive; inflation story preferred"}
+ ],
+ "errors": []
+}
