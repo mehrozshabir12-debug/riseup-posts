@@ -1,1 +1,73 @@
-{"slot": "2026-12-09T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T20:47:28+05:00"}
+{
+ "slot": "2026-12-09T21:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T20:47:28+05:00",
+ "run_finished_pkt": "2026-12-09T20:55:10+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan has waived the prior security clearance requirement for dual nationals seeking Pakistani passports to perform Hajj next year, Interior Minister Mohsin Naqvi said in a written reply, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-exempts-dual-nationals-seeking-passports-for-hajj-from-security-clearance-3009469",
+    "published_at": "2026-12-09T19:57:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-09-hajj-passport-dual-nationals-clearance-waived",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-hajj-passport-dual-nationals-clearance-waived.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "bd438b26-2388-4664-b727-0542fc8c1d60"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 461067916,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5145191001475009798",
+   "publication": "2026-12-09T21:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 461067944,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-307764878212381420",
+   "publication": "2026-12-09T21:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Windows 2026-12-07T20:00 .. 2026-12-10T09:00 all read OK. No post at 21:00 (owner reel 20:30 untouched). News feed posts today before this: 6 (10:00, 12:00, 14:02, 18:03, 19:01, 20:00); this is #7 of 10. TikTok already >= 8 today (owner reels), so TikTok left out.",
+  "previous_slot_check": "20:00 Green Tractor feed FB+IG PUBLISHED; Story 20:05 FB+IG PUBLISHED.",
+  "news_search": "2h window: Arab News Hajj passport security-clearance waiver for dual nationals (19:57 PKT) chosen. Also seen: Brecorder gold falls Rs2,100 (12:27, outside 8h-before-T? 8.5h, too old), Dawn Interpol 546 red notices (crime), Brecorder Bushra Bibi medical exam (political), US under secretary meets PM (diplomatic statement).",
+  "verification": "Arab News article read; meta published_time 2026-12-09T14:57:00Z = 19:57 PKT. Checked: waiver of prior security clearance for dual nationals seeking passports for Hajj next year; Naqvi written reply to lawmaker Syed Rafiullah; religious affairs spokesman confirmed next year's Hajj; normal passport 15 working days, urgent 5. Not a duplicate (only Hajj post in 48h+ was 4 Dec refunds, different event).",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt: passport office counter, man from behind handing green passport, anonymous people waiting; no readable text, logos or real people.",
+  "publish": "GitHub workflow result awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, scene, white headline + yellow box, yellow rules, kicker, desc, source/date line, FB/IG/TikTok icons). All text correct. payloads.feed and payloads.story scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold falls Rs2,100 per tola (Brecorder 12:27)",
+   "reason": "older than freshest window; newer story available"
+  },
+  {
+   "headline": "Interpol Pakistan record 546 red notices (Dawn)",
+   "reason": "crime"
+  },
+  {
+   "headline": "IHC orders Bushra Bibi medical exam (Brecorder)",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
