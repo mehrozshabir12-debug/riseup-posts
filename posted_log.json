@@ -20518,5 +20518,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T23:00:00+05:00",
+  "request_id": "2026-12-09-aurangzeb-us-delegation-trade-investment",
+  "layout": "bold",
+  "headline": "Finance Minister Muhammad Aurangzeb met a US delegation led by Under Secretary of State for Political Affairs Allison Hooker in Islamabad on Wednesday to discuss expanding bilateral trade and investment in energy, minerals and technology, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://brecorder.com/news/40452837/fm-aurangzeb-us-delegation-discuss-trade-and-investment",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://brecorder.com/news/40452837/fm-aurangzeb-us-delegation-discuss-trade-and-investment",
+    "published_at": "2026-12-09T22:17:43+05:00"
+   }
+  ],
+  "published": "2026-12-09T22:17:43+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 901547244,
+  "image": "posts/2026-12-09-aurangzeb-us-delegation-trade-investment.jpg",
+  "story": "posts/2026-12-09-aurangzeb-us-delegation-trade-investment-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
