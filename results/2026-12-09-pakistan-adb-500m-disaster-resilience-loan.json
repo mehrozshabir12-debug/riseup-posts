@@ -95,9 +95,29 @@
     }
    }
   },
-  "posts": {}
+  "posts": {
+   "feed": {
+    "attempts": 1,
+    "metricool_id": 460800327,
+    "status": {
+     "facebook": "PENDING",
+     "instagram": "PENDING"
+    },
+    "public_urls": {}
+   },
+   "story": {
+    "attempts": 1,
+    "metricool_id": 460800365,
+    "status": {
+     "facebook": "PENDING",
+     "instagram": "PENDING"
+    },
+    "public_urls": {}
+   }
+  }
  },
- "status": "awaiting_publish",
+ "status": "scheduled",
  "log": "posted_log.json",
- "updated_at": "2026-12-09T17:57:51+05:00"
+ "updated_at": "2026-12-09T18:06:07+05:00",
+ "receipt_sha": "7c0e9e0d3a0faf442ef3369166ee4ee1d1e8506e9ad24974049efe22b618fccb"
 }
