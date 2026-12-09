@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-09-mashreq-uae-pakistanis-account-process",
+ "revision": 1,
+ "request": "requests/2026-12-09-mashreq-uae-pakistanis-account-process.json",
+ "type": "news",
+ "headline": "Dubai-based Mashreq Bank has launched a dedicated account-opening process for non-resident Pakistanis in the UAE, its global chief of digital Corey Neil Thompson told Arab News, as Pakistan expects $9 billion in worker remittances from the UAE by June next year.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-09T10:00:00+05:00",
+ "target_slot": "2026-12-09T10:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-mashreq-uae-pakistanis-account-process.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-mashreq-uae-pakistanis-account-process-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-09-mashreq-uae-pakistanis-account-process.jpg",
+  "story": "posts/2026-12-09-mashreq-uae-pakistanis-account-process-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 687860542,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "UAE mein rehne wale Pakistaniyon ke liye naya bank account process! 🏦\nArab News ke mutabiq Dubai ke Mashreq Bank ne UAE mein ghair muqeem (non-resident) Pakistaniyon ke liye account kholne ka ek khaas process shuru kiya hai. Bank ke global chief of digital Corey Neil Thompson ne Tuesday ko Karachi mein The Future Summit par Arab News se baat karte hue yeh bataya. State Bank ke data ke mutabiq is maali saal July se October tak remittances 14% barh kar $14.8 billion ho gayin, jin mein UAE se $3.05 billion aaye. Pakistan ko agle saal June tak UAE se $9 billion remittances ki umeed hai.\nKya aap ke ghar ka koi fard UAE mein kaam karta hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #OverseasPakistanis #UAE #Remittances #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-mashreq-uae-pakistanis-account-process.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "UAE ke Pakistaniyon ke liye Mashreq Bank ka naya account process",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-09T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-09-mashreq-uae-pakistanis-account-process-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-09T09:52:33+05:00"
+}

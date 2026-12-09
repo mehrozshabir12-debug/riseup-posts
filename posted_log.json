@@ -20186,5 +20186,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T10:00:00+05:00",
+  "request_id": "2026-12-09-mashreq-uae-pakistanis-account-process",
+  "layout": "bold",
+  "headline": "Dubai-based Mashreq Bank has launched a dedicated account-opening process for non-resident Pakistanis in the UAE, its global chief of digital Corey Neil Thompson told Arab News, as Pakistan expects $9 billion in worker remittances from the UAE by June next year.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/mashreq-launches-new-account-opening-process-for-pakistanis-in-uae-3009412",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/mashreq-launches-new-account-opening-process-for-pakistanis-in-uae-3009412",
+    "published_at": "2026-12-09T08:49:13+05:00"
+   }
+  ],
+  "published": "2026-12-09T08:49:13+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 687860542,
+  "image": "posts/2026-12-09-mashreq-uae-pakistanis-account-process.jpg",
+  "story": "posts/2026-12-09-mashreq-uae-pakistanis-account-process-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-09 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
