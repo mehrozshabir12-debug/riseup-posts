@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-09-aurangzeb-us-delegation-trade-investment",
+ "type": "news",
+ "headline": "Finance Minister Muhammad Aurangzeb met a US delegation led by Under Secretary of State for Political Affairs Allison Hooker in Islamabad on Wednesday to discuss expanding bilateral trade and investment in energy, minerals and technology, Business Recorder reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://brecorder.com/news/40452837/fm-aurangzeb-us-delegation-discuss-trade-and-investment",
+   "published_at": "2026-12-09T22:17:43+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ea4702fb-068f-4aeb-9d7f-8473b3376aad/a076ef4c-e31f-43c4-b3cc-422c1ef20824/Realistic_news_photograph_of_a_formal_government_meeting_roo.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMGE3YmY4M2E5MmViOTM5ZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NjkzMzQzNH0.RW_WL-YyzDfJqljaa5TqyguCSrTb9UzPgsj2CldXxn4",
+  "head1": "Pakistan, US Discuss",
+  "head2_hl": "Trade",
+  "head2": "And Investment",
+  "kicker": "Energy, Minerals And Technology",
+  "desc": "Aurangzeb meets US delegation led by Allison Hooker",
+  "source": "Business Recorder",
+  "date": "09 DEC 2026"
+ },
+ "caption": "Pakistan and the US discuss more trade and investment! 📌\nAccording to Business Recorder, Finance Minister Muhammad Aurangzeb met a US delegation led by Under Secretary of State for Political Affairs Allison Hooker in Islamabad on Wednesday. The two sides discussed expanding bilateral trade and investment, with a focus on energy, minerals and technology. Aurangzeb said the government wants to turn economic stability into export-led growth that creates jobs, and welcomed US businesses, promising a better business environment for investors.\nCan more US investment bring jobs to Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanEconomy #Investment #Trade #PakistanNews",
+ "tiktok_title": "Pakistan and US discuss trade and investment in energy, minerals and technology",
+ "publish": {
+  "slot": "2026-12-09T23:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
