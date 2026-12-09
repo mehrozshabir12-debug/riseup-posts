@@ -1,1 +1,19 @@
-{"slot": "2026-12-09T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-09T15:46:18+05:00"}
+{
+ "slot": "2026-12-09T16:00:00+05:00",
+ "riseup_day": "2026-12-09",
+ "run_started_pkt": "2026-12-09T15:46:18+05:00",
+ "run_finished_pkt": "2026-12-09T15:46:31+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": null,
+ "request_id": null,
+ "stages": {
+  "metricool_read": "getScheduledPosts 15:00-17:00 PKT ok",
+  "slot_check": "Non-Story post already at 16:00: Metricool id 460437686 (Neelam Muneer / Hasna Mana Hai REEL to FB+IG+TikTok, created by owner 12:49 PKT). Slot left untouched.",
+  "news_search": "not run (slot taken)",
+  "image": "not generated (no Runway credits spent)",
+  "publish": "none"
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
