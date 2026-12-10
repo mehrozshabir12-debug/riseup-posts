@@ -1,1 +1,25 @@
-{"slot": "2026-12-10T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T20:46:16+05:00"}
+{
+ "slot": "2026-12-10T21:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T20:46:16+05:00",
+ "run_finished_pkt": "2026-12-10T20:46:32+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": null,
+ "request_id": "",
+ "card_url": "",
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "getScheduledPosts 20:00-22:00 PKT ok",
+  "slot_check": "non-Story post already at 21:00: Metricool id 462427944 (owner reel, Mufti Tariq Masood, FB/IG/TikTok REEL, PENDING, created 18:41 by owner account) -> skip, not touched",
+  "previous_slot_check": "20:00: owner reel id 462427880 (Danish Taimoor) PUBLISHED on facebook, instagram, tiktok; no run-created posts at 20:00",
+  "news_search": "not run (slot taken)",
+  "verification": "n/a",
+  "image": "not generated (no Runway credits spent)",
+  "publish": "none"
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
