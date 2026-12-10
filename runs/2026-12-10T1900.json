@@ -1,1 +1,14 @@
-{"slot": "2026-12-10T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T18:46:16+05:00"}
+{"slot": "2026-12-10T19:00:00+05:00", "riseup_day": "2026-12-10", "run_started_pkt": "2026-12-10T18:45:54+05:00", "run_finished_pkt": "2026-12-10T19:00:14+05:00",
+ "test_mode": false,
+ "outcome": "error_card_check",
+ "story": {"headline": "Prime Minister Shehbaz Sharif launched the national policy on ending violence against women and girls at a Human Rights Day ceremony in Islamabad; federal departments told to ensure women are at least one-third of their workforce (Express Tribune).",
+  "sources": [{"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2644915/pm-shehbaz-launches-national-policy-to-end-violence-against-women-girls", "published_at": "2026-12-10T16:41:47+05:00"}]},
+ "request_id": "2026-12-10-national-policy-ending-violence-women-girls",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-national-policy-ending-violence-women-girls.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {},
+ "music": "none",
+ "freshness_window": "3h",
+ "stages": {"metricool_read": "ok: 18:00-20:00 and 09:00-18:00 windows read; no non-Story post at 19:00 (owner reels at 19:15 and 20:00 left untouched); TikTok already 8 today incl. owner reels", "previous_slot_check": "18:00 feed + story PUBLISHED on FB/IG/TikTok", "news_search": "Pakistan-US Dar/Hooker talks rejected as duplicate of 9 Dec 23:00 post (Hooker visit)", "verification": "Express Tribune article read, published 2026-12-10T11:41:47Z", "image": "Runway nano-banana-2-lite, 1 image, ok", "publish": "NOT published: feed card headline row 'AGAINST WOMEN' runs off the right edge (N clipped), unlike approved cards. Corrected request -v2 with shorter text was rejected by pipeline: 'slot 19:00 PKT already has a story'. Nothing scheduled."},
+ "skipped_candidates": [{"headline": "Dar calls for sustained Pakistan-US engagement (Arab News/Dawn)", "reason": "duplicate of Hooker visit story posted 9 Dec"}],
+ "errors": ["card check: head2 'Against Women' clipped at right edge", "v2 rejected: slot 19:00 PKT already has a story"]}
