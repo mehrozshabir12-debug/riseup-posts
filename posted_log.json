@@ -20864,9 +20864,16 @@
   "tiktok": false,
   "anime": false,
   "reel_kind": "none",
-  "scheduled": "2026-12-10 23:02 PKT",
+  "scheduled": true,
   "music": null,
   "publish_status": "awaiting_publish",
-  "metricool_ids": {}
+  "metricool_ids": {
+   "feed": 462809220,
+   "story": 462809239
+  },
+  "network_status": {
+   "feed": {},
+   "story": {}
+  }
  }
 ]
