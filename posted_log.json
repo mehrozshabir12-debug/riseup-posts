@@ -20839,5 +20839,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T23:00:00+05:00",
+  "request_id": "2026-12-10-diesel-cut-rs3-rs333-dec-11",
+  "layout": "bold",
+  "headline": "The government cut the price of high-speed diesel by Rs3 per litre to Rs333 for Friday, December 11, while keeping petrol unchanged at Rs315 per litre, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2644952/govt-cuts-diesel-price-by-rs3-per-litre-keeps-petrol-unchanged-for-dec-11",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644952/govt-cuts-diesel-price-by-rs3-per-litre-keeps-petrol-unchanged-for-dec-11",
+    "published_at": "2026-12-10T21:56:49+05:00"
+   }
+  ],
+  "published": "2026-12-10T21:56:49+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 831254618,
+  "image": "posts/2026-12-10-diesel-cut-rs3-rs333-dec-11.jpg",
+  "story": "posts/2026-12-10-diesel-cut-rs3-rs333-dec-11-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 23:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
