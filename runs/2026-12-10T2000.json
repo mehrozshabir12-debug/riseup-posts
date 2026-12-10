@@ -1,1 +1,12 @@
-{"slot": "2026-12-10T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T19:45:50+05:00"}
+{"slot": "2026-12-10T20:00:00+05:00", "riseup_day": "2026-12-10", "run_started_pkt": "2026-12-10T19:45:50+05:00", "run_finished_pkt": "2026-12-10T19:46:21+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": {},
+ "request_id": "",
+ "card_url": "",
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {"metricool_read": "ok: window 19:00-21:00 read; non-Story post already at 20:00 (Metricool id 462427880, owner's Danish Taimoor reel, FB/IG/TikTok PENDING, creator vlogingchannel34) - left untouched", "previous_slot_check": "19:00 slot had no RiseUp news post (previous run outcome error_card_check, nothing scheduled); owner reel at 19:15 (id 462428138) PUBLISHED on FB/IG/TikTok", "news_search": "not run: slot taken", "verification": "n/a", "image": "n/a: no Runway credits spent", "publish": "nothing scheduled"},
+ "skipped_candidates": [],
+ "errors": []}
