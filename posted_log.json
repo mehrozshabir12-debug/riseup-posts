@@ -20682,5 +20682,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T16:00:00+05:00",
+  "request_id": "2026-12-10-railways-economy-berth-charges-withdrawn",
+  "layout": "bold",
+  "headline": "Federal Minister for Railways Muhammad Hanif Abbasi objected to raising economy-class berth charges from Rs 100 to Rs 300 and directed Pakistan Railways to withdraw the decision immediately, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/abbasi-orders-withdrawal-of-rs-300-economy-class-berth-charges/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/abbasi-orders-withdrawal-of-rs-300-economy-class-berth-charges/",
+    "published_at": "2026-12-10T15:32:53+05:00"
+   }
+  ],
+  "published": "2026-12-10T15:32:53+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 968879406,
+  "image": "posts/2026-12-10-railways-economy-berth-charges-withdrawn.jpg",
+  "story": "posts/2026-12-10-railways-economy-berth-charges-withdrawn-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 16:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
