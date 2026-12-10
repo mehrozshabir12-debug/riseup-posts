@@ -1,1 +1,61 @@
-{"slot": "2026-12-10T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T11:52:21+05:00"}
+{
+ "slot": "2026-12-10T12:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T11:52:21+05:00",
+ "run_finished_pkt": "2026-12-10T11:59:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PTA approached Netflix again, raising with senior management its demand to suspend Indian entertainment content in Pakistan after no reply to its Nov 30 letter (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644877/pta-again-urges-netflix-to-suspend-indian-entertainment-content-in-pakistan",
+    "published_at": "2026-12-10T11:44:04+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-10-pta-netflix-indian-content-second-approach",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-pta-netflix-indian-content-second-approach.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "3523b601-d924-441c-b33e-35b3ca989b02"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 461961856,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-580812597926870409",
+   "publication": "2026-12-10T12:04:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 461961872,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2277855472160883413",
+   "publication": "2026-12-10T12:09:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 11:00-13:00 empty; windows 08 Dec 12:00 -> 10 Dec 23:59 read OK. Today: 1 news feed post (10:00), 1 TikTok.",
+  "previous_slot_check": "10:00 SECP StocksPK feed PUBLISHED on facebook/instagram/tiktok; story PUBLISHED on facebook/instagram.",
+  "news_search": "Express Tribune PTA/Netflix story published 11:44 PKT. Earlier PTA-Netflix post (30 Nov) is 10 days old; this is a new development (second approach, escalation to senior management).",
+  "verification": "Read article on tribune.com.pk; timestamp 2026-12-10T06:44:04Z from metadata; all facts from article.",
+  "image": "Runway nano-banana-2-lite, 1 image; anonymous family watching TV; tiny Netflix logo on TV acceptable as story is about Netflix.",
+  "publish": "Workflow status awaiting_publish; card compared with approved 2026-11-13 Ivanhoe card: same layout. Feed 12:04 + Story 12:09 scheduled, all PENDING."
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
