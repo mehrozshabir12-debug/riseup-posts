@@ -20797,5 +20797,34 @@
   "music": null,
   "publish_status": "awaiting_publish",
   "metricool_ids": {}
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T22:00:00+05:00",
+  "request_id": "2026-12-10-rajab-moon-sighted-friday",
+  "layout": "bold",
+  "headline": "The Central Ruet-e-Hilal Committee announced on Thursday that the Rajab moon has been sighted and the first of Rajab will fall on Friday, December 11, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2644948/rajab-moon-sighted-first-day-to-fall-on-friday",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644948/rajab-moon-sighted-first-day-to-fall-on-friday",
+    "published_at": "2026-12-10T21:10:53+05:00"
+   }
+  ],
+  "published": "2026-12-10T21:10:53+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 448760644,
+  "image": "posts/2026-12-10-rajab-moon-sighted-friday.jpg",
+  "story": "posts/2026-12-10-rajab-moon-sighted-friday-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 22:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

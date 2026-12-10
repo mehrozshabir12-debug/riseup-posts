@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-10-rajab-moon-sighted-friday",
+ "revision": 1,
+ "request": "requests/2026-12-10-rajab-moon-sighted-friday.json",
+ "type": "news",
+ "headline": "The Central Ruet-e-Hilal Committee announced on Thursday that the Rajab moon has been sighted and the first of Rajab will fall on Friday, December 11, The Express Tribune reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-10T22:01:00+05:00",
+ "target_slot": "2026-12-10T22:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-rajab-moon-sighted-friday.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-rajab-moon-sighted-friday-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-10-rajab-moon-sighted-friday.jpg",
+  "story": "posts/2026-12-10-rajab-moon-sighted-friday-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 448760644,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T22:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Rajab ka chand nazar aa gaya! 🌙\nExpress Tribune ke mutabiq Central Ruet-e-Hilal Committee ne Thursday ko elan kiya ke Rajab-ul-Murajjab ka chand nazar aa gaya hai, is liye 1 Rajab Friday, 11 December ko hogi. Committee ke chairman Maulana Syed Muhammad Abdul Khabir Azad ne yeh elan Islamabad mein Religious Affairs ministry mein meeting ke baad kiya. Mulk ke zyada tar hisson mein badal the, magar kai jagahon se chand dekhne ki gawahiyan mili. Lahore, Quetta, Peshawar aur Karachi mein zonal committees ke ijlas bhi hue.\nAap ke shehar mein aaj chand nazar aaya? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Rajab #MoonSighting #Pakistan #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-rajab-moon-sighted-friday.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T22:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-rajab-moon-sighted-friday-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-10T21:55:54+05:00"
+}
