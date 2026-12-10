@@ -1,1 +1,72 @@
-{"slot": "2026-12-10T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T17:45:52+05:00"}
+{
+ "slot": "2026-12-10T18:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T17:45:52+05:00",
+ "run_finished_pkt": "2026-12-10T17:56:57+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Nepra notified a quarterly tariff adjustment of Rs1.1948 per unit for July-September 2026, charged in December 2026-February 2027 bills nationwide incl. K-Electric (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+    "published_at": "2026-12-10T17:06:55+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-10-nepra-qta-rs1-1948-per-unit",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-nepra-qta-rs1-1948-per-unit.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 462365867,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3906571159580330708",
+   "publication": "2026-12-10T18:02:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 462365894,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7291754875038224055",
+   "publication": "2026-12-10T18:07:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 17:00-19:00 empty. Windows 08 Dec 17:00 -> 11 Dec 06:00 all read OK. Today before this: 4 news feed posts (10:00, 12:00, 14:00, 16:00), 4 TikTok.",
+  "previous_slot_check": "16:00 railways berth feed (16:07) PUBLISHED on facebook/instagram/tiktok; story (16:12) PUBLISHED on facebook/instagram.",
+  "news_search": "Dawn Nepra QTA story published 17:06 PKT (2h window). Distinct from the Rs2.86 FFCA posted 9 Dec 12:00 (new, separate charge; Dawn gives combined Rs4.06/unit impact).",
+  "verification": "Read article on dawn.com; published 2026-12-10T17:06:55+05:00; Rs1.1948/kWh, Rs20.849bn, Jul-Sep 2026 quarter, Dec 2026-Feb 2027 billing, K-Electric included, lifeline/prepaid excluded, combined ~Rs4.06/unit all from article.",
+  "image": "Runway nano-banana-2-lite, 1 image; anonymous man reading bill beside electricity meters in old city street, no readable text.",
+  "publish": "Workflow result awaiting_publish 17:56. Card compared with approved 2026-11-13 Ivanhoe card: same layout. Feed 18:02 + Story 18:07 scheduled as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM launches national policy to end violence against women (Tribune/APP 16:41)",
+   "reason": "older than Nepra story; article gives no policy details"
+  },
+  {
+   "headline": "Pakistan 'very close' to US tariff deal - Aurangzeb (Brecorder 12:21)",
+   "reason": "older; Aurangzeb-US talks posted 9 Dec 23:01"
+  },
+  {
+   "headline": "Roof collapse in Swat amid rain (Dawn)",
+   "reason": "rain/weather posted 14:00 today"
+  }
+ ],
+ "errors": []
+}
