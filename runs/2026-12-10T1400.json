@@ -1,1 +1,66 @@
-{"slot": "2026-12-10T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T13:45:38+05:00"}
+{
+ "slot": "2026-12-10T14:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T13:45:38+05:00",
+ "run_finished_pkt": "2026-12-10T13:54:28+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Intermittent rain in Punjab improved air quality; Lahore AQI 154 on Thursday after crossing 500 in early December; PDMA expects rain until December 11 (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050303/rain-brings-relief-from-smog-in-lahore-other-punjab-cities",
+    "published_at": "2026-12-10T12:37:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-10-punjab-rain-smog-relief-lahore-aqi",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "764ed791-650e-4e88-822d-b37943391db6"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 462065156,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6271661361447091889",
+   "publication": "2026-12-10T14:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 462065168,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7711618186593912296",
+   "publication": "2026-12-10T14:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 13:00-15:00 empty; windows 08 Dec 13:00 -> 11 Dec 03:00 all read OK. Today before this: 2 news feed posts (10:00, 12:00), 2 TikTok.",
+  "previous_slot_check": "12:00 PTA/Netflix feed PUBLISHED on facebook/instagram/tiktok; story PUBLISHED on facebook/instagram.",
+  "news_search": "Dawn rain/smog story published 12:37 PKT (within 2h of slot). No rain/smog post in last 48h.",
+  "verification": "Read article on dawn.com; published 2026-12-10 12:37 +05:00; AQI 500+/154, rainfall figures and Dec 11 forecast from article.",
+  "image": "Runway nano-banana-2-lite, 1 image; anonymous rainy Lahore street, no readable text.",
+  "publish": "Workflow awaiting_publish; card compared with approved 2026-11-13 Ivanhoe card: same layout. Feed 14:00 + Story 14:05 scheduled, all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "US, Pakistan resume formal political dialogue (Arab News)",
+   "reason": "first published 08:54 PKT; rain story fresher and more relevant to ordinary people"
+  }
+ ],
+ "errors": []
+}
