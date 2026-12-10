@@ -20768,5 +20768,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T19:00:00+05:00",
+  "request_id": "2026-12-10-national-policy-ending-violence-women-girls",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif launched the national policy on ending violence against women and girls at a Human Rights Day ceremony in Islamabad, and federal departments were told to ensure women make up at least one-third of their workforce, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2644915/pm-shehbaz-launches-national-policy-to-end-violence-against-women-girls",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644915/pm-shehbaz-launches-national-policy-to-end-violence-against-women-girls",
+    "published_at": "2026-12-10T16:41:47+05:00"
+   }
+  ],
+  "published": "2026-12-10T16:41:47+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 801172547,
+  "image": "posts/2026-12-10-national-policy-ending-violence-women-girls.jpg",
+  "story": "posts/2026-12-10-national-policy-ending-violence-women-girls-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
