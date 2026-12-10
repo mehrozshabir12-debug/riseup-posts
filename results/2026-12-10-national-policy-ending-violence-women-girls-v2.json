@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-10-national-policy-ending-violence-women-girls-v2",
+ "revision": 1,
+ "request": "requests/2026-12-10-national-policy-ending-violence-women-girls-v2.json",
+ "status": "rejected",
+ "errors": [
+  "slot 19:00 PKT already has a story: Prime Minister Shehbaz Sharif launched the national policy on ending violence ag"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-10T18:59:46+05:00"
+}
