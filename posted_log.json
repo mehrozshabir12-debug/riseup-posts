@@ -20560,5 +20560,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T10:00:00+05:00",
+  "request_id": "2026-12-10-secp-stockspk-digital-platform-launch",
+  "layout": "bold",
+  "headline": "The Securities and Exchange Commission of Pakistan (SECP) is launching StocksPK, a digital platform offering one-time digital KYC and paperless onboarding to simplify access to the stock market, with the aim of growing the investor base to 2.5 million, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40452955/secp-to-launch-stockspk-gateway-to-pakistans-stock-market-today",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452955/secp-to-launch-stockspk-gateway-to-pakistans-stock-market-today",
+    "published_at": "2026-12-10T07:07:57+05:00"
+   }
+  ],
+  "published": "2026-12-10T07:07:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 63499703,
+  "image": "posts/2026-12-10-secp-stockspk-digital-platform-launch.jpg",
+  "story": "posts/2026-12-10-secp-stockspk-digital-platform-launch-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

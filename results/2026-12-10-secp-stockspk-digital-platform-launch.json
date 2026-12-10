@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-secp-stockspk-digital-platform-launch",
+ "revision": 1,
+ "request": "requests/2026-12-10-secp-stockspk-digital-platform-launch.json",
+ "type": "news",
+ "headline": "The Securities and Exchange Commission of Pakistan (SECP) is launching StocksPK, a digital platform offering one-time digital KYC and paperless onboarding to simplify access to the stock market, with the aim of growing the investor base to 2.5 million, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-10T10:00:00+05:00",
+ "target_slot": "2026-12-10T10:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-secp-stockspk-digital-platform-launch.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-secp-stockspk-digital-platform-launch-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-10-secp-stockspk-digital-platform-launch.jpg",
+  "story": "posts/2026-12-10-secp-stockspk-digital-platform-launch-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 63499703,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Stock market mein invest karna ab aur asaan! 📈\nBusiness Recorder ke mutabiq SECP aaj StocksPK naam ka digital platform launch kar raha hai, jis se Pakistan ki stock market tak pohanch asaan ho jayegi. Is mein one-time digital KYC, aik hi portal se kai brokers ko application, paperless account opening aur application ki real-time tracking ki sahulat hogi. Yeh Capital Market Development Fund ka mansooba hai jise PSX, CDC, NCCPL aur PMEX, SECP ki qayadat mein chala rahe hain. Maqsad investors ki tadad 2.5 million tak le jana hai. November 2026 ke aakhir tak PSX investors 705,000 ho gaye, jo saal ke shuru mein 463,000 the.\nKya aap stock market mein invest karna chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #StocksPK #PSX #Investment #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-secp-stockspk-digital-platform-launch.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "SECP ka naya StocksPK: stock market account ab paperless aur asaan",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-secp-stockspk-digital-platform-launch-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-10T09:54:52+05:00"
+}
