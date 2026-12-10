@@ -1,1 +1,67 @@
-{"slot": "2026-12-10T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T22:45:50+05:00"}
+{
+ "slot": "2026-12-10T23:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T22:45:50+05:00",
+ "run_finished_pkt": "2026-12-10T22:57:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The government cut the price of high-speed diesel by Rs3 per litre to Rs333 for Friday, December 11, while keeping petrol unchanged at Rs315 per litre, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644952/govt-cuts-diesel-price-by-rs3-per-litre-keeps-petrol-unchanged-for-dec-11",
+    "published_at": "2026-12-10T21:56:49+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-10-diesel-cut-rs3-rs333-dec-11",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-diesel-cut-rs3-rs333-dec-11.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "3783130d-c5a6-44dd-969a-af37d368bddc"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 462809220,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1897332918510993397",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 462809239,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1124451727499610541",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 08 Dec 22:00 .. 11 Dec 11:00 all read OK. No post at 23:00. Today 6 news feed posts before this (10,12,14,16,18,22) -> this is #7 of 10. TikTok cap 8 already reached today (news + owner reels) -> TikTok left out.",
+  "previous_slot_check": "22:00 Rajab moon feed (462724846) + story (462724879): FB and IG PUBLISHED. 21:00 = owner's reel, PUBLISHED.",
+  "news_search": "Diesel cut for 11 Dec (Express Tribune 21:56 PKT) chosen: newest, everyday-impact. Our 08 Dec post covered the earlier Rs4 cut to Rs337 for 9 Dec; this is a new price (Rs333) for a new date, so a genuine new development.",
+  "verification": "Single approved outlet (Express Tribune), meta article:published_time 2026-12-10T16:56:49Z. Rs3 cut, HSD Rs333, petrol Rs315, Friday Dec 11, previous Rs2 cut a day earlier all checked against the article.",
+  "image": "1 Runway image, nano-banana-2-lite: decorated truck refuelling at a highway diesel pump, no text/logos/public figures.",
+  "publish": "Card + story rendered by GitHub workflow (approved template); compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Feed 23:02, Story 23:07 as returned by pipeline. FB+IG only, no Reel, no music."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PPP and opposition agree to talks on KP governor's rule (Geo)",
+   "reason": "Political; fuel price has wider everyday impact"
+  },
+  {
+   "headline": "US-Pakistan resume political dialogue (Arab News)",
+   "reason": "Less direct everyday impact"
+  }
+ ],
+ "errors": []
+}
