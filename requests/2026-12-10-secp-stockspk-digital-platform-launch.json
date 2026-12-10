@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-10-secp-stockspk-digital-platform-launch",
+ "type": "news",
+ "headline": "The Securities and Exchange Commission of Pakistan (SECP) is launching StocksPK, a digital platform offering one-time digital KYC and paperless onboarding to simplify access to the stock market, with the aim of growing the investor base to 2.5 million, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452955/secp-to-launch-stockspk-gateway-to-pakistans-stock-market-today",
+   "published_at": "2026-12-10T07:07:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/315fd60e-e794-4cae-bbb6-19879eb65d93/ef2a4667-9f57-45ae-bf7b-2da241524713/Realistic_photo_of_a_young_Pakistani_man_and_woman_sitting_a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTgyYmQ3ZTU0MDI3OGY5ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Njk5ODUwMX0.FsXU3k5SkGC2BIhxcUfdyw7YOc7A3vPeIvgPPKIII60",
+  "head1": "SECP Ka Naya",
+  "head2_hl": "StocksPK",
+  "head2": "Launch",
+  "kicker": "Paperless Account, Digital KYC",
+  "desc": "Aik portal se kai brokers ko apply kar sakenge",
+  "source": "Business Recorder",
+  "date": "10 DEC 2026"
+ },
+ "caption": "Stock market mein invest karna ab aur asaan! 📈\nBusiness Recorder ke mutabiq SECP aaj StocksPK naam ka digital platform launch kar raha hai, jis se Pakistan ki stock market tak pohanch asaan ho jayegi. Is mein one-time digital KYC, aik hi portal se kai brokers ko application, paperless account opening aur application ki real-time tracking ki sahulat hogi. Yeh Capital Market Development Fund ka mansooba hai jise PSX, CDC, NCCPL aur PMEX, SECP ki qayadat mein chala rahe hain. Maqsad investors ki tadad 2.5 million tak le jana hai. November 2026 ke aakhir tak PSX investors 705,000 ho gaye, jo saal ke shuru mein 463,000 the.\nKya aap stock market mein invest karna chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #StocksPK #PSX #Investment #PakistanNews",
+ "tiktok_title": "SECP ka naya StocksPK: stock market account ab paperless aur asaan",
+ "publish": {
+  "slot": "2026-12-10T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
