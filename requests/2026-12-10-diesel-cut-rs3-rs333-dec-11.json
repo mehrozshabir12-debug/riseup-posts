@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-10-diesel-cut-rs3-rs333-dec-11",
+ "type": "news",
+ "headline": "The government cut the price of high-speed diesel by Rs3 per litre to Rs333 for Friday, December 11, while keeping petrol unchanged at Rs315 per litre, The Express Tribune reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2644952/govt-cuts-diesel-price-by-rs3-per-litre-keeps-petrol-unchanged-for-dec-11",
+   "published_at": "2026-12-10T21:56:49+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3783130d-c5a6-44dd-969a-af37d368bddc/0d9744ab-eef6-4591-9f25-00fe99f012f8/Realistic_news_photograph_in_Pakistan__a_colourful_decorated.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTU1MWNjMzliN2NhN2M0YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzAzMTQ4MX0.WuOcq64WNUjXzBe_uNND11CMobEyclA0Nal5ZQWq80I",
+  "head1": "Diesel Phir Sasta",
+  "head2_hl": "Rs3",
+  "head2": "Fi Litre",
+  "kicker": "Petrol Rs315 Par Barqarar",
+  "desc": "Diesel ki nayi qeemat Rs333, Friday 11 December se",
+  "source": "Express Tribune",
+  "date": "10 DEC 2026"
+ },
+ "caption": "Diesel phir Rs3 sasta, petrol ki qeemat wahi! ⛽\nExpress Tribune ke mutabiq hukumat ne High Speed Diesel ki qeemat Rs3 fi litre kam kar ke Rs333 kar di hai, jabke petrol Rs315 fi litre par barqarar rahega. Yeh qeematein Friday, 11 December ke liye hain. Is se ek din pehle bhi hukumat ne diesel Rs2 fi litre sasta kiya tha.\nKya diesel sasta hone se kiraye kam hone chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #DieselPrice #PetrolPrice #FuelPrice #PakistanNews",
+ "tiktok_title": "Diesel Rs3 sasta ho kar Rs333, petrol Rs315 par barqarar",
+ "publish": {
+  "slot": "2026-12-10T23:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
