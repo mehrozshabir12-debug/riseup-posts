@@ -1,1 +1,70 @@
-{"slot": "2026-12-10T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T09:47:36+05:00"}
+{
+ "slot": "2026-12-10T10:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T09:47:36+05:00",
+ "run_finished_pkt": "2026-12-10T09:55:28+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "SECP is launching StocksPK, a digital platform with one-time digital KYC and paperless onboarding to simplify stock market access, aiming to grow the investor base to 2.5 million, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452955/secp-to-launch-stockspk-gateway-to-pakistans-stock-market-today",
+    "published_at": "2026-12-10T07:07:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-10-secp-stockspk-digital-platform-launch",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-secp-stockspk-digital-platform-launch.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "315fd60e-e794-4cae-bbb6-19879eb65d93"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 461878078,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1893375094988753063",
+   "publication": "2026-12-10T10:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 461878094,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6918387319894814964",
+   "publication": "2026-12-10T10:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB, IG, TikTok connected, Asia/Karachi). Windows 2026-12-08T09:00 .. 2026-12-10T22:00 all read OK. No post at 10:00. This is news post #1 of 10 for RiseUp day 2026-12-10; TikTok count today 0, so TikTok included (1/8).",
+  "previous_slot_check": "2026-12-09 23:01 Aurangzeb-US feed FB+IG PUBLISHED; Story 23:06 FB+IG PUBLISHED.",
+  "news_search": "2h window: only Arab News Pakistan-US political dialogue (08:54 PKT) - same Hooker delegation as 23:00 post, treated as duplicate. 3h window: Business Recorder StocksPK launch (07:07 PKT) chosen.",
+  "verification": "Business Recorder article read; meta published/modified 2026-12-10T07:07:57+05:00. Checked: SECP launching StocksPK; CMDF initiative by PSX, CDC, NCCPL, PMEX under SECP; target 2.5 million investors; one-time digital KYC, multiple brokers via one portal, real-time tracking, paperless onboarding; Aurangzeb chief guest; PSX investors 705,000 end Nov 2026 vs 463,000 at start of year. Not a duplicate in 48h Metricool.",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt: young couple in a cafe with phone and laptop showing abstract rising graph; no readable text or logos.",
+  "publish": "GitHub workflow result awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout, all text correct. payloads.feed and payloads.story scheduled as returned; times moved to 10:01/10:06 because NOW was 09:55 (T-5 min)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan, US resume face-to-face political dialogue (Arab News 08:54 PKT)",
+   "reason": "same US delegation (Allison Hooker) already posted at 23:00 on 9 Dec; political"
+  },
+  {
+   "headline": "Diesel cut by Rs2 to Rs335 for Dec 10 (Tribune 22:20 PKT 9 Dec)",
+   "reason": "older than 8 hours before T; similar diesel post on 8 Dec"
+  }
+ ],
+ "errors": []
+}
