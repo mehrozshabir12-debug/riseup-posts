@@ -20639,5 +20639,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T14:00:00+05:00",
+  "request_id": "2026-12-10-punjab-rain-smog-relief-lahore-aqi",
+  "layout": "bold",
+  "headline": "Intermittent rain in Punjab has improved air quality from hazardous levels, with Lahore's AQI at 154 on Thursday after crossing 500 in the first week of December, and the PDMA expects rain to continue until December 11, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050303/rain-brings-relief-from-smog-in-lahore-other-punjab-cities",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050303/rain-brings-relief-from-smog-in-lahore-other-punjab-cities",
+    "published_at": "2026-12-10T12:37:00+05:00"
+   }
+  ],
+  "published": "2026-12-10T12:37:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 505290902,
+  "image": "posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi.jpg",
+  "story": "posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

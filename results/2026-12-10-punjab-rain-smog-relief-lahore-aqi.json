@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-punjab-rain-smog-relief-lahore-aqi",
+ "revision": 1,
+ "request": "requests/2026-12-10-punjab-rain-smog-relief-lahore-aqi.json",
+ "type": "news",
+ "headline": "Intermittent rain in Punjab has improved air quality from hazardous levels, with Lahore's AQI at 154 on Thursday after crossing 500 in the first week of December, and the PDMA expects rain to continue until December 11, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-10T14:00:00+05:00",
+ "target_slot": "2026-12-10T14:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi.jpg",
+  "story": "posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 505290902,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Barish ne Punjab ko smog se rahat de di! 🌧️\nDawn ke mutabiq Punjab mein wuqfe wuqfe se hone wali barish ke baad hawa ka maiyar behtar ho gaya hai. December ke pehle hafte Lahore ka AQI 500 se upar tha, jabke Thursday ko yeh 154 tha, jo hassas logon ke liye ab bhi nuqsandeh hai. PDMA ke mutabiq pichle 24 ghante mein sab se zyada barish Bhakkar aur Toba Tek Singh mein 25mm hui, aur Lahore mein 11mm. PDMA ke mutabiq barish 11 December tak jari rahegi, aur Murree aur Galiyat mein barish aur barfbari ka bhi imkan hai.\nAap ke shehar mein aaj mausam kaisa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Smog #Barish #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Barish se smog mein kami, Lahore ka AQI 154, barish 11 December tak",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-punjab-rain-smog-relief-lahore-aqi-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-10T13:53:25+05:00"
+}
