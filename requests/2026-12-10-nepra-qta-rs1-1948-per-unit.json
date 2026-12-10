@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-10-nepra-qta-rs1-1948-per-unit",
+ "type": "news",
+ "headline": "Nepra notified a quarterly tariff adjustment of Rs1.1948 per unit for July-September 2026, to be charged to electricity consumers nationwide including K-Electric in December 2026 to February 2027 bills, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+   "published_at": "2026-12-10T17:06:55+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/84f3c521-4031-4a44-9ef9-254724a91a63/606a757e-729a-4c51-ae17-fc908fcef355/Realistic_news_photo_of_a_row_of_grey_electricity_meters_mou.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWI1ODVhYTU0MDk1MmNiMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzAyNDgwNX0.GBFa9WnxSQGw9RrvB0SZy5NXl7Ob65_AN9XTrsAFv-A",
+  "head1": "Bijli Phir Mehngi",
+  "head2_hl": "Rs1.1948",
+  "head2": "Fi Unit",
+  "kicker": "Nepra Ka Naya Notification",
+  "desc": "December se February tak ke bills mein lagega",
+  "source": "Dawn",
+  "date": "10 DEC 2026"
+ },
+ "caption": "Bijli ke bill mein ek aur izafa, Rs1.1948 fi unit! 💡\nDawn ke mutabiq Nepra ne July se September 2026 ki quarterly tariff adjustment ke tor par Rs1.1948 fi unit izafi charge ka notification jari kar diya hai. Yeh charge December 2026 se February 2027 tak ke bills mein lagega, aur K-Electric ke sarifeen par bhi lagu hoga. Lifeline aur prepaid sarifeen is se bahar hain. Is se bijli companiyan taqreeban Rs20.849 billion mazeed wasool karengi. Ek din pehle notify hone wale Rs2.86 fi unit fuel charge ko mila kar, sarifeen par teen mahine tak kul taqreeban Rs4.06 fi unit ka izafi bojh hoga.\nAap ka bijli ka bill kitna aa raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #BijliKaBill #Electricity #NEPRA #PakistanNews",
+ "tiktok_title": "Bijli phir mehngi: Nepra ne Rs1.1948 fi unit izafi charge notify kar diya",
+ "publish": {
+  "slot": "2026-12-10T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
