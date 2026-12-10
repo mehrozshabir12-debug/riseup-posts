@@ -1,1 +1,72 @@
-{"slot": "2026-12-10T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T15:45:40+05:00"}
+{
+ "slot": "2026-12-10T16:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T15:45:40+05:00",
+ "run_finished_pkt": "2026-12-10T15:59:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Federal Minister for Railways Muhammad Hanif Abbasi objected to raising economy-class berth charges from Rs 100 to Rs 300 and directed Pakistan Railways to withdraw the decision immediately, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/abbasi-orders-withdrawal-of-rs-300-economy-class-berth-charges/",
+    "published_at": "2026-12-10T15:32:53+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-10-railways-economy-berth-charges-withdrawn",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-railways-economy-berth-charges-withdrawn.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 462212576,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5845828773296162879",
+   "publication": "2026-12-10T16:07:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 462212610,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7617107357538237400",
+   "publication": "2026-12-10T16:12:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot 15:00-17:00 had no post at 16:00; windows 08 Dec 15:00 -> 11 Dec 04:00 all read OK. Today before this: 3 news feed posts (10:00, 12:00, 14:00), 3 TikTok.",
+  "previous_slot_check": "14:00 Punjab rain/smog feed PUBLISHED on facebook/instagram/tiktok; story PUBLISHED on facebook/instagram.",
+  "news_search": "APP railways berth story published 15:32 PKT (2h window). No railways/berth post in last 48h.",
+  "verification": "Read article on app.com.pk; published 2026-12-10T15:32:53+05:00; Rs100->Rs300 (200%), minister name, withdrawal order and compliance report from article.",
+  "image": "Runway nano-banana-2-lite, 1 image; anonymous passengers in economy sleeper coach, no readable text.",
+  "publish": "Workflow started late (checkout queued ~10 min), result awaiting_publish 15:58. Card compared with approved 2026-11-13 Ivanhoe card: same layout. Payload slot 16:03 was <5 min from NOW, so feed set to 16:07 and Story 16:12 (within T+15). All PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold gains Rs2,200 per tola (Brecorder 13:22)",
+   "reason": "older than railways story; gold posted 8 Dec"
+  },
+  {
+   "headline": "November remittances $3.7bn (Brecorder 11:07)",
+   "reason": "older; railways story fresher and more direct for ordinary people"
+  },
+  {
+   "headline": "Diesel cut Rs2 for Dec 10 (Tribune 22:20 Dec 9)",
+   "reason": "older than 8h; diesel cut posted 8 Dec"
+  }
+ ],
+ "errors": []
+}
