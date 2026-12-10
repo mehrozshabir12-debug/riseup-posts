@@ -20603,5 +20603,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T12:00:00+05:00",
+  "request_id": "2026-12-10-pta-netflix-indian-content-second-approach",
+  "layout": "bold",
+  "headline": "The Pakistan Telecommunication Authority (PTA) approached Netflix again on Thursday, raising with its senior management its demand to suspend Indian films, dramas, web series and other entertainment content in Pakistan after Netflix did not reply to its November 30 letter in time, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2644877/pta-again-urges-netflix-to-suspend-indian-entertainment-content-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644877/pta-again-urges-netflix-to-suspend-indian-entertainment-content-in-pakistan",
+    "published_at": "2026-12-10T11:44:04+05:00"
+   }
+  ],
+  "published": "2026-12-10T11:44:04+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 529289175,
+  "image": "posts/2026-12-10-pta-netflix-indian-content-second-approach.jpg",
+  "story": "posts/2026-12-10-pta-netflix-indian-content-second-approach-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 12:04 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

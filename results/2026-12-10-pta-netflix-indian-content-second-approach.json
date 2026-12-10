@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-pta-netflix-indian-content-second-approach",
+ "revision": 1,
+ "request": "requests/2026-12-10-pta-netflix-indian-content-second-approach.json",
+ "type": "news",
+ "headline": "The Pakistan Telecommunication Authority (PTA) approached Netflix again on Thursday, raising with its senior management its demand to suspend Indian films, dramas, web series and other entertainment content in Pakistan after Netflix did not reply to its November 30 letter in time, The Express Tribune reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-10T12:04:00+05:00",
+ "target_slot": "2026-12-10T12:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-pta-netflix-indian-content-second-approach.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-pta-netflix-indian-content-second-approach-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-10-pta-netflix-indian-content-second-approach.jpg",
+  "story": "posts/2026-12-10-pta-netflix-indian-content-second-approach-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 529289175,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T12:04:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PTA ne Netflix se phir rabta kar liya! 📺\nExpress Tribune ke mutabiq Pakistan Telecommunication Authority (PTA) ne Thursday ko dobara Netflix se rabta kiya aur Pakistan mein Indian filmon, dramon, web series aur doosre entertainment content ko suspend karne ka mutalba kiya. Netflix ne PTA ke 30 November ke khat ka muqarrara waqt mein jawab nahi diya tha, is liye PTA ne yeh maamla Netflix ki senior management ke saamne uthaya. Report ke mutabiq yeh qadam is khabar ke baad uthaya gaya ke Netflix Pakistani series Jo Bachay Hain Sang Samait Lo ko India mein release nahi karega. PTA ne kaha hai ke maamla hal na hua to Pakistani qanoon ke tehat mazeed iqdamaat par ghaur kiya jayega.\nAap Netflix par zyada kya dekhte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Netflix #PTA #Streaming #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-pta-netflix-indian-content-second-approach.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PTA ka Netflix se dobara rabta, Indian content suspend karne ka mutalba",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T12:09:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-pta-netflix-indian-content-second-approach-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-10T11:58:25+05:00"
+}
