@@ -20725,5 +20725,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T18:00:00+05:00",
+  "request_id": "2026-12-10-nepra-qta-rs1-1948-per-unit",
+  "layout": "bold",
+  "headline": "Nepra notified a quarterly tariff adjustment of Rs1.1948 per unit for July-September 2026, to be charged to electricity consumers nationwide including K-Electric in December 2026 to February 2027 bills, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+    "published_at": "2026-12-10T17:06:55+05:00"
+   }
+  ],
+  "published": "2026-12-10T17:06:55+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 231565992,
+  "image": "posts/2026-12-10-nepra-qta-rs1-1948-per-unit.jpg",
+  "story": "posts/2026-12-10-nepra-qta-rs1-1948-per-unit-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-10 18:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

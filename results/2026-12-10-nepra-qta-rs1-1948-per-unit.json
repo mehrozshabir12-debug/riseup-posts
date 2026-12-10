@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-10-nepra-qta-rs1-1948-per-unit",
+ "revision": 1,
+ "request": "requests/2026-12-10-nepra-qta-rs1-1948-per-unit.json",
+ "type": "news",
+ "headline": "Nepra notified a quarterly tariff adjustment of Rs1.1948 per unit for July-September 2026, to be charged to electricity consumers nationwide including K-Electric in December 2026 to February 2027 bills, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-10T18:02:00+05:00",
+ "target_slot": "2026-12-10T18:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-nepra-qta-rs1-1948-per-unit.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-nepra-qta-rs1-1948-per-unit-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-10-nepra-qta-rs1-1948-per-unit.jpg",
+  "story": "posts/2026-12-10-nepra-qta-rs1-1948-per-unit-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 231565992,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T18:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Bijli ke bill mein ek aur izafa, Rs1.1948 fi unit! 💡\nDawn ke mutabiq Nepra ne July se September 2026 ki quarterly tariff adjustment ke tor par Rs1.1948 fi unit izafi charge ka notification jari kar diya hai. Yeh charge December 2026 se February 2027 tak ke bills mein lagega, aur K-Electric ke sarifeen par bhi lagu hoga. Lifeline aur prepaid sarifeen is se bahar hain. Is se bijli companiyan taqreeban Rs20.849 billion mazeed wasool karengi. Ek din pehle notify hone wale Rs2.86 fi unit fuel charge ko mila kar, sarifeen par teen mahine tak kul taqreeban Rs4.06 fi unit ka izafi bojh hoga.\nAap ka bijli ka bill kitna aa raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #BijliKaBill #Electricity #NEPRA #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-nepra-qta-rs1-1948-per-unit.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Bijli phir mehngi: Nepra ne Rs1.1948 fi unit izafi charge notify kar diya",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-10T18:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-nepra-qta-rs1-1948-per-unit-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-10T17:56:13+05:00"
+}
