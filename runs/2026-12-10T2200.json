@@ -1,1 +1,63 @@
-{"slot": "2026-12-10T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-10T21:46:15+05:00"}
+{
+ "slot": "2026-12-10T22:00:00+05:00",
+ "riseup_day": "2026-12-10",
+ "run_started_pkt": "2026-12-10T21:46:15+05:00",
+ "run_finished_pkt": "2026-12-10T21:56:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Central Ruet-e-Hilal Committee announced on Thursday that the Rajab moon has been sighted and the first of Rajab will fall on Friday, December 11, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2644948/rajab-moon-sighted-first-day-to-fall-on-friday",
+    "published_at": "2026-12-10T21:10:53+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-10-rajab-moon-sighted-friday",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-10-rajab-moon-sighted-friday.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "eb74911e-83d4-43f7-9df2-300046014040"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 462724846,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4742400979114871021",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 462724879,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4035530736438590726",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6h windows 08 Dec 21:00 .. 11 Dec 10:00 read OK. No post at 22:00. Today: 5 news feed posts (10,12,14,16,18), 9 TikTok posts already (5 news + 4 owner reels) so TikTok cap of 8 reached -> TikTok left out.",
+  "previous_slot_check": "21:00 = owner's Mufti Tariq Masood reel (not ours), FB/IG/TikTok PUBLISHED. Our last news post 18:02 + story 18:07 all PUBLISHED.",
+  "news_search": "Rajab moon sighting (Express Tribune, 21:10 PKT) chosen: newest, not covered in last 48h. Hijri year left off the card/caption because the article says 1447 AH while its embedded Urdu post says 1448.",
+  "verification": "Single approved outlet (Express Tribune), timestamp from meta article:published_time 2026-12-10T16:10:53Z; names, date (Friday 11 Dec), places checked against article.",
+  "image": "1 Runway image, nano-banana-2-lite, no text/logos/public figures.",
+  "publish": "Card + story rendered by GitHub workflow (approved template), compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Feed scheduled 22:02 (pipeline gave 22:01; moved 1 min to keep >=5 min lead), Story 22:07. FB+IG only, no Reel, no music."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan identifies over 11,000 accounts in online gambling money laundering probe (Arab News)",
+   "reason": "Moon sighting newer and of wider everyday interest"
+  }
+ ],
+ "errors": []
+}
