@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-11-psx-kse100-down-153-week-ends-lower",
+ "revision": 1,
+ "request": "requests/2026-12-11-psx-kse100-down-153-week-ends-lower.json",
+ "type": "news",
+ "headline": "The PSX benchmark KSE-100 index closed 153 points (0.09%) lower at 170,408 on Friday, ending the week down 3,382 points (1.95%) as investors stayed cautious ahead of the December 14 monetary policy decision and an IMF board meeting, The Express Tribune reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-11; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-11T19:03:00+05:00",
+ "target_slot": "2026-12-11T19:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-psx-kse100-down-153-week-ends-lower.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-psx-kse100-down-153-week-ends-lower-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-psx-kse100-down-153-week-ends-lower.jpg",
+  "story": "posts/2026-12-11-psx-kse100-down-153-week-ends-lower-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 992666268,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T19:03:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PSX ends the week in the red! 📉\nAccording to The Express Tribune, the KSE-100 index closed at 170,408 on Friday, down 153 points (-0.09%). About 405.6 million shares worth over Rs20.3 billion changed hands. Over the whole week, the index fell 3,382 points (-1.95%). Investors stayed cautious ahead of the monetary policy decision on December 14 and an IMF board meeting on Pakistan's reviews worth $1.21 billion.\nDo you invest in the stock market? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #StockMarket #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-psx-kse100-down-153-week-ends-lower.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T19:08:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-psx-kse100-down-153-week-ends-lower-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T18:57:09+05:00"
+}

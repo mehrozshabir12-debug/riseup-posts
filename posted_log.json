@@ -21083,5 +21083,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T19:00:00+05:00",
+  "request_id": "2026-12-11-psx-kse100-down-153-week-ends-lower",
+  "layout": "bold",
+  "headline": "The PSX benchmark KSE-100 index closed 153 points (0.09%) lower at 170,408 on Friday, ending the week down 3,382 points (1.95%) as investors stayed cautious ahead of the December 14 monetary policy decision and an IMF board meeting, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645088/psx-edges-down-by-153-points-in-cautious-trading",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645088/psx-edges-down-by-153-points-in-cautious-trading",
+    "published_at": "2026-12-11T18:02:42+05:00"
+   }
+  ],
+  "published": "2026-12-11T18:02:42+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 992666268,
+  "image": "posts/2026-12-11-psx-kse100-down-153-week-ends-lower.jpg",
+  "story": "posts/2026-12-11-psx-kse100-down-153-week-ends-lower-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 19:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
