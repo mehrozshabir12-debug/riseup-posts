@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-11-pak-afghan-border-stays-closed-senate",
+ "revision": 1,
+ "request": "requests/2026-12-11-pak-afghan-border-stays-closed-senate.json",
+ "type": "news",
+ "headline": "Parliamentary Affairs Minister Tariq Fazal Chaudhry told the Senate on Friday that Pakistan will not reopen its Afghan border crossings, including those in Balochistan, until security improves, acknowledging the closures have hurt trade, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T18:00:00+05:00",
+ "target_slot": "2026-12-11T18:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pak-afghan-border-stays-closed-senate.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pak-afghan-border-stays-closed-senate-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-pak-afghan-border-stays-closed-senate.jpg",
+  "story": "posts/2026-12-11-pak-afghan-border-stays-closed-senate-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 26836694,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pak-Afghan border crossings abhi band hi rahengi! 📌\nDawn ke mutabiq aaj (Friday) Parliamentary Affairs ke wazir Tariq Fazal Chaudhry ne Senate ko bataya ke jab tak security behtar nahi hoti, Pakistan Afghanistan ke sath apni border crossings nahi kholega, jin mein Balochistan ki crossings bhi shamil hain. Unhon ne maana ke is se dono mulkon ki tijarat ko nuqsan hua hai aur tajir aur border ke ilaqon ke log mushkil mein hain. Pakistan ne yeh crossings October 2025 mein band ki thin. Report ke mutabiq FY26 mein transit trade kam ho kar sirf 11,592 containers ($367 million) reh gayi.\nBorder band hone ka asar aap ke karobar par kaisa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #BreakingNews #Trade",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pak-afghan-border-stays-closed-senate.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Security behtar hone tak Pak-Afghan border crossings nahi khulengi: wazir",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pak-afghan-border-stays-closed-senate-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T17:53:22+05:00"
+}

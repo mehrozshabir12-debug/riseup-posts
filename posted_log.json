@@ -21047,5 +21047,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T18:00:00+05:00",
+  "request_id": "2026-12-11-pak-afghan-border-stays-closed-senate",
+  "layout": "bold",
+  "headline": "Parliamentary Affairs Minister Tariq Fazal Chaudhry told the Senate on Friday that Pakistan will not reopen its Afghan border crossings, including those in Balochistan, until security improves, acknowledging the closures have hurt trade, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+    "published_at": "2026-12-11T16:19:10+05:00"
+   }
+  ],
+  "published": "2026-12-11T16:19:10+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 26836694,
+  "image": "posts/2026-12-11-pak-afghan-border-stays-closed-senate.jpg",
+  "story": "posts/2026-12-11-pak-afghan-border-stays-closed-senate-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
