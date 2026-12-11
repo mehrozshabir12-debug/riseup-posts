@@ -21210,5 +21210,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T22:00:00+05:00",
+  "request_id": "2026-12-11-polio-age-limit-10-years-peshawar-khyber",
+  "layout": "bold",
+  "headline": "Khyber Pakhtunkhwa has raised the polio vaccination age limit from 5 to 10 years in Peshawar and Khyber districts, and a province-wide campaign targeting about 6.3 million children runs from December 12 to 15, KP EOC coordinator Sarah Rehman said, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/domestic/polio-vaccination-age-extended-to-10-years-to-boost-immunity-in-high-risk-districts-of-kp-eoc/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/domestic/polio-vaccination-age-extended-to-10-years-to-boost-immunity-in-high-risk-districts-of-kp-eoc/",
+    "published_at": "2026-12-11T18:41:57+05:00"
+   }
+  ],
+  "published": "2026-12-11T18:41:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 716061218,
+  "image": "posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber.jpg",
+  "story": "posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

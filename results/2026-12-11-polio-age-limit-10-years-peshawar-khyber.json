@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-11-polio-age-limit-10-years-peshawar-khyber",
+ "revision": 1,
+ "request": "requests/2026-12-11-polio-age-limit-10-years-peshawar-khyber.json",
+ "type": "news",
+ "headline": "Khyber Pakhtunkhwa has raised the polio vaccination age limit from 5 to 10 years in Peshawar and Khyber districts, and a province-wide campaign targeting about 6.3 million children runs from December 12 to 15, KP EOC coordinator Sarah Rehman said, APP reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T22:00:00+05:00",
+ "target_slot": "2026-12-11T22:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber.jpg",
+  "story": "posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 716061218,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Polio ke qatre ab 10 saal tak ke bachon ko bhi! 📌\nAPP ke mutabiq Khyber Pakhtunkhwa ke Peshawar aur Khyber districts mein polio vaccine ki umar ki had 5 saal se barha kar 10 saal kar di gayi hai, kyunke Pakistan aur Afghanistan mein bare bachon mein bhi polio virus mila hai. KP ki EOC coordinator Sarah Rehman ke mutabiq soobe bhar mein polio muhim 12 December se shuru hogi aur 15 December tak taqreeban 6.3 million bachon ko qatre pilaye jayenge. Peshawar aur Khyber mein 5 saal se bare taqreeban 1 million mazeed bachon ko bhi qatre milenge, aur wahan muhim 19 December tak chalegi. Is saal Pakistan mein ab tak polio ke 12 case samne aaye hain, jabke 2025 mein 20 thay.\nKya aap apne bachon ko polio ke qatre zaroor pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #PolioFreePakistan #Peshawar #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T21:54:00+05:00"
+}
