@@ -1,1 +1,69 @@
-{"slot": "2026-12-11T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-11T22:46:02+05:00"}
+{
+ "slot": "2026-12-11T23:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "run_started_pkt": "2026-12-11T22:46:02+05:00",
+ "run_finished_pkt": "2026-12-11T22:56:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Federal IT Minister Shaza Fatima Khawaja met a Huawei delegation led by Jeff Wang, and three MoUs were signed with PSEB, Ignite and PKCERT on IT exports, innovation and cybersecurity, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453196/pakistan-huawei-discuss-cooperation-in-ai-cybersecurity-and-digital-infrastructure",
+    "published_at": "2026-12-11T22:08:23+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-11-huawei-3-mous-ai-cybersecurity",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-huawei-3-mous-ai-cybersecurity.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task 90f92179-f70c-4e4d-b4ef-53af9f522bc8; two anonymous officials from behind shaking hands in conference room, no text)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 464290275,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6439116075309447750",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 464290315,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4250560066272445932",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows 2026-12-09T22:00..2026-12-12T11:00 read OK; slot 23:00 free; news posts this RiseUp day before this run: 9; TikTok used today: 8 (6 news + 2 reels) so no TikTok.",
+  "previous_slot_check": "22:00 feed 464207137 FB+IG PUBLISHED; story 464207167 FB+IG PUBLISHED.",
+  "news_search": "Huawei-IT ministry MoUs (Brecorder 22:08) chosen as freshest non-duplicate story.",
+  "verification": "Single approved outlet (Business Recorder), timestamp 2026-12-11T22:08:23+05:00 read from article; names/numbers checked.",
+  "image": "nano-banana-2-lite 1 image, ok.",
+  "publish": "Card compared with approved 2026-12-11 NCCIA card: same layout. Feed 23:02 + Story 23:07 scheduled FB+IG, PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan-US political consultations (Brecorder/Geo)",
+   "reason": "same US delegation (Allison Hooker) already posted 9 Dec; political/security"
+  },
+  {
+   "headline": "IMF board to take up Pakistan programmes (Dawn)",
+   "reason": "IMF board already mentioned in 19:00 post"
+  },
+  {
+   "headline": "PPP-Khawaja Asif spat (Dawn)",
+   "reason": "political attack"
+  }
+ ],
+ "errors": []
+}
