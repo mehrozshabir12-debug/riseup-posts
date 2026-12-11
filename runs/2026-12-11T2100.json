@@ -1,1 +1,65 @@
-{"slot": "2026-12-11T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-11T20:46:30+05:00"}
+{
+ "slot": "2026-12-11T21:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "run_started_pkt": "2026-12-11T20:46:30+05:00",
+ "run_finished_pkt": "2026-12-11T20:55:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "NCCIA raided 75 illegal call centres and arrested 1,718 suspects, including 501 foreign nationals, over the past 80 days (senior official to Arab News, 11 Dec 2026).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-over-1700-in-cybercrime-crackdown-amid-tech-industry-concerns-3009715",
+    "published_at": "2026-12-11T20:16:47+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-11-nccia-call-centre-crackdown-1718-arrests",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-nccia-call-centre-crackdown-1718-arrests.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task 2f428803-3281-4b26-bfd0-7deaf613b1ee; anonymous figures from behind, no readable text/logos)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 464120724,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8366336711914008599",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 464120749,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1813485756439938205",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "windows 2026-12-09T18:00..2026-12-12T09:00 all succeeded; slot 21:00 free; news posts this RiseUp day before this one: 7; TikTok already 8 today (6 news + 2 reels) so TikTok skipped",
+  "previous_slot_check": "20:02 feed 464041549 FB/IG/TikTok PUBLISHED; 20:07 story 464041580 FB/IG PUBLISHED",
+  "news_search": "Dawn/Tribune/BR/Arab News/Geo searched; Arab News NCCIA crackdown (20:16 PKT) newest relevant story; not covered in last 48h",
+  "verification": "Arab News article read; timestamp from article published time 2026-12-11T15:16:47Z; all figures from article",
+  "image": "nano-banana-2-lite, 4:3, raided office scene, no public figures/logos",
+  "publish": "pipeline returned feed (FB+IG POST) and story (FB+IG STORY); scheduled at 21:01/21:06 because NOW (20:55) was at T-5; card compared with approved 20:00 SPI card: same layout"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan U19 women beat Thailand by 86 runs (Tribune 15:27 PKT)",
+   "reason": "older than 4h; newer story available"
+  },
+  {
+   "headline": "Naqvi-Hooker counterterrorism talks (Tribune/BR)",
+   "reason": "security/diplomatic, less relevant to ordinary people; overlaps US-Pakistan posts"
+  }
+ ],
+ "errors": []
+}
