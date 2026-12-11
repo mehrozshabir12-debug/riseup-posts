@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-11-nha-snowfall-high-alert",
+ "type": "news",
+ "headline": "The National Highway Authority put its teams on high alert and deployed heavy machinery on Friday to clear snow from roads in Khyber Pakhtunkhwa and Gilgit-Baltistan, including Lowari, Chitral, Kalam, Shangla and the Karakoram Highway between Sost and Khunjerab Top, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2050550/nha-deploys-heavy-machinery-places-teams-on-high-alert-as-snowfall-hits-northern-areas-kp",
+   "published_at": "2026-12-11T15:40:59+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8b088737-0564-48d2-b6a2-f1d1a48320bd/1d182fd6-4211-43bf-b937-fc213408e11b/Realistic_news_photograph_of_a_yellow_snow_clearing_machine_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiN2ZlNjA3MGUxYjQ3ZDYzMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzE1NzUxOH0.C2r_ilQPv7BGpUE_Ml6hNyVVDS_pkeQjPxkxt5p50m0",
+  "head1": "NHA Ki Teamein",
+  "head2_hl": "High Alert",
+  "head2": "",
+  "kicker": "Barfbari Mein Sarkein Saaf",
+  "desc": "Lowari, Chitral, Kalam aur Shangla ke raste saaf kiye ja rahe",
+  "source": "Dawn",
+  "date": "11 DEC 2026"
+ },
+ "caption": "Barfbari ke baad NHA ki teamein high alert par! ❄️\nDawn ke mutabiq aaj (Friday) Khyber Pakhtunkhwa aur shimali ilaqon mein barfbari ke baad National Highway Authority (NHA) ne apni teamein high alert par kar di hain aur bhari machinery bhej di hai. Lowari, Chitral, Kalam aur Shangla ke raston (N-45, N-145, N-95 aur N-90) se barf hatai ja rahi hai. Karakoram Highway par Sost se Khunjerab Top tak NHA aur FWO ki machinery barf saaf kar rahi hai. NHA ne barfbari wale ilaqon ki taraf jane walon se ehtiyat karne aur hukam ki hidayat par amal karne ki darkhwast ki hai.\nKya aap is mausam mein shimali ilaqon ka safar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Barfbari #Snowfall #NHA #PakistanNews",
+ "tiktok_title": "Barfbari ke baad NHA high alert par, shimali raston se barf hatai ja rahi hai",
+ "publish": {
+  "slot": "2026-12-11T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
