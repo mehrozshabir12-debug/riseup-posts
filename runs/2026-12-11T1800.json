@@ -1,1 +1,80 @@
-{"slot": "2026-12-11T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-11T17:46:20+05:00"}
+{
+ "slot": "2026-12-11T18:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "run_started_pkt": "2026-12-11T17:46:30+05:00",
+ "run_finished_pkt": "2026-12-11T17:54:57+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Parliamentary Affairs Minister Tariq Fazal Chaudhry told the Senate on Friday that Pakistan will not reopen its Afghan border crossings until security improves, acknowledging the closures have hurt trade (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+    "published_at": "2026-12-11T16:19:10+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-11-pak-afghan-border-stays-closed-senate",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pak-afghan-border-stays-closed-senate.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "9ecb7f41-0114-46bd-bbb8-71485ff0d3d7",
+   "model": "nano-banana-2-lite",
+   "credits_remaining_after": 1527
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 463884954,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8835135870126214356",
+   "publicationDate": "2026-12-11T18:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 463884983,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6035916714814324199",
+   "publicationDate": "2026-12-11T18:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "counts_after": {
+  "news_today": 5,
+  "tiktok_today": 5
+ },
+ "stages": {
+  "metricool_read": "6h windows 09 Dec 17:00 .. 12 Dec 06:00 read OK (extendedRange false); no post at 18:00",
+  "previous_slot_check": "16:00 feed 463739097 FB/IG/TikTok PUBLISHED; story 463739134 FB/IG PUBLISHED",
+  "news_search": "Dawn, Tribune, BR searched; Dawn border-closure Senate story (16:19 PKT) newest important story; no Afghan border post in last 48h",
+  "verification": "Dawn article read; meta timestamp 16:19:10+05:00; minister name, Oct 2025 closure, 11,592 containers / $367m FY26 checked",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/real people/logos/weapons",
+  "card_check": "feed compared with approved 2026-12-11 LPG card: same layout, all text correct",
+  "publish": "feed at 18:00, story 18:05, both PENDING; payloads used exactly as returned; neutral hashtags only"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan, UK agree to boost trade, CT, climate cooperation (Tribune 16:25)",
+   "reason": "less direct impact on ordinary people"
+  },
+  {
+   "headline": "Pakistan declines remaining $300mn Chinese loan (BR 05:21)",
+   "reason": "older; border story fresher"
+  },
+  {
+   "headline": "Gul Plaza fire case: 4 suspects flee after bail denied (Dawn)",
+   "reason": "crime story; border story more important"
+  }
+ ],
+ "errors": []
+}
