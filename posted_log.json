@@ -20918,5 +20918,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T12:00:00+05:00",
+  "request_id": "2026-12-11-pm-cancels-lpg-bidding-open-auction",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif cancelled the LPG bidding process scheduled for Friday because companies submitted sealed bids instead of the open, live-televised auction ordered by the PM and cabinet, ordered an inquiry, and told the petroleum ministry to hold a fresh open auction of the full LPG quantity, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://brecorder.com/news/40453151/pm-halts-lpg-bidding-orders-fresh-open-auction",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://brecorder.com/news/40453151/pm-halts-lpg-bidding-orders-fresh-open-auction",
+    "published_at": "2026-12-11T11:39:34+05:00"
+   }
+  ],
+  "published": "2026-12-11T11:39:34+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 461734723,
+  "image": "posts/2026-12-11-pm-cancels-lpg-bidding-open-auction.jpg",
+  "story": "posts/2026-12-11-pm-cancels-lpg-bidding-open-auction-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
