@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-11-huawei-3-mous-ai-cybersecurity",
+ "revision": 1,
+ "request": "requests/2026-12-11-huawei-3-mous-ai-cybersecurity.json",
+ "type": "news",
+ "headline": "Federal IT Minister Shaza Fatima Khawaja met a Huawei delegation led by Jeff Wang, and three MoUs were signed with PSEB, Ignite and PKCERT on IT exports, innovation and cybersecurity, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T23:02:00+05:00",
+ "target_slot": "2026-12-11T23:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-huawei-3-mous-ai-cybersecurity.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-huawei-3-mous-ai-cybersecurity-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-huawei-3-mous-ai-cybersecurity.jpg",
+  "story": "posts/2026-12-11-huawei-3-mous-ai-cybersecurity-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 771821978,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T23:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Huawei ke sath AI aur cyber security ke 3 MoUs sign! 📌\nBusiness Recorder ke mutabiq IT ki wafaqi wazir Shaza Fatima Khawaja ne Huawei ke aala wafd se mulaqat ki, jis ki qayadat Huawei ke Global President (Cyber Security and Privacy Protection) Jeff Wang kar rahe thay. Is mauqe par teen MoUs sign hue: Pakistan Software Export Board (PSEB) ke sath IT aur software exports par, Ignite ke sath innovation aur research par, aur PKCERT ke sath cyber security par. Mulaqat mein National AI Hub ki tajweez par bhi baat hui, taake startups, developers aur students ko sasti computing mil sake.\nKya AI mein yeh taawun Pakistan ke naujawanon ke liye faida mand hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ArtificialIntelligence #CyberSecurity #Technology #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-huawei-3-mous-ai-cybersecurity.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T23:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-huawei-3-mous-ai-cybersecurity-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T22:56:17+05:00"
+}

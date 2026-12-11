@@ -21252,5 +21252,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T23:00:00+05:00",
+  "request_id": "2026-12-11-huawei-3-mous-ai-cybersecurity",
+  "layout": "bold",
+  "headline": "Federal IT Minister Shaza Fatima Khawaja met a Huawei delegation led by Jeff Wang, and three MoUs were signed with PSEB, Ignite and PKCERT on IT exports, innovation and cybersecurity, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453196/pakistan-huawei-discuss-cooperation-in-ai-cybersecurity-and-digital-infrastructure",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453196/pakistan-huawei-discuss-cooperation-in-ai-cybersecurity-and-digital-infrastructure",
+    "published_at": "2026-12-11T22:08:23+05:00"
+   }
+  ],
+  "published": "2026-12-11T22:08:23+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 771821978,
+  "image": "posts/2026-12-11-huawei-3-mous-ai-cybersecurity.jpg",
+  "story": "posts/2026-12-11-huawei-3-mous-ai-cybersecurity-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 23:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
