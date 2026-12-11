@@ -1,1 +1,62 @@
-{"slot": "2026-12-11T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-11T11:46:29+05:00"}
+{
+ "slot": "2026-12-11T12:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "run_started_pkt": "2026-12-11T11:46:15+05:00",
+ "run_finished_pkt": "2026-12-11T11:55:17+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PM Shehbaz Sharif cancelled Friday's LPG bidding (sealed bids instead of open live-televised auction), ordered an inquiry and a fresh open auction of the full LPG quantity.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://brecorder.com/news/40453151/pm-halts-lpg-bidding-orders-fresh-open-auction",
+    "published_at": "2026-12-11T11:39:34+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-11-pm-cancels-lpg-bidding-open-auction",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pm-cancels-lpg-bidding-open-auction.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 463501614,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8047339740688465441",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 463501625,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2374895447327946215",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "all 6h windows 2026-12-09T11:45..2026-12-11T23:59 read OK; slot 12:00 free; RiseUp day 2026-12-11 counts before this post: news 1, TikTok 1",
+  "previous_slot_check": "10:00 women T20 feed 463425727 FB+IG+TikTok PUBLISHED; story 463425733 FB+IG PUBLISHED (no 11:00 slot)",
+  "news_search": "Dawn/Tribune/Geo/BR/Arab News searched; chose LPG bidding cancellation (BR 11:39 PKT). Earlier LPG posts (Saudi supply talks 8 Dec, imports, prices) are different events.",
+  "verification": "BR article read: PM cancelled bidding scheduled for today, sealed envelopes vs ordered open live-TV auction, inquiry ordered, petroleum ministry to hold fresh open auction with new date; 4 Nov 2026 deregulated framework background",
+  "image": "Runway nano-banana-2-lite, 1 image (LPG cylinder depot, anonymous workers), no text/faces/logos; credits remaining 1539",
+  "publish": "card + story rendered by workflow, compared with approved 2026-11-13 Ivanhoe card: same layout; feed 12:00 FB+IG+TikTok, story 12:05 FB+IG"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan-US first in-person political consultations in a decade (Geo 10:38)",
+   "reason": "less relevant to ordinary people; related to 9 Dec US delegation post"
+  }
+ ],
+ "errors": []
+}
