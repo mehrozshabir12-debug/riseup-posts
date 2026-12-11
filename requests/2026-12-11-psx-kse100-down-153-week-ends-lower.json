@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-11-psx-kse100-down-153-week-ends-lower",
+ "type": "news",
+ "headline": "The PSX benchmark KSE-100 index closed 153 points (0.09%) lower at 170,408 on Friday, ending the week down 3,382 points (1.95%) as investors stayed cautious ahead of the December 14 monetary policy decision and an IMF board meeting, The Express Tribune reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2645088/psx-edges-down-by-153-points-in-cautious-trading",
+   "published_at": "2026-12-11T18:02:42+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/b6e44eeb-e41b-4077-a2f8-26a5873d7928/77a96829-970a-47f7-a5f5-bccbe0b68987/Realistic_news_photograph_inside_a_stock_brokerage_office_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiM2I0Y2ZmMWE5NGQyNjhiZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzEyNTc4Nn0.vJGuVGTmX-pbVG89SPUa8E6cuxb4L_1iUqOmYjDM9eo",
+  "head1": "PSX Ends Week",
+  "head2_hl": "In Red",
+  "head2": "",
+  "kicker": "KSE-100 Down 153 Points",
+  "desc": "Index closes at 170,408 as investors await policy decision",
+  "source": "Express Tribune",
+  "date": "11 DEC 2026"
+ },
+ "caption": "PSX ends the week in the red! 📉\nAccording to The Express Tribune, the KSE-100 index closed at 170,408 on Friday, down 153 points (-0.09%). About 405.6 million shares worth over Rs20.3 billion changed hands. Over the whole week, the index fell 3,382 points (-1.95%). Investors stayed cautious ahead of the monetary policy decision on December 14 and an IMF board meeting on Pakistan's reviews worth $1.21 billion.\nDo you invest in the stock market? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #StockMarket #PakistanEconomy #PakistanNews",
+ "tiktok_title": "KSE-100 down 153 points at 170,408, week ends 1.95% lower",
+ "publish": {
+  "slot": "2026-12-11T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
