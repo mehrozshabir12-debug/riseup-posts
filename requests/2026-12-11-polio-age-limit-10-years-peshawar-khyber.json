@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-11-polio-age-limit-10-years-peshawar-khyber",
+ "type": "news",
+ "headline": "Khyber Pakhtunkhwa has raised the polio vaccination age limit from 5 to 10 years in Peshawar and Khyber districts, and a province-wide campaign targeting about 6.3 million children runs from December 12 to 15, KP EOC coordinator Sarah Rehman said, APP reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/domestic/polio-vaccination-age-extended-to-10-years-to-boost-immunity-in-high-risk-districts-of-kp-eoc/",
+   "published_at": "2026-12-11T18:41:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/1e076730-6bcd-4bd4-ae5b-4445e6b9f6e4/f34e8bb2-59e5-4aa1-8ac4-dc3ee05826d1/Realistic_photo_of_a_polio_vaccination_worker_in_a_plain_blu.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2M2NTkzNzYxMzM1MmI0MCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzExMjk1MH0.2nOyoKK6pFCzZ6nvRHkvP5IpSbX1K85vUlJciif8hlc",
+  "head1": "Polio Ke Qatre",
+  "head2_hl": "10 Saal",
+  "head2": "Tak",
+  "kicker": "Peshawar Aur Khyber Mein",
+  "desc": "KP mein muhim 12 December se, 6.3 million bachon ka hadaf",
+  "source": "APP",
+  "date": "11 DEC 2026"
+ },
+ "caption": "Polio ke qatre ab 10 saal tak ke bachon ko bhi! 📌\nAPP ke mutabiq Khyber Pakhtunkhwa ke Peshawar aur Khyber districts mein polio vaccine ki umar ki had 5 saal se barha kar 10 saal kar di gayi hai, kyunke Pakistan aur Afghanistan mein bare bachon mein bhi polio virus mila hai. KP ki EOC coordinator Sarah Rehman ke mutabiq soobe bhar mein polio muhim 12 December se shuru hogi aur 15 December tak taqreeban 6.3 million bachon ko qatre pilaye jayenge. Peshawar aur Khyber mein 5 saal se bare taqreeban 1 million mazeed bachon ko bhi qatre milenge, aur wahan muhim 19 December tak chalegi. Is saal Pakistan mein ab tak polio ke 12 case samne aaye hain, jabke 2025 mein 20 thay.\nKya aap apne bachon ko polio ke qatre zaroor pilwate hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #PolioFreePakistan #Peshawar #PakistanNews",
+ "tiktok_title": "Peshawar aur Khyber mein polio ke qatre ab 10 saal tak ke bachon ko",
+ "publish": {
+  "slot": "2026-12-11T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
