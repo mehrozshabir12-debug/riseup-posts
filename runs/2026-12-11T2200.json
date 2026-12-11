@@ -1,1 +1,77 @@
-{"slot": "2026-12-11T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-11T21:46:38+05:00"}
+{
+ "slot": "2026-12-11T22:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "run_started_pkt": "2026-12-11T21:46:05+05:00",
+ "run_finished_pkt": "2026-12-11T21:55:22+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Khyber Pakhtunkhwa has raised the polio vaccination age limit from 5 to 10 years in Peshawar and Khyber districts, and a province-wide campaign targeting about 6.3 million children runs from December 12 to 15, KP EOC coordinator Sarah Rehman said, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/domestic/polio-vaccination-age-extended-to-10-years-to-boost-immunity-in-high-risk-districts-of-kp-eoc/",
+    "published_at": "2026-12-11T18:41:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-11-polio-age-limit-10-years-peshawar-khyber",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-polio-age-limit-10-years-peshawar-khyber.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task 1e076730-6bcd-4bd4-ae5b-4445e6b9f6e4; anonymous vaccinator and parent with child, no text/logos)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 464207137,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=684959228415592274",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 464207167,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2656057070169013644",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "windows 2026-12-09T21:00..2026-12-12T10:00 all succeeded; slot 22:00 free; news posts this RiseUp day before this one: 8 (this is 9 of 10); TikTok already 8 today (6 news + 2 reels) so TikTok skipped",
+  "previous_slot_check": "21:01 feed 464120724 FB/IG PUBLISHED; 21:06 story 464120749 FB/IG PUBLISHED",
+  "news_search": "Dawn/Tribune/BR/Arab News/Geo/The News/APP searched; nothing suitable and new within 2-3h (NCCIA already posted, LPG bidding/border/UK dialogue duplicates or older); APP polio age-limit story (18:41 PKT) chosen in 4h window; no polio post in last 48h",
+  "verification": "APP article read; article:published_time 2026-12-11T18:41:57+05:00; all figures (5 to 10 years, Dec 12-15, 6.3 million, ~1 million extra, Dec 19, 12 cases 2026 vs 20 in 2025) from article",
+  "image": "nano-banana-2-lite, 4:3, vaccinator giving drops at a doorway, no public figures/logos/text",
+  "publish": "pipeline returned feed (FB+IG POST) and story (FB+IG STORY); scheduled at 22:01/22:06 because NOW (21:55) was at T-5; card compared with approved 21:00 NCCIA card: same layout"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gul Plaza fire case: 4 suspects flee after court denies bail (Dawn 14:36, upd 17:27)",
+   "reason": "crime/court story involving a minor suspect; older"
+  },
+  {
+   "headline": "Pakistan declines remaining $300mn Chinese loan (BR 05:21, upd 11:43)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "NA approves prison terms for petroleum levy defaulters (Arab News, 10 Dec 00:21)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "PM Shehbaz meets Russian CRPT delegation (Geo 19:26)",
+   "reason": "less relevant to ordinary people than polio campaign"
+  },
+  {
+   "headline": "Pakistan-UK political dialogue (Tribune 16:25)",
+   "reason": "diplomatic, older; polio story more useful"
+  }
+ ],
+ "errors": []
+}
