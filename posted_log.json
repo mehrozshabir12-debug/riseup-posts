@@ -21004,5 +21004,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T16:00:00+05:00",
+  "request_id": "2026-12-11-nha-snowfall-high-alert",
+  "layout": "bold",
+  "headline": "The National Highway Authority put its teams on high alert and deployed heavy machinery on Friday to clear snow from roads in Khyber Pakhtunkhwa and Gilgit-Baltistan, including Lowari, Chitral, Kalam, Shangla and the Karakoram Highway between Sost and Khunjerab Top, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050550/nha-deploys-heavy-machinery-places-teams-on-high-alert-as-snowfall-hits-northern-areas-kp",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050550/nha-deploys-heavy-machinery-places-teams-on-high-alert-as-snowfall-hits-northern-areas-kp",
+    "published_at": "2026-12-11T15:40:59+05:00"
+   }
+  ],
+  "published": "2026-12-11T15:40:59+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 279004880,
+  "image": "posts/2026-12-11-nha-snowfall-high-alert.jpg",
+  "story": "posts/2026-12-11-nha-snowfall-high-alert-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
