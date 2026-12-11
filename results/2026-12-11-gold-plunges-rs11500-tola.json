@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-11-gold-plunges-rs11500-tola",
+ "revision": 1,
+ "request": "requests/2026-12-11-gold-plunges-rs11500-tola.json",
+ "type": "news",
+ "headline": "Gold price in Pakistan fell Rs11,500 per tola on Friday to Rs389,136, and 10 grams fell Rs9,859 to Rs333,621, according to the All-Pakistan Gems and Jewellers Sarafa Association, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T14:00:00+05:00",
+ "target_slot": "2026-12-11T14:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-gold-plunges-rs11500-tola.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-gold-plunges-rs11500-tola-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-gold-plunges-rs11500-tola.jpg",
+  "story": "posts/2026-12-11-gold-plunges-rs11500-tola-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 608788363,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sone ki qeemat mein Rs11,500 fi tola ki bari kami! 📌\nBusiness Recorder ke mutabiq aaj (Friday) Pakistan mein sone ki qeemat Rs11,500 fi tola kam ho kar Rs389,136 ho gayi hai. All-Pakistan Gems and Jewellers Sarafa Association ke mutabiq 10 gram sona Rs9,859 sasta ho kar Rs333,621 ka ho gaya. Thursday ko sona Rs2,200 mehnga ho kar Rs400,636 fi tola tha. Aalmi market mein bhi sona $115 kam ho kar $3,666 fi ounce par aa gaya, jabke chandi Rs247 sasti ho kar Rs4,769 fi tola ho gayi.\nKya aap sona khareedne ka soch rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SoneKiQeemat #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-gold-plunges-rs11500-tola.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sona Rs11,500 fi tola sasta, naya rate Rs389,136",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-gold-plunges-rs11500-tola-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T13:53:41+05:00"
+}
