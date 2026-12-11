@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-11-weekly-spi-inflation-978pc",
+ "revision": 1,
+ "request": "requests/2026-12-11-weekly-spi-inflation-978pc.json",
+ "type": "news",
+ "headline": "Short-term inflation measured by the Sensitive Price Indicator stood at 9.78% year-on-year in the week ending December 10, 2026, with the index falling 0.15% week-on-week for a fifth straight weekly decline, according to PBS data reported by Dawn.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T20:02:00+05:00",
+ "target_slot": "2026-12-11T20:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-weekly-spi-inflation-978pc.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-weekly-spi-inflation-978pc-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-weekly-spi-inflation-978pc.jpg",
+  "story": "posts/2026-12-11-weekly-spi-inflation-978pc-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 243422394,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T20:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Haftawar mehngai 9.78% par aa gayi! 📌\nDawn ke mutabiq Pakistan Bureau of Statistics (PBS) ke data mein 10 December ko khatam hone wale hafte ki short-term mehngai (SPI) saal ba saal 9.78% rahi. Qeematon ka index pichle hafte se 0.15% kam hua, aur yeh musalsal paanchwen hafte kami hai. Is hafte tamatar 14.49%, chicken 8.04% aur pyaz 6.83% saste hue, jabke ande 4.78%, LPG 1.96% aur aata 1.32% mehnge hue. Ek saal mein LPG 61.89% aur aata 50.51% mehnga ho chuka hai.\nAap ke ilaqe mein tamatar aur chicken ka kya rate hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-weekly-spi-inflation-978pc.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Haftawar mehngai 9.78%: tamatar aur chicken saste, ande aur LPG mehnge",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T20:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-weekly-spi-inflation-978pc-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T19:56:14+05:00"
+}
