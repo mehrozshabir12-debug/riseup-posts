@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-11-weekly-spi-inflation-978pc",
+ "type": "news",
+ "headline": "Short-term inflation measured by the Sensitive Price Indicator stood at 9.78% year-on-year in the week ending December 10, 2026, with the index falling 0.15% week-on-week for a fifth straight weekly decline, according to PBS data reported by Dawn.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
+   "published_at": "2026-12-11T19:32:32+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/70bf51ee-1730-4206-ba83-f6b3bd9f0d07/3a7b96ed-df0a-4f8f-b70a-8a1cc127ab0a/Realistic_photo_of_a_busy_evening_vegetable_and_grocery_mark.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzRkNDcxZDQwZWFmN2ViOSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzE2NjgwNH0.PawAxCGXk5GSUFfQI_vcJBQVffnn5lec4Sk4TytSbbo",
+  "head1": "Haftawar Mehngai",
+  "head2_hl": "9.78%",
+  "head2": "",
+  "kicker": "Tamatar Aur Chicken Saste",
+  "desc": "Ande, aata aur LPG is hafte mehnge hue",
+  "source": "Dawn",
+  "date": "11 DEC 2026"
+ },
+ "caption": "Haftawar mehngai 9.78% par aa gayi! 📌\nDawn ke mutabiq Pakistan Bureau of Statistics (PBS) ke data mein 10 December ko khatam hone wale hafte ki short-term mehngai (SPI) saal ba saal 9.78% rahi. Qeematon ka index pichle hafte se 0.15% kam hua, aur yeh musalsal paanchwen hafte kami hai. Is hafte tamatar 14.49%, chicken 8.04% aur pyaz 6.83% saste hue, jabke ande 4.78%, LPG 1.96% aur aata 1.32% mehnge hue. Ek saal mein LPG 61.89% aur aata 50.51% mehnga ho chuka hai.\nAap ke ilaqe mein tamatar aur chicken ka kya rate hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Haftawar mehngai 9.78%: tamatar aur chicken saste, ande aur LPG mehnge",
+ "publish": {
+  "slot": "2026-12-11T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
