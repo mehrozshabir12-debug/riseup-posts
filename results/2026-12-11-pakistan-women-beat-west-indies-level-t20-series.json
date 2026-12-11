@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-11-pakistan-women-beat-west-indies-level-t20-series",
+ "revision": 1,
+ "request": "requests/2026-12-11-pakistan-women-beat-west-indies-level-t20-series.json",
+ "type": "news",
+ "headline": "Pakistan women beat West Indies by three runs in the second T20I at Windsor Park, Roseau, to level the three-match series 1-1, with Sadaf Shamas scoring a maiden half-century of 53 off 35 balls, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-11T10:01:00+05:00",
+ "target_slot": "2026-12-11T10:00:00+05:00",
+ "riseup_day": "2026-12-11",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series.jpg",
+  "story": "posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 591497410,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T10:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan women ne West Indies ko 3 runs se hara diya! 🏏\nDawn ke mutabiq Dominica ke Windsor Park mein doosre T20 match mein Pakistan ne 176-8 banaye aur West Indies ko 173 par rok diya. Sadaf Shamas ne 35 balls par 53 runs ki pehli half-century banayi aur player of the match banin. Umm-e-Hani ne 27 runs de kar 2 wickets liye. Teen matches ki series ab 1-1 se barabar hai, aur teesra match Sunday, 13 December ko hoga.\nKya Pakistan teesra match jeet kar series apne naam karega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanCricket #WomensCricket #Cricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan women ne West Indies ko 3 runs se haraya, series 1-1 se barabar",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-11T10:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-11T09:55:16+05:00"
+}

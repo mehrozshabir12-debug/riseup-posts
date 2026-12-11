@@ -20875,5 +20875,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T10:00:00+05:00",
+  "request_id": "2026-12-11-pakistan-women-beat-west-indies-level-t20-series",
+  "layout": "bold",
+  "headline": "Pakistan women beat West Indies by three runs in the second T20I at Windsor Park, Roseau, to level the three-match series 1-1, with Sadaf Shamas scoring a maiden half-century of 53 off 35 balls, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050522/sadaf-half-century-bowlers-team-effort-help-pakistan-level-t20-series-against-west-indies-hl",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050522/sadaf-half-century-bowlers-team-effort-help-pakistan-level-t20-series-against-west-indies-hl",
+    "published_at": "2026-12-11T09:43:20+05:00"
+   }
+  ],
+  "published": "2026-12-11T09:43:20+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 591497410,
+  "image": "posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series.jpg",
+  "story": "posts/2026-12-11-pakistan-women-beat-west-indies-level-t20-series-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-11 10:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
