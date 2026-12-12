@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-12-gold-up-rs6400-tola",
+ "revision": 1,
+ "request": "requests/2026-12-12-gold-up-rs6400-tola.json",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose Rs6,400 per tola to Rs395,536 on Saturday, a day after a Rs11,500 drop, while international gold rose $64 to $3,730 per ounce, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-12T16:00:00+05:00",
+ "target_slot": "2026-12-12T16:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-gold-up-rs6400-tola.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-gold-up-rs6400-tola-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-12-gold-up-rs6400-tola.jpg",
+  "story": "posts/2026-12-12-gold-up-rs6400-tola-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 406844485,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sone ki qeemat mein phir Rs6,400 ka izafa! 📌\nBusiness Recorder ke mutabiq aaj (Saturday) Pakistan mein sone ki qeemat Rs6,400 fi tola barh kar Rs395,536 ho gayi hai. All-Pakistan Gems and Jewellers Sarafa Association ke mutabiq 10 gram sona Rs5,487 mehnga ho kar Rs339,108 ka ho gaya. Friday ko sona Rs11,500 sasta ho kar Rs389,136 fi tola par aaya tha. Aalmi market mein sona $64 barh kar $3,730 fi ounce ho gaya, jabke chandi Rs90 mehngi ho kar Rs4,859 fi tola ho gayi.\nKya aap sona abhi khareedenge ya intezar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SoneKiQeemat #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-gold-up-rs6400-tola.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sona phir Rs6,400 fi tola mehnga, naya rate Rs395,536",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-gold-up-rs6400-tola-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-12T15:53:14+05:00"
+}
