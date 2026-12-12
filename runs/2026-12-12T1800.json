@@ -1,1 +1,66 @@
-{"slot": "2026-12-12T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T17:45:46+05:00"}
+{
+ "slot": "2026-12-12T18:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T17:45:46+05:00",
+ "run_finished_pkt": "2026-12-12T17:56:27+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Khyber Pakhtunkhwa announced winter holidays for all public and private schools: January 1-15, 2027 in summer-zone and plain areas, and December 16, 2026 to February 28, 2027 in winter-zone hilly and snowy areas, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645222/k-p-announces-winter-holidays-for-schools-in-plains-hilly-districts",
+    "published_at": "2026-12-12T16:10:37+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-12-kp-schools-winter-holidays",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kp-schools-winter-holidays.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task 0ea4454c-7abe-48db-a3c7-7f2ec84cce6e; snowy hill-village school with locked green gate, no people, no text)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 465154510,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6105879823577009113",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 465154534,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3110930575193126620",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-10T17:00..2026-12-13T06:00 read OK in 6 calls. Slot 18:00 free (no non-Story post 15:30-19:00 except 16:00 run). RiseUp day 2026-12-12: 4 news + 4 TikTok before this run (now 5 news, 5 TikTok).",
+  "previous_slot_check": "16:00 feed 465057568 FB+IG+TikTok PUBLISHED; story 465057581 FB+IG PUBLISHED.",
+  "news_search": "Approved-outlet searches (Dawn/Tribune/BR/Geo/The News/APP/Arab News). Chosen: Express Tribune K-P winter holidays (16:10 PKT). Punjab (2 Dec) and Sindh (4 Dec) holiday posts were different provinces; KP announcement is new.",
+  "verification": "Single approved outlet Express Tribune; published 2026-12-12T11:10:37Z = 16:10:37 PKT from page. Checked: notification of 11 Dec by E&SE Dept; summer zone/plains Jan 1-15 2027; winter zone Dec 16 2026-Feb 28 2027; public and private schools; academic year 2026-27.",
+  "image": "nano-banana-2-lite, 1 attempt, 4 credits; 1479 credits left.",
+  "publish": "Card compared with approved posts/2026-12-12-gold-up-rs6400-tola.jpg: identical layout. Payloads scheduled exactly: feed 18:01 FB+IG+TikTok, Story 18:06 FB+IG, all PENDING. Roman Urdu caption; neutral hashtags."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Constable martyred in attack on polio team in Bajaur",
+   "reason": "violence; avoided"
+  },
+  {
+   "headline": "PM Shehbaz on Hormuz/Red Sea maritime security",
+   "reason": "less relevant to ordinary people"
+  }
+ ],
+ "errors": []
+}
