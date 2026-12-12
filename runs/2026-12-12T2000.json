@@ -1,1 +1,60 @@
-{"slot": "2026-12-12T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T19:45:53+05:00"}
+{
+ "slot": "2026-12-12T20:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T19:45:53+05:00",
+ "run_finished_pkt": "2026-12-12T19:58:20+05:00",
+ "test_mode": false,
+ "outcome": "skipped_no_fresh_verified_news",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-10T19:00..2026-12-13T08:00 read OK (7 calls). Slot 20:00 free, nothing scheduled after 19:08. RiseUp day 2026-12-12: 6 news feed posts (10,12,14,16,18,19), TikTok 5.",
+  "previous_slot_check": "19:00 feed 465214091 FB+IG PUBLISHED (https://www.instagram.com/p/Dg2emR5FYRn/); story 465214107 FB+IG PUBLISHED.",
+  "news_search": "Approved-outlet searches (Dawn, Tribune, BR, Geo, The News, APP, Arab News). Dawn latest-news, Tribune home, Geo latest-news and BR home fetches returned stale cached copies (11 Dec / early 12 Dec). Dawn home (captured after 19:11 PKT) checked: every story within 8h was a duplicate of today's posts or excluded by content rules. Two direct article fetches failed with PROVENANCE_REQUIRED. Showbiz fallback: no approved-outlet showbiz item within 8h found (Dawn Images Punjab theatre bill 09:37 = older than 8h).",
+  "verification": "none (no candidate passed)",
+  "image": "not generated (no Runway credits spent)",
+  "publish": "nothing scheduled"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "CTD arrests 3 TTP suspects planning Karachi attacks (Dawn 19:11)",
+   "reason": "militancy/security story; avoided"
+  },
+  {
+   "headline": "Cop martyred, child injured in attack on polio team in Bajaur (Dawn 16:03)",
+   "reason": "violence"
+  },
+  {
+   "headline": "Murad hits back at Khawaja Asif over PPP 'blackmail' remark (Dawn 18:21, Geo)",
+   "reason": "political back-and-forth"
+  },
+  {
+   "headline": "Punjab CM objects to governor notifying Aitchison College BoG (Dawn 17:49)",
+   "reason": "political dispute"
+  },
+  {
+   "headline": "PM: maritime security linked to economic security / Hormuz disruptions (Dawn 16:07, Geo, Arab News)",
+   "reason": "duplicate of 19:00 post (same speech)"
+  },
+  {
+   "headline": "Overseas NADRA/passport services online from Jan 1 (Dawn 17:14 update)",
+   "reason": "duplicate of 14:00 post"
+  },
+  {
+   "headline": "IHC upholds revised LPG pricing policy (BR 40453245, Dawn, Tribune)",
+   "reason": "print story from early 12 Dec; ruling older than 8h"
+  },
+  {
+   "headline": "Punjab theatre bill concerns (Dawn Images 09:37)",
+   "reason": "older than 8h (showbiz fallback)"
+  }
+ ],
+ "errors": [
+  "WebFetch dawn.com/news/2050680: PROVENANCE_REQUIRED permission request not answered",
+  "WebFetch tribune.com.pk/latest: PROVENANCE_REQUIRED permission request not answered"
+ ]
+}
