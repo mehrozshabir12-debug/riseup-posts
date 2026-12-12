@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-12-kkh-closed-landslide-kaga",
+ "type": "news",
+ "headline": "The Karakoram Highway was closed to all traffic after a landslide at the Kaga section, severing the land link between Pakistan and China, an NHA spokesperson said, The Express Tribune reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2645189/cold-snap-paralyses-parts-of-countrys-north",
+   "published_at": "2026-12-12T09:52:04+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/60b96f93-6afd-46be-b8f7-22d044d08df7/a5eb3134-12df-4355-b010-5354e70a305d/Realistic_news_photograph_of_a_narrow_mountain_highway_in_no.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMDIzZGNiMTdjYWM0YTk0YiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzIyNjUxOX0.gB8eaq2LOWvAe2JCe-XJVfFR7F2DVe_dzdXak77B3C4",
+  "head1": "Karakoram Highway",
+  "head2_hl": "Band",
+  "head2": "Ho Gayi",
+  "kicker": "Kaga Mein Landslide",
+  "desc": "Pakistan aur China ka zamini rabta kat gaya",
+  "source": "Express Tribune",
+  "date": "12 DEC 2026"
+ },
+ "caption": "Karakoram Highway landslide ke baad band! ⛰️\nExpress Tribune ke mutabiq Kaga ke maqam par landslide ke baad Karakoram Highway (KKH) har qisam ki traffic ke liye band ho gayi hai. NHA ke tarjuman ke mutabiq is se Pakistan aur China ka zamini rabta kat gaya hai. Barsin mein malba hatane aur sarak bahal karne ka kaam jald shuru hone ki tawaqqo hai. Kaghan, Naran aur Shogran mein shadeed barfbari hui hai, aur Sost se Khunjerab Top tak bhari machinery barf hata rahi hai. PMD ne upper Khyber Pakhtunkhwa aur Gilgit-Baltistan mein mazeed barish aur barfbari ki pesh goi ki hai.\nKya aap ne kabhi Karakoram Highway par safar kiya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #KarakoramHighway #Barfbari #Mausam #PakistanNews",
+ "tiktok_title": "Landslide ke baad Karakoram Highway band, Pakistan-China zamini rabta kat gaya",
+ "publish": {
+  "slot": "2026-12-12T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
