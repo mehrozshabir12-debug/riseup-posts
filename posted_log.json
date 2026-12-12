@@ -21594,5 +21594,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T22:00:00+05:00",
+  "request_id": "2026-12-12-pakistan-odin-open-data-ranking-116th",
+  "layout": "bold",
+  "headline": "Pakistan improved 33 places to 116th in the Open Data Inventory (ODIN) 2026/27 by Open Data Watch, up from 149th in 2024, and moved to joint third in South Asia, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/business/pakistan-improves-33-places-in-global-open-data-ranking/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/business/pakistan-improves-33-places-in-global-open-data-ranking/",
+    "published_at": "2026-12-12T19:43:10+05:00"
+   }
+  ],
+  "published": "2026-12-12T19:43:10+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 546792411,
+  "image": "posts/2026-12-12-pakistan-odin-open-data-ranking-116th.jpg",
+  "story": "posts/2026-12-12-pakistan-odin-open-data-ranking-116th-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 22:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
