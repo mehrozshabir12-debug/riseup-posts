@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-12-kp-schools-winter-holidays",
+ "revision": 1,
+ "request": "requests/2026-12-12-kp-schools-winter-holidays.json",
+ "type": "news",
+ "headline": "Khyber Pakhtunkhwa announced winter holidays for all public and private schools: January 1-15, 2027 in summer-zone and plain areas, and December 16, 2026 to February 28, 2027 in winter-zone hilly and snowy areas, The Express Tribune reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-12T18:01:00+05:00",
+ "target_slot": "2026-12-12T18:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kp-schools-winter-holidays.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kp-schools-winter-holidays-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-12-kp-schools-winter-holidays.jpg",
+  "story": "posts/2026-12-12-kp-schools-winter-holidays-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 745896388,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T18:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "KP ke schools mein sardi ki chhuttiyon ka elan! 📌\nExpress Tribune ke mutabiq Khyber Pakhtunkhwa ke Elementary and Secondary Education Department ne tamam sarkari aur private schools ke liye sardi ki chhuttiyon ka elan kar diya hai. 11 December ko jari notification ke mutabiq maidani (summer zone) ilaqon mein schools 1 January se 15 January 2027 tak band rahenge. Pahari aur barfbari wale (winter zone) ilaqon mein chhuttiyan 16 December 2026 se 28 February 2027 tak hongi. Yeh schedule 2026-27 ke taleemi saal ke liye hai.\nAap ke bachon ki chhuttiyan kab se shuru ho rahi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #WinterHolidays #Schools #KhyberPakhtunkhwa #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kp-schools-winter-holidays.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "KP schools mein sardi ki chhuttiyan: maidani ilaqe 1-15 Jan, pahari 16 Dec se 28 Feb",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T18:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kp-schools-winter-holidays-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-12T17:55:17+05:00"
+}

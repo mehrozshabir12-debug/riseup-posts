@@ -21466,5 +21466,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T18:00:00+05:00",
+  "request_id": "2026-12-12-kp-schools-winter-holidays",
+  "layout": "bold",
+  "headline": "Khyber Pakhtunkhwa announced winter holidays for all public and private schools: January 1-15, 2027 in summer-zone and plain areas, and December 16, 2026 to February 28, 2027 in winter-zone hilly and snowy areas, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645222/k-p-announces-winter-holidays-for-schools-in-plains-hilly-districts",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645222/k-p-announces-winter-holidays-for-schools-in-plains-hilly-districts",
+    "published_at": "2026-12-12T16:10:37+05:00"
+   }
+  ],
+  "published": "2026-12-12T16:10:37+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 745896388,
+  "image": "posts/2026-12-12-kp-schools-winter-holidays.jpg",
+  "story": "posts/2026-12-12-kp-schools-winter-holidays-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
