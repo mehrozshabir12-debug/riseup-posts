@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-12-gold-up-rs6400-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose Rs6,400 per tola to Rs395,536 on Saturday, a day after a Rs11,500 drop, while international gold rose $64 to $3,730 per ounce, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453296/gold-gains-rs6400-per-tola-in-pakistan",
+   "published_at": "2026-12-12T15:32:01+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/c7c84e56-da08-411b-8852-3d41e514b75a/122b982b-cee7-48eb-a986-4b53f4f469b0/Realistic_photo_inside_a_traditional_Pakistani_jewellery_sho.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzc2MjY0ZmE1YTFmZmRjMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzE2OTY1OH0.PY2NSRJr4-0wjFtypo7rR-boNUEJ-aYGIP98mpBa2LI",
+  "head1": "Sona Phir Mehnga",
+  "head2_hl": "Rs6,400",
+  "head2": "Fi Tola",
+  "kicker": "Naya Rate Rs395,536",
+  "desc": "Aalmi market mein bhi sona $64 mehnga hua",
+  "source": "Business Recorder",
+  "date": "12 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein phir Rs6,400 ka izafa! 📌\nBusiness Recorder ke mutabiq aaj (Saturday) Pakistan mein sone ki qeemat Rs6,400 fi tola barh kar Rs395,536 ho gayi hai. All-Pakistan Gems and Jewellers Sarafa Association ke mutabiq 10 gram sona Rs5,487 mehnga ho kar Rs339,108 ka ho gaya. Friday ko sona Rs11,500 sasta ho kar Rs389,136 fi tola par aaya tha. Aalmi market mein sona $64 barh kar $3,730 fi ounce ho gaya, jabke chandi Rs90 mehngi ho kar Rs4,859 fi tola ho gayi.\nKya aap sona abhi khareedenge ya intezar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SoneKiQeemat #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Sona phir Rs6,400 fi tola mehnga, naya rate Rs395,536",
+ "publish": {
+  "slot": "2026-12-12T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
