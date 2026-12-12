@@ -1,1 +1,70 @@
-{"slot": "2026-12-12T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T13:53:25+05:00"}
+{
+ "slot": "2026-12-12T14:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T13:53:25+05:00",
+ "run_finished_pkt": "2026-12-12T14:00:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Interior Minister Mohsin Naqvi announced that NADRA and passport offices abroad will stop routine services from January 1, 2027, moving passports, ID cards and visas to the online Pak ID platform for overseas Pakistanis, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453291/nadra-passport-services-for-overseas-pakistanis-to-move-online-from-jan-1",
+    "published_at": "2026-12-12T12:50:39+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-12-nadra-passport-overseas-online-jan1",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-nadra-passport-overseas-online-jan1.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (task 589c2b0a-e44b-4ae3-9d6b-f36424a69504; man from side at laptop, blank green booklet, foreign city window, no readable text)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 464980519,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1389822197724040047",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 464980533,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7571883847958285791",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-10T13:00..2026-12-13T02:00 read OK (13-15 slot window empty; 15:00-02:00 empty). Slot 14:00 free. RiseUp day 2026-12-12: 2 news + 2 TikTok before this run (now 3 news, 3 TikTok).",
+  "previous_slot_check": "12:00 feed 464906093 FB+IG+TikTok PUBLISHED; story 464906104 FB+IG PUBLISHED.",
+  "news_search": "Approved-outlet search for 12 Dec. Chosen: Business Recorder NADRA/passport services for overseas Pakistanis online from Jan 1 (12:50 PKT). Not covered in last 48h on Metricool.",
+  "verification": "Single approved outlet Business Recorder; article:published_time 2026-12-12T12:50:39+05:00 read from page meta; Mohsin Naqvi, 1 Jan 2027, Pak ID platform, passports/ID cards/visas online, two categories + emergencies, complaints about agents/fees/2-month waits checked.",
+  "image": "nano-banana-2-lite, 1 attempt, 4 credits; 1487 credits left.",
+  "publish": "Card compared with approved posts/2026-12-12-kkh-closed-landslide-kaga.jpg: identical layout. Payloads scheduled exactly: feed 14:05 FB+IG+TikTok, Story 14:10 FB+IG, all PENDING. Roman Urdu caption; neutral hashtags."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Cop martyred in attack on polio security team in Bajaur",
+   "reason": "violence/attack story; avoided"
+  },
+  {
+   "headline": "Pakistan begins nationwide anti-polio drive (Arab News)",
+   "reason": "close to 11 Dec 22:00 polio drive post"
+  },
+  {
+   "headline": "Khawaja Asif / PPP blackmail claim",
+   "reason": "political attack, one-sided"
+  }
+ ],
+ "errors": []
+}
