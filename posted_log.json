@@ -21380,5 +21380,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T14:00:00+05:00",
+  "request_id": "2026-12-12-nadra-passport-overseas-online-jan1",
+  "layout": "bold",
+  "headline": "Interior Minister Mohsin Naqvi announced that NADRA and passport offices abroad will stop routine services from January 1, 2027, moving passports, ID cards and visas to the online Pak ID platform for overseas Pakistanis, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453291/nadra-passport-services-for-overseas-pakistanis-to-move-online-from-jan-1",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453291/nadra-passport-services-for-overseas-pakistanis-to-move-online-from-jan-1",
+    "published_at": "2026-12-12T12:50:39+05:00"
+   }
+  ],
+  "published": "2026-12-12T12:50:39+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 821731026,
+  "image": "posts/2026-12-12-nadra-passport-overseas-online-jan1.jpg",
+  "story": "posts/2026-12-12-nadra-passport-overseas-online-jan1-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 14:05 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
