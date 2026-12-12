@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-12-imf-approves-12bn-eff-rsf-reviews",
+ "type": "news",
+ "headline": "The IMF approved about $1.2bn for Pakistan after completing the fourth review of the $7bn EFF (about $1bn) and the third review of the $1.4bn RSF (about $205m), taking total disbursements to about $6bn, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+   "published_at": "2026-12-12T06:43:15+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/70cea769-9a8b-47e8-a1a9-281ac5e55b98/13141b23-f5a0-4076-a747-d79c495be7b7/Realistic_news_photograph_of_the_business_district_of_Karach.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWIxYzc5NjU5NTg2YjRkMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzE3Mjk2NX0.HWzMW8sM5eW5WHnmZ3w7vkSCOtveqCuOm8utBsOnyLM",
+  "head1": "IMF Approves",
+  "head2_hl": "$1.2bn",
+  "head2": "For Pakistan",
+  "kicker": "EFF And RSF Reviews Completed",
+  "desc": "Total disbursed under both programmes reaches about $6bn",
+  "source": "Dawn",
+  "date": "12 DEC 2026"
+ },
+ "caption": "IMF approves $1.2bn for Pakistan! 📌\nAccording to Dawn, the IMF approved about $1.2bn for Pakistan after completing two reviews: about $1bn under the fourth review of the $7bn Extended Fund Facility (EFF) and about $205 million under the third review of the $1.4bn Resilience and Sustainability Facility (RSF). This brings total disbursements under the two programmes to about $6bn. The IMF said risks remain high and that maintaining reform momentum is essential to lift Pakistan's growth potential. Both programmes are scheduled to end by September 2027.\nWill this help Pakistan's economy? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #IMF #PakistanEconomy #Economy #PakistanNews",
+ "tiktok_title": "IMF approves $1.2bn for Pakistan, total disbursed reaches about $6bn",
+ "publish": {
+  "slot": "2026-12-12T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
