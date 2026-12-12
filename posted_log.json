@@ -21337,5 +21337,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T12:00:00+05:00",
+  "request_id": "2026-12-12-kkh-closed-landslide-kaga",
+  "layout": "bold",
+  "headline": "The Karakoram Highway was closed to all traffic after a landslide at the Kaga section, severing the land link between Pakistan and China, an NHA spokesperson said, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645189/cold-snap-paralyses-parts-of-countrys-north",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645189/cold-snap-paralyses-parts-of-countrys-north",
+    "published_at": "2026-12-12T09:52:04+05:00"
+   }
+  ],
+  "published": "2026-12-12T09:52:04+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 74352368,
+  "image": "posts/2026-12-12-kkh-closed-landslide-kaga.jpg",
+  "story": "posts/2026-12-12-kkh-closed-landslide-kaga-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 12:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
