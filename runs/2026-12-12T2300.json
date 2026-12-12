@@ -1,1 +1,90 @@
-{"slot": "2026-12-12T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T22:45:47+05:00"}
+{
+ "slot": "2026-12-12T23:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T22:45:47+05:00",
+ "run_finished_pkt": "2026-12-12T22:58:11+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistani financial institutions and climate tech leaders met in Karachi at the +92 Disrupt conference and launched the Sustainable Finance Working Group (SFWG) of Pakistan to close climate data gaps in green lending (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694863-pakistani-lenders-turn-to-technology-to-close-climate-data-gaps-and-unlock-500bn-green-financing",
+    "published_at": "2026-12-12T21:59:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-12-sustainable-finance-working-group-karachi",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-sustainable-finance-working-group-karachi.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "laptop brand logo and faint screen text visible -> retried",
+   "model": "nano-banana-2-lite",
+   "task_id": "f671b311-3ea8-42ca-96dd-e06f12b5073d"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "ddaa99cc-7adb-4e1a-8949-f3e772350373"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 465438100,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3139793965605764579",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 465438116,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4017169659101334566",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Windows 2026-12-10T22:00..2026-12-13T11:00 read OK (10 calls). Slot 23:00 free. RiseUp day 2026-12-12 before this post: 8 news feed posts (10,12,14,16,18,19,21,22); TikTok 8/8 already (6 news + 2 owner reels) -> FB+IG only; news 9/10 after this post.",
+  "previous_slot_check": "22:00 feed 465377507 FB/IG PUBLISHED (IG https://www.instagram.com/p/Dg2zrZSFev0/); story 465377570 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn (latest-news page was a stale 11 Dec cache), Geo, Tribune, BR, APP, Arab News. Picked Geo 21:59 PKT green finance roundtable (2h window). Not a duplicate of last 48h.",
+  "verification": "Geo article opened; meta article:published_time 2026-12-12T21:59:00+05:00. Karachi, +92 Disrupt, Ahya Technologies host, $500 billion climate action plan NDC 3.0, 17% domestic capital, SBP ESDD, SFWG launched, first meeting February 2027 all checked. Not marked sponsored.",
+  "image": "Runway nano-banana-2-lite, 2 attempts (1st had a laptop logo): final = anonymous bankers at a Karachi conference table, skyline with solar rooftops; no text/logos/public figures.",
+  "card_check": "Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, scene, white headline, yellow box, kicker, desc, source+date, icons); text correct. Story card checked too.",
+  "publish": "payloads.feed (23:03) + payloads.story (23:08) scheduled exactly as returned. Language English (finance/policy story)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz: Hormuz/Red Sea disruptions, maritime security (Geo/Tribune/Arab News)",
+   "reason": "same Maritime Security Workshop event as 19:00 post"
+  },
+  {
+   "headline": "Pakistan begins nationwide anti-polio drive (Arab News)",
+   "reason": "polio campaign covered 11 Dec 22:00"
+  },
+  {
+   "headline": "Sindh CM Murad vs Khawaja Asif 'blackmail' row",
+   "reason": "political"
+  },
+  {
+   "headline": "PTI K-P committee on governor's rule",
+   "reason": "political"
+  },
+  {
+   "headline": "IoBM awards degrees at 29th convocation (Geo)",
+   "reason": "less important than chosen story"
+  },
+  {
+   "headline": "Constable martyred in attack on polio team, Bajaur",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
