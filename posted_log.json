@@ -21636,5 +21636,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T23:00:00+05:00",
+  "request_id": "2026-12-12-sustainable-finance-working-group-karachi",
+  "layout": "bold",
+  "headline": "Pakistani financial institutions and climate tech leaders met in Karachi at the +92 Disrupt conference and launched the Sustainable Finance Working Group (SFWG) of Pakistan to close climate data gaps in green lending, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/694863-pakistani-lenders-turn-to-technology-to-close-climate-data-gaps-and-unlock-500bn-green-financing",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694863-pakistani-lenders-turn-to-technology-to-close-climate-data-gaps-and-unlock-500bn-green-financing",
+    "published_at": "2026-12-12T21:59:00+05:00"
+   }
+  ],
+  "published": "2026-12-12T21:59:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 352701564,
+  "image": "posts/2026-12-12-sustainable-finance-working-group-karachi.jpg",
+  "story": "posts/2026-12-12-sustainable-finance-working-group-karachi-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 23:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
