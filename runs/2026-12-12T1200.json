@@ -1,1 +1,82 @@
-{"slot": "2026-12-12T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T11:46:41+05:00"}
+{
+ "slot": "2026-12-12T12:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T11:46:41+05:00",
+ "run_finished_pkt": "2026-12-12T11:57:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "The Karakoram Highway was closed to all traffic after a landslide at the Kaga section, severing the land link between Pakistan and China, an NHA spokesperson said, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645189/cold-snap-paralyses-parts-of-countrys-north",
+    "published_at": "2026-12-12T09:52:04+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-12-kkh-closed-landslide-kaga",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-kkh-closed-landslide-kaga.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (task 36cf3b8e-5ec0-4f58-9913-b065879f8ba0: brand-like lettering on excavator and truck)"
+  },
+  {
+   "attempt": 2,
+   "result": "ok (task 60b96f93-6afd-46be-b8f7-22d044d08df7; landslide on mountain road, excavator, 2 anonymous workers from behind, no text)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 464906093,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4040742015102729528",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 464906104,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1081086820566282712",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 2026-12-10T11:00..2026-12-12T23:59 read OK; slot 12:00 free (no non-Story post 11:00-17:00); RiseUp day 2026-12-12 news 1 and TikTok 1 before this run.",
+  "previous_slot_check": "10:00 feed 464844878 FB+IG+TikTok PUBLISHED; story 464844886 FB+IG PUBLISHED.",
+  "news_search": "Dawn latest (stale cache to 11 Dec 23:52), Brecorder latest (to 07:11), Tribune/Arab News/Geo searched. KKH closure (Tribune 09:52 PKT) chosen: new development vs 11 Dec 16:00 NHA snowfall-alert post (road now closed by landslide, Pakistan-China land link cut).",
+  "verification": "Single approved outlet Express Tribune, article:published_time 2026-12-12T04:52:04Z = 09:52:04 PKT read from article meta; Kaga section, RD 309+600, NHA spokesperson, Barsin, Sost-Khunjerab, Kaghan/Naran/Shogran, PMD forecast checked.",
+  "image": "nano-banana-2-lite, 2 attempts (1 retry for lettering), 8 credits; 1491 credits left.",
+  "publish": "Card compared with approved posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews.jpg (same approved layout as 2026-11-13 Ivanhoe card): identical layout. Payloads from results scheduled exactly: feed 12:02 FB+IG+TikTok, Story 12:07 FB+IG, both PENDING. Roman Urdu caption; neutral hashtags (no AJK/Kashmir tags)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Six flour mills sealed in Gujranwala over wheat quota violations (Tribune)",
+   "reason": "published 03:39 PKT, older than 8h before slot"
+  },
+  {
+   "headline": "Govt cuts petrol Rs2, diesel Rs4 (Dawn/Brecorder)",
+   "reason": "published 11 Dec 22:03 PKT, older than 8h"
+  },
+  {
+   "headline": "Year's final nationwide polio drive, 45 million children (Arab News/Dawn)",
+   "reason": "same campaign as 11 Dec 22:00 polio post (campaign from 12 Dec) - duplicate"
+  },
+  {
+   "headline": "Bilawal asks Karachi mayor to prioritise water supply (Dawn 08:28)",
+   "reason": "party-political figure; KKH closure more urgent"
+  },
+  {
+   "headline": "Sindh drought cuts sugarcane, threatens wheat (Arab News 08:41)",
+   "reason": "lower urgency than KKH closure; candidate for later slot"
+  }
+ ],
+ "errors": []
+}
