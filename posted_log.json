@@ -21294,5 +21294,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T10:00:00+05:00",
+  "request_id": "2026-12-12-imf-approves-12bn-eff-rsf-reviews",
+  "layout": "bold",
+  "headline": "The IMF approved about $1.2bn for Pakistan after completing the fourth review of the $7bn EFF (about $1bn) and the third review of the $1.4bn RSF (about $205m), taking total disbursements to about $6bn, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+    "published_at": "2026-12-12T06:43:15+05:00"
+   }
+  ],
+  "published": "2026-12-12T06:43:15+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 232745309,
+  "image": "posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews.jpg",
+  "story": "posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

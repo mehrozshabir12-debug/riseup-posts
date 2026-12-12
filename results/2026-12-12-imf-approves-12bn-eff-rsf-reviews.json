@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-12-imf-approves-12bn-eff-rsf-reviews",
+ "revision": 1,
+ "request": "requests/2026-12-12-imf-approves-12bn-eff-rsf-reviews.json",
+ "type": "news",
+ "headline": "The IMF approved about $1.2bn for Pakistan after completing the fourth review of the $7bn EFF (about $1bn) and the third review of the $1.4bn RSF (about $205m), taking total disbursements to about $6bn, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-12T10:00:00+05:00",
+ "target_slot": "2026-12-12T10:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews.jpg",
+  "story": "posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 232745309,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "IMF approves $1.2bn for Pakistan! 📌\nAccording to Dawn, the IMF approved about $1.2bn for Pakistan after completing two reviews: about $1bn under the fourth review of the $7bn Extended Fund Facility (EFF) and about $205 million under the third review of the $1.4bn Resilience and Sustainability Facility (RSF). This brings total disbursements under the two programmes to about $6bn. The IMF said risks remain high and that maintaining reform momentum is essential to lift Pakistan's growth potential. Both programmes are scheduled to end by September 2027.\nWill this help Pakistan's economy? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #IMF #PakistanEconomy #Economy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "IMF approves $1.2bn for Pakistan, total disbursed reaches about $6bn",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-imf-approves-12bn-eff-rsf-reviews-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-12T09:54:07+05:00"
+}
