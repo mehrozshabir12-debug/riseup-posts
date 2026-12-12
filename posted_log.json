@@ -21551,5 +21551,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T21:00:00+05:00",
+  "request_id": "2026-12-12-karachi-port-berths-rice-exports",
+  "layout": "bold",
+  "headline": "Karachi Port Trust said on Saturday it has commissioned Berths 17-A and 17-B at Karachi Port to facilitate rice exports and general cargo handling, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-commissions-two-karachi-port-berths-to-facilitate-rice-exports-3009791",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-commissions-two-karachi-port-berths-to-facilitate-rice-exports-3009791",
+    "published_at": "2026-12-12T20:07:29+05:00"
+   }
+  ],
+  "published": "2026-12-12T20:07:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 690661290,
+  "image": "posts/2026-12-12-karachi-port-berths-rice-exports.jpg",
+  "story": "posts/2026-12-12-karachi-port-berths-rice-exports-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 21:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

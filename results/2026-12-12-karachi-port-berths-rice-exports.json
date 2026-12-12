@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-12-karachi-port-berths-rice-exports",
+ "revision": 1,
+ "request": "requests/2026-12-12-karachi-port-berths-rice-exports.json",
+ "type": "news",
+ "headline": "Karachi Port Trust said on Saturday it has commissioned Berths 17-A and 17-B at Karachi Port to facilitate rice exports and general cargo handling, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-12T21:01:00+05:00",
+ "target_slot": "2026-12-12T21:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-karachi-port-berths-rice-exports.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-karachi-port-berths-rice-exports-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-12-karachi-port-berths-rice-exports.jpg",
+  "story": "posts/2026-12-12-karachi-port-berths-rice-exports-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 690661290,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T21:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Chawal export karne walon ke liye Karachi Port par 2 berths tayyar! 🌾\nArab News ke mutabiq Karachi Port Trust (KPT) ne Saturday ko bataya ke Berths 17-A aur 17-B commission kar diye gaye hain, taake chawal ki export aur general cargo mein asani ho. Yeh elan KPT ke chairman Rear Admiral (r) Shahid Ahmed aur Rice Exporters Association of Pakistan (REAP) ke chairman Muhammad Raza ki meeting ke baad hua. Rice exporters ko port charges par pehle se 60 percent discount mil raha hai. June mein khatam hone wale maali saal mein Pakistan ki chawal ki export $3.28 billion se kam ho kar $2.19 billion reh gayi thi.\nKya is se chawal ki export dobara barhegi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #RiceExport #KarachiPort #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-karachi-port-berths-rice-exports.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Chawal export ke liye Karachi Port par Berths 17-A aur 17-B commission",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-12T21:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-karachi-port-berths-rice-exports-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-12T20:55:39+05:00"
+}
