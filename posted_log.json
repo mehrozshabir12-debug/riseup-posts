@@ -21509,5 +21509,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T19:00:00+05:00",
+  "request_id": "2026-12-12-pm-ports-regional-trade-hubs",
+  "layout": "bold",
+  "headline": "PM Shehbaz Sharif pitched Karachi and Gwadar ports as regional trade hubs linking China, Central Asia, the Gulf and Africa, and said a national maritime and logistics master plan is being developed, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-pm-pitches-ports-as-regional-trade-hubs-amid-global-maritime-disruptions-3009776",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-pm-pitches-ports-as-regional-trade-hubs-amid-global-maritime-disruptions-3009776",
+    "published_at": "2026-12-12T16:05:47+05:00"
+   }
+  ],
+  "published": "2026-12-12T16:05:47+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 879905949,
+  "image": "posts/2026-12-12-pm-ports-regional-trade-hubs.jpg",
+  "story": "posts/2026-12-12-pm-ports-regional-trade-hubs-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-12 19:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
