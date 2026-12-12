@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-12-pakistan-odin-open-data-ranking-116th",
+ "type": "news",
+ "headline": "Pakistan improved 33 places to 116th in the Open Data Inventory (ODIN) 2026/27 by Open Data Watch, up from 149th in 2024, and moved to joint third in South Asia, APP reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/business/pakistan-improves-33-places-in-global-open-data-ranking/",
+   "published_at": "2026-12-12T19:43:10+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/b354f4b7-4a21-4562-be30-3b3d50e57d10/27e82ff0-62f9-4075-9574-8ee3dcffe784/Realistic_news_photograph_inside_a_modern_government_statist.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDYzNzI4YmNjYzE5ZDY0YiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzI0ODgyOH0.rzJPC-JYjjAIBF8Lvhj_4xEGViU8cIVdkg50h6baeyI",
+  "head1": "Pakistan Climbs",
+  "head2_hl": "33 Places",
+  "head2": "In ODIN",
+  "kicker": "Global Open Data Ranking",
+  "desc": "Pakistan now ranks 116th, up from 149th in 2024",
+  "source": "APP",
+  "date": "12 DEC 2026"
+ },
+ "caption": "Pakistan climbs 33 places in global open data ranking! 📊\nAccording to APP, Pakistan has risen to 116th in the Open Data Inventory (ODIN) 2026/27, up from 149th in 2024. The assessment is by Open Data Watch, an international organisation that rates how complete and open official statistics are. In South Asia, Pakistan moved from eighth in 2024 to joint third, after India and Bangladesh. The improvement is credited to the Pakistan Bureau of Statistics (PBS) widening access to census and survey data, spatial dashboards and digital data collection.\nShould more government data be open to the public? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #OpenData #PBS #Technology #PakistanNews",
+ "tiktok_title": "Pakistan climbs 33 places to 116th in global open data ranking",
+ "publish": {
+  "slot": "2026-12-12T22:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
