@@ -1,1 +1,35 @@
-{"slot": "2026-12-12T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-12T15:45:40+05:00"}
+{
+ "slot": "2026-12-12T16:00:00+05:00",
+ "riseup_day": "2026-12-12",
+ "run_started_pkt": "2026-12-12T15:45:40+05:00",
+ "run_finished_pkt": "2026-12-12T15:54:27+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Gold price in Pakistan rose Rs6,400 per tola to Rs395,536 on Saturday, a day after a Rs11,500 drop, while international gold rose $64 to $3,730 per ounce, Business Recorder reported.",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40453296/gold-gains-rs6400-per-tola-in-pakistan", "published_at": "2026-12-12T15:32:01+05:00"}]
+ },
+ "request_id": "2026-12-12-gold-up-rs6400-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-12-gold-up-rs6400-tola.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (task c7c84e56-da08-411b-8852-3d41e514b75a; jeweller weighing gold bangles in bazaar shop, anonymous customer from behind, blank scale, no text)"}],
+ "metricool": {
+  "feed": {"id": 465057568, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3274394690938292436", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 465057581, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1099976265530360306", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 2026-12-10T15:00..2026-12-13T04:00 read OK in 6 calls. Slot 16:00 free (no non-Story post 13:00-19:00 except 14:00 run). RiseUp day 2026-12-12: 3 news + 3 TikTok before this run (now 4 news, 4 TikTok).",
+  "previous_slot_check": "14:00 feed 464980519 FB+IG+TikTok PUBLISHED; story 464980533 FB+IG PUBLISHED.",
+  "news_search": "Approved-outlet searches (Dawn/Tribune/BR; Geo/The News/APP/Arab News). Chosen: Business Recorder gold +Rs6,400/tola (15:32 PKT). New price move after 11 Dec gold-drop post = new development.",
+  "verification": "Single approved outlet Business Recorder; article:published_time 2026-12-12T15:32:01+05:00 from page meta; Rs6,400, Rs395,536, 10g Rs5,487/Rs339,108, Friday Rs389,136 after Rs11,500 drop, intl +$64 to $3,730, silver +Rs90 to Rs4,859 checked.",
+  "image": "nano-banana-2-lite, 1 attempt, 4 credits; 1483 credits left.",
+  "publish": "Card compared with approved posts/2026-12-12-nadra-passport-overseas-online-jan1.jpg: identical layout. Payloads scheduled exactly: feed 16:00 FB+IG+TikTok, Story 16:05 FB+IG, all PENDING. Roman Urdu caption; neutral hashtags."
+ },
+ "skipped_candidates": [
+  {"headline": "Policeman guarding polio team martyred in Bajaur", "reason": "violence/attack story; avoided"},
+  {"headline": "MQM-P ready to quit assemblies", "reason": "political, one-sided"},
+  {"headline": "Pakistan, US agree to strengthen counterterrorism cooperation", "reason": "less relevant to ordinary people than gold price"}
+ ],
+ "errors": []
+}
