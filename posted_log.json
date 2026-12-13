@@ -21551,5 +21551,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T18:00:00+05:00",
+  "request_id": "2026-12-13-reko-diq-revival-within-year",
+  "layout": "bold",
+  "headline": "Balochistan Chief Minister Sarfraz Bugti said on Sunday he hopes operations at the Reko Diq copper and gold mine, suspended after the December 5 attack, will resume within a year, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/balochistan-cm-hopes-for-revival-of-reko-diq-operations-within-a-year-3009860",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/balochistan-cm-hopes-for-revival-of-reko-diq-operations-within-a-year-3009860",
+    "published_at": "2026-12-13T16:05:38+05:00"
+   }
+  ],
+  "published": "2026-12-13T16:05:38+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 749379681,
+  "image": "posts/2026-12-13-reko-diq-revival-within-year.jpg",
+  "story": "posts/2026-12-13-reko-diq-revival-within-year-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
