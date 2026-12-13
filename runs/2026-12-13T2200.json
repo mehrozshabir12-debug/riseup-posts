@@ -1,1 +1,73 @@
-{"slot": "2026-12-13T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T21:46:25+05:00"}
+{
+ "slot": "2026-12-13T22:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T21:46:25+05:00",
+ "run_finished_pkt": "2026-12-13T21:51:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Railways Minister Muhammad Hanif Abbasi said in Rawalpindi on Sunday that the first freight train from Pakistan to Russia will run in January 2027, carrying rice and Himalayan pink salt in its initial phase on a route of about 7,508 kilometres, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/domestic/first-freight-train-from-pakistan-to-russia-to-operate-in-january-2027-hanif-abbasi/",
+    "published_at": "2026-12-13T20:40:34+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-pakistan-russia-first-freight-train",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-pakistan-russia-first-freight-train.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "79427a5b-ea69-4e3f-8d0f-4ec2dd816d46",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466437710,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8479600281350550126",
+   "publication": "2026-12-13T22:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466437750,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4954959490170992960",
+   "publication": "2026-12-13T22:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB/IG/TikTok connected, Asia/Karachi). All 6h windows NOW-48h..NOW+12h read OK. Slot 22:00 free. News feed posts today before this: 7 (10,12,14,18,19,20,21) -> #8 of 10. TikTok today already 8/8 (cap reached, incl. owner reels), so TikTok left out.",
+  "previous_slot_check": "21:00 HEC fee refund feed (FB/IG) and 21:05 story all PUBLISHED.",
+  "news_search": "Searched Dawn, APP, Geo, Tribune, Arab News, Brecorder. 2h window: APP Pakistan-Russia first freight train (20:40 PKT). Not covered in last 48h.",
+  "verification": "APP article meta published 2026-12-13T20:40:34+05:00; Hanif Abbasi, Rawalpindi, January 2027, rice and Himalayan pink salt, about 7,508 km checked against article. Political allegations in the article left out.",
+  "image": "Runway nano-banana-2-lite, 1 image (1427 credits left); freight train with plain containers in dry countryside, anonymous distant workers, no readable text/logos.",
+  "publish": "Workflow rendered card + story (~2 min). Card compared with posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg: identical approved template. Feed 22:00 (FB+IG POST), story 22:05 (FB+IG STORY), payloads as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Ahsan Iqbal: exports must exceed $100bn in 10 years (Arab News 21:18)",
+   "reason": "Russia freight train story more concrete for ordinary readers; chosen one per slot"
+  },
+  {
+   "headline": "2 CTD constables martyred in Shangla (Dawn)",
+   "reason": "violence/security story, skipped"
+  },
+  {
+   "headline": "Sanam Saeed on Indian ban of Pakistani Netflix series (Arab News)",
+   "reason": "news found, showbiz fallback not needed; India-Pakistan rivalry angle"
+  }
+ ],
+ "errors": []
+}
