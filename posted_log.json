@@ -21721,5 +21721,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T12:00:00+05:00",
+  "request_id": "2026-12-13-aata-mehnga-millers-warning",
+  "layout": "bold",
+  "headline": "The national average price of a 20kg bag of wheat flour rose to Rs3,314.63 and flour millers warned it will go up further due to a one-million-tonne wheat shortfall, while the government's wheat import steering committee said supplies were ample, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
+    "published_at": "2026-12-13T04:40:34+05:00"
+   }
+  ],
+  "published": "2026-12-13T04:40:34+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 701278215,
+  "image": "posts/2026-12-13-aata-mehnga-millers-warning.jpg",
+  "story": "posts/2026-12-13-aata-mehnga-millers-warning-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 12:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
