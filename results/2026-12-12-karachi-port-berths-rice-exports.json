@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-12-karachi-port-berths-rice-exports",
+ "revision": 1,
+ "request": "requests/2026-12-12-karachi-port-berths-rice-exports.json",
+ "status": "rejected",
+ "errors": [
+  "slot 2026-12-12 21:00 PKT was missed (now 16:58); never schedule in the past"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-13T16:58:06+05:00"
+}
