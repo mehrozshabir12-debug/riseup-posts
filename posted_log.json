@@ -21594,5 +21594,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T19:00:00+05:00",
+  "request_id": "2026-12-13-islamabad-airport-outsourcing-milan-roadshow",
+  "layout": "bold",
+  "headline": "A Privatisation Commission delegation led by PM's adviser Muhammad Ali held one-on-one meetings with international airport operators at a roadshow in Milan on Sunday to promote outsourcing of Islamabad International Airport, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
+    "published_at": "2026-12-13T15:58:53+05:00"
+   }
+  ],
+  "published": "2026-12-13T15:58:53+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 255415567,
+  "image": "posts/2026-12-13-islamabad-airport-outsourcing-milan-roadshow.jpg",
+  "story": "posts/2026-12-13-islamabad-airport-outsourcing-milan-roadshow-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
