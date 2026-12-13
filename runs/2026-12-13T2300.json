@@ -1,1 +1,73 @@
-{"slot": "2026-12-13T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T22:46:04+05:00"}
+{
+ "slot": "2026-12-13T23:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T22:46:04+05:00",
+ "run_finished_pkt": "2026-12-13T22:50:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Planning Minister Ahsan Iqbal said in Lahore on Sunday that Pakistan must raise its exports to $100 billion within 10 years or it will be difficult to free itself from debt and external dependence, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-exports-must-exceed-100-billion-in-10-years-to-reduce-debt-reliance-3009883",
+    "published_at": "2026-12-13T21:18:23+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-exports-100bn-ahsan-iqbal",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-exports-100bn-ahsan-iqbal.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "b0a981a3-bdc1-413e-a32b-189e55346581",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466504316,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4593620970910496835",
+   "publication": "2026-12-13T23:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466504335,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8705841813809480797",
+   "publication": "2026-12-13T23:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB/IG/TikTok connected, Asia/Karachi). Slot window 22:00-00:00 plus all 6h windows 2026-12-11T22:00..2026-12-14T11:00 read OK. Slot 23:00 free. News feed posts today before this: 8 (10,12,14,18,19,20,21,22) -> #9 of 10. TikTok today already at 8/8 cap, so TikTok left out.",
+  "previous_slot_check": "22:00 Pakistan-Russia freight train feed (FB/IG) and 22:05 story all PUBLISHED.",
+  "news_search": "Searched Arab News, Dawn, Tribune, Geo, APP, Brecorder. 2h window: Arab News Ahsan Iqbal $100bn export target (21:18 PKT). Not covered in last 48h (posted_log + Metricool).",
+  "verification": "Arab News meta published 2026-12-13T16:18:23Z = 21:18:23 PKT; Ahsan Iqbal, Qadir Engineering Lahore, $100bn in 10 years, $60bn 2028-29, $100bn 2035, ~$40bn exports, ~9 million overseas Pakistanis ~$40bn remittances checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image (1423 credits left before task); container port at golden hour, anonymous distant workers, no readable text/logos.",
+  "publish": "Workflow rendered card + story (~1.5 min). Card compared with posts/2026-12-13-islamabad-airport-outsourcing-milan-roadshow.jpg: identical approved template. Feed 23:00 (FB+IG POST), story 23:05 (FB+IG STORY), payloads as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan to host Saudi, Qatar, UAE cricket board heads on Dec 14 (Arab News 20:08)",
+   "reason": "announced at same Naqvi NCA Lahore visit already posted at 20:00 -> same event, duplicate risk"
+  },
+  {
+   "headline": "2 CTD constables killed in militant attack in northwest Pakistan (Arab News)",
+   "reason": "violence/security story"
+  },
+  {
+   "headline": "Sanam Saeed on Indian ban of Pakistani Netflix series (Arab News)",
+   "reason": "news found, showbiz fallback not needed; India-Pakistan rivalry angle"
+  }
+ ],
+ "errors": []
+}
