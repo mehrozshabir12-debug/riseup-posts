@@ -1,1 +1,72 @@
-{"slot": "2026-12-13T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T13:46:13+05:00"}
+{
+ "slot": "2026-12-13T14:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T13:46:13+05:00",
+ "run_finished_pkt": "2026-12-13T13:57:22+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "One person died and seven others were hospitalised after suspected suffocation from gas buildup from a heater at the Seven Sky Hotel in Murree, Rescue 1122 said, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/one-dies-seven-hospitalized-after-suspected-gas-heater-suffocation-at-murree-hotel-3009845",
+    "published_at": "2026-12-13T12:38:14+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-13-murree-hotel-gas-heater-suffocation",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-murree-hotel-gas-heater-suffocation.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "72acc1eb-e8fb-45f0-a1c1-d72783c351d0",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466021082,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3685931753218421264",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466021096,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6148257109673422952",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 13:00-15:00 empty; 10 six-hour windows 11 Dec 13:45 - 14 Dec 01:45 all read OK; RiseUp day 13 Dec: 2 news, 2 TikTok before this post",
+  "previous_slot_check": "13 Dec 12:00 feed 465949695 FB+IG+TikTok PUBLISHED; Story 465949709 FB+IG PUBLISHED",
+  "news_search": "Dawn/Tribune/BR/Geo/APP/Arab News searched; chose Arab News Murree gas-heater suffocation (12:38 PKT, inside 2h window); public-safety story, not covered in last 48h",
+  "verification": "1 approved outlet (Arab News); timestamp from article meta 2026-12-13T07:38:14Z; checked: 1 dead, 7 hospitalised, Seven Sky Hotel Murree, Rescue 1122, families from Lahore/Gujranwala/Khanewal, THQ Hospital Murree, cause stated as suspected",
+  "image": "Runway nano-banana-2-lite, 1 image (hotel room with gas heater, snowy hills), no people/text/logos",
+  "publish": "request -> workflow rendered approved card (awaiting_publish); card compared with posts/2026-12-13-aata-mehnga-millers-warning.jpg: same approved layout; feed 14:02 + Story 14:07 scheduled exactly as payloads; Roman Urdu caption; reel none"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Sialkot Stallions and Karachi Dolphins return in National T20 Cup (Dawn 11:57)",
+   "reason": "older (3h window) than the 2h-window Murree story"
+  },
+  {
+   "headline": "Richard Montgomery to replace Jane Marriott as British envoy (Dawn/Tribune)",
+   "reason": "lower public interest than safety story"
+  },
+  {
+   "headline": "NEPRA chairman passes away",
+   "reason": "tribute news needs 2 sources; covered in 12:00 skip list"
+  }
+ ],
+ "errors": []
+}
