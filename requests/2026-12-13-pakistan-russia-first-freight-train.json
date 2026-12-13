@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-13-pakistan-russia-first-freight-train",
+ "type": "news",
+ "headline": "Railways Minister Muhammad Hanif Abbasi said in Rawalpindi on Sunday that the first freight train from Pakistan to Russia will run in January 2027, carrying rice and Himalayan pink salt in its initial phase on a route of about 7,508 kilometres, APP reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/domestic/first-freight-train-from-pakistan-to-russia-to-operate-in-january-2027-hanif-abbasi/",
+   "published_at": "2026-12-13T20:40:34+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/79427a5b-ea69-4e3f-8d0f-4ec2dd816d46/a2cae27e-9f09-47a8-8841-5b007131575e/Realistic_wide_photo_of_a_long_freight_train_with_plain_ship.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjBkYzAwMmEzYzMzZDcyYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM0OTY3NH0.zlpKRcFgkAbOFbniGaVUs10iouemHBsqJvCFnuV9y4A",
+  "head1": "Pakistan Se Russia",
+  "head2_hl": "Pehli Malgari",
+  "head2": "",
+  "kicker": "January 2027 Mein Chalegi",
+  "desc": "Chawal aur pink namak le kar taqreeban 7,508 km ka route",
+  "source": "APP",
+  "date": "13 DEC 2026"
+ },
+ "caption": "Pakistan se Russia tak pehli malgari January 2027 mein! 🚆\nAPP ke mutabiq Railways ke wafaqi wazir Muhammad Hanif Abbasi ne Sunday ko Rawalpindi mein bataya ke Pakistan se Russia jane wali pehli malgari (freight train) January 2027 mein chalegi. Pehle marhale mein is train ke zariye chawal aur Himalayan pink namak bheja jayega. Is service ke liye taqreeban 7,508 kilometre ka route tay kiya gaya hai. Hanif Abbasi ne ise mulk ke liye ek bari kamyabi qarar diya.\nKya is train se Pakistan ki exports barhengi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanRailways #Russia #Exports #PakistanNews",
+ "tiktok_title": "Pakistan se Russia pehli malgari January 2027 mein, chawal aur pink namak jayega",
+ "publish": {
+  "slot": "2026-12-13T22:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
