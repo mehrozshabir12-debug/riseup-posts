@@ -1,1 +1,81 @@
-{"slot": "2026-12-13T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T17:45:55+05:00"}
+{
+ "slot": "2026-12-13T18:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T17:45:55+05:00",
+ "run_finished_pkt": "2026-12-13T17:57:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Balochistan CM Sarfraz Bugti said on Sunday he hopes Reko Diq operations, suspended after the December 5 attack, will resume within a year, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/balochistan-cm-hopes-for-revival-of-reko-diq-operations-within-a-year-3009860",
+    "published_at": "2026-12-13T16:05:38+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-reko-diq-revival-within-year",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-reko-diq-revival-within-year.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "3fe6c8b1-45b1-4555-a058-10436c1d55f2",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466202619,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5107036348435512958",
+   "publication": "2026-12-13T18:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466202638,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6790763005413183443",
+   "publication": "2026-12-13T18:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6h windows NOW-48h..NOW+12h read OK. Slot 18:00 free. Today's news feed posts before this: 3 (10:00,12:00,14:00) -> this is #4 of 10. TikTok today before this: 4 (3 news + Mr Patlu reel) -> this is #5 of 8.",
+  "previous_slot_check": "16:00 slot had no post (run ended error_tool_unavailable runway). 17:05 owner Mr Patlu reel PUBLISHED on FB/IG/TikTok (not touched). 14:00 feed+story PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Arab News, Brecorder, Geo, APP. Picked Arab News Reko Diq story published 16:05 PKT (2h window).",
+  "verification": "Single approved outlet (Arab News), timestamp 2026-12-13T11:05:38Z = 16:05 PKT read from article metadata; names/dates checked. No Reko Diq post in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/people/logos.",
+  "publish": "Card rendered by workflow, compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Scheduled 18:01 feed (NOW was 17:55, T-5 rule) and 18:06 story."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan pledges higher health spending by 2030 (Dawn)",
+   "reason": "published 04:40 PKT, older than 8h"
+  },
+  {
+   "headline": "PM halts LPG auction bidding (Arab News)",
+   "reason": "11 Dec, already posted"
+  },
+  {
+   "headline": "Richard Montgomery new British HC (Tribune)",
+   "reason": "published 12:24 PKT, less relevant; newer story available"
+  },
+  {
+   "headline": "Gunmen kill eight soldiers in southwestern Pakistan (Arab News)",
+   "reason": "violence"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "Commit d7e417a ('Reel: Mr Patlu jail kahani', 16:52 PKT, another session) deleted 51 files: posted_log.json entries and posts/requests/results/receipts/runs for 12-13 Dec. Not restored by this run (files not created here). Owner notified."
+ ]
+}
