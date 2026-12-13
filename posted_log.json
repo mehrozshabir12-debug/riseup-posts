@@ -21764,5 +21764,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T14:00:00+05:00",
+  "request_id": "2026-12-13-murree-hotel-gas-heater-suffocation",
+  "layout": "bold",
+  "headline": "One person died and seven others were hospitalised after suspected suffocation from gas buildup from a heater at the Seven Sky Hotel in Murree, Rescue 1122 said, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/one-dies-seven-hospitalized-after-suspected-gas-heater-suffocation-at-murree-hotel-3009845",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/one-dies-seven-hospitalized-after-suspected-gas-heater-suffocation-at-murree-hotel-3009845",
+    "published_at": "2026-12-13T12:38:14+05:00"
+   }
+  ],
+  "published": "2026-12-13T12:38:14+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 435634260,
+  "image": "posts/2026-12-13-murree-hotel-gas-heater-suffocation.jpg",
+  "story": "posts/2026-12-13-murree-hotel-gas-heater-suffocation-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 14:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

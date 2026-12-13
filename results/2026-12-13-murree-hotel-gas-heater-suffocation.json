@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-13-murree-hotel-gas-heater-suffocation",
+ "revision": 1,
+ "request": "requests/2026-12-13-murree-hotel-gas-heater-suffocation.json",
+ "type": "news",
+ "headline": "One person died and seven others were hospitalised after suspected suffocation from gas buildup from a heater at the Seven Sky Hotel in Murree, Rescue 1122 said, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-13T14:02:00+05:00",
+ "target_slot": "2026-12-13T14:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-murree-hotel-gas-heater-suffocation.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-murree-hotel-gas-heater-suffocation-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-13-murree-hotel-gas-heater-suffocation.jpg",
+  "story": "posts/2026-12-13-murree-hotel-gas-heater-suffocation-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 435634260,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T14:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Murree ke hotel mein gas heater se dam ghutne ka shubha, 1 jaan bahaq! 📌\nArab News ke mutabiq Rescue 1122 ne Sunday ko bataya ke Murree ke Seven Sky Hotel mein heater ki gas jama hone se dam ghutne ke shubhe mein 1 shakhs jaan bahaq aur 7 afraad hospital muntaqil ho gaye. Hotel mein thehre yeh teen khandan Lahore, Gujranwala aur Khanewal se aaye thay, aur mutasireen mein mard, khawateen aur bache shamil hain. Sab ko Tehsil Headquarter Hospital Murree le jaya gaya. Arab News ke mutabiq sardiyon mein aise hadse aksar kamre mein hawa ka guzar na hone ki wajah se hote hain.\nKya aap raat ko sone se pehle gas heater band karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Murree #GasHeater #WinterSafety #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-murree-hotel-gas-heater-suffocation.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Murree hotel mein gas heater se dam ghutne ka shubha: 1 jaan bahaq, 7 hospital mein",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T14:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-murree-hotel-gas-heater-suffocation-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-13T13:56:44+05:00"
+}
