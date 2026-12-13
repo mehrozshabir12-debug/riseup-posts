@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-13-murree-hotel-gas-heater-suffocation",
+ "type": "news",
+ "headline": "One person died and seven others were hospitalised after suspected suffocation from gas buildup from a heater at the Seven Sky Hotel in Murree, Rescue 1122 said, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/one-dies-seven-hospitalized-after-suspected-gas-heater-suffocation-at-murree-hotel-3009845",
+   "published_at": "2026-12-13T12:38:14+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/72acc1eb-e8fb-45f0-a1c1-d72783c351d0/e76694c1-d56f-4474-ad29-98ede6477613/Realistic_news_photograph_of_a_modest_hotel_room_in_a_snowy_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTYwN2Y0NDFlZGNmNjVkZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzMwNTI4MX0.zPth94ob_NLEO_cWHlPMWH1FRWPaaXoW-G6VQINYd-g",
+  "head1": "Murree Hotel Mein",
+  "head2_hl": "1 Jaan Bahaq",
+  "head2": "",
+  "kicker": "7 Afraad Hospital Muntaqil",
+  "desc": "Gas heater se dam ghutne ka shubha: Rescue 1122",
+  "source": "Arab News",
+  "date": "13 DEC 2026"
+ },
+ "caption": "Murree ke hotel mein gas heater se dam ghutne ka shubha, 1 jaan bahaq! 📌\nArab News ke mutabiq Rescue 1122 ne Sunday ko bataya ke Murree ke Seven Sky Hotel mein heater ki gas jama hone se dam ghutne ke shubhe mein 1 shakhs jaan bahaq aur 7 afraad hospital muntaqil ho gaye. Hotel mein thehre yeh teen khandan Lahore, Gujranwala aur Khanewal se aaye thay, aur mutasireen mein mard, khawateen aur bache shamil hain. Sab ko Tehsil Headquarter Hospital Murree le jaya gaya. Arab News ke mutabiq sardiyon mein aise hadse aksar kamre mein hawa ka guzar na hone ki wajah se hote hain.\nKya aap raat ko sone se pehle gas heater band karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Murree #GasHeater #WinterSafety #PakistanNews",
+ "tiktok_title": "Murree hotel mein gas heater se dam ghutne ka shubha: 1 jaan bahaq, 7 hospital mein",
+ "publish": {
+  "slot": "2026-12-13T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
