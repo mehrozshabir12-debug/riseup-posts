@@ -21637,5 +21637,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T20:00:00+05:00",
+  "request_id": "2026-12-13-naqvi-acc-future-nca-lahore",
+  "layout": "bold",
+  "headline": "ACC President and PCB Chairman Mohsin Naqvi said on Sunday during a visit to the National Cricket Academy in Lahore that the Asian Cricket Council should exist only if it has a purpose and provides some benefit, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/694947-naqvi-raises-doubts-over-acc-future-without-meaningful-purpose",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694947-naqvi-raises-doubts-over-acc-future-without-meaningful-purpose",
+    "published_at": "2026-12-13T19:12:00+05:00"
+   }
+  ],
+  "published": "2026-12-13T19:12:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 858048010,
+  "image": "posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg",
+  "story": "posts/2026-12-13-naqvi-acc-future-nca-lahore-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 20:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

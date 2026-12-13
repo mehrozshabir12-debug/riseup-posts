@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-13-naqvi-acc-future-nca-lahore",
+ "revision": 1,
+ "request": "requests/2026-12-13-naqvi-acc-future-nca-lahore.json",
+ "type": "news",
+ "headline": "ACC President and PCB Chairman Mohsin Naqvi said on Sunday during a visit to the National Cricket Academy in Lahore that the Asian Cricket Council should exist only if it has a purpose and provides some benefit, Geo News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-13T20:02:00+05:00",
+ "target_slot": "2026-12-13T20:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-naqvi-acc-future-nca-lahore-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg",
+  "story": "posts/2026-12-13-naqvi-acc-future-nca-lahore-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 858048010,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T20:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "ACC ke mustaqbil par Mohsin Naqvi ne sawal utha diya! 🏏\nGeo News ke mutabiq Asian Cricket Council (ACC) ke president aur PCB chairman Mohsin Naqvi ne Sunday ko Lahore mein National Cricket Academy (NCA) ke daure par kaha: \"ACC tabhi qaim rehni chahiye jab us ka koi maqsad aur faida ho.\" Unhon ne kaha ke ACC ko kai andaruni masail hal karne hain, aur Bangladesh mein Asia Cup ka faisla surat-e-haal dekh kar kiya jayega. Naqvi ke mutabiq NCA ko jadeed banaya ja raha hai, aur Sialkot, Multan aur Faisalabad ke baad Peshawar mein bhi aisi facility banane ka mansooba hai. Peshawar PSL matches ki mezbani bhi karega.\nAap ke khayal mein ACC ka mustaqbil kya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Cricket #PCB #PakistanCricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "ACC ke mustaqbil par Mohsin Naqvi ka sawal: faida ho tabhi rahe",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T20:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-naqvi-acc-future-nca-lahore-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-13T19:56:42+05:00"
+}
