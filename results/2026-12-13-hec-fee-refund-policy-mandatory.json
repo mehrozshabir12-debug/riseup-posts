@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-13-hec-fee-refund-policy-mandatory",
+ "revision": 1,
+ "request": "requests/2026-12-13-hec-fee-refund-policy-mandatory.json",
+ "type": "news",
+ "headline": "The Higher Education Commission has directed all public and private universities and degree-awarding institutions to adopt and implement the HEC National Fee Refund Policy (Revised 2024) and send their adoption notification by December 15, 2026, APP reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-13T21:00:00+05:00",
+ "target_slot": "2026-12-13T21:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-hec-fee-refund-policy-mandatory-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg",
+  "story": "posts/2026-12-13-hec-fee-refund-policy-mandatory-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 603229237,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Universities mein fee wapsi ki policy ab lazmi! 📝\nAPP ke mutabiq Higher Education Commission (HEC) ne tamam sarkari aur private universities aur degree dene wale idaron ko hidayat di hai ke woh HEC National Fee Refund Policy (Revised 2024) ko lazmi taur par apnayein aur us par amal karein. HEC ke Executive Director Dr. Zia Ul Haq ke khat ke mutabiq 70 se zyada universities aur idare is policy par amal ki tasdeeq kar chuke hain, magar kuch ne abhi tak apna notification nahi bheja. Tamam idaron ko 15 December 2026 tak policy apnane ka notification HEC ko bhejna hoga. Yeh policy fee wapsi ko sab ke liye yaksaan aur shaffaf banane ke liye hai.\nKya aap ko kabhi university se fee wapas lene mein mushkil hui? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #HEC #Education #Students #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-13T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-hec-fee-refund-policy-mandatory-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-13T20:52:50+05:00"
+}

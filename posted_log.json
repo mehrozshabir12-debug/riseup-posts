@@ -21680,5 +21680,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T21:00:00+05:00",
+  "request_id": "2026-12-13-hec-fee-refund-policy-mandatory",
+  "layout": "bold",
+  "headline": "The Higher Education Commission has directed all public and private universities and degree-awarding institutions to adopt and implement the HEC National Fee Refund Policy (Revised 2024) and send their adoption notification by December 15, 2026, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://app.com.pk/domestic/hec-directs-universities-to-ensure-adoption-of-national-fee-refund-policy",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://app.com.pk/domestic/hec-directs-universities-to-ensure-adoption-of-national-fee-refund-policy",
+    "published_at": "2026-12-13T20:35:13+05:00"
+   }
+  ],
+  "published": "2026-12-13T20:35:13+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 603229237,
+  "image": "posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg",
+  "story": "posts/2026-12-13-hec-fee-refund-policy-mandatory-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
