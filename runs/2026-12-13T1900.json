@@ -1,1 +1,82 @@
-{"slot": "2026-12-13T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T18:45:54+05:00"}
+{
+ "slot": "2026-12-13T19:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T18:45:54+05:00",
+ "run_finished_pkt": "2026-12-13T18:52:12+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "A Privatisation Commission delegation led by PM's adviser Muhammad Ali held one-on-one meetings with international airport operators at a roadshow in Milan on Sunday to promote outsourcing of Islamabad International Airport, Dawn reported.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
+    "published_at": "2026-12-13T15:58:53+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-islamabad-airport-outsourcing-milan-roadshow",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-islamabad-airport-outsourcing-milan-roadshow.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "b3ad8ebd-a4ac-43ab-83f3-1fe462646bfe",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466255173,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4374311195459012002",
+   "publication": "2026-12-13T19:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466255188,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-135988673459893931",
+   "publication": "2026-12-13T19:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows NOW-48h..NOW+12h all read OK. Slot 19:00 free. News feed posts today before this: 4 (10,12,14,18) -> #5 of 10. TikTok today before this: 6 (4 news + Mr Patlu reel + Fawad reel) -> #7 of 8.",
+  "previous_slot_check": "18:00 Reko Diq feed (FB/IG/TikTok) and 18:06 story PUBLISHED. 18:15 owner Fawad/Hiba reel PUBLISHED (not touched).",
+  "news_search": "Searched Dawn, Tribune, Arab News, Geo, Brecorder, APP. No qualifying item in 2h/3h windows (Arab News Reko Diq 16:05 = duplicate). 4h window: Dawn Islamabad airport outsourcing roadshow 15:58 PKT.",
+  "verification": "Dawn article metadata published 2026-12-13T15:58:53+05:00; names/orgs checked; Business Recorder 18:04 PKT carries same facts. Not covered in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image (1439 credits left); generic airport, no people identifiable; tiny gate marks not legible on card.",
+  "publish": "Card rendered by workflow, compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical approved layout. Scheduled 19:00 feed + 19:05 story."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Mitchell Marsh quits IPL for PSL (Geo 12:54)",
+   "reason": "older window (8h) than airport story"
+  },
+  {
+   "headline": "Karachi National Stadium upgrade, Naqvi (Dawn 13:53)",
+   "reason": "older window (6h)"
+  },
+  {
+   "headline": "West Indies women beat Pakistan, series 2-1 (Dawn 11:50)",
+   "reason": "older window (8h)"
+  },
+  {
+   "headline": "NEPRA chairman Wasim Mukhtar passes away (Brecorder 12:22)",
+   "reason": "death news needs 2 sources; older window"
+  },
+  {
+   "headline": "Balochistan CM Reko Diq revival (Arab News 16:05)",
+   "reason": "duplicate of 18:00 post"
+  }
+ ],
+ "errors": []
+}
