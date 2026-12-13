@@ -21678,5 +21678,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T10:00:00+05:00",
+  "request_id": "2026-12-13-dollar-shortage-persists-interbank",
+  "layout": "bold",
+  "headline": "Pakistan's interbank currency market has faced a serious dollar shortage for over a month despite remittances rising 14.3% to $18.5bn in the first five months of FY27, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2050878",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050878",
+    "published_at": "2026-12-13T04:40:34+05:00"
+   }
+  ],
+  "published": "2026-12-13T04:40:34+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 699754356,
+  "image": "posts/2026-12-13-dollar-shortage-persists-interbank.jpg",
+  "story": "posts/2026-12-13-dollar-shortage-persists-interbank-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
