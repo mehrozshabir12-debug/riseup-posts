@@ -1,1 +1,78 @@
-{"slot": "2026-12-13T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T19:46:42+05:00"}
+{
+ "slot": "2026-12-13T20:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T19:46:42+05:00",
+ "run_finished_pkt": "2026-12-13T19:57:45+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "ACC President and PCB Chairman Mohsin Naqvi said on Sunday during a visit to the National Cricket Academy in Lahore that the Asian Cricket Council should exist only if it has a purpose and provides some benefit, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/694947-naqvi-raises-doubts-over-acc-future-without-meaningful-purpose",
+    "published_at": "2026-12-13T19:12:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-naqvi-acc-future-nca-lahore",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "b744a3ca-215c-43b5-b174-6caa11487427",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466316587,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4725679044544774858",
+   "publication": "2026-12-13T20:03:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466316610,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2323758071597056526",
+   "publication": "2026-12-13T20:08:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows NOW-48h..NOW+12h read OK (6h windows, some merged where small). Slot 20:00 free. News feed posts today before this: 5 (10,12,14,18,19) -> #6 of 10. TikTok today before this: 7 (5 news + Mr Patlu reel + Fawad reel) -> #8 of 8 (TikTok cap now reached for this RiseUp day).",
+  "previous_slot_check": "19:00 Islamabad airport feed (FB/IG/TikTok) and 19:05 story all PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, Arab News, Brecorder, APP. 2h window: Geo News Naqvi/ACC future (19:12 PKT). Not covered in last 48h.",
+  "verification": "Geo article metadata published 2026-12-13T19:12:00+05:00 (modified 19:16:52); names, places, quote checked against article. India/U19 controversy left out of caption; neutral hashtags only.",
+  "image": "Runway nano-banana-2-lite, 1 image (1435 credits left before generation charge settled); generic cricket academy nets, no identifiable people, no text/logos.",
+  "publish": "Workflow rendered card + story (render ~8 min). Card compared with posts/2026-12-13-islamabad-airport-outsourcing-milan-roadshow.jpg and approved layout: identical template. Payload time 20:02 was <5 min from NOW (19:57), so scheduled at NOW+5: feed 20:03, story 20:08."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Sanam Saeed on Indian ban of Pakistani Netflix series (Arab News)",
+   "reason": "showbiz only as fallback; news story available"
+  },
+  {
+   "headline": "Sialkot Stallions/Karachi Dolphins return in National T20 Cup (Dawn 11:57)",
+   "reason": "older window (8h)"
+  },
+  {
+   "headline": "PTI forms negotiating committee (Arab News)",
+   "reason": "political; newer cricket story preferred"
+  },
+  {
+   "headline": "APP fog/smog forecast",
+   "reason": "published 1 Dec, too old"
+  }
+ ],
+ "errors": []
+}
