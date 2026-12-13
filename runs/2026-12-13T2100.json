@@ -1,1 +1,81 @@
-{"slot": "2026-12-13T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-13T20:46:25+05:00"}
+{
+ "slot": "2026-12-13T21:00:00+05:00",
+ "riseup_day": "2026-12-13",
+ "run_started_pkt": "2026-12-13T20:46:01+05:00",
+ "run_finished_pkt": "2026-12-13T20:54:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "The Higher Education Commission has directed all public and private universities and degree-awarding institutions to adopt and implement the HEC National Fee Refund Policy (Revised 2024) and send their adoption notification by December 15, 2026, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://app.com.pk/domestic/hec-directs-universities-to-ensure-adoption-of-national-fee-refund-policy",
+    "published_at": "2026-12-13T20:35:13+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-13-hec-fee-refund-policy-mandatory",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-13-hec-fee-refund-policy-mandatory.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "e613d313-7b5a-48ba-b655-d65e83510d28",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 466375158,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1267682672522577455",
+   "publication": "2026-12-13T21:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 466375178,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6211447059792678083",
+   "publication": "2026-12-13T21:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB/IG/TikTok connected, Asia/Karachi). All windows NOW-48h..NOW+12h read OK. Slot 21:00 free. News feed posts today before this: 6 (10,12,14,18,19,20) -> #7 of 10. TikTok today already 8/8 (cap reached), so TikTok left out.",
+  "previous_slot_check": "20:03 Naqvi/ACC feed (FB/IG/TikTok) and 20:08 story all PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, APP. 2h window: APP HEC fee refund policy (20:35 PKT). Not covered in last 48h.",
+  "verification": "APP article meta published 2026-12-13T20:35:13+05:00; HEC, Dr. Zia Ul Haq, 70+ institutions, Dec 15 2026 deadline, Revised 2024 policy checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image (1431 credits shown at generation); generic university fee counter, anonymous people, no readable text/logos.",
+  "publish": "Workflow rendered card + story (~4 min). Card compared with posts/2026-12-13-naqvi-acc-future-nca-lahore.jpg: identical approved template. Feed 21:00 (FB+IG POST), story 21:05 (FB+IG STORY), payloads as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan to host Saudi, Qatar, UAE cricket board heads (Arab News 20:08)",
+   "reason": "same Naqvi NCA Lahore press talk as the 20:00 post - duplicate"
+  },
+  {
+   "headline": "PM grieves death of NEPRA chairman Wasim Mukhtar (Brecorder 12:22)",
+   "reason": "older than 8h; death news also needs 2 sources"
+  },
+  {
+   "headline": "Sanam Saeed on Indian ban of Pakistani Netflix series (Arab News)",
+   "reason": "showbiz only as fallback; news story available"
+  },
+  {
+   "headline": "Two constables held over killing of scrap dealer in Karachi (Tribune)",
+   "reason": "crime; education story preferred"
+  },
+  {
+   "headline": "Tariq Fazal vs CM Murad remarks (Tribune)",
+   "reason": "political attack"
+  }
+ ],
+ "errors": []
+}
