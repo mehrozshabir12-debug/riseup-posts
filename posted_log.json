@@ -21764,5 +21764,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "2026-12-13T23:00:00+05:00",
+  "request_id": "2026-12-13-exports-100bn-ahsan-iqbal",
+  "layout": "bold",
+  "headline": "Planning Minister Ahsan Iqbal said in Lahore on Sunday that Pakistan must raise its exports to $100 billion within 10 years or it will be difficult to free itself from debt and external dependence, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-says-exports-must-exceed-100-billion-in-10-years-to-reduce-debt-reliance-3009883",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-exports-must-exceed-100-billion-in-10-years-to-reduce-debt-reliance-3009883",
+    "published_at": "2026-12-13T21:18:23+05:00"
+   }
+  ],
+  "published": "2026-12-13T21:18:23+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 524220318,
+  "image": "posts/2026-12-13-exports-100bn-ahsan-iqbal.jpg",
+  "story": "posts/2026-12-13-exports-100bn-ahsan-iqbal-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-13 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
