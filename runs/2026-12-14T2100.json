@@ -1,1 +1,77 @@
-{"slot": "2026-12-14T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T20:45:49+05:00"}
+{
+ "slot": "2026-12-14T21:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "run_started_pkt": "2026-12-14T20:45:49+05:00",
+ "run_finished_pkt": "2026-12-14T20:50:47+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Islamic financial instruments made up 19% of Pakistan's government debt portfolio by September 2026, up from 13% in 2025, finance ministry adviser Khurram Schehzad said on Monday, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-islamic-financing-share-rises-to-19-percent-of-government-debt-ahead-of-2028-deadline-3009961",
+    "published_at": "2026-12-14T19:52:05+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-14-islamic-financing-19pc-govt-debt",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-islamic-financing-19pc-govt-debt.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "5253cdd2-ba0e-48d3-a552-2b208afd9018",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1391
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 467944207,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4682835370515480392",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 467944242,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3859651495546736320",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: 6-hour windows 12 Dec 20:00 .. 15 Dec 09:00 all succeeded; slot 21:00 free; news today before this = 7 (cap 10); TikTok today = 6 (pipeline skipped TikTok: allowed by 21:00 = 6)",
+  "previous_slot_check": "20:00 feed 467837783 FB/IG/TikTok PUBLISHED (IG https://www.instagram.com/p/Dg7u4HWG11E/); 20:05 story 467837826 FB/IG PUBLISHED. No errors to retry (10:01 FB/IG errors were already re-posted at 11:53 by an earlier run).",
+  "news_search": "Searched approved outlets; picked Arab News Islamic financing 19% of govt debt (19:52 PKT). Not a duplicate: earlier sukuk post (Aurangzeb, Thursday) and SECP REITs are different events.",
+  "verification": "Arab News article opened; timestamp 2026-12-14T14:52:05Z = 19:52 PKT; figures 19%, 13%, Sept 2026, Jan 1 2028, 25.8%, 4.2 pp checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, conference hall scene, no readable text or public figures",
+  "publish": "Card + story rendered by GitHub workflow, compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed (FB+IG POST) at 21:00 and Story at 21:05 scheduled exactly as payloads; both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Two dead in Korangi warehouse fire (Dawn/Arab News)",
+   "reason": "older than the 2h window; Islamic finance story newer"
+  },
+  {
+   "headline": "Govt under fire in Senate over poverty and inflation (Dawn)",
+   "reason": "one-sided political criticism"
+  },
+  {
+   "headline": "LHC sets aside PMDC orders against Afghan students (Dawn/Tribune)",
+   "reason": "sensitive immigration/deportation topic"
+  },
+  {
+   "headline": "Bajaur polio team attack (Dawn/Geo)",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
