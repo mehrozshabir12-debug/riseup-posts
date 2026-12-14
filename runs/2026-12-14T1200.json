@@ -1,1 +1,22 @@
-{"slot": "2026-12-14T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T11:46:36+05:00"}
+{"slot": "2026-12-14T12:00:00+05:00", "riseup_day": "2026-12-14", "run_started_pkt": "2026-12-14T11:46:06+05:00", "run_finished_pkt": "2026-12-14T11:57:28+05:00",
+ "test_mode": false, "outcome": "scheduled",
+ "story": {"headline": "Pakistan's NEOC said on Monday that more than 24.9 million children have been vaccinated in the ongoing final nationwide polio campaign of 2026 (Dec 12-18, target 45 million+ children in 167 districts), Arab News reported.",
+           "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-vaccinates-over-249-million-children-in-ongoing-polio-campaign-3009919", "published_at": "2026-12-14T10:16:24+05:00"}]},
+ "freshness_window": "2h", "language": "Roman Urdu",
+ "request_id": "2026-12-14-polio-campaign-24-9-million",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-polio-campaign-24-9-million.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "2867cff4-cf73-4451-a05e-c7b04457970e", "model": "nano-banana-2-lite", "credits_remaining": 1415}],
+ "metricool": {"feed": {"id": 467180629, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1489237742113015811", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 467180652, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4741900208972020472", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "brand settings OK (FB, IG, TikTok connected, Asia/Karachi); windows 12 Dec 11:00 .. 15 Dec 00:00 all succeeded; slot 12:00 free; news today 1/10 before this post, TikTok today 1/8",
+            "previous_slot_check": "10:00 feed 467097974: TikTok PUBLISHED, Facebook ERROR 'Code: 500 - An unexpected error has occurred. Please retry your request later.', Instagram ERROR 'An unknown error has occurred.'; story 467097983 FB+IG same errors (Meta outage reported by Reuters/Arab News 14 Dec). Retry 1: feed FB+IG as 467173239 at 11:53 -> FB PUBLISHED https://facebook.com/122185478282855502/posts/122193705980855502, IG PUBLISHED https://www.instagram.com/p/Dg62tvdm2YG/; story FB+IG as 467173254 at 11:55 -> both PUBLISHED",
+            "news_search": "Searched Dawn/Tribune/Geo/The News and Brecorder/APP/Arab News. Polio campaign progress (Arab News 10:16) chosen: in 2h window, matters to parents, not covered in last 48h (11 Dec KP age-limit post is a different, older event).",
+            "verification": "Arab News article timestamp 2026-12-14T05:16:24Z = 10:16:24 PKT; 24.9 million vaccinated, Dec 12-18, 45 million+ target, 167 districts, 400,000+ workers, 12 cases in 2026 vs 31 in 2025 all checked in the article",
+            "image": "Runway nano-banana-2-lite, 1 attempt: two anonymous health workers from behind in a brick street, blue cool box; no text, no faces",
+            "publish": "Workflow result awaiting_publish 11:56; card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout (logo, headline, yellow box, kicker, desc, source/date, icons); text checked. Payloads scheduled exactly as returned: feed 12:02, story 12:07."},
+ "skipped_candidates": [
+   {"headline": "Instagram, WhatsApp, Facebook down for thousands incl. Pakistan (Arab News/Reuters 11:23)", "reason": "outage may already be resolved by 12:00 so the card could mislead; FB/IG publishing itself affected"},
+   {"headline": "Nepra chief Waseem Mukhtar passes away (Dawn 06:43)", "reason": "death news needs 2 sources; older than the 2h window candidates"},
+   {"headline": "Pakistan to host Saudi, UAE cricket board heads (Arab News)", "reason": "lower public interest than polio campaign"}],
+ "errors": ["previous slot 10:00: facebook 'Code: 500 - An unexpected error has occurred. Please retry your request later.'; instagram 'An unknown error has occurred.' (retried, now published)"]}
