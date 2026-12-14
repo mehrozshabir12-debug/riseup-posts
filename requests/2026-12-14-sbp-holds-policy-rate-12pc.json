@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-14-sbp-holds-policy-rate-12pc",
+ "type": "news",
+ "headline": "The State Bank of Pakistan kept its policy rate unchanged at 12 per cent on Monday, as markets had largely expected, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051174/central-bank-keeps-policy-rate-unchanged-at-12pc",
+   "published_at": "2026-12-14T15:42:17+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ea846fa3-51f1-402e-a482-ff62bacc5506/47d3fa0a-7856-4234-806e-001e22cc9d82/Realistic_photo_of_the_inside_of_a_busy_bank_branch_in_Karac.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODEyYTJjZWZkZDlkOWNmZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQwNTY3OX0.vDp1M9kv3a03DxDl8aioVGmWuo6ObR-2vgiyi889lX8",
+  "head1": "SBP Holds Rate",
+  "head2_hl": "12%",
+  "head2": "Unchanged",
+  "kicker": "No Change In Policy Rate",
+  "desc": "Last hike of 50bps took rate from 11.5% to 12%",
+  "source": "Dawn",
+  "date": "14 DEC 2026"
+ },
+ "caption": "SBP keeps the policy rate unchanged at 12%! 📌\nAccording to Dawn, the State Bank of Pakistan (SBP) kept its policy rate unchanged at 12 per cent on Monday, as markets had largely expected. At its previous announcement, the SBP had raised the rate by 50 basis points, from 11.5% to 12%. In a Topline Research poll, 92% of respondents expected no change, 5% expected a 50bps rise and 3% expected a 50bps cut. Last week, the IMF approved a disbursement of about $1.2 billion.\nWill an unchanged rate help businesses and borrowers? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SBP #InterestRate #PakistanEconomy #PakistanNews",
+ "tiktok_title": "SBP keeps policy rate unchanged at 12%, as markets expected",
+ "publish": {
+  "slot": "2026-12-14T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
