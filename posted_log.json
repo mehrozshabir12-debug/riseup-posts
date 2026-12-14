@@ -21935,5 +21935,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T16:00:00+05:00",
+  "request_id": "2026-12-14-sbp-holds-policy-rate-12pc",
+  "layout": "bold",
+  "headline": "The State Bank of Pakistan kept its policy rate unchanged at 12 per cent on Monday, as markets had largely expected, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051174/central-bank-keeps-policy-rate-unchanged-at-12pc",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051174/central-bank-keeps-policy-rate-unchanged-at-12pc",
+    "published_at": "2026-12-14T15:42:17+05:00"
+   }
+  ],
+  "published": "2026-12-14T15:42:17+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 804519382,
+  "image": "posts/2026-12-14-sbp-holds-policy-rate-12pc.jpg",
+  "story": "posts/2026-12-14-sbp-holds-policy-rate-12pc-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-14-sbp-holds-policy-rate-12pc",
+ "revision": 1,
+ "request": "requests/2026-12-14-sbp-holds-policy-rate-12pc.json",
+ "type": "news",
+ "headline": "The State Bank of Pakistan kept its policy rate unchanged at 12 per cent on Monday, as markets had largely expected, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-14T16:00:00+05:00",
+ "target_slot": "2026-12-14T16:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-holds-policy-rate-12pc.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-holds-policy-rate-12pc-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-sbp-holds-policy-rate-12pc.jpg",
+  "story": "posts/2026-12-14-sbp-holds-policy-rate-12pc-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 804519382,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "SBP keeps the policy rate unchanged at 12%! 📌\nAccording to Dawn, the State Bank of Pakistan (SBP) kept its policy rate unchanged at 12 per cent on Monday, as markets had largely expected. At its previous announcement, the SBP had raised the rate by 50 basis points, from 11.5% to 12%. In a Topline Research poll, 92% of respondents expected no change, 5% expected a 50bps rise and 3% expected a 50bps cut. Last week, the IMF approved a disbursement of about $1.2 billion.\nWill an unchanged rate help businesses and borrowers? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SBP #InterestRate #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-holds-policy-rate-12pc.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "SBP keeps policy rate unchanged at 12%, as markets expected",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-holds-policy-rate-12pc-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T15:52:25+05:00"
+}
