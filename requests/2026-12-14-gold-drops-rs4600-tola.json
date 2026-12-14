@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-14-gold-drops-rs4600-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan fell Rs4,600 per tola to Rs390,936 on Monday, December 14, Business Recorder reported, citing APGJSA rates.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453553/gold-price-drops-rs4600-per-tola-in-pakistan",
+   "published_at": "2026-12-14T16:12:16+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d249545d-62fb-4eb6-b855-a082f9be52ca/4228b36a-ec07-4989-957c-8575a6bb85de/Realistic_photo_of_a_gold_jewellery_market_street_in_Lahore_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODRjMWYzNjcxNTI2ODMwOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM3Njg3MX0.Jsj9B3EjEjW3-tq2GU83jOBHZSk9bULhgQd9AajJljo",
+  "head1": "Sona Sasta Ho Gaya",
+  "head2_hl": "Rs4,600",
+  "head2": "Fi Tola",
+  "kicker": "Naya Rate Rs390,936",
+  "desc": "Aalmi market mein bhi sona $46 sasta hua",
+  "source": "Business Recorder",
+  "date": "14 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein Rs4,600 fi tola kami! 📌\nBusiness Recorder ke mutabiq aaj (Monday) Pakistan mein sone ki qeemat Rs4,600 fi tola kam ho kar Rs390,936 ho gayi hai. All-Pakistan Gems and Jewellers Sarafa Association ke mutabiq 10 gram sona Rs3,944 sasta ho kar Rs335,164 ka ho gaya. Saturday ko sona Rs6,400 mehnga ho kar Rs395,536 fi tola par pohanch gaya tha. Aalmi market mein sona $46 kam ho kar $3,684 fi ounce ho gaya, jabke chandi Rs108 sasti ho kar Rs4,751 fi tola ho gayi.\nKya sona mazeed sasta hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SoneKiQeemat #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Sona Rs4,600 fi tola sasta, naya rate Rs390,936",
+ "publish": {
+  "slot": "2026-12-14T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
