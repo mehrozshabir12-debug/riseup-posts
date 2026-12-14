@@ -22063,5 +22063,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T20:00:00+05:00",
+  "request_id": "2026-12-14-nccia-car-export-scam-3-arrested",
+  "layout": "bold",
+  "headline": "Pakistan's National Cyber Crime Investigation Agency arrested three people in Karachi on Monday over an alleged $63,000 Japanese car export scam targeting overseas buyers, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-arrests-three-over-alleged-63000-japanese-car-export-scam-targeting-overseas-buyers-3009957",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-three-over-alleged-63000-japanese-car-export-scam-targeting-overseas-buyers-3009957",
+    "published_at": "2026-12-14T19:16:27+05:00"
+   }
+  ],
+  "published": "2026-12-14T19:16:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 909468325,
+  "image": "posts/2026-12-14-nccia-car-export-scam-3-arrested.jpg",
+  "story": "posts/2026-12-14-nccia-car-export-scam-3-arrested-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

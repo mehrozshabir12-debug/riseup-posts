@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-14-nccia-car-export-scam-3-arrested",
+ "revision": 1,
+ "request": "requests/2026-12-14-nccia-car-export-scam-3-arrested.json",
+ "type": "news",
+ "headline": "Pakistan's National Cyber Crime Investigation Agency arrested three people in Karachi on Monday over an alleged $63,000 Japanese car export scam targeting overseas buyers, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-14T20:00:00+05:00",
+ "target_slot": "2026-12-14T20:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-nccia-car-export-scam-3-arrested.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-nccia-car-export-scam-3-arrested-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-nccia-car-export-scam-3-arrested.jpg",
+  "story": "posts/2026-12-14-nccia-car-export-scam-3-arrested-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 909468325,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Japani gariyon ke export ke naam par fraud ka ilzam, 3 giraftar! 📌\nArab News ke mutabiq National Cyber Crime Investigation Agency (NCCIA) ne Monday ko Karachi se 3 Pakistani shehriyon ko giraftar kiya. Un par ilzam hai ke woh Japani gariyon ki payment le kar jaali shipping documents dete thay. Ek local automobile agent ki shikayat ke mutabiq us ne bairoon-e-mulk customers se 9 gariyon ke liye $63,000 jama kar ke Karachi ki ek company ko bheje, magar gariyan deliver nahi hui. NCCIA ke mutabiq raqam ki wapsi ka amal jari hai, aur tehqeeqat Bahamas, Barbados aur Jamaica samet kai mulkon tak phaili hui hai.\nKya aap online gari khareedne se pehle company ki tasdeeq karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #CyberCrime #OnlineFraud #Karachi #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-nccia-car-export-scam-3-arrested.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Japani gari export fraud ka ilzam: NCCIA ne Karachi se 3 afraad giraftar kiye",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-nccia-car-export-scam-3-arrested-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T19:50:43+05:00"
+}
