@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-14-coworking-rs10m-interest-free",
+ "revision": 1,
+ "request": "requests/2026-12-14-coworking-rs10m-interest-free.json",
+ "type": "news",
+ "headline": "The government offers interest-free financing of up to Rs10 million and monthly operational support of up to Rs250,000 to entrepreneurs who set up or run technology-enabled coworking spaces, IT Minister Shaza Fatima Khawaja told the National Assembly on Monday, APP reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-14T22:02:00+05:00",
+ "target_slot": "2026-12-14T22:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-coworking-rs10m-interest-free.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-coworking-rs10m-interest-free-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-coworking-rs10m-interest-free.jpg",
+  "story": "posts/2026-12-14-coworking-rs10m-interest-free-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 187246600,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T22:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Coworking space ke liye Rs10 million tak bila sood financing! 📌\nAPP ke mutabiq IT aur Telecom ki wafaqi wazir Shaza Fatima Khawaja ne Monday ko Qaumi Assembly mein bataya ke Prime Minister ke initiative ke tehat technology wali coworking space banane ya chalane walon ko Rs10 million tak bila sood financing aur har maah Rs250,000 tak operational support di ja rahi hai. Unhon ne bataya ke is waqt 71 shehron mein 135 coworking centres hain, jin mein taqreeban 10,000 seats hain. Maali saal 2025-26 mein tech freelancers ki export aamdani 49.4% barh kar $1.16 billion ho gayi.\nKya aap apne shehar mein coworking space kholna chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Freelancing #Technology #Youth #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-coworking-rs10m-interest-free.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Coworking space ke liye Rs10 million tak bila sood financing, NA mein wazir ka bayan",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T22:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-coworking-rs10m-interest-free-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T21:56:57+05:00"
+}

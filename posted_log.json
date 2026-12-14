@@ -22148,5 +22148,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T22:00:00+05:00",
+  "request_id": "2026-12-14-coworking-rs10m-interest-free",
+  "layout": "bold",
+  "headline": "The government offers interest-free financing of up to Rs10 million and monthly operational support of up to Rs250,000 to entrepreneurs who set up or run technology-enabled coworking spaces, IT Minister Shaza Fatima Khawaja told the National Assembly on Monday, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/govt-offers-up-to-rs10m-interest-free-financing-for-technology-enabled-coworking-spaces-na-told/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/govt-offers-up-to-rs10m-interest-free-financing-for-technology-enabled-coworking-spaces-na-told/",
+    "published_at": "2026-12-14T20:16:56+05:00"
+   }
+  ],
+  "published": "2026-12-14T20:16:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 187246600,
+  "image": "posts/2026-12-14-coworking-rs10m-interest-free.jpg",
+  "story": "posts/2026-12-14-coworking-rs10m-interest-free-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 22:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
