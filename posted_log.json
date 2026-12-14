@@ -21892,5 +21892,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T14:00:00+05:00",
+  "request_id": "2026-12-14-secp-two-new-reits-rs2-86bn",
+  "layout": "bold",
+  "headline": "The SECP has registered two new Shariah-compliant REIT schemes, First ABAD REIT and Mid Income Housing Developmental REIT-2, which aim to raise a combined Rs2.86 billion from accredited investors, taking the number of registered REIT schemes in Pakistan to 33, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://brecorder.com/news/40453537/secp-registers-two-new-reit-schemes-to-mobilise-nearly-rs3bn-for-real-estate-development",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://brecorder.com/news/40453537/secp-registers-two-new-reit-schemes-to-mobilise-nearly-rs3bn-for-real-estate-development",
+    "published_at": "2026-12-14T12:40:28+05:00"
+   }
+  ],
+  "published": "2026-12-14T12:40:28+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 502495036,
+  "image": "posts/2026-12-14-secp-two-new-reits-rs2-86bn.jpg",
+  "story": "posts/2026-12-14-secp-two-new-reits-rs2-86bn-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

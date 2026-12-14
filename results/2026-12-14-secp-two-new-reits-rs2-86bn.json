@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-14-secp-two-new-reits-rs2-86bn",
+ "revision": 1,
+ "request": "requests/2026-12-14-secp-two-new-reits-rs2-86bn.json",
+ "type": "news",
+ "headline": "The SECP has registered two new Shariah-compliant REIT schemes, First ABAD REIT and Mid Income Housing Developmental REIT-2, which aim to raise a combined Rs2.86 billion from accredited investors, taking the number of registered REIT schemes in Pakistan to 33, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-14T14:00:00+05:00",
+ "target_slot": "2026-12-14T14:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-secp-two-new-reits-rs2-86bn.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-secp-two-new-reits-rs2-86bn-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-secp-two-new-reits-rs2-86bn.jpg",
+  "story": "posts/2026-12-14-secp-two-new-reits-rs2-86bn-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 502495036,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "SECP registers two new REITs worth Rs2.86 billion! 🏗️\nAccording to Business Recorder, the Securities and Exchange Commission of Pakistan (SECP) has registered two new Shariah-compliant REIT schemes: First ABAD REIT (FAR) and Mid Income Housing Developmental REIT-2 (MIHD-2). Together they aim to raise Rs2.86 billion from accredited investors, taking the total number of registered REIT schemes in Pakistan to 33. First ABAD REIT will develop and sell a mixed-use office and retail building in Karachi, while MIHD-2 will acquire 100 residential plots in Islamabad and build housing units for sale to retail customers. SECP Chairman Dr Kabir Ahmed Sidhu said REITs offer \"an organised and transparent investment structure\" for private capital in real estate.\nWould you invest in real estate through a REIT? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SECP #RealEstate #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-secp-two-new-reits-rs2-86bn.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "SECP registers 2 new Shariah-compliant REITs to raise Rs2.86bn for real estate",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-secp-two-new-reits-rs2-86bn-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T13:51:17+05:00"
+}
