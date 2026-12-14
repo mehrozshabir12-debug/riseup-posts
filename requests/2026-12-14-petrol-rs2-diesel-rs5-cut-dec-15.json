@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-14-petrol-rs2-diesel-rs5-cut-dec-15",
+ "type": "news",
+ "headline": "OGRA cut the petrol price by Rs2 per litre to Rs311 and high-speed diesel by Rs5 per litre to Rs323, effective Tuesday, December 15, 2026, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453580/petrol-down-rs2-diesel-sees-rs5-decline-per-litre",
+   "published_at": "2026-12-14T21:52:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7ea2b66d-c4e1-4270-bb88-e8ff4e809159/4d7d19f2-2bf7-49ae-a831-4d868be31902/Realistic_news_photo_of_a_busy_fuel_station_in_a_Pakistani_c.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYjk0NGViMmRlNWY3MzY3OSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQ0MDgxM30.Kv7ZjWOsgXAgPe8b-aAWq-deHdBZuRbvrGHnYmZAATw",
+  "head1": "Petrol, Diesel Saste",
+  "head2_hl": "Rs5 Tak",
+  "head2": "Kami",
+  "kicker": "15 December Se Naye Rates",
+  "desc": "Petrol Rs311 aur diesel Rs323 fi litre hoga",
+  "source": "Business Recorder",
+  "date": "14 DEC 2026"
+ },
+ "caption": "Petrol aur diesel sasta, diesel mein Rs5 fi litre kami! ⛽\nBusiness Recorder ke mutabiq OGRA ne Monday ko press release mein naye rates ka elaan kiya. Petrol Rs2 fi litre sasta ho kar Rs311 aur high-speed diesel Rs5 fi litre sasta ho kar Rs323 ka ho gaya hai. Pehle petrol Rs313 aur diesel Rs328 fi litre tha. Naye rates Tuesday, 15 December 2026 se lagu honge.\nKya is kami se aap ka kharcha kam hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Mehngai #PakistanNews",
+ "tiktok_title": "Petrol Rs2 aur diesel Rs5 fi litre sasta, 15 December se naye rates",
+ "publish": {
+  "slot": "2026-12-14T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
