@@ -21849,5 +21849,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T12:00:00+05:00",
+  "request_id": "2026-12-14-polio-campaign-24-9-million",
+  "layout": "bold",
+  "headline": "Pakistan's NEOC said on Monday that more than 24.9 million children have been vaccinated in the ongoing final nationwide polio campaign of 2026, which runs from December 12 to 18 and targets over 45 million children in 167 districts, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-vaccinates-over-249-million-children-in-ongoing-polio-campaign-3009919",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-vaccinates-over-249-million-children-in-ongoing-polio-campaign-3009919",
+    "published_at": "2026-12-14T10:16:24+05:00"
+   }
+  ],
+  "published": "2026-12-14T10:16:24+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 511672155,
+  "image": "posts/2026-12-14-polio-campaign-24-9-million.jpg",
+  "story": "posts/2026-12-14-polio-campaign-24-9-million-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 12:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
