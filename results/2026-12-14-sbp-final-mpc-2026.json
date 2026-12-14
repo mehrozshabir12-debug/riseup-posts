@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-14-sbp-final-mpc-2026",
+ "revision": 1,
+ "request": "requests/2026-12-14-sbp-final-mpc-2026.json",
+ "type": "news",
+ "headline": "The State Bank of Pakistan's Monetary Policy Committee reviews the policy rate, currently 12%, at its last meeting of 2026 on Monday, December 14, with 92% of Topline poll respondents expecting no change, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-14T10:00:00+05:00",
+ "target_slot": "2026-12-14T10:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-final-mpc-2026.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-final-mpc-2026-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-sbp-final-mpc-2026.jpg",
+  "story": "posts/2026-12-14-sbp-final-mpc-2026-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 313033125,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "SBP aaj sood ki sharah ka faisla karega! 📌\nBusiness Recorder ke mutabiq State Bank of Pakistan ki Monetary Policy Committee (MPC) aaj Monday, 14 December ko 2026 ki aakhri meeting mein policy rate ka jaiza legi. Is waqt policy rate 12% hai. 26 October ki meeting mein ise 11.5% se 50 basis points barhaya gaya tha. Topline ke poll mein 92% jawab dene walon ko rate mein koi tabdeeli na hone ki tawaqqo hai, 5% ko 50 bps izafe aur 3% ko 50 bps kami ki. Taurus Securities, Arif Habib Limited aur Topline ka andaza hai ke rate 12% par barqarar rahega.\nAap ke khayal mein SBP rate kam karega ya barqarar rakhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SBP #InterestRate #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-final-mpc-2026.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "SBP aaj policy rate ka faisla karega, abhi rate 12% hai",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-sbp-final-mpc-2026-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T09:54:58+05:00"
+}

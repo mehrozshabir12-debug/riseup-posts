@@ -21806,5 +21806,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T10:00:00+05:00",
+  "request_id": "2026-12-14-sbp-final-mpc-2026",
+  "layout": "bold",
+  "headline": "The State Bank of Pakistan's Monetary Policy Committee reviews the policy rate, currently 12%, at its last meeting of 2026 on Monday, December 14, with 92% of Topline poll respondents expecting no change, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453290/sbp-to-review-interest-rate-in-last-mpc-of-2026",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453290/sbp-to-review-interest-rate-in-last-mpc-of-2026",
+    "published_at": "2026-12-14T09:30:01+05:00"
+   }
+  ],
+  "published": "2026-12-14T09:30:01+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 313033125,
+  "image": "posts/2026-12-14-sbp-final-mpc-2026.jpg",
+  "story": "posts/2026-12-14-sbp-final-mpc-2026-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
