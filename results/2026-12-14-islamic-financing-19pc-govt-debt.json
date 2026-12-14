@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-14-islamic-financing-19pc-govt-debt",
+ "revision": 1,
+ "request": "requests/2026-12-14-islamic-financing-19pc-govt-debt.json",
+ "type": "news",
+ "headline": "Islamic financial instruments made up 19% of Pakistan's government debt portfolio by September 2026, up from 13% in 2025, finance ministry adviser Khurram Schehzad said on Monday, Arab News reported.",
+ "warnings": [
+  "TikTok skipped: 6 TikTok posts on RiseUp day 2026-12-14; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-14T21:00:00+05:00",
+ "target_slot": "2026-12-14T21:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-islamic-financing-19pc-govt-debt.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-islamic-financing-19pc-govt-debt-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-islamic-financing-19pc-govt-debt.jpg",
+  "story": "posts/2026-12-14-islamic-financing-19pc-govt-debt-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 270996093,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Islamic financing now makes up 19% of Pakistan's government debt! 📌\nAccording to Arab News, Finance Ministry adviser Khurram Schehzad said on Monday at the World Islamic Finance Forum in Karachi that Islamic instruments made up 19% of the government's debt portfolio by September 2026, up from 13% in 2025. A constitutional amendment passed in October 2024 requires interest to be eliminated before January 1, 2028. State Bank of Pakistan data shows Islamic banking held 25.8% of total banking assets at the end of September 2026, up 4.2 percentage points from a year earlier.\nCan Pakistan become interest-free by 2028? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #IslamicFinance #Sukuk #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-islamic-financing-19pc-govt-debt.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-islamic-financing-19pc-govt-debt-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T20:49:23+05:00"
+}

@@ -22106,5 +22106,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T21:00:00+05:00",
+  "request_id": "2026-12-14-islamic-financing-19pc-govt-debt",
+  "layout": "bold",
+  "headline": "Islamic financial instruments made up 19% of Pakistan's government debt portfolio by September 2026, up from 13% in 2025, finance ministry adviser Khurram Schehzad said on Monday, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistans-islamic-financing-share-rises-to-19-percent-of-government-debt-ahead-of-2028-deadline-3009961",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-islamic-financing-share-rises-to-19-percent-of-government-debt-ahead-of-2028-deadline-3009961",
+    "published_at": "2026-12-14T19:52:05+05:00"
+   }
+  ],
+  "published": "2026-12-14T19:52:05+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 270996093,
+  "image": "posts/2026-12-14-islamic-financing-19pc-govt-debt.jpg",
+  "story": "posts/2026-12-14-islamic-financing-19pc-govt-debt-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
