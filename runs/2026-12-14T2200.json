@@ -1,1 +1,78 @@
-{"slot": "2026-12-14T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T21:45:38+05:00"}
+{
+ "slot": "2026-12-14T22:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "run_started_pkt": "2026-12-14T21:45:38+05:00",
+ "run_finished_pkt": "2026-12-14T21:58:31+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The government offers interest-free financing of up to Rs10 million and monthly operational support of up to Rs250,000 for technology-enabled coworking spaces, IT Minister Shaza Fatima Khawaja told the National Assembly on Monday, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/govt-offers-up-to-rs10m-interest-free-financing-for-technology-enabled-coworking-spaces-na-told/",
+    "published_at": "2026-12-14T20:16:56+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-14-coworking-rs10m-interest-free",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-coworking-rs10m-interest-free.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "edcb51e6-4787-410b-8706-982dabd24a10",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1387
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 468060532,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7189877751270818882",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 468060579,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8782078677238237253",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: 6-hour windows 12 Dec 21:00 .. 15 Dec 10:00 all succeeded; slot 22:00 free; news today before this = 8 (cap 10); TikTok today = 6 (pipeline added TikTok as 7th)",
+  "previous_slot_check": "21:00 feed 467944207 FB/IG PUBLISHED (IG https://www.instagram.com/p/Dg710WVm2FM/); 21:05 story 467944242 FB/IG PUBLISHED. No errors to retry.",
+  "news_search": "Searched approved outlets; picked APP coworking financing story (20:16 PKT). Not a duplicate: 19:00 Meta outage post (same minister) is a different event.",
+  "verification": "APP article opened; article:published_time 2026-12-14T20:16:56+05:00; Rs10 million, Rs250,000/month, 135 centres in 71 cities, ~10,000 seats, 49.4% to $1.16 billion FY2025-26 checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, coworking space scene, anonymous people, no readable text/logos",
+  "publish": "Card + story rendered by GitHub workflow (results took ~8 min, pipeline set feed 22:02, story 22:07), compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed (FB+IG POST+TikTok photo) and Story scheduled exactly as payloads; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Hyderabad Kingsmen sign Mitchell Marsh for PSL 12 (Tribune 21:23)",
+   "reason": "event first reported by Geo at 12:28 PKT (>8h before slot); deal figures conflict between outlets ($8.4m vs $4-4.5m reported)"
+  },
+  {
+   "headline": "Pakistan, Iran, China, Russia agree to more frequent Afghanistan talks (Arab News 21:18)",
+   "reason": "coworking story more relevant to ordinary people"
+  },
+  {
+   "headline": "PTA grants 201 district internet licences (APP 20:45)",
+   "reason": "chose coworking financing story; same NA question hour"
+  },
+  {
+   "headline": "Naqvi confirms Zimbabwe tour, Rizwan/Imam probe (Geo 19:22)",
+   "reason": "centres on an ongoing investigation of named players"
+  }
+ ],
+ "errors": []
+}
