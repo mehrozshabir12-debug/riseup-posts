@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-14-polio-campaign-24-9-million",
+ "type": "news",
+ "headline": "Pakistan's NEOC said on Monday that more than 24.9 million children have been vaccinated in the ongoing final nationwide polio campaign of 2026, which runs from December 12 to 18 and targets over 45 million children in 167 districts, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-vaccinates-over-249-million-children-in-ongoing-polio-campaign-3009919",
+   "published_at": "2026-12-14T10:16:24+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2867cff4-cf73-4451-a05e-c7b04457970e/df58fe82-4790-4507-9e95-152e9f01e2a1/Realistic_photo_of_two_anonymous_Pakistani_health_workers_se.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMDI0OTRmNmMxNmQ3Yjg3OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM3NjQ5Mn0.x_5CbVb6JW-d1gRWs6o89MV4FEjHHwxCrvIzQVqFZNw",
+  "head1": "Polio Muhim Jari",
+  "head2_hl": "24.9 Million",
+  "head2": "Bachay",
+  "kicker": "Muhim 18 December Tak",
+  "desc": "45 million se zyada bachon tak pohanchne ka hadaf",
+  "source": "Arab News",
+  "date": "14 DEC 2026"
+ },
+ "caption": "Polio muhim: 24.9 million se zyada bachon ko vaccine pilayi ja chuki hai! 📌\nArab News ke mutabiq National Emergency Operations Center (NEOC) ne Monday ko bataya ke jari polio muhim mein ab tak 24.9 million se zyada bachon ko vaccine di ja chuki hai. 2026 ki yeh aakhri mulk gir muhim 12 December ko shuru hui aur 18 December tak chalegi. Is ka hadaf 167 districts mein 45 million se zyada bachay hain, aur 400,000 se zyada workers ghar ghar ja rahe hain. Is saal Pakistan mein polio ke 12 cases samne aaye hain, jabke 2025 mein 31 cases thay.\nKya aap ke bachon ko polio ke qatre pila diye gaye hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Polio #EndPolio #Health #PakistanNews",
+ "tiktok_title": "Polio muhim: 24.9 million se zyada bachon ko vaccine, muhim 18 December tak",
+ "publish": {
+  "slot": "2026-12-14T12:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
