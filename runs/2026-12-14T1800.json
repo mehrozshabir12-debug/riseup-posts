@@ -1,1 +1,82 @@
-{"slot": "2026-12-14T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T17:45:58+05:00"}
+{
+ "slot": "2026-12-14T18:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "run_started_pkt": "2026-12-14T17:45:48+05:00",
+ "run_finished_pkt": "2026-12-14T17:58:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gold price in Pakistan fell Rs4,600 per tola to Rs390,936 on Monday, December 14, Business Recorder reported, citing APGJSA rates.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453553/gold-price-drops-rs4600-per-tola-in-pakistan",
+    "published_at": "2026-12-14T16:12:16+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-14-gold-drops-rs4600-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-gold-drops-rs4600-tola.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "d249545d-62fb-4eb6-b855-a082f9be52ca",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1403
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 467645757,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2998011712001229851",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 467645784,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6571274861888883679",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand settings OK (FB, IG, TikTok connected, Asia/Karachi); windows 12 Dec 17:00 .. 15 Dec 06:00 all succeeded; slot 18:00 free; news today 4/10 before this post, TikTok today 4/8",
+  "previous_slot_check": "16:00 feed 467458822: FB PUBLISHED https://facebook.com/122185478282855502/posts/122193729836855502, IG PUBLISHED https://www.instagram.com/p/Dg7TQSpG70_/, TikTok PUBLISHED https://www.tiktok.com/@riseuppakistan2025/video/7719113822585228562; story 467458844 FB+IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, APP. Gold price drop (Brecorder 16:12) is the newest story that matters to ordinary people; last gold post was 12 Dec (different day's move), not a duplicate.",
+  "verification": "Brecorder meta published 2026-12-14T16:12:16+05:00; Rs390,936/tola (-Rs4,600), 10g Rs335,164 (-Rs3,944), Saturday Rs395,536 (+Rs6,400), intl $3,684 (-$46), silver Rs4,751 (-Rs108) all checked in the article; 395,536-4,600=390,936.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: jewellery market counter with bangles and scale, anonymous people; background shop signs blurred, no readable text, logos or public figures",
+  "publish": "Workflow result awaiting_publish 17:57; card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout (logo, headline, yellow box, kicker, desc, source/date, icons); text checked. Payloads scheduled exactly as returned: feed 18:03, story 18:08."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Two polio vaccinators killed / quadcopter attack in KP",
+   "reason": "violence/militancy"
+  },
+  {
+   "headline": "Karachi warehouse fire kills two",
+   "reason": "older first report; gold story newer and more relevant"
+  },
+  {
+   "headline": "PM: Rs60bn released to KP / security improved after governor's rule",
+   "reason": "political"
+  },
+  {
+   "headline": "Knowledge Park and Textile Asia Exhibition at NTU",
+   "reason": "published 05:13, outside 8h window"
+  },
+  {
+   "headline": "PSX closes lower as SBP holds rate",
+   "reason": "same event as 16:00 SBP post"
+  }
+ ],
+ "errors": []
+}
