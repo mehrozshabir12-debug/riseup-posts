@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-14-meta-services-restored-outage",
+ "revision": 1,
+ "request": "requests/2026-12-14-meta-services-restored-outage.json",
+ "type": "news",
+ "headline": "Facebook, Instagram, WhatsApp and Messenger were gradually being restored in Pakistan on Monday after a worldwide Meta outage, IT Minister Shaza Fatima Khawaja said, APP reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-14; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-14T19:00:00+05:00",
+ "target_slot": "2026-12-14T19:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-meta-services-restored-outage.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-meta-services-restored-outage-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-14-meta-services-restored-outage.jpg",
+  "story": "posts/2026-12-14-meta-services-restored-outage-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 789398015,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Facebook, WhatsApp aur Instagram dobara chal pare! 📱\nAPP ke mutabiq Meta ke servers mein aalmi kharabi ki wajah se Facebook, Instagram, WhatsApp aur Messenger duniya bhar mein, Pakistan samet, mutasir hue. IT aur Telecom ki wafaqi wazir Shaza Fatima Khawaja ne Monday ko apne social media account par bataya ke Meta is masle ko hal kar raha hai aur mulk bhar mein yeh platforms ahista ahista bahal ho kar normal ho rahe hain.\nKya aap ka WhatsApp ab theek chal raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #WhatsApp #Facebook #Technology #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-meta-services-restored-outage.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-14T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-meta-services-restored-outage-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-14T18:51:09+05:00"
+}

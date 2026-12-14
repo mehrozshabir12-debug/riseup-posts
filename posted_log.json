@@ -22021,5 +22021,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T19:00:00+05:00",
+  "request_id": "2026-12-14-meta-services-restored-outage",
+  "layout": "bold",
+  "headline": "Facebook, Instagram, WhatsApp and Messenger were gradually being restored in Pakistan on Monday after a worldwide Meta outage, IT Minister Shaza Fatima Khawaja said, APP reported.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/meta-services-gradually-being-restored-after-global-technical-outage-shaza/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/meta-services-gradually-being-restored-after-global-technical-outage-shaza/",
+    "published_at": "2026-12-14T16:35:42+05:00"
+   }
+  ],
+  "published": "2026-12-14T16:35:42+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 789398015,
+  "image": "posts/2026-12-14-meta-services-restored-outage.jpg",
+  "story": "posts/2026-12-14-meta-services-restored-outage-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
