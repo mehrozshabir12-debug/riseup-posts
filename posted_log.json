@@ -21978,5 +21978,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T18:00:00+05:00",
+  "request_id": "2026-12-14-gold-drops-rs4600-tola",
+  "layout": "bold",
+  "headline": "Gold price in Pakistan fell Rs4,600 per tola to Rs390,936 on Monday, December 14, Business Recorder reported, citing APGJSA rates.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453553/gold-price-drops-rs4600-per-tola-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453553/gold-price-drops-rs4600-per-tola-in-pakistan",
+    "published_at": "2026-12-14T16:12:16+05:00"
+   }
+  ],
+  "published": "2026-12-14T16:12:16+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 593323868,
+  "image": "posts/2026-12-14-gold-drops-rs4600-tola.jpg",
+  "story": "posts/2026-12-14-gold-drops-rs4600-tola-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 18:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
