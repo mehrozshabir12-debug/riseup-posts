@@ -22191,5 +22191,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T23:00:00+05:00",
+  "request_id": "2026-12-14-petrol-rs2-diesel-rs5-cut-dec-15",
+  "layout": "bold",
+  "headline": "OGRA cut the petrol price by Rs2 per litre to Rs311 and high-speed diesel by Rs5 per litre to Rs323, effective Tuesday, December 15, 2026, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453580/petrol-down-rs2-diesel-sees-rs5-decline-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453580/petrol-down-rs2-diesel-sees-rs5-decline-per-litre",
+    "published_at": "2026-12-14T21:52:00+05:00"
+   }
+  ],
+  "published": "2026-12-14T21:52:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 407989034,
+  "image": "posts/2026-12-14-petrol-rs2-diesel-rs5-cut-dec-15.jpg",
+  "story": "posts/2026-12-14-petrol-rs2-diesel-rs5-cut-dec-15-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-14 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
