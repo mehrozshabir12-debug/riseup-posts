@@ -1,1 +1,81 @@
-{"slot": "2026-12-14T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T18:45:47+05:00"}
+{
+ "slot": "2026-12-14T19:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "run_started_pkt": "2026-12-14T18:45:47+05:00",
+ "run_finished_pkt": "2026-12-14T18:51:54+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Facebook, Instagram, WhatsApp and Messenger were gradually being restored in Pakistan on Monday after a worldwide Meta outage, IT Minister Shaza Fatima Khawaja said, APP reported.",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/meta-services-gradually-being-restored-after-global-technical-outage-shaza/",
+    "published_at": "2026-12-14T16:35:42+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-14-meta-services-restored-outage",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-meta-services-restored-outage.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "8f10832c-82c8-48e3-a525-03d0d6b1145e",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1399
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 467732582,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=758287364599532243",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 467732612,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-996295034872511224",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 19:00 free; windows 12 Dec 18:00 to 15 Dec 07:00 read OK. RiseUp day 14 Dec: 5 news posts before this one, 5 TikTok.",
+  "previous_slot_check": "18:00 gold post (467645757) FB/IG/TikTok PUBLISHED; Story (467645784) FB/IG PUBLISHED.",
+  "news_search": "Dawn, Tribune, Arab News, Brecorder, Geo, APP searched. Nothing qualifying found within 2h; chose APP Meta outage story (16:35) in 3h window.",
+  "verification": "APP article read; timestamp 2026-12-14T16:35:42+05:00 from page meta; all facts from article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos/public figures.",
+  "publish": "Card compared with approved 2026-11-13 Ivanhoe card: same layout. Feed FB+IG POST 19:00, Story FB+IG 19:05. TikTok skipped by pipeline (hourly TikTok pacing: 5 allowed by 19:00)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM announces 75%/40% pay raise for KP police (BR 15:55, APP 16:53)",
+   "reason": "Political context (governor's rule); Meta outage more relevant to ordinary people"
+  },
+  {
+   "headline": "McCormick Rs16.6bn offer for Unilever Pakistan Foods stake (BR 15:19)",
+   "reason": "Older (4h window)"
+  },
+  {
+   "headline": "Rupee gains Re0.01 (BR 16:22)",
+   "reason": "Trivial change"
+  },
+  {
+   "headline": "Karachi Korangi godown fire, 2 dead (Dawn 11:01)",
+   "reason": "Nearly 8h old; fresher stories available"
+  },
+  {
+   "headline": "Two polio workers killed in Bajaur",
+   "reason": "Violence"
+  }
+ ],
+ "errors": []
+}
