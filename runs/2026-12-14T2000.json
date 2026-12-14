@@ -1,1 +1,78 @@
-{"slot": "2026-12-14T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-14T19:46:02+05:00"}
+{
+ "slot": "2026-12-14T20:00:00+05:00",
+ "riseup_day": "2026-12-14",
+ "run_started_pkt": "2026-12-14T19:46:02+05:00",
+ "run_finished_pkt": "2026-12-14T19:51:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's National Cyber Crime Investigation Agency arrested three people in Karachi on Monday over an alleged $63,000 Japanese car export scam targeting overseas buyers, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-three-over-alleged-63000-japanese-car-export-scam-targeting-overseas-buyers-3009957",
+    "published_at": "2026-12-14T19:16:27+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-14-nccia-car-export-scam-3-arrested",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-14-nccia-car-export-scam-3-arrested.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "a313b479-70c9-4b15-9d6c-d32f28dd9402",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1395
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 467837783,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6752247963516121337",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 467837826,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3992347133290889348",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot 20:00 free; windows 12 Dec 19:00 to 15 Dec 08:00 read OK. RiseUp day 14 Dec: 6 news posts before this one (10:01 SBP preview re-posted 11:53 after FB/IG error, 12:02, 14:00, 16:00, 18:03, 19:00), 5 TikTok.",
+  "previous_slot_check": "19:00 Meta post (467732582) FB/IG PUBLISHED; Story (467732612) FB/IG PUBLISHED.",
+  "news_search": "Dawn, Tribune, Arab News, APP, Geo/The News/Brecorder searched. Arab News NCCIA car export scam (19:16 PKT) is newest qualifying story, 2h window.",
+  "verification": "Arab News article read; published 2026-12-14T14:16:27Z (19:16 PKT) from page meta; all names/figures from article. Teen/AI chatbot part of same article not used (minor).",
+  "image": "Runway nano-banana-2-lite, 1 attempt: port car yard, no text/logos/public figures.",
+  "publish": "Card and story compared with approved 2026-11-13 Ivanhoe card: same layout. Feed FB+IG POST+TikTok photo 20:00, Story FB+IG 20:05."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM: KP security improved, police incentives (Peshawar apex committee)",
+   "reason": "Political context (governor's rule); police pay already a candidate at 19:00"
+  },
+  {
+   "headline": "LHC sets aside deportation of Afghan medical students",
+   "reason": "Immigration/legal-political sensitivity"
+  },
+  {
+   "headline": "Two polio workers killed in Bajaur; CTD operation",
+   "reason": "Violence"
+  },
+  {
+   "headline": "Pakistan hosts Saudi, UAE cricket board heads",
+   "reason": "Preview story, older"
+  }
+ ],
+ "errors": []
+}
