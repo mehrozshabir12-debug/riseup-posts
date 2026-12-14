@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-14-sbp-final-mpc-2026",
+ "type": "news",
+ "headline": "The State Bank of Pakistan's Monetary Policy Committee reviews the policy rate, currently 12%, at its last meeting of 2026 on Monday, December 14, with 92% of Topline poll respondents expecting no change, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453290/sbp-to-review-interest-rate-in-last-mpc-of-2026",
+   "published_at": "2026-12-14T09:30:01+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/0d8337b5-d459-4a81-84a7-a55a8e762e20/ec8c35b2-333c-4f6e-82c5-782a9766f85b/Realistic_photo_of_a_modern_central_bank_boardroom_in_Karach.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYTlkYjI0YzczOTRlZGJhYyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzM1OTMwM30.aGkCtzglrIbuBGWachpUd_kw9QLyTuxBaLb4aodXyHk",
+  "head1": "SBP Ka Faisla Aaj",
+  "head2_hl": "12%",
+  "head2": "Policy Rate",
+  "kicker": "Saal Ki Aakhri MPC Meeting",
+  "desc": "Topline poll: 92% ko rate na badalne ki tawaqqo",
+  "source": "Business Recorder",
+  "date": "14 DEC 2026"
+ },
+ "caption": "SBP aaj sood ki sharah ka faisla karega! 📌\nBusiness Recorder ke mutabiq State Bank of Pakistan ki Monetary Policy Committee (MPC) aaj Monday, 14 December ko 2026 ki aakhri meeting mein policy rate ka jaiza legi. Is waqt policy rate 12% hai. 26 October ki meeting mein ise 11.5% se 50 basis points barhaya gaya tha. Topline ke poll mein 92% jawab dene walon ko rate mein koi tabdeeli na hone ki tawaqqo hai, 5% ko 50 bps izafe aur 3% ko 50 bps kami ki. Taurus Securities, Arif Habib Limited aur Topline ka andaza hai ke rate 12% par barqarar rahega.\nAap ke khayal mein SBP rate kam karega ya barqarar rakhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SBP #InterestRate #PakistanEconomy #PakistanNews",
+ "tiktok_title": "SBP aaj policy rate ka faisla karega, abhi rate 12% hai",
+ "publish": {
+  "slot": "2026-12-14T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
