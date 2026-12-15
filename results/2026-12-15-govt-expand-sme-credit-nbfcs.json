@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-15-govt-expand-sme-credit-nbfcs",
+ "revision": 1,
+ "request": "requests/2026-12-15-govt-expand-sme-credit-nbfcs.json",
+ "type": "news",
+ "headline": "Finance Minister Muhammad Aurangzeb on Tuesday reviewed progress on expanding SME financing through NBFCs and data-driven credit assessment, including a Pakistan Banks Association pilot for SME exporters linked to a Rs300 billion Export Finance Scheme allocation, Business Recorder reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-15; allowed by 16:00 = 4 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-15T16:00:00+05:00",
+ "target_slot": "2026-12-15T16:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-govt-expand-sme-credit-nbfcs.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-govt-expand-sme-credit-nbfcs-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-15-govt-expand-sme-credit-nbfcs.jpg",
+  "story": "posts/2026-12-15-govt-expand-sme-credit-nbfcs-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 585778704,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Government moves to expand loans for small businesses! 📌\nAccording to Business Recorder, Finance Minister Muhammad Aurangzeb on Tuesday reviewed progress on expanding SME financing through non-bank financial companies (NBFCs) and data-driven lending. The SECP presented proposals including wholesale funding, credit guarantees and risk-sharing. The meeting also reviewed credit assessment using Pakistan Single Window (PSW) and FBR digital invoicing data, and a Pakistan Banks Association pilot for SME exporters linked to a Rs300 billion allocation under the Export Finance Scheme.\nIs getting a loan for a small business easy in Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #SME #SmallBusiness #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-govt-expand-sme-credit-nbfcs.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-govt-expand-sme-credit-nbfcs-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-15T15:53:16+05:00"
+}
