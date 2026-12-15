@@ -1,1 +1,79 @@
-{"slot": "2026-12-15T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T13:45:51+05:00"}
+{
+ "slot": "2026-12-15T14:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T13:45:51+05:00",
+ "run_finished_pkt": "2026-12-15T13:55:09+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Mari Energies said at an analyst briefing on Tuesday that Turkish vessels have begun seismic data acquisition in the Indus Sea, with surveys also planned for its Makran Basin blocks, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453719/mari-energies-advances-offshore-exploration-in-indus-sea-report",
+    "published_at": "2026-12-15T13:08:46+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-15-mari-energies-indus-sea-seismic-surveys",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-mari-energies-indus-sea-seismic-surveys.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "45f72e0c-052b-4175-a064-f22e6bea893f",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1371
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 469085041,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9098389913862127350",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 469085067,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6037882413087473815",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi FB/IG/TikTok connected; windows 2026-12-13 12:00..2026-12-16 02:00 all read OK; no post at 14:00; RiseUp day 2026-12-15 news 2 before this (cap 10), TikTok 2 (cap 8)",
+  "previous_slot_check": "2026-12-15 12:01 feed 468965296 FB/IG/TikTok PUBLISHED; 12:06 story 468965314 FB/IG PUBLISHED",
+  "news_search": "dawn/tribune/brecorder/arabnews.pk searched. Picked Business Recorder Mari Energies offshore seismic (13:08 PKT). Not a duplicate: Oruc Reis/Dar post was 20 Nov, Ivanhoe-Mari MoU 13 Nov (both >48h); this is a new development.",
+  "verification": "Business Recorder article read (BR Web Desk, 15 Dec 2026 13:08 PKT, citing AHL report on Tuesday analyst briefing): Turkish vessels began seismic acquisition in Indus Sea; Makran Basin surveys planned; vessel mobilised from Norway; data acquisition+interpretation ~6 months; Mari revitalisation $246m, ~800 BCF, est. $7.2bn import savings. Ambiguous drilling timeline left out.",
+  "image": "Runway nano-banana-2-lite 4:3, one attempt, seismic survey vessel at sea with anonymous crew, no text/logos/real people",
+  "publish": "awaiting_publish; feed card + story compared with approved 2026-11-13-ivanhoe card: same template. Feed FB+IG POST+TikTok 14:00, story FB+IG 14:05."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Dawn/Tribune/BR: IED blast outside Khairpur police station",
+   "reason": "violence; casualty figures differ between outlets (3 vs 8 injured)"
+  },
+  {
+   "headline": "Arab News: drought forces Tharparkar farming families from homes",
+   "reason": "08:44 PKT, older; Mari story fresher (2h window)"
+  },
+  {
+   "headline": "BR: Khawaja Asif 18th Amendment / new provinces",
+   "reason": "political, avoid"
+  },
+  {
+   "headline": "Arab News: customs finds $330,000 marijuana in bed sheets",
+   "reason": "lower public interest"
+  }
+ ],
+ "errors": [],
+ "warnings": []
+}
