@@ -1,1 +1,24 @@
-{"slot": "2026-12-15T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T17:46:29+05:00"}
+{
+ "slot": "2026-12-15T18:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T17:46:29+05:00",
+ "run_finished_pkt": "2026-12-15T17:46:50+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Window 17:00-19:00: non-Story post 469244120 at 18:00 (owner reel, Engineer Muhammad Ali Mirza, FB+IG REEL+TikTok, PENDING) -> slot taken, left untouched.",
+  "previous_slot_check": "2026-12-15 16:00 feed 469234217 FB/IG PUBLISHED (https://www.instagram.com/p/Dg94h9zm0W7/); 16:05 story 469234253 FB/IG PUBLISHED",
+  "news_search": "not run (slot taken)",
+  "verification": "n/a",
+  "image": "not generated (no Runway credits spent)",
+  "publish": "none"
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
