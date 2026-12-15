@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-15-coal-terminal-jamshoro-power-risk",
+ "type": "news",
+ "headline": "State-run Jamshoro Power Company Ltd says repeated failures at Pakistan International Bulk Terminal, the country's only coal facility at Port Qasim, cut coal discharge to about 3,000 tonnes per day against a normal 30,000, threatening power generation, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+   "published_at": "2026-12-15T07:19:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a4dc0134-14a0-487c-9830-d1cdf27e4048/e6fd55d8-32ad-4004-bc01-1ac6717a19ca/Realistic_news_photo_of_a_large_coal_unloading_terminal_at_a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODkwNWQxYTJhNzY4MzVkOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQ4MDczOH0.A-Rwl6vYc8jUs1GU_0TsR0kV9_ciylWP0YmOjltLieQ",
+  "head1": "Bijli Ki Paidawar",
+  "head2_hl": "Khatre Mein",
+  "head2": "",
+  "kicker": "Coal Terminal Mein Kharabi",
+  "desc": "Koyla utarne ki raftar sirf 10% reh gayi",
+  "source": "Dawn",
+  "date": "15 DEC 2026"
+ },
+ "caption": "Coal terminal ki kharabi se bijli ki paidawar ko khatra! ⚡\nDawn ke mutabiq sarkari Jamshoro Power Company Ltd (JPCL), jo 660MW ka coal power plant hai, ne kaha hai ke Port Qasim par mulk ke wahid coal terminal PIBT mein baar baar kharabi ki wajah se koyla utarne ki raftar normal ka taqreeban 10% reh gayi, yani 30,000 ke bajaye 3,000 ton rozana. JPCL ke mutabiq conveyor 13 December ko phir kharab ho gaya. Imported coal se bijli Rs16 fi unit banti hai, jabke furnace oil se Rs47 aur diesel se Rs70 fi unit. PIBT ka kehna hai ke us ka JPCL ke saath koi contract nahi hai.\nAap ke ilaqe mein load shedding ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Bijli #Electricity #Energy #PakistanNews",
+ "tiktok_title": "Coal terminal ki kharabi: Jamshoro power plant ki bijli paidawar khatre mein",
+ "publish": {
+  "slot": "2026-12-15T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
