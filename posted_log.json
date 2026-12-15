@@ -22233,5 +22233,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T10:00:00+05:00",
+  "request_id": "2026-12-15-coal-terminal-jamshoro-power-risk",
+  "layout": "bold",
+  "headline": "State-run Jamshoro Power Company Ltd says repeated failures at Pakistan International Bulk Terminal, the country's only coal facility at Port Qasim, cut coal discharge to about 3,000 tonnes per day against a normal 30,000, threatening power generation, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+    "published_at": "2026-12-15T07:19:00+05:00"
+   }
+  ],
+  "published": "2026-12-15T07:19:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 589311832,
+  "image": "posts/2026-12-15-coal-terminal-jamshoro-power-risk.jpg",
+  "story": "posts/2026-12-15-coal-terminal-jamshoro-power-risk-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-15 10:06 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
