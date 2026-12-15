@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-15-ajk-25000-chromebooks-students",
+ "revision": 1,
+ "request": "requests/2026-12-15-ajk-25000-chromebooks-students.json",
+ "type": "news",
+ "headline": "Prime Minister Shehbaz Sharif announced on Tuesday in Muzaffarabad that 25,000 Chromebooks will go to talented students in Azad Jammu and Kashmir under the PM's Youth Chromebook Programme, along with 1,000 scholarships a year and a Rs1 billion research fund, APP reported.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-15; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-15T19:00:00+05:00",
+ "target_slot": "2026-12-15T19:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ajk-25000-chromebooks-students.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ajk-25000-chromebooks-students-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-15-ajk-25000-chromebooks-students.jpg",
+  "story": "posts/2026-12-15-ajk-25000-chromebooks-students-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 733675651,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "AJK ke talaba ke liye 25,000 Chromebooks ka elaan! 💻\nAPP ke mutabiq Prime Minister Shehbaz Sharif ne Tuesday ko Muzaffarabad mein elaan kiya ke Prime Minister's Youth Chromebook Programme ke tehat Azad Jammu and Kashmir ke qabil talaba ko 25,000 Chromebooks di jayengi. Unhon ne kaha ke Chromebooks sirf merit par milengi. Mulk bhar mein do saal mein 500,000 Chromebooks dene ka mansooba hai. AJK ke liye har saal 1,000 scholarships, Rs1 billion ka research fund, talaba ke liye 100 buses aur 5 mobile hospitals ka elaan bhi kiya gaya. Wahan 5 Daanish Schools bhi ban rahe hain.\nKya aap ke ghar mein koi talib-e-ilm Chromebook ka haqdar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Chromebook #Education #Students #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ajk-25000-chromebooks-students.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ajk-25000-chromebooks-students-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-15T18:53:41+05:00"
+}
