@@ -22319,5 +22319,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T14:00:00+05:00",
+  "request_id": "2026-12-15-mari-energies-indus-sea-seismic-surveys",
+  "layout": "bold",
+  "headline": "Mari Energies said at an analyst briefing on Tuesday that Turkish vessels have begun seismic data acquisition in the Indus Sea, with surveys also planned for its Makran Basin blocks, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453719/mari-energies-advances-offshore-exploration-in-indus-sea-report",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453719/mari-energies-advances-offshore-exploration-in-indus-sea-report",
+    "published_at": "2026-12-15T13:08:46+05:00"
+   }
+  ],
+  "published": "2026-12-15T13:08:46+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 720629752,
+  "image": "posts/2026-12-15-mari-energies-indus-sea-seismic-surveys.jpg",
+  "story": "posts/2026-12-15-mari-energies-indus-sea-seismic-surveys-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-15 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

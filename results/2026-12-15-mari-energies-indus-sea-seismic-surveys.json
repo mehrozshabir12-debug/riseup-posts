@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-15-mari-energies-indus-sea-seismic-surveys",
+ "revision": 1,
+ "request": "requests/2026-12-15-mari-energies-indus-sea-seismic-surveys.json",
+ "type": "news",
+ "headline": "Mari Energies said at an analyst briefing on Tuesday that Turkish vessels have begun seismic data acquisition in the Indus Sea, with surveys also planned for its Makran Basin blocks, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-15T14:00:00+05:00",
+ "target_slot": "2026-12-15T14:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-mari-energies-indus-sea-seismic-surveys.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-mari-energies-indus-sea-seismic-surveys-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-15-mari-energies-indus-sea-seismic-surveys.jpg",
+  "story": "posts/2026-12-15-mari-energies-indus-sea-seismic-surveys-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 720629752,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Seismic surveys for oil and gas begin in the Indus Sea! 🌊\nAccording to Business Recorder, Mari Energies told analysts at a briefing on Tuesday, as cited in an Arif Habib Limited report, that Turkish vessels have started seismic data acquisition in the Indus Sea, and surveys are also planned for the company's Makran Basin blocks, with a survey vessel mobilised from Norway. Data acquisition and interpretation are expected to take six months. The company also said its $246 million Mari revitalisation project could add about 800 BCF of gas and save an estimated $7.2 billion in imports over its life.\nCould offshore discoveries cut Pakistan's energy imports? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #MariEnergies #OilAndGas #Energy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-mari-energies-indus-sea-seismic-surveys.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Seismic surveys for oil and gas begin in the Indus Sea, Mari Energies says",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-mari-energies-indus-sea-seismic-surveys-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-15T13:53:55+05:00"
+}
