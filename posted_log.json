@@ -22623,5 +22623,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T22:00:00+05:00",
+  "request_id": "2026-12-15-ipc-food-insecurity-14-7-million",
+  "layout": "bold",
+  "headline": "Nearly 15 million people in Pakistan's rural areas face crisis-level or worse acute food insecurity, with about 14.7 million in IPC Phase 3 or above across 71 analysed districts, according to a new IPC analysis reported by Arab News.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/nearly-15-million-pakistanis-face-crisis-level-food-insecurity-as-prices-conflict-and-drought-bite-report-3010063",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/nearly-15-million-pakistanis-face-crisis-level-food-insecurity-as-prices-conflict-and-drought-bite-report-3010063",
+    "published_at": "2026-12-15T21:24:06+05:00"
+   }
+  ],
+  "published": "2026-12-15T21:24:06+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 533844160,
+  "image": "posts/2026-12-15-ipc-food-insecurity-14-7-million.jpg",
+  "story": "posts/2026-12-15-ipc-food-insecurity-14-7-million-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-15 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

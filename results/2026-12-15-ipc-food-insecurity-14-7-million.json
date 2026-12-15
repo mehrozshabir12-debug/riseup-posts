@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-15-ipc-food-insecurity-14-7-million",
+ "revision": 1,
+ "request": "requests/2026-12-15-ipc-food-insecurity-14-7-million.json",
+ "type": "news",
+ "headline": "Nearly 15 million people in Pakistan's rural areas face crisis-level or worse acute food insecurity, with about 14.7 million in IPC Phase 3 or above across 71 analysed districts, according to a new IPC analysis reported by Arab News.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-15; allowed by 22:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-15T22:00:00+05:00",
+ "target_slot": "2026-12-15T22:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ipc-food-insecurity-14-7-million.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ipc-food-insecurity-14-7-million-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-15-ipc-food-insecurity-14-7-million.jpg",
+  "story": "posts/2026-12-15-ipc-food-insecurity-14-7-million-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 533844160,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "14.7 million log khurak ki shadeed kami ka shikaar! 📌\nArab News ke mutabiq IPC ki nayi report batati hai ke Pakistan ke 71 districts ke dehi ilaqon mein taqreeban 14.7 million log khurak ki shadeed kami (crisis ya is se buri halat) ka samna kar rahe hain. Yeh jaiza liye gaye logon ka 18% hai. In mein se taqreeban 1.6 million log \"emergency\" halat mein hain, aur Balochistan sab se zyada mutasir hai. Pichle ek saal mein atta 28% aur pyaz 130% mehnga hua. Report ke mutabiq January se June 2027 tak yeh tadaad kam ho kar 12.6 million rehne ka andaza hai.\nAap ke ilaqe mein atte aur sabzi ki qeemat ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #FoodSecurity #Mehngai #Pakistan #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ipc-food-insecurity-14-7-million.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ipc-food-insecurity-14-7-million-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-15T21:53:45+05:00"
+}
