@@ -1,1 +1,86 @@
-{"slot": "2026-12-15T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T15:45:54+05:00"}
+{
+ "slot": "2026-12-15T16:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T15:45:54+05:00",
+ "run_finished_pkt": "2026-12-15T15:54:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Finance Minister Muhammad Aurangzeb on Tuesday reviewed progress on expanding SME financing through NBFCs and data-driven credit assessment, including a Pakistan Banks Association pilot for SME exporters linked to a Rs300 billion Export Finance Scheme allocation, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453729/govt-seeks-to-expand-sme-credit-via-nbfcs-data-driven-lending",
+    "published_at": "2026-12-15T14:12:23+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-15-govt-expand-sme-credit-nbfcs",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-govt-expand-sme-credit-nbfcs.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (brand names on sewing machines)",
+   "runway_task": "8a3925c5-0f3f-412e-9ccc-3ee20eaee85f",
+   "model": "nano-banana-2-lite"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "runway_task": "57a6f4bd-fa85-498c-a04e-6dc652f7672f",
+   "model": "nano-banana-2-lite",
+   "credits_remaining": 1363
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 469234217,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7225006352920785898",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 469234253,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4179762695117124223",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "windows 2026-12-13 12:00..2026-12-16 04:00 all read OK; no post at 16:00; RiseUp day 2026-12-15 news 3 before this (cap 10); 19:30 owner reel (Ali Mirza) scheduled, untouched",
+  "previous_slot_check": "2026-12-15 14:00 feed 469085041 FB/IG/TikTok PUBLISHED; 14:05 story 469085067 FB/IG PUBLISHED",
+  "news_search": "dawn/brecorder/tribune/arabnews/app/geo searched. Picked BR SME credit (14:12 PKT, only qualifying story in 2h window). No SME/NBFC post in last 48h.",
+  "verification": "BR article read (BR Web Desk, 15 Dec 2026 14:12 PKT): Aurangzeb reviewed SME financing Tuesday at Finance Division; SECP presented NBFC financing, wholesale funding, credit guarantees, risk-sharing; PSW + FBR digital invoicing data for credit assessment; PBA pilot with banks + PSW for SME exporters linked to Rs300bn Export Finance Scheme allocation.",
+  "image": "Runway nano-banana-2-lite 4:3; attempt 1 rejected (machine brand names), attempt 2 fabric shop scene, anonymous people, no text/logos",
+  "publish": "awaiting_publish; feed card + story compared with approved 2026-11-13-ivanhoe card: same template, all text correct. Pipeline skipped TikTok (5 TikTok on the day incl. 19:30 reel; pacing allows 4 by 16:00). Feed FB+IG POST 16:00, story FB+IG 16:05."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "APP: BISP payments to rise to Rs18,000 from Jan 2027 (13:51 PKT)",
+   "reason": "3h window, older than SME story; Rs18,000 increase was already announced in June 2026"
+  },
+  {
+   "headline": "Geo: Karachi nights turn colder, 10.3C (12:37 PKT)",
+   "reason": "4h window, older"
+  },
+  {
+   "headline": "Khairpur police station IED blast",
+   "reason": "violence; casualty figures differ between outlets"
+  },
+  {
+   "headline": "Khawaja Asif on new provinces",
+   "reason": "political, avoid"
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  "TikTok skipped by pipeline: 5 TikTok posts on RiseUp day 2026-12-15; allowed by 16:00 = 4 (max 8/day)"
+ ]
+}
