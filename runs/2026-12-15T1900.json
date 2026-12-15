@@ -1,1 +1,31 @@
-{"slot": "2026-12-15T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T18:46:04+05:00"}
+{
+ "slot": "2026-12-15T19:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T18:46:04+05:00",
+ "run_finished_pkt": "2026-12-15T18:55:03+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "PM Shehbaz Sharif announced 25,000 Chromebooks for talented AJK students under the PM's Youth Chromebook Programme, plus 1,000 scholarships a year and a Rs1 billion research fund, APP reported.",
+  "sources": [{"outlet": "APP", "url": "https://www.app.com.pk/national/pm-announces-25000-chromebooks-education-scholarships-development-initiatives-for-ajk-youth/", "published_at": "2026-12-15T17:41:22+05:00"}]},
+ "request_id": "2026-12-15-ajk-25000-chromebooks-students",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ajk-25000-chromebooks-students.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 469494580, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1763338203249228070", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+               "story": {"id": 469494600, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8472921947782757645", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). All 6-hour windows 13 Dec 18:00 - 16 Dec 07:00 read OK. No post at 19:00 (owner reels at 18:00 published, 19:30 and 20:45 pending - untouched). RiseUp day 15 Dec news count before this run: 4.",
+  "previous_slot_check": "18:00 slot = owner reel 469244120 FB/IG/TikTok PUBLISHED; last news slot 16:00 feed 469234217 + story 469234253 FB/IG PUBLISHED.",
+  "news_search": "APP national listing fresh (newest 18:39). Chosen APP 17:41 Chromebooks story (education, ordinary people). Dawn/Tribune/The News listing pages were stale cached copies.",
+  "verification": "Single approved outlet (APP), article timestamp 2026-12-15T17:41:22+05:00 read from page; all names/numbers checked. Chromebook scheme posted 25 Oct; AJK 25,000 allocation is a new development, not in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image, task 92127b5b-8961-45b5-95fd-8a63e28e274e, anonymous students, no text.",
+  "publish": "Pipeline awaiting_publish; TikTok skipped by pipeline (7 TikTok posts today). Card compared with approved 16:00 card: same template. Feed 19:00 FB+IG POST, Story 19:05 FB+IG."
+ },
+ "skipped_candidates": [
+  {"headline": "Harnai passenger coach crash (APP 17:53)", "reason": "no death toll / details in source; tragedy"},
+  {"headline": "NDMA sends 100 tonnes aid for Gaza (APP 18:04)", "reason": "less relevant to ordinary Pakistanis than Chromebooks"}
+ ],
+ "errors": []
+}
