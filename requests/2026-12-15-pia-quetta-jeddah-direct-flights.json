@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-15-pia-quetta-jeddah-direct-flights",
+ "type": "news",
+ "headline": "PIA launches direct flights between Quetta and Jeddah on Tuesday, mainly for Umrah pilgrims, with Balochistan Governor Jaffar Khan Mandokhail inaugurating the service on the Prime Minister's instructions, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-to-launch-direct-quetta-jeddah-flights-today-expanding-international-connectivity-for-southwest-province-3010014",
+   "published_at": "2026-12-15T10:57:37+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3494bd7c-21f9-48a9-a7fb-47febb92bacd/d2f6ff21-7fe1-4838-ae70-860a5f470c69/Realistic_news_photo_of_a_green_and_white_passenger_jet_airl.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZjhjNTFmMTk3MTdlNDY1YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQwODkyMX0.EF1_jUNTkWa8qLuih4rpnIiKYW1avLNSPBJ5tdWpu8E",
+  "head1": "Quetta Se Jeddah",
+  "head2_hl": "Direct Flight",
+  "head2": "Shuru",
+  "kicker": "PIA Ki Nayi Service Aaj Se",
+  "desc": "Governor Balochistan aaj service ka aaghaz karenge",
+  "source": "Arab News",
+  "date": "15 DEC 2026"
+ },
+ "caption": "Quetta se Jeddah ke liye direct flight aaj se! ✈️\nArab News ke mutabiq PIA aaj, Tuesday 15 December ko Quetta aur Jeddah ke darmiyan direct flights shuru kar rahi hai. Governor Balochistan Jaffar Khan Mandokhail, Prime Minister Shehbaz Sharif ki hidayat par, is service ka baqaida aaghaz karenge. Yeh route khaas taur par Umrah zaireen ke liye hai. Governor office ke mutabiq direct flight na hone ki wajah se musafiron ko lamba aur mushkil safar karna parta tha. Flights hafte mein kitni baar chalengi aur kiraya kitna hoga, yeh abhi nahi bataya gaya.\nKya aap Quetta se Umrah ke liye yeh flight lenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Quetta #Umrah #PIA #PakistanNews",
+ "tiktok_title": "Quetta se Jeddah direct flight aaj se shuru, Umrah zaireen ke liye PIA ki nayi service",
+ "publish": {
+  "slot": "2026-12-15T12:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
