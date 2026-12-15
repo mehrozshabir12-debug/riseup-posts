@@ -22665,5 +22665,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T23:00:00+05:00",
+  "request_id": "2026-12-15-quetta-gladiators-sign-hasaranga-psl12",
+  "layout": "bold",
+  "headline": "Quetta Gladiators have signed Sri Lankan all-rounder Wanindu Hasaranga on a one-year contract reported at $360,000, along with Australian all-rounder Will Sutherland, for PSL season 12, the Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645734/quetta-gladiators-sign-wanindu-hasaranga-for-psl-12",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645734/quetta-gladiators-sign-wanindu-hasaranga-for-psl-12",
+    "published_at": "2026-12-15T20:51:09+05:00"
+   }
+  ],
+  "published": "2026-12-15T20:51:09+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 257830752,
+  "image": "posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12.jpg",
+  "story": "posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-15 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

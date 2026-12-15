@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-15-quetta-gladiators-sign-hasaranga-psl12",
+ "revision": 1,
+ "request": "requests/2026-12-15-quetta-gladiators-sign-hasaranga-psl12.json",
+ "type": "news",
+ "headline": "Quetta Gladiators have signed Sri Lankan all-rounder Wanindu Hasaranga on a one-year contract reported at $360,000, along with Australian all-rounder Will Sutherland, for PSL season 12, the Express Tribune reported.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-15; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-15T23:00:00+05:00",
+ "target_slot": "2026-12-15T23:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12.jpg",
+  "story": "posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 257830752,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Hasaranga ab PSL mein Quetta Gladiators ke liye kheleinge! 🏏\nExpress Tribune ke mutabiq Quetta Gladiators ne PSL ke season 12 ke liye Sri Lanka ke all-rounder Wanindu Hasaranga ko ek saal ke contract par sign kar liya hai. Report ke mutabiq yeh contract $360,000 ka hai. Australia ke all-rounder Will Sutherland bhi team mein shamil hue hain. Yeh Hasaranga ka pehla PSL hoga, aur PSL 18 March se shuru hoga.\nKya Hasaranga Quetta ko PSL jitwa sakte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSL12 #QuettaGladiators #Cricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-15T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-quetta-gladiators-sign-hasaranga-psl12-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-15T22:51:21+05:00"
+}
