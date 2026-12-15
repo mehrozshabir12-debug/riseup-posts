@@ -1,1 +1,70 @@
-{"slot": "2026-12-15T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T21:46:28+05:00"}
+{
+ "slot": "2026-12-15T22:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T21:46:28+05:00",
+ "run_finished_pkt": "2026-12-15T21:54:41+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Nearly 15 million people in Pakistan's rural areas face crisis-level or worse acute food insecurity (14.7 million in IPC Phase 3+ across 71 analysed districts), according to a new IPC analysis reported by Arab News.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/nearly-15-million-pakistanis-face-crisis-level-food-insecurity-as-prices-conflict-and-drought-bite-report-3010063",
+    "published_at": "2026-12-15T21:24:06+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-15-ipc-food-insecurity-14-7-million",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-ipc-food-insecurity-14-7-million.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 469795640,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5144034923094259697",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 469795676,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2005099694993526575",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Windows 13 Dec 21:45 - 16 Dec 09:45 all read OK. No non-Story post at 22:00. RiseUp day 15 Dec news count before this run: 7 (cap 10).",
+  "previous_slot_check": "21:00 feed 469694519 FB/IG PUBLISHED; story 469694572 FB/IG PUBLISHED.",
+  "news_search": "Arab News IPC food insecurity story (21:24 PKT) found in the 2h window; no food-security post in last 48h; no earlier coverage of this IPC analysis found in search.",
+  "verification": "Single approved outlet (Arab News), published_time 2026-12-15T16:24:06Z = 21:24 PKT from article metadata. 14.7 million / 18%, 1.6 million emergency, 71 districts, Balochistan worst hit (22%->25%), wheat flour +28%, onions +130%, projection 12.6 million Jan-Jun 2027 all quoted from the article.",
+  "image": "Runway nano-banana-2-lite, 1 image, task 4986ca95-5561-470d-a2f2-42c00888374d, rural village grocery stall with flour sacks and onions, anonymous elderly man from behind, no text.",
+  "publish": "Pipeline awaiting_publish; TikTok skipped by pipeline (7 TikTok posts today, allowed by 22:00 = 7). Card and story compared with approved posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same template. Feed 22:00 FB+IG POST, Story 22:05 FB+IG, payloads unchanged."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Fuel subsidy scheme nears completion, Rs72bn to 20m+ beneficiaries (Business Recorder 21:16)",
+   "reason": "slightly older; IPC story more important for ordinary people"
+  },
+  {
+   "headline": "Khairpur police station explosion, two killed (Geo)",
+   "reason": "violence/casualties"
+  },
+  {
+   "headline": "Pakistan urges action against militant groups at Tehran meeting (Geo)",
+   "reason": "security/political, older"
+  }
+ ],
+ "errors": []
+}
