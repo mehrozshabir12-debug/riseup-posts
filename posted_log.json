@@ -22581,5 +22581,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T21:00:00+05:00",
+  "request_id": "2026-12-15-bisp-assistance-rs18000-next-month",
+  "layout": "bold",
+  "headline": "Financial assistance under the Benazir Income Support Programme (BISP) will rise to Rs18,000 from next month, the Senate was told on Tuesday, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695204-bisp-assistance-to-increase-to-rs18000-from-next-month-senate-told",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695204-bisp-assistance-to-increase-to-rs18000-from-next-month-senate-told",
+    "published_at": "2026-12-15T20:33:00+05:00"
+   }
+  ],
+  "published": "2026-12-15T20:33:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 923049003,
+  "image": "posts/2026-12-15-bisp-assistance-rs18000-next-month.jpg",
+  "story": "posts/2026-12-15-bisp-assistance-rs18000-next-month-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-15 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
