@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-15-ipc-food-insecurity-14-7-million",
+ "type": "news",
+ "headline": "Nearly 15 million people in Pakistan's rural areas face crisis-level or worse acute food insecurity, with about 14.7 million in IPC Phase 3 or above across 71 analysed districts, according to a new IPC analysis reported by Arab News.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/nearly-15-million-pakistanis-face-crisis-level-food-insecurity-as-prices-conflict-and-drought-bite-report-3010063",
+   "published_at": "2026-12-15T21:24:06+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/4986ca95-5561-470d-a2f2-42c00888374d/369dd212-d044-4b91-ac05-7fad795a6ea0/Realistic_news_photo_of_a_small_village_grocery_stall_in_rur.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYWNjYjMxZDRiYmE4NjEyNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzQ4NDExNn0.hnhkMJZpek4g_3MW3XQgO3TSe7JPHNWEWGOzhBP9sDo",
+  "head1": "Khurak Ka Bohran",
+  "head2_hl": "14.7 Million",
+  "head2": "Log",
+  "kicker": "IPC Ki Nayi Report",
+  "desc": "Saal bhar mein atta 28% aur pyaz 130% mehnga hua",
+  "source": "Arab News",
+  "date": "15 DEC 2026"
+ },
+ "caption": "14.7 million log khurak ki shadeed kami ka shikaar! 📌\nArab News ke mutabiq IPC ki nayi report batati hai ke Pakistan ke 71 districts ke dehi ilaqon mein taqreeban 14.7 million log khurak ki shadeed kami (crisis ya is se buri halat) ka samna kar rahe hain. Yeh jaiza liye gaye logon ka 18% hai. In mein se taqreeban 1.6 million log \"emergency\" halat mein hain, aur Balochistan sab se zyada mutasir hai. Pichle ek saal mein atta 28% aur pyaz 130% mehnga hua. Report ke mutabiq January se June 2027 tak yeh tadaad kam ho kar 12.6 million rehne ka andaza hai.\nAap ke ilaqe mein atte aur sabzi ki qeemat ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #FoodSecurity #Mehngai #Pakistan #PakistanNews",
+ "tiktok_title": "IPC report: 14.7 million log khurak ki shadeed kami ka shikaar, atta 28% mehnga",
+ "publish": {
+  "slot": "2026-12-15T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
