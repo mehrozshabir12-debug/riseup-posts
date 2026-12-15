@@ -1,1 +1,32 @@
-{"slot": "2026-12-15T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-15T20:45:49+05:00"}
+{
+ "slot": "2026-12-15T21:00:00+05:00",
+ "riseup_day": "2026-12-15",
+ "run_started_pkt": "2026-12-15T20:45:49+05:00",
+ "run_finished_pkt": "2026-12-15T20:52:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Financial assistance under the Benazir Income Support Programme (BISP) will rise to Rs18,000 from next month, the Senate was told on Tuesday, Geo News reported.",
+  "sources": [{"outlet": "Geo News", "url": "https://www.geo.tv/latest/695204-bisp-assistance-to-increase-to-rs18000-from-next-month-senate-told", "published_at": "2026-12-15T20:33:00+05:00"}]},
+ "request_id": "2026-12-15-bisp-assistance-rs18000-next-month",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-15-bisp-assistance-rs18000-next-month.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 469694519, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7851936685482788861", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+               "story": {"id": 469694572, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-677049478669906562", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Windows 13 Dec 20:45 - 16 Dec 08:45 all read OK. No non-Story post at 21:00 (owner reel 20:45 Huzaifa Rehman untouched). RiseUp day 15 Dec news count before this run: 6 (cap 10).",
+  "previous_slot_check": "20:00 feed 469613113 FB/IG PUBLISHED; story 469613143 FB/IG PUBLISHED.",
+  "news_search": "Geo News BISP Rs18,000 story (20:33 PKT) found in the 2h window; no BISP post in last 48h. Other candidates below.",
+  "verification": "Single approved outlet (Geo News), published 2026-12-15T20:33+05:00 / modified 20:36:14 from article metadata; Rs18,000 from next month, Rs838 billion, 10.2 million digital wallets, ~8 million SIMs, minister Syed Imran Ahmad Shah all checked against the article. Article does not state payment period or old amount, so neither is claimed.",
+  "image": "Runway nano-banana-2-lite, 1 image, task e11d29bf-7ec0-47d5-a864-bba60bb447f6, rural courtyard, anonymous woman with phone, no text.",
+  "publish": "Pipeline awaiting_publish; TikTok skipped by pipeline (7 TikTok posts today). Card compared with approved posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same template. Feed 21:00 FB+IG POST, Story 21:05 FB+IG. Caption hashtag #BenazirIncomeSupport replaced with #BreakingNews at scheduling (7 Dec rule: no politician-name tags); rest of payload unchanged."
+ },
+ "skipped_candidates": [
+  {"headline": "NDMA sends 30th Gaza relief consignment, 100 tons (Arab News 18:01)", "reason": "older (3h window) than the BISP story"},
+  {"headline": "Bus plunges into ravine in southwest, 8 killed (Arab News)", "reason": "casualty story"},
+  {"headline": "Reko Diq attack resolution / provinces debate", "reason": "violence/political"}
+ ],
+ "errors": []
+}
