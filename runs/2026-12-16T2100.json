@@ -1,1 +1,78 @@
-{"slot": "2026-12-16T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T20:46:06+05:00"}
+{
+ "slot": "2026-12-16T21:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T20:46:06+05:00",
+ "run_finished_pkt": "2026-12-16T20:52:57+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PDMA Punjab warned on Wednesday of more rain and snowfall in Murree and Galiyat over the next 24 hours, as motorway police urged travellers to drive slowly and call helpline 130, The Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645853/pdma-warns-of-more-snowfall-in-murree-galiyat-tourists-urged-to-take-precautions",
+    "published_at": "2026-12-16T15:31:44+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-pdma-murree-galiyat-snowfall-alert",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pdma-murree-galiyat-snowfall-alert.jpg",
+ "freshness_window": "6h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 471386616,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1066878816515146104",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 471386666,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8680781190556110828",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 20:00-22:00: only our 20:00 feed + 20:05 story; 21:00 free. Windows 14 Dec 20:45 - 17 Dec 08:45 all read OK. RiseUp day 16 Dec news count before this run: 6 (cap 10); TikTok 6 (cap 8).",
+  "previous_slot_check": "20:00 slot: feed 471283207 FB/IG/TikTok PUBLISHED; story 471283225 FB/IG PUBLISHED.",
+  "news_search": "2h window only had PVARA MD appointment (Geo 19:41) - judged low relevance; 3-4h windows only market moves (PSX, rupee) and IMF (already posted). Chose Express Tribune PDMA Murree/Galiyat snowfall warning (15:31 PKT, 6h window); last snow post was 11 Dec, so not a duplicate (new spell warning).",
+  "verification": "Single approved outlet (Express Tribune); meta article:published_time 2026-12-16T10:31:44Z = 15:31:44 PKT read from article. PDMA Punjab, next 24 hours, Murree & Galiyat, NHMP helpline 130, tyre chains/fuel/supplies advice, Kalam -8C (PMD) all checked. Dawn (14:31 PKT) carries same PDMA warning.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: snowy hill road with pine trees, slow cars, anonymous people in shawls from behind; no readable text, no public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors; warning: TikTok skipped by pipeline pacing (6 TikTok by 21:00). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story checked. payloads.feed 21:00 (FB+IG) and payloads.story 21:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Sajjad Rehman appointed MD of PVARA (Geo 19:41 PKT)",
+   "reason": "low relevance to ordinary people"
+  },
+  {
+   "headline": "PSX slips 352 points / rupee gains (17:57 / 17:11 PKT)",
+   "reason": "minor market moves, low relevance"
+  },
+  {
+   "headline": "Islamabad airport bidding Apr-Jun 2027 (Arab News 15:14 PKT)",
+   "reason": "less relevant than weather warning"
+  },
+  {
+   "headline": "Rawalpindiz sign Riley Meredith; civil servants reform",
+   "reason": "older than 8 hours"
+  },
+  {
+   "headline": "North Waziristan / Gwadar attacks",
+   "reason": "violence, skipped by content rules"
+  }
+ ],
+ "errors": []
+}
