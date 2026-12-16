@@ -1,1 +1,75 @@
-{"slot": "2026-12-16T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T19:46:01+05:00"}
+{
+ "slot": "2026-12-16T20:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T19:46:01+05:00",
+ "run_finished_pkt": "2026-12-16T19:51:42+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Election Commission of Pakistan said electoral rolls are frozen in the 21 Punjab districts where the first-phase local government election schedule has been issued, with no new registrations, transfers or corrections until polling on February 7, 2027, Dawn reported.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7",
+    "published_at": "2026-12-16T17:52:01+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-ecp-punjab-electoral-rolls-frozen",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-ecp-punjab-electoral-rolls-frozen.jpg",
+ "freshness_window": "3h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 471283207,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7003950368324825244",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 471283225,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5686483904858470866",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 19:00-21:00: only the 19:00 feed + 19:05 story (ours); 20:00 free. Windows 14 Dec 19:45 - 17 Dec 07:45 all read OK. RiseUp day 16 Dec news count before this run: 5 (cap 10); TikTok 5 (cap 8).",
+  "previous_slot_check": "19:00 slot: feed 471099153 FB/IG/TikTok PUBLISHED; story 471099180 FB/IG PUBLISHED.",
+  "news_search": "Nothing suitable found after 18:00 PKT (2h window). Dawn ECP electoral-rolls freeze (17:52 PKT) chosen in 3h window; no ECP/Punjab LG post in last 48h.",
+  "verification": "Single approved outlet (Dawn); meta article:published_time 2026-12-16T17:52:01+05:00 read from article; 21 districts, first-phase schedule issued Dec 2, Section 39 Elections Act 2017, polls Feb 7 2027, remaining 20 districts, SMS CNIC to 8300 all checked.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: election office counter with paper stacks and registers, anonymous citizens from behind; no text/logos/public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story checked. payloads.feed 20:00 and payloads.story 20:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PSX slips 352 points to close below 170,000 (Express Tribune 17:57 PKT)",
+   "reason": "less relevant to ordinary people"
+  },
+  {
+   "headline": "Gold price drops Rs2,500 per tola (Business Recorder 13:10 PKT)",
+   "reason": "older (8h window)"
+  },
+  {
+   "headline": "DPM Dar departs for Berlin R4/E4 meetings",
+   "reason": "diplomatic, low relevance"
+  },
+  {
+   "headline": "North Waziristan / Gwadar / Reko Diq attacks",
+   "reason": "violence stories, skipped by content rules"
+  }
+ ],
+ "errors": []
+}
