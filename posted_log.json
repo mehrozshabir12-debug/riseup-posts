@@ -23007,5 +23007,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T22:00:00+05:00",
+  "request_id": "2026-12-16-islamabad-airport-bidding-april-june-2027",
+  "layout": "bold",
+  "headline": "Pakistan's privatization ministry told the National Assembly that bidding for outsourcing Islamabad International Airport's management is tentatively planned for April-June 2027, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/pakistan-eyes-islamabad-airport-bidding-in-april-june-2027-following-saudi-uae-talks-3010150",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/pakistan-eyes-islamabad-airport-bidding-in-april-june-2027-following-saudi-uae-talks-3010150",
+    "published_at": "2026-12-16T15:14:42+05:00"
+   }
+  ],
+  "published": "2026-12-16T15:14:42+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 955968145,
+  "image": "posts/2026-12-16-islamabad-airport-bidding-april-june-2027.jpg",
+  "story": "posts/2026-12-16-islamabad-airport-bidding-april-june-2027-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
