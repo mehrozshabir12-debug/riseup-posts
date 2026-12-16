@@ -22879,5 +22879,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T19:00:00+05:00",
+  "request_id": "2026-12-16-kp-colleges-universities-winter-vacations",
+  "layout": "bold",
+  "headline": "Khyber Pakhtunkhwa has notified winter vacations for public and private universities and colleges in designated districts: December 21, 2026 to February 28, 2027 in hilly and snowy areas, and January 1-15, 2027 in plain areas, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645873/winter-vacations-for-k-p-colleges-universities-to-begin-on-dec-21-in-hilly-areas-jan-1-in-plains",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645873/winter-vacations-for-k-p-colleges-universities-to-begin-on-dec-21-in-hilly-areas-jan-1-in-plains",
+    "published_at": "2026-12-16T17:22:54+05:00"
+   }
+  ],
+  "published": "2026-12-16T17:22:54+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 306176230,
+  "image": "posts/2026-12-16-kp-colleges-universities-winter-vacations.jpg",
+  "story": "posts/2026-12-16-kp-colleges-universities-winter-vacations-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
