@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-16-pakistan-saudi-semiconductor-chip-talent",
+ "type": "news",
+ "headline": "Saudi Arabia's National Semiconductor Hub will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan trains a second batch under a Rs4.844 billion programme that aims to train 7,200 people by 2030, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-explore-semiconductor-partnership-amid-global-race-for-chip-talent-3010124",
+   "published_at": "2026-12-16T09:06:09+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f36e21cc-40fd-487e-af9a-da11a9d6e8a9/01083ea2-c3cd-40db-a595-bf7cbbd52bcd/Realistic_photo_of_a_modern_semiconductor_chip_design_traini.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDNkMjYzMTMyZjZlNmY2ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzUyNTM5NX0.F35NpDmpGz4TxJRx_WQAH6NBRP7t4usuoKuH9R7UrFQ",
+  "head1": "Pakistan, Saudi Eye",
+  "head2_hl": "Chip Talent",
+  "head2": "Partnership",
+  "kicker": "7,200 To Be Trained By 2030",
+  "desc": "Saudi hub to assess demand for Pakistani chip engineers",
+  "source": "Arab News",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Pakistan and Saudi Arabia explore a semiconductor partnership! 💻\nAccording to Arab News, Saudi Arabia's National Semiconductor Hub (NSH), chaired by Naveed Sherwani, will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan begins training its second batch. Pakistan's five-year, Rs4.844 billion National Semiconductor Human Resource Development Program aims to train 7,200 people by 2030. In the first cohort, 302 trainees completed the programme and 114 were hired before graduation. PSEB officials said formal government-to-government recruitment talks have not started yet.\nWould you consider a career in chip design? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Semiconductors #Technology #SaudiArabia #PakistanNews",
+ "tiktok_title": "Pakistan, Saudi Arabia explore chip partnership; 7,200 to be trained by 2030",
+ "publish": {
+  "slot": "2026-12-16T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
