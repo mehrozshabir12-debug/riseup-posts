@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-16-qatar-second-lng-cargo-gas-shortage",
+ "type": "news",
+ "headline": "Pakistan expects its second LNG cargo of December from Qatar on Thursday, with only four cargoes expected this month against an estimated need of nine as a winter gas shortage looms, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-awaits-second-lng-shipment-from-qatar-as-winter-gas-shortage-looms-3010136",
+   "published_at": "2026-12-16T12:42:52+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9b1c511e-3a65-43af-8dcb-553f2c9f4782/721fb597-b2a9-4c87-8145-9b2f5fa1e169/Realistic_news_photo_inside_a_modest_Pakistani_home_kitchen_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzI4OWRhYjU5YmI2MzA2NSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzUxNzYyMX0.oicUtzZkq_ypT5F-sTZcIjqRn9SdviBug-iAaM2byQI",
+  "head1": "Qatar Se LNG Ka",
+  "head2_hl": "Doosra Jahaz",
+  "head2": "",
+  "kicker": "Thursday Ko Pohanchega",
+  "desc": "December mein 9 ki zaroorat, sirf 4 cargo ki umeed",
+  "source": "Arab News",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Sardiyon mein gas ki kami ka khatra! 📌\nArab News ke mutabiq Port Qasim Authority ke ek afsar ne bataya ke Qatar se is mahine LNG ka doosra jahaz AL SENE Thursday, 17 December ko pohanchega. Is mein taqreeban 126,500 cubic meter LNG hai. Pakistan ko December mein andazan 9 cargo ki zaroorat hai, magar sirf 4 aane ki umeed hai. January mein 11 ki zaroorat ke muqable mein 6 cargo planned hain. Petroleum ministry ke ek afsar ke mutabiq khana pakane ke liye gas milti rahegi, lekin ghar aur pani garam karne ke liye gas shayad na mil sake.\nAap ke ilaqe mein gas ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GasShortage #LNG #Energy #PakistanNews",
+ "tiktok_title": "Qatar se LNG ka doosra jahaz Thursday ko, sardiyon mein gas ki kami ka khatra",
+ "publish": {
+  "slot": "2026-12-16T14:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
