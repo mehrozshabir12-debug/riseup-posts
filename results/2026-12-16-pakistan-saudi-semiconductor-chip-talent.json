@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-16-pakistan-saudi-semiconductor-chip-talent",
+ "revision": 1,
+ "request": "requests/2026-12-16-pakistan-saudi-semiconductor-chip-talent.json",
+ "type": "news",
+ "headline": "Saudi Arabia's National Semiconductor Hub will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan trains a second batch under a Rs4.844 billion programme that aims to train 7,200 people by 2030, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-16T10:02:00+05:00",
+ "target_slot": "2026-12-16T10:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent.jpg",
+  "story": "posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 387891590,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T10:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan and Saudi Arabia explore a semiconductor partnership! 💻\nAccording to Arab News, Saudi Arabia's National Semiconductor Hub (NSH), chaired by Naveed Sherwani, will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan begins training its second batch. Pakistan's five-year, Rs4.844 billion National Semiconductor Human Resource Development Program aims to train 7,200 people by 2030. In the first cohort, 302 trainees completed the programme and 114 were hired before graduation. PSEB officials said formal government-to-government recruitment talks have not started yet.\nWould you consider a career in chip design? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Semiconductors #Technology #SaudiArabia #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan, Saudi Arabia explore chip partnership; 7,200 to be trained by 2030",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T10:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-16T09:56:25+05:00"
+}

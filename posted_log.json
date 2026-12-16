@@ -22707,5 +22707,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T10:00:00+05:00",
+  "request_id": "2026-12-16-pakistan-saudi-semiconductor-chip-talent",
+  "layout": "bold",
+  "headline": "Saudi Arabia's National Semiconductor Hub will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan trains a second batch under a Rs4.844 billion programme that aims to train 7,200 people by 2030, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-explore-semiconductor-partnership-amid-global-race-for-chip-talent-3010124",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-explore-semiconductor-partnership-amid-global-race-for-chip-talent-3010124",
+    "published_at": "2026-12-16T09:06:09+05:00"
+   }
+  ],
+  "published": "2026-12-16T09:06:09+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 387891590,
+  "image": "posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent.jpg",
+  "story": "posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 10:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
