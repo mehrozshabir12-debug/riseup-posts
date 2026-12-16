@@ -1,0 +1,17 @@
+{
+ "slot": "2026-12-16T19:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T18:45:47+05:00",
+ "run_finished_pkt": "2026-12-16T18:49:00+05:00",
+ "test_mode": false,
+ "outcome": "skipped_slot_taken",
+ "stages": {
+  "metricool_read": "getScheduledPosts 18:00-20:00 PKT: feed 471099153 at 19:00 (KP colleges/universities winter vacations, FB/IG/TikTok PENDING) and story 471099180 at 19:05 (FB/IG PENDING), both created 17:52 by the earlier 17:45 run (runs/2026-12-16T1900.json). Slot 19:00 already filled.",
+  "previous_slot_check": "No 18:00 post exists (earlier run targeted 19:00); nothing to verify/retry.",
+  "news_search": "not run - slot taken",
+  "image": "not generated - no Runway credits used",
+  "publish": "nothing scheduled"
+ },
+ "note": "Separate file so the 17:45 run's successful log runs/2026-12-16T1900.json is not overwritten.",
+ "errors": []
+}
