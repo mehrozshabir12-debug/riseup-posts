@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-16-qatar-second-lng-cargo-gas-shortage",
+ "revision": 1,
+ "request": "requests/2026-12-16-qatar-second-lng-cargo-gas-shortage.json",
+ "type": "news",
+ "headline": "Pakistan expects its second LNG cargo of December from Qatar on Thursday, with only four cargoes expected this month against an estimated need of nine as a winter gas shortage looms, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-16T14:00:00+05:00",
+ "target_slot": "2026-12-16T14:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-qatar-second-lng-cargo-gas-shortage.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-qatar-second-lng-cargo-gas-shortage-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-16-qatar-second-lng-cargo-gas-shortage.jpg",
+  "story": "posts/2026-12-16-qatar-second-lng-cargo-gas-shortage-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 769916740,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sardiyon mein gas ki kami ka khatra! 📌\nArab News ke mutabiq Port Qasim Authority ke ek afsar ne bataya ke Qatar se is mahine LNG ka doosra jahaz AL SENE Thursday, 17 December ko pohanchega. Is mein taqreeban 126,500 cubic meter LNG hai. Pakistan ko December mein andazan 9 cargo ki zaroorat hai, magar sirf 4 aane ki umeed hai. January mein 11 ki zaroorat ke muqable mein 6 cargo planned hain. Petroleum ministry ke ek afsar ke mutabiq khana pakane ke liye gas milti rahegi, lekin ghar aur pani garam karne ke liye gas shayad na mil sake.\nAap ke ilaqe mein gas ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GasShortage #LNG #Energy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-qatar-second-lng-cargo-gas-shortage.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Qatar se LNG ka doosra jahaz Thursday ko, sardiyon mein gas ki kami ka khatra",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-qatar-second-lng-cargo-gas-shortage-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-16T13:50:42+05:00"
+}

@@ -22793,5 +22793,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T14:00:00+05:00",
+  "request_id": "2026-12-16-qatar-second-lng-cargo-gas-shortage",
+  "layout": "bold",
+  "headline": "Pakistan expects its second LNG cargo of December from Qatar on Thursday, with only four cargoes expected this month against an estimated need of nine as a winter gas shortage looms, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-awaits-second-lng-shipment-from-qatar-as-winter-gas-shortage-looms-3010136",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-awaits-second-lng-shipment-from-qatar-as-winter-gas-shortage-looms-3010136",
+    "published_at": "2026-12-16T12:42:52+05:00"
+   }
+  ],
+  "published": "2026-12-16T12:42:52+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 769916740,
+  "image": "posts/2026-12-16-qatar-second-lng-cargo-gas-shortage.jpg",
+  "story": "posts/2026-12-16-qatar-second-lng-cargo-gas-shortage-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
