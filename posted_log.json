@@ -22836,5 +22836,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T16:00:00+05:00",
+  "request_id": "2026-12-16-pakistan-receives-imf-1-2bn-disbursement",
+  "layout": "bold",
+  "headline": "Pakistan has received about $1.2 billion from the IMF under its Extended Fund Facility and climate facility, the State Bank of Pakistan said, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-receives-12-billion-from-imf-as-middle-east-conflict-clouds-economic-outlook-3010148",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-receives-12-billion-from-imf-as-middle-east-conflict-clouds-economic-outlook-3010148",
+    "published_at": "2026-12-16T14:59:04+05:00"
+   }
+  ],
+  "published": "2026-12-16T14:59:04+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 825513162,
+  "image": "posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.jpg",
+  "story": "posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

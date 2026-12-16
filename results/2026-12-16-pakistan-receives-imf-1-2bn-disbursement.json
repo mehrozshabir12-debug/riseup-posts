@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-16-pakistan-receives-imf-1-2bn-disbursement",
+ "revision": 1,
+ "request": "requests/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.json",
+ "type": "news",
+ "headline": "Pakistan has received about $1.2 billion from the IMF under its Extended Fund Facility and climate facility, the State Bank of Pakistan said, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-16T16:00:00+05:00",
+ "target_slot": "2026-12-16T16:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.jpg",
+  "story": "posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 825513162,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan receives about $1.2 billion from the IMF! 📌\nAccording to Arab News, the State Bank of Pakistan said Pakistan has received about $1.2 billion (SDR 913.8 million) from the IMF, after the IMF Executive Board completed reviews of the $7 billion Extended Fund Facility and the $1.4 billion Resilience and Sustainability Facility on December 11. About $1 billion comes under the bailout and $205 million under the climate facility. Reserves were about $21.8 billion on December 11, and the central bank expects them to reach $23 billion by end-December.\nWill this help stabilise the economy? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #IMF #PakistanEconomy #SBP #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan receives about $1.2 billion from the IMF, SBP says",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-16T15:51:16+05:00"
+}
