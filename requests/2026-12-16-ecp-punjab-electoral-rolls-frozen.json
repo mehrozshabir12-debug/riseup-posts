@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-16-ecp-punjab-electoral-rolls-frozen",
+ "type": "news",
+ "headline": "The Election Commission of Pakistan said electoral rolls are frozen in the 21 Punjab districts where the first-phase local government election schedule has been issued, with no new registrations, transfers or corrections until polling on February 7, 2027, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7",
+   "published_at": "2026-12-16T17:52:01+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d3f3d8ef-3e4f-4685-8e65-e09f5bbf2009/72e163d4-39ee-4feb-9d2b-18c3726cf7d8/Realistic_news_photo_inside_a_district_election_office_in_Pu.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmQ5N2JkMzc4YjA0ZDQ5ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzU3NDE5OX0.jKqOcLp0gxPj-m9uWMUG57-FIIQZnNnzzH2rtgJ41RY",
+  "head1": "Punjab Ke 21 Districts",
+  "head2_hl": "Voter Lists",
+  "head2": "Freeze",
+  "kicker": "Local Polls 7 February Ko",
+  "desc": "Polling tak naya vote, transfer ya durusti nahi hogi",
+  "source": "Dawn",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Punjab ke 21 districts mein voter lists freeze! 📌\nDawn ke mutabiq Election Commission of Pakistan (ECP) ne Wednesday ko kaha ke Punjab ke jin 21 districts mein local government elections ke pehle marhale ka schedule jari ho chuka hai, wahan voter lists freeze kar di gayi hain. Polling mukammal hone tak in districts mein naya vote banwana, vote transfer karwana ya durusti nahi ho sakegi. Pehle marhale ki polling 7 February 2027 ko hogi. Baqi 20 districts ke voters se ECP ne kaha hai ke abhi apna vote check kar lein: apna CNIC number 8300 par SMS karein.\nKya aap ne apna vote check kar liya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Punjab #Voters #BreakingNews #PakistanNews",
+ "tiktok_title": "Punjab ke 21 districts mein voter lists freeze, local polls 7 February ko",
+ "publish": {
+  "slot": "2026-12-16T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
