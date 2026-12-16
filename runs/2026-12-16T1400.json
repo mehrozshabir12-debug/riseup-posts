@@ -1,1 +1,71 @@
-{"slot": "2026-12-16T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T13:45:47+05:00"}
+{
+ "slot": "2026-12-16T14:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T13:45:47+05:00",
+ "run_finished_pkt": "2026-12-16T13:52:02+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan expects its second LNG cargo of December from Qatar on Thursday, with only four cargoes expected this month against an estimated need of nine as a winter gas shortage looms, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-awaits-second-lng-shipment-from-qatar-as-winter-gas-shortage-looms-3010136",
+    "published_at": "2026-12-16T12:42:52+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-qatar-second-lng-cargo-gas-shortage",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-qatar-second-lng-cargo-gas-shortage.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 470781443,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1013959254685861171",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 470781473,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5892512443318711842",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Windows 14 Dec 12:00 - 17 Dec 02:00 all read OK (6h windows) plus slot window 13:00-15:00 (empty). No post at 14:00. RiseUp day 16 Dec news count before this run: 2 (cap 10); TikTok 2 (cap 8).",
+  "previous_slot_check": "12:00 slot: feed 470669282 FB/IG/TikTok PUBLISHED; story 470669298 FB/IG PUBLISHED.",
+  "news_search": "Arab News LNG/winter gas shortage story (12:42 PKT) chosen within 2h window; no gas/LNG post in last 48h (15 Dec coal-terminal post is a different event).",
+  "verification": "Single approved outlet (Arab News); meta article:published_time 2026-12-16T07:42:52Z read from article; AL SENE, 126,500 cubic meters, Thursday 17 Dec, 4 vs 9 cargoes in Dec, 6 vs 11 in Jan, cooking gas vs heating statement checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: home kitchen gas stove in winter, anonymous woman (face not shown), no text/logos/public figures.",
+  "publish": "Card and story rendered by GitHub workflow (awaiting_publish, no errors/warnings); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout. payloads.feed scheduled 14:00, payloads.story 14:05 exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Liam Livingstone quits IPL, joins Karachi Kings for PSL 12 (Dawn 10:20 PKT)",
+   "reason": "older (4h window) than the 12:42 LNG story; also PSL signing posted yesterday (Hasaranga)"
+  },
+  {
+   "headline": "Govt cuts diesel by Rs4, petrol unchanged (Business Recorder)",
+   "reason": "published 15 Dec 22:05 PKT, older than 8h"
+  },
+  {
+   "headline": "Gwadar / North Waziristan attacks (ISPR)",
+   "reason": "violence/casualty story, skipped by content rules"
+  }
+ ],
+ "errors": []
+}
