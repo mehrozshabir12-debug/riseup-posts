@@ -1,1 +1,70 @@
-{"slot": "2026-12-16T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T22:45:52+05:00"}
+{
+ "slot": "2026-12-16T23:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T22:45:52+05:00",
+ "run_finished_pkt": "2026-12-16T22:51:35+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The government cut the petrol price by Rs5 per litre to Rs306 and diesel by Rs4 per litre to Rs315, effective Thursday, December 17, 2026, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453937/petrol-down-rs5-diesel-sees-rs4-decline-per-litre",
+    "published_at": "2026-12-16T22:10:38+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 471575065,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6200388209651567369",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 471575107,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7961434997503250210",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 22:00-00:00: only our 22:00 feed + 22:05 story; 23:00 free. Six-hour windows 14 Dec 22:45 - 17 Dec 10:45 all read OK. RiseUp day 16 Dec news count before this run: 8 (cap 10); TikTok 7 (cap 8).",
+  "previous_slot_check": "22:00 slot: feed 471482503 FB/IG/TikTok PUBLISHED; story 471482544 FB/IG PUBLISHED.",
+  "news_search": "Business Recorder fuel price cut published 22:10 PKT (2h window) - top pocket story. Last fuel post was 14 Dec (rates effective 15 Dec); this is a new revision effective 17 Dec, not a duplicate. Other candidates: wheat import tender (Arab News 21:44), IMF population warning.",
+  "verification": "Single approved outlet (Business Recorder); meta published 2026-12-16T22:10:38+05:00 read from article. Petrol -Rs5 to Rs306, diesel -Rs4 to Rs315, previous Rs311/Rs319 (diesel cut to Rs319 on Wednesday per article), effective Thursday 17 Dec 2026 - all checked.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: night fuel station, attendant filling a motorcycle, anonymous riders and small car in haze; no readable text, logos or public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors; warning: TikTok skipped by pipeline (allowed by 23:00 = 7). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story checked. payloads.feed 23:00 (FB+IG) and payloads.story 23:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan issues tender to import 500,000 tons of wheat (Arab News 21:44 PKT)",
+   "reason": "fuel price cut fresher and more relevant to ordinary people"
+  },
+  {
+   "headline": "IMF says Pakistan stable but warns of population pressures",
+   "reason": "lower relevance than fuel prices"
+  },
+  {
+   "headline": "Militant attacks in Balochistan",
+   "reason": "violence/casualty news, skipped by rules"
+  }
+ ],
+ "errors": []
+}
