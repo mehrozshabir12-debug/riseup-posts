@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-16-pdma-murree-galiyat-snowfall-alert",
+ "type": "news",
+ "headline": "PDMA Punjab warned on Wednesday of more rain and snowfall in Murree and Galiyat over the next 24 hours, as motorway police urged travellers to drive slowly and call helpline 130, The Express Tribune reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2645853/pdma-warns-of-more-snowfall-in-murree-galiyat-tourists-urged-to-take-precautions",
+   "published_at": "2026-12-16T15:31:44+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/53c9cf92-918f-47ca-9dd0-d0a38b3b202d/d2df0f54-b866-491c-b154-eac4bd32553a/Realistic_news_photo_of_a_winding_mountain_road_in_a_Pakista.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2NjODRlZGQ4YTBhY2Y2ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzUzNTQ1M30.J5iBYQAuE6PugvIoRwHDBW5zMZstJwNREu-NvUDb7VQ",
+  "head1": "Murree Aur Galiyat",
+  "head2_hl": "Mazeed Barfbari",
+  "head2": "Ka Alert",
+  "kicker": "Agle 24 Ghante Ahem",
+  "desc": "PDMA Punjab ki warning, tourists ehtiyat karein",
+  "source": "Express Tribune",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Murree aur Galiyat mein mazeed barfbari ka alert! ❄️\nExpress Tribune ke mutabiq PDMA Punjab ne Wednesday ko warning di hai ke agle 24 ghanton mein Murree aur Galiyat mein mazeed barish aur barfbari ho sakti hai. Motorway Police ne musafiron se kaha hai ke gaari aahista chalayein, fasla rakhein aur phislan wali sarkon par ehtiyat se drive karein. Madad ke liye helpline 130 par call karein. Rawalpindi police ne tourists ko mashwara diya hai ke tyre chains, fuel aur zaroori saman saath rakhein. PMD ke mutabiq Kalam mein kam se kam darja hararat minus 8°C raha.\nKya aap is sardi Murree jane ka soch rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Murree #Snowfall #Weather #PakistanNews",
+ "tiktok_title": "Murree aur Galiyat mein mazeed barfbari ka alert, tourists ehtiyat karein",
+ "publish": {
+  "slot": "2026-12-16T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
