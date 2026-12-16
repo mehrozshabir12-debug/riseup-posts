@@ -22965,5 +22965,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T21:00:00+05:00",
+  "request_id": "2026-12-16-pdma-murree-galiyat-snowfall-alert",
+  "layout": "bold",
+  "headline": "PDMA Punjab warned on Wednesday of more rain and snowfall in Murree and Galiyat over the next 24 hours, as motorway police urged travellers to drive slowly and call helpline 130, The Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2645853/pdma-warns-of-more-snowfall-in-murree-galiyat-tourists-urged-to-take-precautions",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645853/pdma-warns-of-more-snowfall-in-murree-galiyat-tourists-urged-to-take-precautions",
+    "published_at": "2026-12-16T15:31:44+05:00"
+   }
+  ],
+  "published": "2026-12-16T15:31:44+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 982387378,
+  "image": "posts/2026-12-16-pdma-murree-galiyat-snowfall-alert.jpg",
+  "story": "posts/2026-12-16-pdma-murree-galiyat-snowfall-alert-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
