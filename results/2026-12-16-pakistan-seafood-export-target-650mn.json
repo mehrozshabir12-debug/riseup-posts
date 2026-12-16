@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-16-pakistan-seafood-export-target-650mn",
+ "revision": 1,
+ "request": "requests/2026-12-16-pakistan-seafood-export-target-650mn.json",
+ "type": "news",
+ "headline": "Pakistan has set a seafood export target of $650 million for the fiscal year ending June 2027, up 30% from last year's $500 million target, after record exports of $568 million in 2025-26, Maritime Affairs Minister Muhammad Junaid Anwar Chaudhry said, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-16T12:00:00+05:00",
+ "target_slot": "2026-12-16T12:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-seafood-export-target-650mn.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-seafood-export-target-650mn-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-16-pakistan-seafood-export-target-650mn.jpg",
+  "story": "posts/2026-12-16-pakistan-seafood-export-target-650mn-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 971799525,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan raises its seafood export target to $650 million! 🐟\nAccording to Arab News, Maritime Affairs Minister Muhammad Junaid Anwar Chaudhry said in Islamabad on Wednesday that Pakistan has set a seafood export target of $650 million for the fiscal year ending June 2027, 30% higher than last year's $500 million target. Pakistan earned a record $568 million from seafood exports in 2025-26, reaching its target 46 days before the year ended. Main buyers include Saudi Arabia, the UAE, China, Thailand, Malaysia, Japan and Vietnam.\nCan Pakistan's fisheries become a major export earner? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Seafood #Exports #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-seafood-export-target-650mn.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan sets $650 million seafood export target after record $568 million year",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-16T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-seafood-export-target-650mn-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-16T11:52:40+05:00"
+}
