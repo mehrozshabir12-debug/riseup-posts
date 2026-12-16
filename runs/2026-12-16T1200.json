@@ -1,1 +1,79 @@
-{"slot": "2026-12-16T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T11:45:53+05:00"}
+{
+ "slot": "2026-12-16T12:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T11:45:53+05:00",
+ "run_finished_pkt": "2026-12-16T11:54:16+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan has set a seafood export target of $650 million for the fiscal year ending June 2027, up 30% from last year's $500 million target, after record exports of $568 million in 2025-26, Maritime Affairs Minister Muhammad Junaid Anwar Chaudhry said, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-raises-seafood-export-target-by-30-to-650-million-3010130",
+    "published_at": "2026-12-16T11:14:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-pakistan-seafood-export-target-650mn",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-seafood-export-target-650mn.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (boat name 'AL-BARAKA' readable on hull)"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 470669282,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2964276078307263583",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 470669298,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9045648512670255609",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 14 Dec 11:00 - 17 Dec 00:00 all read OK (6h windows). No post at 12:00. RiseUp day 16 Dec news count before this run: 1 (cap 10); TikTok 1 (cap 8).",
+  "previous_slot_check": "10:00 slot: feed 470589981 FB/IG/TikTok PUBLISHED; story 470590002 FB/IG PUBLISHED.",
+  "news_search": "Arab News seafood export target story (11:14 PKT) chosen; no seafood/fisheries post in last 48h (Nov posts were different events).",
+  "verification": "Single approved outlet (Arab News); meta published_time 2026-12-16T06:14:57Z read from article; names and figures ($650m, $500m, $568m, 30%, 46 days, markets) checked against article.",
+  "image": "Runway nano-banana-2-lite; attempt 1 had readable boat-name text, one retry allowed by runbook; attempt 2 clean fish-harbour scene, anonymous workers, no text/logos/public figures.",
+  "publish": "Card and story rendered by GitHub workflow (awaiting_publish, no errors); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout. payloads.feed scheduled 12:00, payloads.story 12:05 exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "APS 12th anniversary statements (Dawn/Geo)",
+   "reason": "terror attack on children - sensitive, not a fresh development"
+  },
+  {
+   "headline": "ADB appoints Pakistan's Safdar Parvez as DG Southeast Asia (Arab News/BR)",
+   "reason": "less relevant to ordinary people"
+  },
+  {
+   "headline": "Rupee gains Re0.03 vs dollar (Business Recorder)",
+   "reason": "published 15 Dec 16:17 PKT, older than 8h"
+  },
+  {
+   "headline": "Lakki Marwat blast injures six (Tribune)",
+   "reason": "violence story"
+  }
+ ],
+ "errors": []
+}
