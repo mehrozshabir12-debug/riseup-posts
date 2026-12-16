@@ -22922,5 +22922,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T20:00:00+05:00",
+  "request_id": "2026-12-16-ecp-punjab-electoral-rolls-frozen",
+  "layout": "bold",
+  "headline": "The Election Commission of Pakistan said electoral rolls are frozen in the 21 Punjab districts where the first-phase local government election schedule has been issued, with no new registrations, transfers or corrections until polling on February 7, 2027, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051658/electoral-rolls-frozen-in-21-punjab-districts-until-local-govt-polls-on-feb-7",
+    "published_at": "2026-12-16T17:52:01+05:00"
+   }
+  ],
+  "published": "2026-12-16T17:52:01+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 611137579,
+  "image": "posts/2026-12-16-ecp-punjab-electoral-rolls-frozen.jpg",
+  "story": "posts/2026-12-16-ecp-punjab-electoral-rolls-frozen-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
