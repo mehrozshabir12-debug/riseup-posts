@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-16-pakistan-receives-imf-1-2bn-disbursement",
+ "type": "news",
+ "headline": "Pakistan has received about $1.2 billion from the IMF under its Extended Fund Facility and climate facility, the State Bank of Pakistan said, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-receives-12-billion-from-imf-as-middle-east-conflict-clouds-economic-outlook-3010148",
+   "published_at": "2026-12-16T14:59:04+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3a322774-2da3-4970-9ebd-316144a14a1f/1e4c5370-5bed-4b1a-8a7b-b7cb1131daac/Realistic_news_photo_inside_a_modern_bank_treasury_office_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmU2YmI4N2ZjYzJjNzNmZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzUxNjU0M30.oXRlRUJJ0GUh_Rx0Z5kFtYS5e_GTWUlduGpx29PU-l0",
+  "head1": "Pakistan Receives",
+  "head2_hl": "$1.2 Billion",
+  "head2": "From IMF",
+  "kicker": "SBP Confirms Disbursement",
+  "desc": "Reserves expected to reach $23 billion by end-December",
+  "source": "Arab News",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Pakistan receives about $1.2 billion from the IMF! 📌\nAccording to Arab News, the State Bank of Pakistan said Pakistan has received about $1.2 billion (SDR 913.8 million) from the IMF, after the IMF Executive Board completed reviews of the $7 billion Extended Fund Facility and the $1.4 billion Resilience and Sustainability Facility on December 11. About $1 billion comes under the bailout and $205 million under the climate facility. Reserves were about $21.8 billion on December 11, and the central bank expects them to reach $23 billion by end-December.\nWill this help stabilise the economy? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #IMF #PakistanEconomy #SBP #PakistanNews",
+ "tiktok_title": "Pakistan receives about $1.2 billion from the IMF, SBP says",
+ "publish": {
+  "slot": "2026-12-16T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
