@@ -1,1 +1,71 @@
-{"slot": "2026-12-16T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T15:45:44+05:00"}
+{
+ "slot": "2026-12-16T16:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T15:45:44+05:00",
+ "run_finished_pkt": "2026-12-16T15:52:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan has received about $1.2 billion from the IMF under its Extended Fund Facility and climate facility, the State Bank of Pakistan said, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-receives-12-billion-from-imf-as-middle-east-conflict-clouds-economic-outlook-3010148",
+    "published_at": "2026-12-16T14:59:04+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-pakistan-receives-imf-1-2bn-disbursement",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-receives-imf-1-2bn-disbursement.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 470934409,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4681802085879598268",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 470934430,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5236265896292824473",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 15:00-17:00 empty; 6h windows 14 Dec 15:00 - 17 Dec 04:00 all read OK. RiseUp day 16 Dec news count before this run: 3 (cap 10); TikTok 3 (cap 8).",
+  "previous_slot_check": "14:00 slot: feed 470781443 FB/IG/TikTok PUBLISHED; story 470781473 FB/IG PUBLISHED.",
+  "news_search": "Arab News IMF $1.2bn receipt (14:59 PKT) chosen in 2h window. 14 Dec SBP post only mentioned the IMF approval in passing; actual receipt is a new development.",
+  "verification": "Single approved outlet (Arab News); meta published_time 2026-12-16T09:59:04Z read from article; $1.2bn, SDR 913.8m, Dec 11 board reviews, $7bn EFF, $1.4bn RSF, ~$1bn + $205m, reserves $21.8bn on Dec 11, $23bn end-Dec expectation checked.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: anonymous analyst from behind at desk with abstract charts, city towers; no readable text/logos/public figures.",
+  "publish": "Card and story rendered by GitHub workflow (awaiting_publish, no errors/warnings); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout. payloads.feed scheduled 16:00, payloads.story 16:05 exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold drops Rs2,500 per tola to Rs390,236 (Business Recorder 13:10 PKT)",
+   "reason": "older (3h window) than the 14:59 IMF story; gold already posted 14 and 15 Dec"
+  },
+  {
+   "headline": "11 terrorists killed in North Waziristan IBO (ISPR)",
+   "reason": "violence story, skipped by content rules"
+  },
+  {
+   "headline": "APS 12th anniversary tributes",
+   "reason": "terrorism/violence-adjacent commemoration; not chosen"
+  }
+ ],
+ "errors": []
+}
