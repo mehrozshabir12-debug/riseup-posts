@@ -1,1 +1,75 @@
-{"slot": "2026-12-16T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T17:45:53+05:00"}
+{
+ "slot": "2026-12-16T19:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T17:45:53+05:00",
+ "run_finished_pkt": "2026-12-16T17:54:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Khyber Pakhtunkhwa has notified winter vacations for public and private universities and colleges in designated districts: December 21, 2026 to February 28, 2027 in hilly and snowy areas, and January 1-15, 2027 in plain areas, Express Tribune reported.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645873/winter-vacations-for-k-p-colleges-universities-to-begin-on-dec-21-in-hilly-areas-jan-1-in-plains",
+    "published_at": "2026-12-16T17:22:54+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-kp-colleges-universities-winter-vacations",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-kp-colleges-universities-winter-vacations.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 471099153,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7366866942253092326",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 471099180,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3343739494354762987",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 18:00-20:00 empty; 6h windows 14 Dec 17:45 - 17 Dec 05:45 all read OK. RiseUp day 16 Dec news count before this run: 4 (cap 10); TikTok 4 (cap 8). Note: no 18:00 post exists and no 18:00 run log was found.",
+  "previous_slot_check": "16:00 slot: feed 470934409 FB/IG/TikTok PUBLISHED; story 470934430 FB/IG PUBLISHED.",
+  "news_search": "Express Tribune KP colleges/universities winter vacation notification (17:22 PKT) chosen in 2h window. KP SCHOOL holidays were posted 12 Dec; this is a separate new notification for HEIs/colleges with different dates.",
+  "verification": "Single approved outlet (Express Tribune); meta article:published_time 2026-12-16T12:22:54Z read from article; Dec 21 2026-Feb 28 2027 (hilly/snowy), Jan 1-15 2027 (plains), Area Development Secretariat Education and Social Sector Department, BS programmes and exams exceptions checked.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: snowy hill college building, three anonymous students from behind; no text/logos/public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story checked. payloads.feed 19:00 and payloads.story 19:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Islamabad airport bidding eyed for April-June 2027 (Arab News 15:14 PKT)",
+   "reason": "older (4h window) than the 17:22 story"
+  },
+  {
+   "headline": "Murree travel advisory as more rain/snow forecast (Dawn 14:31 PKT)",
+   "reason": "older (6h window)"
+  },
+  {
+   "headline": "ECC approves Rs93bn supplementary grants (Dawn 15:41 PKT)",
+   "reason": "older; less relevant to ordinary people"
+  },
+  {
+   "headline": "Pasni/Gwadar attack, North Waziristan operation",
+   "reason": "violence stories, skipped by content rules"
+  }
+ ],
+ "errors": []
+}
