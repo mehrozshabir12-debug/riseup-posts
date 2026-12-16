@@ -1,1 +1,75 @@
-{"slot": "2026-12-16T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T21:45:46+05:00"}
+{
+ "slot": "2026-12-16T22:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T21:45:46+05:00",
+ "run_finished_pkt": "2026-12-16T21:52:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's privatization ministry told the National Assembly that bidding for outsourcing Islamabad International Airport's management is tentatively planned for April-June 2027, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/pakistan-eyes-islamabad-airport-bidding-in-april-june-2027-following-saudi-uae-talks-3010150",
+    "published_at": "2026-12-16T15:14:42+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-16-islamabad-airport-bidding-april-june-2027",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-islamabad-airport-bidding-april-june-2027.jpg",
+ "freshness_window": "8h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 471482503,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8155197779312462428",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 471482544,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9140547016718333980",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 21:00-23:00: only our 21:00 feed + 21:05 story; 22:00 free. Six-hour windows 14 Dec 21:45 - 17 Dec 09:45 all read OK. RiseUp day 16 Dec news count before this run: 7 (cap 10); TikTok 6 (cap 8).",
+  "previous_slot_check": "21:00 slot: feed 471386616 FB/IG PUBLISHED; story 471386666 FB/IG PUBLISHED.",
+  "news_search": "Nothing suitable within 2-6h: PVARA MD appointment (low relevance), Kuwait envoy meeting (20:26, low relevance), militancy/political stories skipped; gold drop (BR 13:10) outside 8h. Chose Arab News Islamabad airport bidding timeline (15:14 PKT, 8h window); no airport/privatisation post in last 48h.",
+  "verification": "Single approved outlet (Arab News); meta published_time 2026-12-16T10:14:42Z = 15:14:42 PKT read from article. Q4 FY2026-27 (April-June 2027), subject to pre-qualified bidders' readiness, earlier than July 2027 target, Karachi/Lahore included, ownership stays with government, employee safeguards - all checked.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: airport terminal and parked jet at golden hour, anonymous travellers with trolleys; only a tiny unreadable gate marker, no logos, no public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story checked. payloads.feed 22:00 (FB+IG+TikTok) and payloads.story 22:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold price drops Rs2,500 per tola (Business Recorder 13:10 PKT)",
+   "reason": "older than 8 hours before slot"
+  },
+  {
+   "headline": "Pakistan assures support for Kuwaiti investors (Arab News 20:26 PKT)",
+   "reason": "low relevance, courtesy meeting"
+  },
+  {
+   "headline": "Sajjad Rehman appointed MD of PVARA (Geo)",
+   "reason": "low relevance"
+  },
+  {
+   "headline": "PM Shehbaz, Bilawal discuss political affairs (Geo/Tribune)",
+   "reason": "political, no concrete outcome"
+  }
+ ],
+ "errors": []
+}
