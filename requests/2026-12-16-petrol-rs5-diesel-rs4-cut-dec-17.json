@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17",
+ "type": "news",
+ "headline": "The government cut the petrol price by Rs5 per litre to Rs306 and diesel by Rs4 per litre to Rs315, effective Thursday, December 17, 2026, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453937/petrol-down-rs5-diesel-sees-rs4-decline-per-litre",
+   "published_at": "2026-12-16T22:10:38+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/936dc559-7221-454e-8ba6-8e23937281ef/bb6fc903-3c1b-4e47-8793-efbacb03f31c/Realistic_news_photograph_at_night_at_a_busy_roadside_fuel_s.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODlhNjc2MzJlMGU3NTEwYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzU1NDIyNn0.2fxwCN9OXJ2jcNQn_mSpHMsH5NEQjIOT9j7d_Ef-2IU",
+  "head1": "Petrol Aur Diesel",
+  "head2_hl": "Rs5 Tak",
+  "head2": "Sasta",
+  "kicker": "17 December Ke Naye Rates",
+  "desc": "Petrol Rs306 aur diesel Rs315 fi litre hoga",
+  "source": "Business Recorder",
+  "date": "16 DEC 2026"
+ },
+ "caption": "Petrol Rs5 aur diesel Rs4 fi litre sasta! ⛽\nBusiness Recorder ke mutabiq hukumat ne petrol ki qeemat Rs5 kam kar ke Rs306 fi litre aur diesel ki qeemat Rs4 kam kar ke Rs315 fi litre kar di hai. Pehle petrol Rs311 aur diesel Rs319 fi litre tha. Naye rates Thursday, 17 December 2026 ke liye lagu honge.\nKya ab kiraye bhi kam hone chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Mehngai #PakistanNews",
+ "tiktok_title": "Petrol Rs5 aur diesel Rs4 fi litre sasta, 17 December ke naye rates",
+ "publish": {
+  "slot": "2026-12-16T23:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
