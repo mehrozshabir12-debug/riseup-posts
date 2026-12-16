@@ -1,1 +1,32 @@
-{"slot": "2026-12-16T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-16T09:50:04+05:00"}
+{
+ "slot": "2026-12-16T10:00:00+05:00",
+ "riseup_day": "2026-12-16",
+ "run_started_pkt": "2026-12-16T09:50:04+05:00",
+ "run_finished_pkt": "2026-12-16T09:57:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Saudi Arabia's National Semiconductor Hub will approach Saudi companies to assess demand for Pakistani chip-design engineers as Pakistan trains a second batch under a Rs4.844 billion programme that aims to train 7,200 people by 2030, Arab News reported.",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-explore-semiconductor-partnership-amid-global-race-for-chip-talent-3010124", "published_at": "2026-12-16T09:06:09+05:00"}]},
+ "request_id": "2026-12-16-pakistan-saudi-semiconductor-chip-talent",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-16-pakistan-saudi-semiconductor-chip-talent.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 470589981, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3811410619872623340", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 470590002, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7663926226736231172", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "getBrandSettings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Windows 14 Dec 09:00 - 16 Dec 22:00 all read OK. No post at 10:00. RiseUp day 16 Dec news count before this run: 0 (cap 10); TikTok 0 (cap 8).",
+  "previous_slot_check": "15 Dec 23:00 feed 469883923 FB/IG PUBLISHED; story 469883960 FB/IG PUBLISHED.",
+  "news_search": "Arab News semiconductor partnership story (09:06 PKT) chosen; no chip/semiconductor post in last 48h.",
+  "verification": "Single approved outlet (Arab News); meta published_time 2026-12-16T04:06:09Z (modified 04:31Z) read from article; all names/figures checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image, generic chip-design lab with anonymous engineers, no text/logos/public figures.",
+  "publish": "Card rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout. Run reached publish step at 09:57 (after T-5), so feed set to NOW+6 = 10:03 and Story 10:08 per section 0; FB+IG+TikTok PENDING."},
+ "skipped_candidates": [
+  {"headline": "OGRA cuts diesel by Rs4 to Rs319, petrol unchanged (Business Recorder)", "reason": "published 15 Dec 22:05 PKT, older than 8h before slot"},
+  {"headline": "Militants kill 10 civilians on coastal highway near Pasni (Arab News/Tribune)", "reason": "casualty/terror violence story"},
+  {"headline": "Govt struggles to finalise BISP power subsidy mechanism (Business Recorder)", "reason": "relies on unnamed sources"},
+  {"headline": "FBR draft SRO expands CRS reporting to crypto (Business Recorder, 05:09)", "reason": "fresher, more relevant story available"}],
+ "errors": []
+}
