@@ -23050,5 +23050,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T23:00:00+05:00",
+  "request_id": "2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17",
+  "layout": "bold",
+  "headline": "The government cut the petrol price by Rs5 per litre to Rs306 and diesel by Rs4 per litre to Rs315, effective Thursday, December 17, 2026, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40453937/petrol-down-rs5-diesel-sees-rs4-decline-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40453937/petrol-down-rs5-diesel-sees-rs4-decline-per-litre",
+    "published_at": "2026-12-16T22:10:38+05:00"
+   }
+  ],
+  "published": "2026-12-16T22:10:38+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 870174969,
+  "image": "posts/2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17.jpg",
+  "story": "posts/2026-12-16-petrol-rs5-diesel-rs4-cut-dec-17-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-16 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
