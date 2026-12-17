@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-17-ogra-rlng-price-cut-december",
+ "type": "news",
+ "headline": "Ogra notified a cut of about 8% in the price of regasified LNG (RLNG) for December on Thursday, mainly due to easing international oil prices, after a roughly 25% increase in October and November, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+   "published_at": "2026-12-17T19:17:29+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/bd8e639c-56a8-4322-9f1c-5223ddbc411a/83d486ce-d5f3-4756-9d44-efae67df7143/Realistic_news_photograph_of_a_large_LNG_regasification_term.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzhjNjNiYjkwMzlmMjQ3OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzY0MjkzN30.CTZlT19KNHB3vlDYW7Cy1UbYR4lqbBmY7686v9Il-9o",
+  "head1": "RLNG Price Cut",
+  "head2_hl": "About 8%",
+  "head2": "In December",
+  "kicker": "Ogra Notifies New Rates",
+  "desc": "SNGPL now $16.95, SSGCL $16.61 per mmBtu",
+  "source": "Dawn",
+  "date": "17 DEC 2026"
+ },
+ "caption": "RLNG price cut by about 8% for December! 📌\nAccording to Dawn, Ogra on Thursday notified a cut of about 8% in the price of regasified LNG (RLNG) for December, mainly because international oil prices eased. SNGPL's distribution price fell 7.41% to $16.95 per mmBtu and SSGCL's fell 7.97% to $16.61 per mmBtu. The cut follows a roughly 25% increase in October and November. However, consumers may not feel the relief, as the government has already approved an additional fuel cost adjustment of Rs2.86 per unit for December to February.\nWill this bring any relief to your bills? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #RLNG #GasPrice #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Ogra cuts RLNG price by about 8% for December",
+ "publish": {
+  "slot": "2026-12-17T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
