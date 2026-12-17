@@ -1,1 +1,75 @@
-{"slot": "2026-12-17T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T19:45:42+05:00"}
+{
+ "slot": "2026-12-17T20:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T19:45:42+05:00",
+ "run_finished_pkt": "2026-12-17T19:52:07+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Ogra notified a cut of about 8% in the RLNG price for December, mainly due to easing international oil prices (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+    "published_at": "2026-12-17T19:17:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-ogra-rlng-price-cut-december",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-ogra-rlng-price-cut-december.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472970670,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8820654309977703596",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472970702,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1180020427228493003",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi. Slot window 19:00-21:00: only 19:00 feed+story; 20:00 free. Windows 15 Dec 19:00 - 18 Dec 08:00 all read OK. RiseUp day 17 Dec news count before this run: 6 (cap 10); TikTok 5 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 19:00: feed 472871491 FB/IG PUBLISHED; story 472871530 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News (+ multi-outlet). Ogra RLNG cut (Dawn 19:17 PKT) is newest suitable story, 2h window. Not a duplicate: 16 Dec LNG post was about cargo shortage. English caption (energy pricing/policy).",
+  "verification": "Dawn article by Khaleeq Kiani published 2026-12-17T19:17:29+05:00. Checked: about 8% cut for December; ~25% hike in Oct-Nov; SNGPL distribution -7.41% to $16.95/mmBtu; SSGCL distribution -7.97% to $16.61/mmBtu; Rs2.86/unit additional fuel cost adjustment Dec-Feb already approved.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: LNG terminal at dusk with tanks, pipes, LNG carrier, two anonymous workers from behind; no readable text/logos/identifiable people.",
+  "publish": "GitHub workflow awaiting_publish, no warnings/errors. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 20:00 (FB+IG+TikTok) and payloads.story 20:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM launches digital passport services, all categories on Pak ID app from Jan 1 (Tribune 19:02)",
+   "reason": "close to 12 Dec Pak ID passport post; facts thin inside a political article"
+  },
+  {
+   "headline": "Pakistan takes Hajj 2027 training online via Pak Hajj app (Arab News 15:49)",
+   "reason": "older (6h window) than RLNG story"
+  },
+  {
+   "headline": "OGDC gas and condensate discovery in Attock (Dawn 15:41)",
+   "reason": "older (6h window)"
+  },
+  {
+   "headline": "Car plunges into canal, 10 killed incl. children (Arab News)",
+   "reason": "casualty story involving minors"
+  }
+ ],
+ "errors": []
+}
