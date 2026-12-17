@@ -23092,5 +23092,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T10:00:00+05:00",
+  "request_id": "2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags",
+  "layout": "bold",
+  "headline": "FIA Gujranwala recovered 3,932 bags of wheat, stolen from Passco storage centres in Hafizabad, from a rice mill in Farooqabad, Sheikhupura district, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051732/fia-recovers-3932-wheat-bags-stolen-from-passco-centres",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051732/fia-recovers-3932-wheat-bags-stolen-from-passco-centres",
+    "published_at": "2026-12-17T07:13:28+05:00"
+   }
+  ],
+  "published": "2026-12-17T07:13:28+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 452268083,
+  "image": "posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.jpg",
+  "story": "posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

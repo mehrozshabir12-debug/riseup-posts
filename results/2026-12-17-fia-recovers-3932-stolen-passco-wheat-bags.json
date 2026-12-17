@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags",
+ "revision": 1,
+ "request": "requests/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.json",
+ "type": "news",
+ "headline": "FIA Gujranwala recovered 3,932 bags of wheat, stolen from Passco storage centres in Hafizabad, from a rice mill in Farooqabad, Sheikhupura district, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-17T10:00:00+05:00",
+ "target_slot": "2026-12-17T10:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.jpg",
+  "story": "posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 452268083,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "FIA ne chori hui gandum ki 3,932 boriyan baramad kar lin! 🌾\nDawn ke mutabiq FIA Gujranwala ne Hafizabad ke Passco storage centres se chori hone wali gandum ki 3,932 boriyan (har bori 50 kg) District Sheikhupura ke Farooqabad mein ek rice mill se baramad kar li hain. Taqreeban do mahine pehle paanch Passco centres se 53,000 se zyada boriyan, jin ki qeemat Rs7 billion se zyada hai, ghayab hone ka case darj hua tha. Ab tak 35 mulzim giraftar ho chuke hain aur 200 se zyada bank accounts block kiye ja chuke hain.\nSarkari gandum ki hifazat kaise behtar ho sakti hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Gandum #Wheat #Passco #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "FIA ne Passco se chori hui gandum ki 3,932 boriyan baramad kar lin",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T09:53:17+05:00"
+}
