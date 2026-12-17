@@ -1,1 +1,75 @@
-{"slot": "2026-12-17T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T15:45:49+05:00"}
+{
+ "slot": "2026-12-17T16:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T15:45:49+05:00",
+ "run_finished_pkt": "2026-12-17T15:52:10+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan has extended its airspace ban on Indian aircraft until January 24, according to a NOTAM issued by the Pakistan Airports Authority, Dawn reported.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+    "published_at": "2026-12-17T14:03:06+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-pakistan-extends-airspace-ban-indian-aircraft-jan-24",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pakistan-extends-airspace-ban-indian-aircraft-jan-24.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472612893,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1323429686355279855",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472612934,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2103602356393886911",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 15:00-17:00 empty; 16:00 free. Six-hour windows 15 Dec 15:45 - 18 Dec 03:45 all read OK. RiseUp day 17 Dec news count before this run: 3 (cap 10); TikTok 3 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 14:00: feed 472467224 FB/IG/TikTok PUBLISHED; story 472467244 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Geo, Tribune, Business Recorder, Dawn, Arab News, APP, The News. Dawn airspace-ban extension published 14:03 PKT (2h window). Not a duplicate of last 48 h posts. Language English (policy/aviation) to balance today's three Roman Urdu posts.",
+  "verification": "Dawn meta published 2026-12-17T14:03:06+05:00, modified 14:04:32 (Mohammad Asghar). NOTAM by PAA; ban till 04:59 PST 24 Jan (23:59 UTC 23 Jan); previous expiry 24 Dec; Karachi (OPKR) and Lahore (OPLR) FIRs; covers Indian-registered/operated/owned/leased aircraft incl. military; airspace closed late April 2025.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: air traffic control room, anonymous controllers from behind, unmarked white jet; no readable text/logos.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout; story card checked. payloads.feed 16:00 (FB+IG+TikTok) and payloads.story 16:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "OGDC gas/condensate discovery at Garhi X-2, Attock (Business Recorder 09:59)",
+   "reason": "older (6h window); fresher 2h story available"
+  },
+  {
+   "headline": "Car plunges into canal killing 10 incl. children (Arab News)",
+   "reason": "casualty story involving minors"
+  },
+  {
+   "headline": "Gold price unchanged Rs390,236/tola (BR 14:23)",
+   "reason": "no change; gold already posted 15 Dec"
+  },
+  {
+   "headline": "KSE-100 down 1,300+ points intraday (BR 10:12)",
+   "reason": "older, intraday figure"
+  }
+ ],
+ "errors": []
+}
