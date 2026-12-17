@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-17-pmd-rain-snowfall-dec-19-21",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department forecast rain and snowfall in the upper and central parts of the country from December 19 to 21 as a western disturbance enters Balochistan on December 19, possibly persisting in the north until December 22, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051884/met-office-predicts-rain-snowfall-in-countrys-upper-and-central-parts-from-dec-19-to-21",
+   "published_at": "2026-12-17T18:09:19+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5101a3ca-8701-41e1-bb3d-ae075859f4a9/93c112e8-4e77-4d6b-b8b8-b52dfce491d5/Realistic_news_photograph_of_a_rainy_winter_afternoon_on_a_b.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNTFiODY3ODI1ZDQ5NDIxYyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzY4MjgxOH0.TnkHVDqFjJuuq5omO05ce_eLrp2Omot_wQ4ttYkKgFY",
+  "head1": "Barish Aur Barfbari",
+  "head2_hl": "19-21 Dec",
+  "head2": "",
+  "kicker": "PMD Ki Nayi Paishgoi",
+  "desc": "Punjab, KP, Balochistan, GB aur Kashmir mein mausam badlega",
+  "source": "Dawn",
+  "date": "17 DEC 2026"
+ },
+ "caption": "Mulk ke upari aur darmiyani hisson mein 19 se 21 December tak barish aur barfbari! 🌧️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne kaha hai ke ek western disturbance 19 December ko Balochistan mein dakhil hoga aur 20 December ko mulk ke upari aur darmiyani hisson tak pohanch jayega. Shumali ilaqon mein yeh 22 December tak reh sakta hai. Balochistan, Khyber Pakhtunkhwa, Punjab, Islamabad, Gilgit-Baltistan aur Kashmir mein barish aur pahari ilaqon mein barfbari ka imkaan hai, jabke Sindh mein zyada tar badal rahenge. PMD ne khabardar kiya hai ke landslides aur barfani todon (avalanches) se kuch sarkein band ho sakti hain, aur tourists ko ehtiyat ka mashwara diya hai. Din ka darja hararat 3 se 5 degree tak gir sakta hai.\nAap ke shehar mein sardi ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Weather #Barish #Snowfall #PakistanNews",
+ "tiktok_title": "19 se 21 December tak barish aur barfbari, PMD ki nayi paishgoi",
+ "publish": {
+  "slot": "2026-12-17T19:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
