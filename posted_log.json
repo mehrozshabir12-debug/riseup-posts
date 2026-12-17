@@ -23482,5 +23482,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T23:00:00+05:00",
+  "request_id": "2026-12-17-petrol-rs5-diesel-re1-cut-dec-18",
+  "layout": "bold",
+  "headline": "Ogra cut the petrol price by Rs5 to Rs301 per litre and the diesel price by Re1 to Rs314 per litre for Friday, December 18, 2026, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454111/govt-reduces-petrol-price-by-rs5-diesels-by-re1-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454111/govt-reduces-petrol-price-by-rs5-diesels-by-re1-per-litre",
+    "published_at": "2026-12-17T21:55:27+05:00"
+   }
+  ],
+  "published": "2026-12-17T21:55:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 921834368,
+  "image": "posts/2026-12-17-petrol-rs5-diesel-re1-cut-dec-18.jpg",
+  "story": "posts/2026-12-17-petrol-rs5-diesel-re1-cut-dec-18-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
