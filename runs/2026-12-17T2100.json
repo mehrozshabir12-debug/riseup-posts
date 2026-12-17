@@ -1,1 +1,70 @@
-{"slot": "2026-12-17T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T20:46:00+05:00"}
+{
+ "slot": "2026-12-17T21:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T20:46:00+05:00",
+ "run_finished_pkt": "2026-12-17T20:53:55+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Passport renewal and reprint in all categories launched on the PakID app on Thursday; all passport categories online on PakID from Jan 1, 2027; passport facilities at 986 Nadra offices (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+    "published_at": "2026-12-17T20:19:56+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-passport-renewal-pakid-nadra-offices",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-passport-renewal-pakid-nadra-offices.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 473073343,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1272469927740028394",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 473073379,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-334290797245543767",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi. Slot window 20:00-22:00: only 20:00 feed+story; 21:00 free. Windows 15 Dec 18:00 - 18 Dec 09:00 all read OK. RiseUp day 17 Dec news count before this run: 7 (cap 10); TikTok 6 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 20:00: feed 472970670 FB/IG/TikTok PUBLISHED; story 472970702 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. Dawn passport/Nadra story (20:19 PKT) newest suitable, 2h window. Not a duplicate in last 48h; 12 Dec post was about overseas offices closing, this is the domestic launch (PakID renewal/reprint today, 986 Nadra offices, courier delivery).",
+  "verification": "Dawn (News Desk) published 2026-12-17T20:19:56+05:00, updated 20:25. Checked verbatim: renewal and reprint all categories on PakID from today; all categories online on PakID from Jan 1, 2027; passport facilities at 986 Nadra offices; courier home delivery; Naqvi: next phase to bring online services inside Pakistan; ceremony at Parliament House, Islamabad.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: busy citizen service centre, anonymous people from behind, man with phone and plain green booklet; no readable text/logos/identifiable people.",
+  "publish": "GitHub workflow awaiting_publish; warning: TikTok skipped by pipeline pacing (6 allowed by 21:00). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 21:00 (FB+IG) and payloads.story 21:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "4 injured as fire erupts at factory in Karachi's Korangi (Dawn)",
+   "reason": "minor local incident; passport story more useful to ordinary people"
+  },
+  {
+   "headline": "PM-Bilawal meeting / PPP-PML-N consensus (Tribune, Geo, Dawn)",
+   "reason": "political"
+  },
+  {
+   "headline": "Gold price unchanged (Business Recorder 14:23)",
+   "reason": "older than 6h, no change"
+  }
+ ],
+ "errors": []
+}
