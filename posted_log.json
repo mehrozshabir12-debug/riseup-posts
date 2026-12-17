@@ -23183,5 +23183,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T14:00:00+05:00",
+  "request_id": "2026-12-17-islamabad-private-schools-winter-vacations",
+  "layout": "bold",
+  "headline": "Islamabad's Private Educational Institutions Regulatory Authority (PEIRA) announced on Thursday that private schools and colleges in the federal capital will stay closed for winter vacations from December 25, 2026 to January 1, 2027, with classes resuming on Monday, January 4, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+    "published_at": "2026-12-17T13:12:00+05:00"
+   }
+  ],
+  "published": "2026-12-17T13:12:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 592423236,
+  "image": "posts/2026-12-17-islamabad-private-schools-winter-vacations.jpg",
+  "story": "posts/2026-12-17-islamabad-private-schools-winter-vacations-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
