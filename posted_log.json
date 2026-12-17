@@ -23135,5 +23135,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T12:00:00+05:00",
+  "request_id": "2026-12-17-fcc-suspends-punjab-local-election-schedule",
+  "layout": "bold",
+  "headline": "The Federal Constitutional Court on Thursday suspended the schedule for local government elections in Punjab and issued notices to the Attorney General of Pakistan and the Advocate General of Punjab, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections",
+    "published_at": "2026-12-17T10:17:00+05:00"
+   },
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645998/federal-constitutional-court-suspends-punjab-local-government-election-schedule",
+    "published_at": "2026-12-17T11:14:07+05:00"
+   }
+  ],
+  "published": "2026-12-17T10:17:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 631778394,
+  "image": "posts/2026-12-17-fcc-suspends-punjab-local-election-schedule.jpg",
+  "story": "posts/2026-12-17-fcc-suspends-punjab-local-election-schedule-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

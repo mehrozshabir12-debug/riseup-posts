@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-fcc-suspends-punjab-local-election-schedule",
+ "revision": 1,
+ "request": "requests/2026-12-17-fcc-suspends-punjab-local-election-schedule.json",
+ "type": "news",
+ "headline": "The Federal Constitutional Court on Thursday suspended the schedule for local government elections in Punjab and issued notices to the Attorney General of Pakistan and the Advocate General of Punjab, Geo News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-17T12:00:00+05:00",
+ "target_slot": "2026-12-17T12:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fcc-suspends-punjab-local-election-schedule.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fcc-suspends-punjab-local-election-schedule-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-fcc-suspends-punjab-local-election-schedule.jpg",
+  "story": "posts/2026-12-17-fcc-suspends-punjab-local-election-schedule-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 631778394,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Punjab ke local government elections ka schedule muattal! 📌\nGeo News ke mutabiq Federal Constitutional Court ne Thursday ko Punjab mein local government elections ka schedule muattal (suspend) kar diya. Chief Justice Aminuddin Khan ki sarbarahi mein do rukni bench ne yeh hukm election schedule ke khilaf darkhwast par diya, aur Attorney General of Pakistan aur Advocate General Punjab ko notices jari kar diye. Express Tribune ke mutabiq Election Commission ne pehle marhale ki polling 7 February 2027 ko rakhi thi, aur sunwai ghair muayyan muddat tak multawi kar di gayi hai.\nIs faisle ke baare mein aap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Punjab #BreakingNews #Pakistan #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fcc-suspends-punjab-local-election-schedule.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Punjab local elections ka schedule Federal Constitutional Court ne muattal kar diya",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fcc-suspends-punjab-local-election-schedule-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T11:51:10+05:00"
+}
