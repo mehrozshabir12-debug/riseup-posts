@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-nccia-to-recruit-6000-cybercrime",
+ "revision": 1,
+ "request": "requests/2026-12-17-nccia-to-recruit-6000-cybercrime.json",
+ "type": "news",
+ "headline": "Minister of State for Interior Talal Chaudhry told the National Assembly on Thursday that 6,000 people will be recruited in the National Cyber Crime Investigation Agency (NCCIA), and that 34,319 complaints of online harassment, blackmail and misuse of photographs were received over the past 23 months, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-17T18:00:00+05:00",
+ "target_slot": "2026-12-17T18:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-nccia-to-recruit-6000-cybercrime-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg",
+  "story": "posts/2026-12-17-nccia-to-recruit-6000-cybercrime-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 751710184,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Cybercrime se nimatne ke liye NCCIA mein 6,000 naye log bharti honge! 📌\nBusiness Recorder ke mutabiq Thursday ko National Assembly ko bataya gaya ke National Cyber Crime Investigation Agency (NCCIA) mein 6,000 log bharti kiye jayenge. Wazir-e-Mumlikat baraye Dakhla Talal Chaudhry ne Question Hour mein kaha ke bharti ki tajweez aage bhej di gayi hai aur bharti sirf merit par hogi. Unhon ne bataya ke pichle 23 mahine mein online harassment, blackmail aur khawateen aur naujawanon ki tasveeron ke ghalat istemal ki 34,319 shikayat mili hain. Is dauran 1,394 FIRs darj hui aur 1,479 mulzim giraftar kiye gaye.\nOnline harassment se bachne ke liye aap kya ehtiyat karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #CyberCrime #OnlineSafety #Pakistan #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "NCCIA mein 6,000 log bharti honge, 23 mahine mein 34,319 cybercrime shikayat",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-nccia-to-recruit-6000-cybercrime-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T17:50:49+05:00"
+}

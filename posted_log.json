@@ -23269,5 +23269,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T18:00:00+05:00",
+  "request_id": "2026-12-17-nccia-to-recruit-6000-cybercrime",
+  "layout": "bold",
+  "headline": "Minister of State for Interior Talal Chaudhry told the National Assembly on Thursday that 6,000 people will be recruited in the National Cyber Crime Investigation Agency (NCCIA), and that 34,319 complaints of online harassment, blackmail and misuse of photographs were received over the past 23 months, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454092/nccia-to-recruit-6000-personnel-to-tackle-cybercrime-na-told",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454092/nccia-to-recruit-6000-personnel-to-tackle-cybercrime-na-told",
+    "published_at": "2026-12-17T16:59:00+05:00"
+   }
+  ],
+  "published": "2026-12-17T16:59:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 751710184,
+  "image": "posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg",
+  "story": "posts/2026-12-17-nccia-to-recruit-6000-cybercrime-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
