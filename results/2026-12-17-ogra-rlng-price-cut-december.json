@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-ogra-rlng-price-cut-december",
+ "revision": 1,
+ "request": "requests/2026-12-17-ogra-rlng-price-cut-december.json",
+ "type": "news",
+ "headline": "Ogra notified a cut of about 8% in the price of regasified LNG (RLNG) for December on Thursday, mainly due to easing international oil prices, after a roughly 25% increase in October and November, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-17T20:00:00+05:00",
+ "target_slot": "2026-12-17T20:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-ogra-rlng-price-cut-december.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-ogra-rlng-price-cut-december-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-ogra-rlng-price-cut-december.jpg",
+  "story": "posts/2026-12-17-ogra-rlng-price-cut-december-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 529350217,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "RLNG price cut by about 8% for December! 📌\nAccording to Dawn, Ogra on Thursday notified a cut of about 8% in the price of regasified LNG (RLNG) for December, mainly because international oil prices eased. SNGPL's distribution price fell 7.41% to $16.95 per mmBtu and SSGCL's fell 7.97% to $16.61 per mmBtu. The cut follows a roughly 25% increase in October and November. However, consumers may not feel the relief, as the government has already approved an additional fuel cost adjustment of Rs2.86 per unit for December to February.\nWill this bring any relief to your bills? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #RLNG #GasPrice #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-ogra-rlng-price-cut-december.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Ogra cuts RLNG price by about 8% for December",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-ogra-rlng-price-cut-december-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T19:50:57+05:00"
+}

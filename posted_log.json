@@ -23354,5 +23354,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T20:00:00+05:00",
+  "request_id": "2026-12-17-ogra-rlng-price-cut-december",
+  "layout": "bold",
+  "headline": "Ogra notified a cut of about 8% in the price of regasified LNG (RLNG) for December on Thursday, mainly due to easing international oil prices, after a roughly 25% increase in October and November, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+    "published_at": "2026-12-17T19:17:29+05:00"
+   }
+  ],
+  "published": "2026-12-17T19:17:29+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 529350217,
+  "image": "posts/2026-12-17-ogra-rlng-price-cut-december.jpg",
+  "story": "posts/2026-12-17-ogra-rlng-price-cut-december-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
