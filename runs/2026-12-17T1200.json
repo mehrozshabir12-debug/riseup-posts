@@ -1,1 +1,68 @@
-{"slot": "2026-12-17T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T11:46:07+05:00"}
+{
+ "slot": "2026-12-17T12:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T11:46:07+05:00",
+ "run_finished_pkt": "2026-12-17T11:52:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The Federal Constitutional Court on Thursday suspended the schedule for local government elections in Punjab and issued notices to the Attorney General of Pakistan and the Advocate General of Punjab, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections",
+    "published_at": "2026-12-17T10:17:00+05:00"
+   },
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2645998/federal-constitutional-court-suspends-punjab-local-government-election-schedule",
+    "published_at": "2026-12-17T11:14:07+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-fcc-suspends-punjab-local-election-schedule",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fcc-suspends-punjab-local-election-schedule.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472351828,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3921221429033023263",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472351853,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6023044788543442351",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 11:00-13:00 empty; 12:00 free. Six-hour windows 15 Dec 11:45 - 17 Dec 23:45 all read OK. RiseUp day 17 Dec news count before this run: 1 (cap 10); TikTok 1 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 10:00: feed 472269470 FB/IG/TikTok PUBLISHED; story 472269494 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, BR, APP, Arab News. FCC suspension of Punjab LG election schedule first reported by Geo 10:17 PKT (2h window). New development vs 16 Dec 20:00 voter-list freeze post (not a duplicate).",
+  "verification": "Geo meta published 2026-12-17T10:17:00+05:00 (court, Thursday, two-member bench headed by CJ Aminuddin Khan, notices to AGP and AG Punjab). Tribune published 2026-12-17T06:14:07Z = 11:14 PKT (first phase polling 7 Feb 2027, hearing adjourned indefinitely). Petitioner not named in post (sources differ).",
+  "image": "Runway nano-banana-2-lite, 1 attempt: courthouse exterior with anonymous lawyers from behind; no text/logos/public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 12:00 (FB+IG+TikTok) and payloads.story 12:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "IMF: Pakistan under pressure to collect $7.2bn in December (Arab News 08:22 PKT)",
+   "reason": "older (4h window) than the FCC story; IMF topic posted 16 Dec"
+  }
+ ],
+ "errors": []
+}
