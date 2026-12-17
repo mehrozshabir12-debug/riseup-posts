@@ -1,1 +1,67 @@
-{"slot": "2026-12-17T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T17:46:06+05:00"}
+{
+ "slot": "2026-12-17T18:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T17:46:06+05:00",
+ "run_finished_pkt": "2026-12-17T17:52:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Minister of State for Interior Talal Chaudhry told the National Assembly on Thursday that 6,000 people will be recruited in the National Cyber Crime Investigation Agency (NCCIA), and that 34,319 complaints of online harassment, blackmail and misuse of photographs were received over the past 23 months, Business Recorder reported.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454092/nccia-to-recruit-6000-personnel-to-tackle-cybercrime-na-told",
+    "published_at": "2026-12-17T16:59:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-nccia-to-recruit-6000-cybercrime",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472782879,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8955240596689434009",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472782928,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2252381899497388659",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 17:00-19:00 empty; 18:00 free. Six-hour windows 15 Dec 17:45 - 18 Dec 05:45 all read OK. RiseUp day 17 Dec news count before this run: 4 (cap 10); TikTok 4 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 16:00: feed 472612893 FB/IG/TikTok PUBLISHED; story 472612934 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. Business Recorder NCCIA recruitment/cybercrime story published 16:59 PKT (2h window). Not a duplicate of last 48 h posts. Roman Urdu (affects ordinary people - online harassment).",
+  "verification": "Business Recorder article timestamp 2026-12-17T16:59+05:00 (BR Web Desk). Verified verbatim: 6,000 people to be recruited in NCCIA (proposal forwarded, merit-based, Talal Chaudhry, Question Hour); 34,319 complaints over past 23 months (online harassment, blackmail, misuse of photographs of women and young men); 1,394 FIRs; 1,479 accused arrested; challans in 562 cases.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: anonymous person's hands with smartphone and laptop at night, blank screens, no text/logos/faces.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout; story card checked. payloads.feed 18:00 (FB+IG+TikTok) and payloads.story 18:05 scheduled exactly as returned; verified PENDING via getScheduledPosts."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "IMF to review FBR tax collection end-December; Rs1.99tr needed in December (Arab News 08:22)",
+   "reason": "older (10h before slot, outside 8h); fresher 2h story available"
+  },
+  {
+   "headline": "Gold price per tola unchanged (Business Recorder)",
+   "reason": "fresher, more relevant 2h story chosen"
+  }
+ ],
+ "errors": []
+}
