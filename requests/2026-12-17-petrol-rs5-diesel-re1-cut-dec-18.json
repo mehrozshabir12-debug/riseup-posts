@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-17-petrol-rs5-diesel-re1-cut-dec-18",
+ "type": "news",
+ "headline": "Ogra cut the petrol price by Rs5 to Rs301 per litre and the diesel price by Re1 to Rs314 per litre for Friday, December 18, 2026, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454111/govt-reduces-petrol-price-by-rs5-diesels-by-re1-per-litre",
+   "published_at": "2026-12-17T21:55:27+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/c5bf1559-c0dc-4a3c-8e6c-9cfcfd84ea70/ef1e07ba-b0a4-4d96-889f-27b98415c90f/Realistic_news_photograph_in_warm_early_morning_daylight_in_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmEzNzllNWI5N2FkNDA1YSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzYyMTU5NX0.jjo9dKFmvblWZydRgnv5sl8UNwuV9aQO7lSO6UznJKs",
+  "head1": "Petrol Phir Sasta",
+  "head2_hl": "Rs5",
+  "head2": "Ki Kami",
+  "kicker": "18 December Ke Naye Rates",
+  "desc": "Petrol Rs301 aur diesel Rs314 fi litre hoga",
+  "source": "Business Recorder",
+  "date": "17 DEC 2026"
+ },
+ "caption": "Petrol phir Rs5 fi litre sasta! ⛽\nBusiness Recorder ke mutabiq OGRA ne Thursday ko naye rates jari kiye hain. Petrol ki qeemat Rs5 kam ho kar Rs306 se Rs301 fi litre aur diesel ki qeemat Re1 kam ho kar Rs315 se Rs314 fi litre ho gayi hai. Naye rates Friday, 18 December 2026 ke liye lagu honge.\nKya aap ko petrol sasta hone ka faida mehsoos ho raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #Mehngai #PakistanNews",
+ "tiktok_title": "Petrol Rs5 aur diesel Re1 fi litre sasta, 18 December ke naye rates",
+ "publish": {
+  "slot": "2026-12-17T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
