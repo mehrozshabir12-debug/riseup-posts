@@ -1,1 +1,70 @@
-{"slot": "2026-12-17T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T18:45:48+05:00"}
+{
+ "slot": "2026-12-17T19:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T18:45:48+05:00",
+ "run_finished_pkt": "2026-12-17T18:51:35+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PMD forecasts rain and snowfall in upper and central Pakistan from December 19 to 21 as a western disturbance enters Balochistan on December 19 (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051884/met-office-predicts-rain-snowfall-in-countrys-upper-and-central-parts-from-dec-19-to-21",
+    "published_at": "2026-12-17T18:09:19+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-pmd-rain-snowfall-dec-19-21",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pmd-rain-snowfall-dec-19-21.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472871491,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6715740370881431135",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472871530,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7405169057291912003",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 18:00-20:00: only 18:00 feed+story; 19:00 free. Windows 15 Dec 18:00 - 18 Dec 07:00 all read OK. RiseUp day 17 Dec news count before this run: 5 (cap 10); TikTok 5 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 18:00: feed 472782879 FB/IG/TikTok PUBLISHED; story 472782928 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. PMD rain/snowfall forecast for Dec 19-21: first reported by Business Recorder 17:38 PKT, Dawn 18:09 PKT (2h window). New forecast (new western disturbance), not a duplicate of 16 Dec PDMA Murree 24-hour alert. Roman Urdu (weather affects ordinary people).",
+  "verification": "Dawn article published 2026-12-17T18:09:19+05:00 (modified 18:12), News Desk, citing PMD. Checked: disturbance enters Balochistan Dec 19, upper/central parts Dec 20, may persist in north till Dec 22; rain/snow in Balochistan, KP, Punjab & Islamabad, GB, Kashmir; Sindh mostly cloudy with isolated drizzle; road closures from landslides/avalanches possible; tourists advised caution; day temperatures may drop 3-5 degrees. Consistent with Business Recorder 17:38.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: rainy Punjab city street, anonymous people with umbrellas, rickshaws, misty hills; no readable text/logos/identifiable people.",
+  "publish": "GitHub workflow awaiting_publish, no errors; warning: TikTok skipped by pipeline pacing (5 TikTok by 19:00 allowed). Feed card compared with posts/2026-12-17-nccia-to-recruit-6000-cybercrime.jpg (approved layout) - identical style; story card checked. payloads.feed 19:00 (FB+IG) and payloads.story 19:05 scheduled exactly as returned; both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM orders coordinated action for value-added textile sector (Dawn 17:31)",
+   "reason": "weather forecast more relevant to ordinary people"
+  },
+  {
+   "headline": "Car plunges into canal, 10 killed incl. children (Arab News)",
+   "reason": "casualty story involving minors - content rule"
+  },
+  {
+   "headline": "Opposition seeks answers on detained in crackdown (Arab News)",
+   "reason": "political/one-sided risk"
+  }
+ ],
+ "errors": []
+}
