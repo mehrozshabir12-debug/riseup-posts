@@ -23397,5 +23397,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T21:00:00+05:00",
+  "request_id": "2026-12-17-passport-renewal-pakid-nadra-offices",
+  "layout": "bold",
+  "headline": "Passport renewal and reprint in all categories were launched on the PakID app on Thursday, all passport categories will be online on PakID from January 1, 2027, and passport facilities will be available at 986 Nadra offices, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+    "published_at": "2026-12-17T20:19:56+05:00"
+   }
+  ],
+  "published": "2026-12-17T20:19:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 531766675,
+  "image": "posts/2026-12-17-passport-renewal-pakid-nadra-offices.jpg",
+  "story": "posts/2026-12-17-passport-renewal-pakid-nadra-offices-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
