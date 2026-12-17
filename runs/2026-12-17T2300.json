@@ -1,1 +1,78 @@
-{"slot": "2026-12-17T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T22:46:00+05:00"}
+{
+ "slot": "2026-12-17T23:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T22:46:00+05:00",
+ "run_finished_pkt": "2026-12-17T22:54:07+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Ogra cut the petrol price by Rs5 to Rs301 per litre and the diesel price by Re1 to Rs314 per litre for Friday, December 18, 2026 (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454111/govt-reduces-petrol-price-by-rs5-diesels-by-re1-per-litre",
+    "published_at": "2026-12-17T21:55:27+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-petrol-rs5-diesel-re1-cut-dec-18",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-petrol-rs5-diesel-re1-cut-dec-18.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "readable motorcycle brand logo (HONDA) on fuel tank - retried once"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 473257943,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2572049542100176638",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 473257982,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3678641755168159478",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 22:00-00:00: only 22:00 feed+story; 23:00 free. Windows 15 Dec 22:00 - 18 Dec 11:00 all read OK. RiseUp day 17 Dec news count before this run: 9 (cap 10); TikTok 7 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 22:00: feed 473166107 FB/IG/TikTok PUBLISHED; story 473166137 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. 2h window: Ogra petrol Rs5 / diesel Re1 cut for Dec 18 (BR 21:55, Dawn 21:54, Tribune 21:53) chosen. Not a duplicate: 16 Dec 23:00 post covered the Dec 17 rates (Rs306/Rs315); this is the new daily price for Dec 18.",
+  "verification": "Business Recorder published 2026-12-17T21:55:27+05:00, modified 22:02:24. Checked: petrol Rs306 -> Rs301 (-Rs5), HSD Rs315 -> Rs314 (-Re1), effective Friday Dec 18 2026, OGRA press release Thursday. Dawn confirms Rs301/Rs314 on Dec 18 (Friday). Tribune URL/title says Dec 19 but its body says Dec 18.",
+  "image": "Runway nano-banana-2-lite: attempt 1 showed a brand logo on the motorcycle tank, retried once; attempt 2 ok - daylight close-up of fuel nozzle in plain red motorcycle tank, rickshaw and car blurred; no readable text, logos or public figures.",
+  "publish": "GitHub workflow awaiting_publish; warning: TikTok skipped by pipeline (7 TikTok allowed by 23:00). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 23:00 (FB+IG) and payloads.story 23:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Liam Livingstone quits IPL, returns to Karachi Kings for PSL 12 (Tribune 21:46)",
+   "reason": "mainly an IPL story; first report of his decision earlier; petrol price more important"
+  },
+  {
+   "headline": "Pakistan says airspace approval for third Taiwanese carrier pending (Arab News 21:53)",
+   "reason": "sensitive foreign-policy angle, low relevance for ordinary people"
+  },
+  {
+   "headline": "4 injured in Korangi factory fire (Dawn 18:47)",
+   "reason": "older window; petrol story fresher and more important"
+  },
+  {
+   "headline": "Hajj 2027 training online via Pak Hajj app (Arab News 15:49)",
+   "reason": "older than 6h"
+  }
+ ],
+ "errors": []
+}
