@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-17-fcc-suspends-punjab-local-election-schedule",
+ "type": "news",
+ "headline": "The Federal Constitutional Court on Thursday suspended the schedule for local government elections in Punjab and issued notices to the Attorney General of Pakistan and the Advocate General of Punjab, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections",
+   "published_at": "2026-12-17T10:17:00+05:00"
+  },
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2645998/federal-constitutional-court-suspends-punjab-local-government-election-schedule",
+   "published_at": "2026-12-17T11:14:07+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/acb1b1cf-61da-4f7a-9d6c-444edf2a1f7c/d17dd5a0-1d6d-4208-bb07-999b122756f3/Realistic_news_photograph_of_a_grand_courthouse_building_ext.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNGRhMzlhM2I1ZTdlODc1ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzYzOTQ4M30.LyHM6DlSt4L_6GooedMG_Gy2mCAbAFLjMepKGKPYKQw",
+  "head1": "Punjab Local Elections",
+  "head2_hl": "Schedule",
+  "head2": "Muattal",
+  "kicker": "Constitutional Court Ka Hukm",
+  "desc": "AGP aur Advocate General Punjab ko notices jari",
+  "source": "Geo News",
+  "date": "17 DEC 2026"
+ },
+ "caption": "Punjab ke local government elections ka schedule muattal! 📌\nGeo News ke mutabiq Federal Constitutional Court ne Thursday ko Punjab mein local government elections ka schedule muattal (suspend) kar diya. Chief Justice Aminuddin Khan ki sarbarahi mein do rukni bench ne yeh hukm election schedule ke khilaf darkhwast par diya, aur Attorney General of Pakistan aur Advocate General Punjab ko notices jari kar diye. Express Tribune ke mutabiq Election Commission ne pehle marhale ki polling 7 February 2027 ko rakhi thi, aur sunwai ghair muayyan muddat tak multawi kar di gayi hai.\nIs faisle ke baare mein aap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Punjab #BreakingNews #Pakistan #PakistanNews",
+ "tiktok_title": "Punjab local elections ka schedule Federal Constitutional Court ne muattal kar diya",
+ "publish": {
+  "slot": "2026-12-17T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
