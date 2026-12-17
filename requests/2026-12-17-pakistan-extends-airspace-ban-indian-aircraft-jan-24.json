@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-17-pakistan-extends-airspace-ban-indian-aircraft-jan-24",
+ "type": "news",
+ "headline": "Pakistan has extended its airspace ban on Indian aircraft until January 24, according to a NOTAM issued by the Pakistan Airports Authority, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+   "published_at": "2026-12-17T14:03:06+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/467c600f-ac50-4816-a368-1b12572b9e91/628b2596-8cb1-466c-a56d-eb25fc496e70/Realistic_news_photo_of_an_air_traffic_control_room_in_Pakis.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTdlOWI1YmRhYWUxOTkxZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzYwMDgyOX0.CVzZct6M9xRsnuhGoOZVnuGp2_oTPo7YwW5b_j0uGR0",
+  "head1": "Airspace Ban Extended",
+  "head2_hl": "Till Jan 24",
+  "head2": "",
+  "kicker": "Indian Aircraft Barred Again",
+  "desc": "PAA NOTAM covers Karachi and Lahore flight regions",
+  "source": "Dawn",
+  "date": "17 DEC 2026"
+ },
+ "caption": "Pakistan extends its airspace ban on Indian aircraft until January 24! ✈️\nAccording to Dawn, a NOTAM issued by the Pakistan Airports Authority (PAA) extends the ban, which was due to expire on December 24. It covers Indian-registered aircraft and aircraft operated, owned or leased by Indian airlines or operators, including military flights, in the Karachi and Lahore flight information regions. The ban stays in place until 04:59 PST on January 24. Both countries closed their airspace to each other's airlines in late April 2025.\nHow do you see this decision? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Aviation #Airspace #Pakistan #PakistanNews",
+ "tiktok_title": "Pakistan extends airspace ban on Indian aircraft until January 24",
+ "publish": {
+  "slot": "2026-12-17T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
