@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags",
+ "type": "news",
+ "headline": "FIA Gujranwala recovered 3,932 bags of wheat, stolen from Passco storage centres in Hafizabad, from a rice mill in Farooqabad, Sheikhupura district, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2051732/fia-recovers-3932-wheat-bags-stolen-from-passco-centres",
+   "published_at": "2026-12-17T07:13:28+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/37a52686-8783-4311-90e6-47446f29ea50/308349a3-5445-4dec-a155-b5010335bf66/Realistic_news_photograph_inside_a_dusty_rice_mill_warehouse.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMmViMGMzMDViNjRhNTM2YiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzU4NTc5N30.-bRiVF2JzX2jhBI0p-m8NhOz98x7PSAz8ikk4VS8CGI",
+  "head1": "Chori Ki Gandum",
+  "head2_hl": "3,932 Bori",
+  "head2": "Baramad",
+  "kicker": "FIA Ka Rice Mill Par Chhapa",
+  "desc": "Hafizabad ke Passco centres se chori hui boriyan mil gayin",
+  "source": "Dawn",
+  "date": "17 DEC 2026"
+ },
+ "caption": "FIA ne chori hui gandum ki 3,932 boriyan baramad kar lin! 🌾\nDawn ke mutabiq FIA Gujranwala ne Hafizabad ke Passco storage centres se chori hone wali gandum ki 3,932 boriyan (har bori 50 kg) District Sheikhupura ke Farooqabad mein ek rice mill se baramad kar li hain. Taqreeban do mahine pehle paanch Passco centres se 53,000 se zyada boriyan, jin ki qeemat Rs7 billion se zyada hai, ghayab hone ka case darj hua tha. Ab tak 35 mulzim giraftar ho chuke hain aur 200 se zyada bank accounts block kiye ja chuke hain.\nSarkari gandum ki hifazat kaise behtar ho sakti hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Gandum #Wheat #Passco #PakistanNews",
+ "tiktok_title": "FIA ne Passco se chori hui gandum ki 3,932 boriyan baramad kar lin",
+ "publish": {
+  "slot": "2026-12-17T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
