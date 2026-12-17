@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-17-reko-diq-delay-1-billion-yearly",
+ "revision": 1,
+ "request": "requests/2026-12-17-reko-diq-delay-1-billion-yearly.json",
+ "type": "news",
+ "headline": "A delay at the Reko Diq copper and gold mine could cost Balochistan up to $1 billion a year, provincial Finance and Mines Minister Mir Shoaib Nosherwani said, adding that production scheduled for 2028 could be pushed back, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-17T22:00:00+05:00",
+ "target_slot": "2026-12-17T22:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-reko-diq-delay-1-billion-yearly.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-reko-diq-delay-1-billion-yearly-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-reko-diq-delay-1-billion-yearly.jpg",
+  "story": "posts/2026-12-17-reko-diq-delay-1-billion-yearly-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 876900536,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Reko Diq delay could cost Balochistan up to $1 billion a year! 📌\nAccording to Arab News, Balochistan Finance and Mines Minister Mir Shoaib Nosherwani told Independent Urdu that production at the Reko Diq copper and gold mine, originally scheduled for 2028, could be pushed back. He estimated Balochistan's annual share of the project at about $1 billion, based on the feasibility report. Barrick, which owns 50% of Reko Diq, suspended operations after the December 4-5 attack on a workers' camp in Chagai district and has not announced when work will resume. The minister said no workers would be laid off, and that plans to recruit 7,000 to 7,500 people are being discussed with Barrick.\nCan Reko Diq still change Balochistan's future? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #RekoDiq #Mining #PakistanEconomy #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-reko-diq-delay-1-billion-yearly.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Reko Diq delay could cost Balochistan up to $1 billion a year, minister says",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-reko-diq-delay-1-billion-yearly-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T21:52:05+05:00"
+}
