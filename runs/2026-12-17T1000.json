@@ -1,1 +1,83 @@
-{"slot": "2026-12-17T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T09:45:43+05:00"}
+{
+ "slot": "2026-12-17T10:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T09:45:43+05:00",
+ "run_finished_pkt": "2026-12-17T09:54:31+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "FIA Gujranwala recovered 3,932 bags of wheat, stolen from Passco storage centres in Hafizabad, from a rice mill in Farooqabad, Sheikhupura district, Dawn reported.",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051732/fia-recovers-3932-wheat-bags-stolen-from-passco-centres",
+    "published_at": "2026-12-17T07:13:28+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-fia-recovers-3932-stolen-passco-wheat-bags.jpg",
+ "freshness_window": "3h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (readable brand name on a truck)"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472269470,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8154787516813587487",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472269494,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1296656350839684132",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (blogId 7305396, Asia/Karachi, FB/IG/TikTok connected). Slot window 09:00-11:00 empty; 10:00 free. Six-hour windows 15 Dec 09:45 - 17 Dec 21:45 all read OK. RiseUp day 17 Dec news count before this run: 0 (cap 10); TikTok 0 (cap 8).",
+  "previous_slot_check": "Previous slot 16 Dec 23:00: feed 471575065 FB/IG PUBLISHED; story 471575107 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, BR, APP, Arab News. Dawn FIA Passco wheat recovery published 07:13 PKT (3h window); no earlier report of this raid found. Not a duplicate of last 48h posts or posted_log.",
+  "verification": "Single approved outlet (Dawn); meta published 2026-12-17T07:13:28+05:00 read from article. 3,932 bags x 50 kg, Hafizabad Passco centres, Al Marj Rice Mill Farooqabad (Sheikhupura), case of 53,000+ bags worth over Rs7bn from five centres, 35 arrested, 200+ accounts blocked - all checked. Suspects not named in post.",
+  "image": "Runway nano-banana-2-lite: attempt 1 showed readable brand text on a truck, retried once; attempt 2 rice mill warehouse with wheat sacks and anonymous men, no text/logos/public figures.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 10:00 (FB+IG+TikTok) and payloads.story 10:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "IMF to review Pakistan's tax collection in December (Arab News 08:22)",
+   "reason": "IMF press conference first reported on 16 Dec evening (Geo/Tribune) - older than 8h; IMF tranche already posted 16 Dec"
+  },
+  {
+   "headline": "Karachi World Book Fair opens Thursday (Dawn Images)",
+   "reason": "first reported 16 Dec 08:51 - older than 8h"
+  },
+  {
+   "headline": "Climate change exposing Pakistan to water shortages (Dawn 07:13)",
+   "reason": "report presented at UN Water Conference earlier; first-report time unclear"
+  },
+  {
+   "headline": "Punjab CM inaugurates Pera body cam project (Dawn)",
+   "reason": "event on 16 Dec, first reported 16 Dec"
+  },
+  {
+   "headline": "Pakistan women beat West Indies in first ODI",
+   "reason": "first reported 16 Dec 09:58 - older than 8h"
+  }
+ ],
+ "errors": []
+}
