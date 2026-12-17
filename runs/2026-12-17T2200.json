@@ -1,1 +1,75 @@
-{"slot": "2026-12-17T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T21:46:00+05:00"}
+{
+ "slot": "2026-12-17T22:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T21:46:00+05:00",
+ "run_finished_pkt": "2026-12-17T21:53:09+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "A delay at Reko Diq could cost Balochistan up to $1 billion a year; production scheduled for 2028 could be pushed back, minister Mir Shoaib Nosherwani says (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/reko-diq-mine-delay-could-cost-pakistans-balochistan-1-billion-annually-minister-says-3010289",
+    "published_at": "2026-12-17T19:03:16+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-reko-diq-delay-1-billion-yearly",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-reko-diq-delay-1-billion-yearly.jpg",
+ "freshness_window": "3h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 473166107,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5595271518673324758",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 473166137,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8947856114967492766",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi. Slot window 21:00-23:00: only 21:00 feed+story; 22:00 free. Windows 15 Dec 21:00 - 18 Dec 10:00 all read OK. RiseUp day 17 Dec news count before this run: 8 (cap 10); TikTok 6 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 21:00: feed 473073343 FB/IG PUBLISHED; story 473073379 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. 2h window: only Saudi envoy-SIFC meeting (event was Wed 16 Dec, no outcome) and passport story (already posted 21:00). 3h window: Arab News Reko Diq delay story (19:03 PKT) chosen. Not a duplicate in 48h; 13 Dec post was CM's hope of revival within a year, this is the minister's new $1bn/year loss estimate and possible 2028 production delay.",
+  "verification": "Arab News Pakistan, published_time 2026-12-17T14:03:16Z (19:03 PKT), modified 14:04Z. Checked: up to $1 billion a year; Nosherwani, Finance and Mines Minister, to Independent Urdu, published Thursday; production scheduled 2028 could be pushed back; Barrick 50%; attack Dec 4-5 on workers' camp in Chagai; operations suspended, no resume date; no layoffs; recruiting 7,000-7,500 discussed with Barrick.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: open-pit mine in desert valley with idle haul trucks; no people, text or logos.",
+  "publish": "GitHub workflow awaiting_publish, no warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 22:00 (FB+IG+TikTok) and payloads.story 22:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Saudi envoy meets SIFC national coordinator (Arab News 21:00)",
+   "reason": "meeting took place Wed 16 Dec (older than 8h), no concrete outcome"
+  },
+  {
+   "headline": "Bairstow joins Islamabad United for PSL 12 (Tribune 16:58)",
+   "reason": "announced Wednesday per article; older first report"
+  },
+  {
+   "headline": "PM-Bilawal meeting / PPP-PML-N consensus",
+   "reason": "political"
+  },
+  {
+   "headline": "Polio drive 43.6 million children vaccinated (Arab News 12:33)",
+   "reason": "older than 8h"
+  }
+ ],
+ "errors": []
+}

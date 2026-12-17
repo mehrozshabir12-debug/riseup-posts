@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-17-reko-diq-delay-1-billion-yearly",
+ "scheduled": "2026-12-17T22:00:00+05:00",
+ "posts": {
+  "feed": {
+   "metricool_id": 473166107,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "metricool_id": 473166137,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ }
+}
