@@ -1,1 +1,58 @@
-{"slot": "2026-12-17T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-17T13:45:55+05:00"}
+{
+ "slot": "2026-12-17T14:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "run_started_pkt": "2026-12-17T13:45:55+05:00",
+ "run_finished_pkt": "2026-12-17T13:51:58+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Islamabad's PEIRA announced on Thursday that private schools and colleges in the federal capital will be closed for winter vacations from December 25, 2026 to January 1, 2027, resuming on Monday, January 4, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695415-winter-vacations-announced-for-private-schools-colleges-in-islamabad",
+    "published_at": "2026-12-17T13:12:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-17-islamabad-private-schools-winter-vacations",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-islamabad-private-schools-winter-vacations.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 472467224,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8092434261654484788",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 472467244,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5872960158846832283",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 13:00-15:00 empty; 14:00 free. Six-hour windows 15 Dec 13:45 - 18 Dec 01:45 all read OK. RiseUp day 17 Dec news count before this run: 2 (cap 10); TikTok 2 (cap 8).",
+  "previous_slot_check": "Previous slot 17 Dec 12:00: feed 472351828 FB/IG/TikTok PUBLISHED; story 472351853 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, BR, APP, Arab News. Islamabad private school/college winter vacations (PEIRA) first reported by Geo 13:12 PKT (2h window). Not a duplicate of 16 Dec KP colleges vacation post (different region/authority).",
+  "verification": "Geo meta published 2026-12-17T13:12:00+05:00, modified 13:34:53. PEIRA, Thursday, closed 25 Dec - 1 Jan 2027, resume Monday 4 Jan (calendar-checked: 4 Jan 2027 is Monday); Punjab 24 Dec-17 Jan, Sindh 19 Dec-3 Jan as stated in same article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: empty classroom, winter light, no text/logos/people.",
+  "publish": "GitHub workflow awaiting_publish, no errors/warnings. Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - identical approved layout; story card checked. payloads.feed 14:00 (FB+IG+TikTok) and payloads.story 14:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
