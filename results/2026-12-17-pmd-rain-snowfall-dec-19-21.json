@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-17-pmd-rain-snowfall-dec-19-21",
+ "revision": 1,
+ "request": "requests/2026-12-17-pmd-rain-snowfall-dec-19-21.json",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department forecast rain and snowfall in the upper and central parts of the country from December 19 to 21 as a western disturbance enters Balochistan on December 19, possibly persisting in the north until December 22, Dawn reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-17; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-17T19:00:00+05:00",
+ "target_slot": "2026-12-17T19:00:00+05:00",
+ "riseup_day": "2026-12-17",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pmd-rain-snowfall-dec-19-21.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pmd-rain-snowfall-dec-19-21-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-17-pmd-rain-snowfall-dec-19-21.jpg",
+  "story": "posts/2026-12-17-pmd-rain-snowfall-dec-19-21-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 532184762,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Mulk ke upari aur darmiyani hisson mein 19 se 21 December tak barish aur barfbari! 🌧️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne kaha hai ke ek western disturbance 19 December ko Balochistan mein dakhil hoga aur 20 December ko mulk ke upari aur darmiyani hisson tak pohanch jayega. Shumali ilaqon mein yeh 22 December tak reh sakta hai. Balochistan, Khyber Pakhtunkhwa, Punjab, Islamabad, Gilgit-Baltistan aur Kashmir mein barish aur pahari ilaqon mein barfbari ka imkaan hai, jabke Sindh mein zyada tar badal rahenge. PMD ne khabardar kiya hai ke landslides aur barfani todon (avalanches) se kuch sarkein band ho sakti hain, aur tourists ko ehtiyat ka mashwara diya hai. Din ka darja hararat 3 se 5 degree tak gir sakta hai.\nAap ke shehar mein sardi ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Weather #Barish #Snowfall #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pmd-rain-snowfall-dec-19-21.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-17T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-17-pmd-rain-snowfall-dec-19-21-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-17T18:50:13+05:00"
+}

@@ -23312,5 +23312,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T19:00:00+05:00",
+  "request_id": "2026-12-17-pmd-rain-snowfall-dec-19-21",
+  "layout": "bold",
+  "headline": "The Pakistan Meteorological Department forecast rain and snowfall in the upper and central parts of the country from December 19 to 21 as a western disturbance enters Balochistan on December 19, possibly persisting in the north until December 22, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2051884/met-office-predicts-rain-snowfall-in-countrys-upper-and-central-parts-from-dec-19-to-21",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051884/met-office-predicts-rain-snowfall-in-countrys-upper-and-central-parts-from-dec-19-to-21",
+    "published_at": "2026-12-17T18:09:19+05:00"
+   }
+  ],
+  "published": "2026-12-17T18:09:19+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 532184762,
+  "image": "posts/2026-12-17-pmd-rain-snowfall-dec-19-21.jpg",
+  "story": "posts/2026-12-17-pmd-rain-snowfall-dec-19-21-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-17 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
