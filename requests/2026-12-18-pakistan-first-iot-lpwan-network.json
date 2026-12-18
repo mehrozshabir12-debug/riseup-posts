@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-18-pakistan-first-iot-lpwan-network",
+ "type": "news",
+ "headline": "Pakistan has started operating its first dedicated IoT Low Power Wide Area Network (LPWAN), set up by PTA-licensed Dynasys Networks, which plans to expand coverage from 200 to 400 cities in 2027, the PTA announced on Friday, Business Recorder reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454252/pakistan-launches-its-first-iot-lpwan-network",
+   "published_at": "2026-12-18T13:24:30+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/436f0a27-5fe0-4d24-8e9d-8cab1644d69a/82cf9f32-4bb4-49c2-92ce-515fa850b357/Realistic_news_photograph_of_a_small_solar_powered_wireless_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTExOTQ3MmMzMGVkM2Y4NiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzc0NjA5Mn0.YnO4St8Edy5lIe1FeRLgZY36TFpl3PwUuF_iefqSw0I",
+  "head1": "Pakistan Ka Pehla",
+  "head2_hl": "IoT Network",
+  "head2": "Shuru",
+  "kicker": "2027 Mein 400 Shehron Tak",
+  "desc": "Smart cities, zarat aur utilities mein madad milegi.",
+  "source": "Business Recorder",
+  "date": "18 DEC 2026"
+ },
+ "caption": "Pakistan ka pehla IoT network shuru ho gaya! 📡\nBusiness Recorder ke mutabiq PTA ne Friday ko elaan kiya ke mulk ka pehla dedicated IoT Low Power Wide Area Network (LPWAN) kaam shuru kar chuka hai. Yeh network PTA se licensed company Dynasys Networks ne lagaya hai. Is ka istemal smart cities, zarat, utilities aur industrial automation mein hoga, aur company ka mansooba hai ke 2027 mein coverage 200 se barha kar 400 shehron tak le jaye.\nAap ke khayal mein is se kis shobay ko sab se zyada faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Technology #DigitalPakistan",
+ "tiktok_title": "Pakistan ka pehla IoT network shuru, 2027 mein 400 shehron tak coverage",
+ "publish": {
+  "slot": "2026-12-18T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
