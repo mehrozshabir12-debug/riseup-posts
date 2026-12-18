@@ -1,1 +1,84 @@
-{"slot": "2026-12-18T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T22:45:39+05:00"}
+{
+ "slot": "2026-12-18T23:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T22:45:39+05:00",
+ "run_finished_pkt": "2026-12-18T22:52:21+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PARC and Korea's KOPIA Pakistan Center signed two technical cooperation agreements (2027-2029) in Islamabad to improve cattle breeds and fodder production, funded by Korea's RDA (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454282/pakistan-korea-sign-two-agreements-to-improve-livestock-breeds-and-fodder-production",
+    "published_at": "2026-12-18T20:40:19+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-18-pakistan-korea-livestock-fodder-agreements",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-korea-livestock-fodder-agreements.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474877934,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7573933657309690813",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474878019,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2768008951995610754",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6-hour windows 16 Dec 22:00 to 19 Dec 11:00 PKT all read OK; no post at 23:00; today 8 news feed posts before this (cap 10), 7 with TikTok (cap 8).",
+  "previous_slot_check": "22:00 feed 474787011 FB/IG/TikTok PUBLISHED; 22:05 story 474787052 FB/IG PUBLISHED.",
+  "news_search": "Newest suitable story within 3h of T: PARC-KOPIA livestock/fodder agreements (Business Recorder 20:40 PKT). No safe non-duplicate story found within 2h. Not a duplicate of last 48h.",
+  "verification": "Business Recorder article read; published 2026-12-18T20:40:19+05:00 from metadata; names, numbers and dates checked.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text or real faces; credits remaining 1211 before charge.",
+  "publish": "Result awaiting_publish; feed and story card compared with approved 2026-11-13 Ivanhoe card (same layout); feed (FB+IG) + story scheduled exactly as payloads. Pipeline skipped TikTok (pacing warning: 7 TikTok allowed by 23:00)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan's freelancers earn $965m in Jul-Nov, up 49% (Geo 17:36)",
+   "reason": "valid but in 6h window; a fresher (3h) story passed all rules"
+  },
+  {
+   "headline": "Karachi fixes fresh milk retail price at Rs250/litre (Business Recorder 14:41)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Pakistan out of Women's U19 Asia Cup after Sri Lanka semi-final defeat (Tribune 14:54)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Terrorism victims' families to get Rs5mn (Business Recorder 12:18)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Senate uproar over Fazl detention / KP Assembly restoration / Huzaifa Rehman resignation",
+   "reason": "political controversy, avoided"
+  },
+  {
+   "headline": "Heavy rain, snowfall forecast in KP and Punjab (Geo)",
+   "reason": "duplicate of 17 Dec PMD rain/snow post"
+  }
+ ],
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-18; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": []
+}
