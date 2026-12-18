@@ -23696,5 +23696,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T19:00:00+05:00",
+  "request_id": "2026-12-18-spi-878pc-week-dec-17",
+  "layout": "bold",
+  "headline": "Pakistan's short-term inflation (SPI) eased to 8.78% year-on-year in the week ending December 17, 2026, its lowest in 10 weeks, from 9.78% the previous week; the index fell 0.67% week-on-week, a sixth straight weekly decline (PBS data, Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+    "published_at": "2026-12-18T15:31:38+05:00"
+   }
+  ],
+  "published": "2026-12-18T15:31:38+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 589284111,
+  "image": "posts/2026-12-18-spi-878pc-week-dec-17.jpg",
+  "story": "posts/2026-12-18-spi-878pc-week-dec-17-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

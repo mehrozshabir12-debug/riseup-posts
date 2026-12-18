@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-spi-878pc-week-dec-17",
+ "revision": 1,
+ "request": "requests/2026-12-18-spi-878pc-week-dec-17.json",
+ "type": "news",
+ "headline": "Pakistan's short-term inflation (SPI) eased to 8.78% year-on-year in the week ending December 17, 2026, its lowest in 10 weeks, from 9.78% the previous week; the index fell 0.67% week-on-week, a sixth straight weekly decline (PBS data, Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-18T19:00:00+05:00",
+ "target_slot": "2026-12-18T19:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-spi-878pc-week-dec-17.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-spi-878pc-week-dec-17-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-spi-878pc-week-dec-17.jpg",
+  "story": "posts/2026-12-18-spi-878pc-week-dec-17-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 589284111,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Hafta war mehngai 8.78% par aa gayi, 10 hafton mein sab se kam! 📌\nDawn ke mutabiq Pakistan Bureau of Statistics (PBS) ne Friday ko data jari kiya: 17 December ko khatam hone wale haftay mein Sensitive Price Index (SPI) saal ba saal 8.78% raha, jo pichle haftay 9.78% tha. Is haftay SPI mein 0.67% kami hui, yeh musalsal chhata hafta hai jab qeematein kam hui hain. Anday, chicken, tamatar aur petrol saste hue, lekin 20kg aate ka thaila Rs41.58 mehnga ho kar Rs3,356.21 ka ho gaya.\nKya aap ko bazaar mein qeematein kam hoti nazar aa rahi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-spi-878pc-week-dec-17.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Hafta war mehngai 8.78% par aa gayi, 10 hafton mein sab se kam",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-spi-878pc-week-dec-17-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-18T18:52:22+05:00"
+}
