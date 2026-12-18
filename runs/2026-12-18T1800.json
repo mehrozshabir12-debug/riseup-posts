@@ -1,1 +1,28 @@
-{"slot": "2026-12-18T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T17:45:55+05:00"}
+{
+ "slot": "2026-12-18T18:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T17:45:55+05:00",
+ "run_finished_pkt": "2026-12-18T17:51:11+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Gold price in Pakistan fell by Rs2,900 per tola to Rs387,336 on Friday (APGJSA rates, Business Recorder).",
+           "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40454268/gold-price-drops-by-rs2700-per-tola-in-pakistan", "published_at": "2026-12-18T17:06:27+05:00"}]},
+ "request_id": "2026-12-18-gold-down-rs2900-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-gold-down-rs2900-tola.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 474428074, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5262862483370689822", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 474428104, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8297213488507472028", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "6 windows 16 Dec 17:00 .. 18 Dec 23:59 read OK; 18:00 slot empty; today 3 news posts and 3 TikTok before this one (4/10 news, 4/8 TikTok after)",
+            "previous_slot_check": "16:00 feed 474264608 FB/IG/TikTok PUBLISHED; story 474264630 FB/IG PUBLISHED",
+            "news_search": "Gold price drop (Brecorder 17:06 PKT) chosen as freshest people-focused story; not covered in last 48h",
+            "verification": "Brecorder article timestamp 2026-12-18T17:06:27+05:00; all figures checked (390,236-2,900=387,336)",
+            "image": "nano-banana-2-lite, 1 attempt, no readable text or public figures",
+            "publish": "card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical layout; feed + story scheduled PENDING"},
+ "skipped_candidates": [
+  {"headline": "Cabinet approves financial assistance policy for terrorism victims (Dawn 11:19 PKT)", "reason": "older (6.7h) and conflicting approval dates in article"},
+  {"headline": "Pakistan, Saudi Arabia discuss skilled workforce (Arab News 15:02 PKT)", "reason": "meeting held Wednesday; gold story fresher and more relevant"}],
+ "errors": []
+}
