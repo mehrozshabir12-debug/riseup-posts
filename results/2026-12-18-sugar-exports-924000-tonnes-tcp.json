@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-18-sugar-exports-924000-tonnes-tcp",
+ "revision": 1,
+ "request": "requests/2026-12-18-sugar-exports-924000-tonnes-tcp.json",
+ "type": "news",
+ "headline": "The government has allowed cumulative sugar exports of 924,000 tonnes, including 324,000 tonnes by TCP, which may buy an additional 200,000 tonnes from millers at around Rs118 per kg, the Express Tribune reported.",
+ "warnings": [],
+ "errors": [
+  "media URL not reachable: https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp.jpg",
+  "media URL not reachable: https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp-story.jpg"
+ ],
+ "slot_pkt": "2026-12-18T10:00:00+05:00",
+ "target_slot": "2026-12-18T10:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-sugar-exports-924000-tonnes-tcp.jpg",
+  "story": "posts/2026-12-18-sugar-exports-924000-tonnes-tcp-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 201867798,
+ "published": false,
+ "status": "failed",
+ "updated_at": "2026-12-18T10:01:01+05:00"
+}
