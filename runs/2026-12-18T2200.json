@@ -1,1 +1,70 @@
-{"slot": "2026-12-18T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T21:45:46+05:00"}
+{
+ "slot": "2026-12-18T22:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T21:45:46+05:00",
+ "run_finished_pkt": "2026-12-18T21:51:03+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Foreign ministers of Pakistan, Saudi Arabia, Egypt and Turkiye (R4) met in Berlin on Friday and in a joint statement called for an inclusive, region-led dialogue on security, stability and prosperity in the Middle East (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-egypt-and-t%C3%BCrkiye-call-for-region-led-dialogue-to-promote-security-prosperity-3010391",
+    "published_at": "2026-12-18T18:51:51+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h",
+ "request_id": "2026-12-18-r4-foreign-ministers-berlin-region-led-dialogue",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-r4-foreign-ministers-berlin-region-led-dialogue.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474787011,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3919058605040356869",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474787052,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6588946194812456299",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6-hour windows 16 Dec 21:00 to 19 Dec 10:00 PKT read OK; no post at 22:00; today 7 news feed posts (cap 10), 6 with TikTok (cap 8).",
+  "previous_slot_check": "21:00 feed 474698405 FB PUBLISHED, IG PUBLISHED; 21:05 story 474698431 FB PUBLISHED, IG PUBLISHED.",
+  "news_search": "Newest suitable story within 4h of T: R4 Berlin meeting (Arab News 18:51 PKT). Not a duplicate of the last 48h.",
+  "verification": "Arab News article read; timestamp 2026-12-18T13:51:51Z from metadata; names, places and statement verified.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text or real faces; credits remaining 1215 before charge.",
+  "publish": "Results awaiting_publish; feed and story card checked against approved 2026-11-13 card (same layout); feed + story scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Polio drive vaccinates 43.9 million children (Arab News 11:48)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Cabinet approves financial assistance policy for terrorism victims (Dawn 11:19)",
+   "reason": "older than 8h before T"
+  },
+  {
+   "headline": "Pemra bars AI images of Quaid-i-Azam (Dawn 15:43)",
+   "reason": "older than the newer R4 story (6h window)"
+  }
+ ],
+ "errors": []
+}
