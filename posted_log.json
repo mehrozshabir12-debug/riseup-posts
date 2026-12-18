@@ -23775,5 +23775,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T21:00:00+05:00",
+  "request_id": "2026-12-18-psx-kse100-weekly-loss-1322-points",
+  "layout": "bold",
+  "headline": "The PSX benchmark KSE-100 index lost 1,322 points (0.78%) over the week despite gaining 186 points (0.11%) on Friday to close at 169,086, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
+    "published_at": "2026-12-18T19:31:39+05:00"
+   }
+  ],
+  "published": "2026-12-18T19:31:39+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 115978073,
+  "image": "posts/2026-12-18-psx-kse100-weekly-loss-1322-points.jpg",
+  "story": "posts/2026-12-18-psx-kse100-weekly-loss-1322-points-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

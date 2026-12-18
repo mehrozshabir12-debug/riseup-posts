@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-18-psx-kse100-weekly-loss-1322-points",
+ "revision": 1,
+ "request": "requests/2026-12-18-psx-kse100-weekly-loss-1322-points.json",
+ "type": "news",
+ "headline": "The PSX benchmark KSE-100 index lost 1,322 points (0.78%) over the week despite gaining 186 points (0.11%) on Friday to close at 169,086, Express Tribune reported.",
+ "warnings": [
+  "TikTok skipped: 6 TikTok posts on RiseUp day 2026-12-18; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-18T21:00:00+05:00",
+ "target_slot": "2026-12-18T21:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-psx-kse100-weekly-loss-1322-points.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-psx-kse100-weekly-loss-1322-points-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-psx-kse100-weekly-loss-1322-points.jpg",
+  "story": "posts/2026-12-18-psx-kse100-weekly-loss-1322-points-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 115978073,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PSX ends the week 1,322 points lower! 📌\nAccording to Express Tribune, the KSE-100 index shed 1,322 points (0.78%) this week, even after a 186-point (0.11%) gain on Friday took it to 169,086. Uncertainty around the Strait of Hormuz and oil prices weighed on sentiment, and analysts expect the market to stay range-bound in the near term.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #PakistanEconomy #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-psx-kse100-weekly-loss-1322-points.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-psx-kse100-weekly-loss-1322-points-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-18T20:53:08+05:00"
+}
