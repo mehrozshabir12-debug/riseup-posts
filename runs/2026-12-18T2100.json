@@ -1,1 +1,85 @@
-{"slot": "2026-12-18T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T20:45:56+05:00"}
+{
+  "slot": "2026-12-18T21:00:00+05:00",
+  "riseup_day": "2026-12-18",
+  "run_started_pkt": "2026-12-18T20:45:56+05:00",
+  "run_finished_pkt": "2026-12-18T20:54:28+05:00",
+  "test_mode": false,
+  "outcome": "scheduled",
+  "story": {
+    "headline": "The PSX benchmark KSE-100 index lost 1,322 points (0.78%) over the week despite gaining 186 points (0.11%) on Friday to close at 169,086 (Express Tribune).",
+    "sources": [
+      {
+        "outlet": "Express Tribune",
+        "url": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
+        "published_at": "2026-12-18T19:31:39+05:00"
+      }
+    ]
+  },
+  "request_id": "2026-12-18-psx-kse100-weekly-loss-1322-points",
+  "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-psx-kse100-weekly-loss-1322-points.jpg",
+  "freshness_window": "2h",
+  "image_attempts": [
+    {
+      "attempt": 1,
+      "result": "ok"
+    }
+  ],
+  "metricool": {
+    "feed": {
+      "id": 474698405,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4429175943861912873",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    },
+    "story": {
+      "id": 474698431,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8609924753350901510",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  },
+  "music": "none",
+  "stages": {
+    "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 6h windows 16 Dec 20:00 to 19 Dec 10:00 all succeeded; no non-Story post at 21:00; RiseUp day 18 Dec had 6 news feed posts and 6 TikTok before this run (caps 10 / 8)",
+    "previous_slot_check": "20:00 feed 474602686 FB/IG/TikTok PUBLISHED; story 474602715 FB/IG PUBLISHED",
+    "news_search": "Dawn, Tribune, Geo, Brecorder, Arab News, APP searched; chose Tribune PSX weekly wrap (19:31 PKT) in 2h window; no PSX post in last 48h",
+    "verification": "single approved outlet (Express Tribune), meta published_time 2026-12-18T14:31:39Z = 19:31 PKT; all figures checked (1,322 pts/0.78%, 186 pts/0.11%, 169,086)",
+    "image": "Runway nano-banana-2-lite, 1 image, anonymous trader at monitors with abstract charts, no readable text/public figures",
+    "publish": "GitHub render awaiting_publish; card compared with approved 2026-11-13 ivanhoe card (same layout); pipeline dropped TikTok (pacing: allowed by 21:00 = 6); feed 21:00 + story 21:05 scheduled, PENDING"
+  },
+  "skipped_candidates": [
+    {
+      "headline": "Pakistan invites US firms to invest in energy infrastructure (Arab News 20:36)",
+      "reason": "diplomatic meeting, lower relevance for ordinary people"
+    },
+    {
+      "headline": "Pemra bars AI-generated images of Quaid-e-Azam (Tribune 14:53)",
+      "reason": "older (6h window); newer qualifying story in 2h window"
+    },
+    {
+      "headline": "Govt financial assistance policy for terror victims (Dawn 11:19)",
+      "reason": "older than 8h"
+    },
+    {
+      "headline": "Heavy rain/snow forecast KP and Punjab (Geo 01:47)",
+      "reason": "older than 8h and duplicate of 17 Dec PMD post"
+    },
+    {
+      "headline": "Pakistan crash out of Under-19 Asia Cup (Tribune)",
+      "reason": "story about minors"
+    },
+    {
+      "headline": "Petrol Rs5 / diesel Re1 cut (OGRA)",
+      "reason": "duplicate of 17 Dec 20:00 post"
+    },
+    {
+      "headline": "PM accepts Huzaifa Rehman resignation; KP Assembly; new provinces",
+      "reason": "political"
+    }
+  ],
+  "errors": []
+}
