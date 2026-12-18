@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-18-spi-878pc-week-dec-17",
+ "type": "news",
+ "headline": "Pakistan's short-term inflation (SPI) eased to 8.78% year-on-year in the week ending December 17, 2026, its lowest in 10 weeks, from 9.78% the previous week; the index fell 0.67% week-on-week, a sixth straight weekly decline (PBS data, Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+   "published_at": "2026-12-18T15:31:38+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/47f50008-08a4-44f2-9061-af2abaae2d3f/5276dca2-ff88-4a87-8c5f-6306c6f3a2e7/Realistic_news_photograph_of_a_busy_vegetable_and_grocery_ma.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDU2NDBhYzBhNTJlNzAxMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzc1Nzc2MH0.fLzzm31Mp6CyKSIOOcnuwv95KrmhXOfynIA7QpTerq8",
+  "head1": "Hafta War Mehngai",
+  "head2_hl": "8.78%",
+  "head2": "Ho Gayi",
+  "kicker": "10 Hafton Mein Sab Se Kam",
+  "desc": "Petrol, anday aur chicken saste, aata mehnga hua.",
+  "source": "Dawn",
+  "date": "18 DEC 2026"
+ },
+ "caption": "Hafta war mehngai 8.78% par aa gayi, 10 hafton mein sab se kam! 📌\nDawn ke mutabiq Pakistan Bureau of Statistics (PBS) ne Friday ko data jari kiya: 17 December ko khatam hone wale haftay mein Sensitive Price Index (SPI) saal ba saal 8.78% raha, jo pichle haftay 9.78% tha. Is haftay SPI mein 0.67% kami hui, yeh musalsal chhata hafta hai jab qeematein kam hui hain. Anday, chicken, tamatar aur petrol saste hue, lekin 20kg aate ka thaila Rs41.58 mehnga ho kar Rs3,356.21 ka ho gaya.\nKya aap ko bazaar mein qeematein kam hoti nazar aa rahi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Mehngai #Inflation #PakistanNews #Pakistan",
+ "tiktok_title": "Hafta war mehngai 8.78% par aa gayi, 10 hafton mein sab se kam",
+ "publish": {
+  "slot": "2026-12-18T19:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
