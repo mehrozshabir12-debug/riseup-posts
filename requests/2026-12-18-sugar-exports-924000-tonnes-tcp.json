@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-18-sugar-exports-924000-tonnes-tcp",
+ "type": "news",
+ "headline": "The government has allowed cumulative sugar exports of 924,000 tonnes, including 324,000 tonnes by TCP, which may buy an additional 200,000 tonnes from millers at around Rs118 per kg, the Express Tribune reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646097/sugar-exports-raised-to-924000t",
+   "published_at": "2026-12-18T06:56:42+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/4a517be1-23dc-45b3-984b-d6cc77b42e07/164f8eca-7822-4c38-a9b7-d61030dccd4c/Realistic_news_photograph_inside_a_large_sugar_mill_warehous.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmQ5ZGMyZTVjY2IxYmMwMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzY2OTk4OX0.Wh1WGiDovM5GLPPk6WwAKpbLHIrxvFokdQ2c9_oRThE",
+  "head1": "Cheeni Ki Export",
+  "head2_hl": "924,000",
+  "head2": "Ton",
+  "kicker": "TCP 200,000 Ton Aur Khareedega",
+  "desc": "Mills se cheeni taqreeban Rs118 fi kg par li jayegi",
+  "source": "Express Tribune",
+  "date": "18 DEC 2026"
+ },
+ "caption": "Cheeni ki export 924,000 ton tak pohanch gayi! 📌\nExpress Tribune ke mutabiq hukumat ab tak 924,000 metric ton cheeni export karne ki ijazat de chuki hai, jis mein 324,000 ton TCP ki hai. Ab TCP millon se mazeed 200,000 ton cheeni taqreeban Rs118 fi kg par khareed sakegi, jabke market mein cheeni ki ausat qeemat Rs136 fi kg hai.\nKya cheeni ki export se aap ke ghar ka budget mutasir hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Sugar #Cheeni #PakistanEconomy #PakistanNews",
+ "tiktok_title": "Cheeni ki export 924,000 ton tak, TCP mazeed 200,000 ton khareedegi",
+ "publish": {
+  "slot": "2026-12-18T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
