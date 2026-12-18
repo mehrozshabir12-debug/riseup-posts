@@ -1,1 +1,71 @@
-{"slot": "2026-12-18T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T15:45:56+05:00"}
+{
+ "slot": "2026-12-18T16:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T15:45:48+05:00",
+ "run_finished_pkt": "2026-12-18T15:51:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "New Zealand batter Mark Chapman pulled out of the IPL auction and joined Islamabad United as their second direct signing for PSL 12 (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+    "published_at": "2026-12-18T14:19:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-18-chapman-islamabad-united-psl12",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-chapman-islamabad-united-psl12.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "brand-like logo on cricket bat; retried"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474264608,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7841904344625035138",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474264630,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4477289499189266232",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 16 Dec 15:00 - 19 Dec 00:00 all read; slot 16:00 free; RiseUp day 18 Dec: 2 news posts, 2 TikTok before this run",
+  "previous_slot_check": "14:00 feed 474119620 FB/IG/TikTok PUBLISHED; story 474119651 FB/IG PUBLISHED",
+  "news_search": "Dawn PSL story 14:19 PKT chosen (cricket, within 2h)",
+  "verification": "Dawn article read; timestamp 2026-12-18T14:19+05:00; names, dates (PSL 12 18 Mar-2 May 2027, auction 23 Jan) checked; Bairstow was only a rejected candidate on 17 Dec, never posted",
+  "image": "Runway nano-banana-2-lite, 2 images (first retried for bat logo)",
+  "publish": "feed + story scheduled from results payloads; card and story compared with approved 2026-11-13 card: same layout"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi retail milk price up Rs10 to Rs250/litre (Dawn 05:46)",
+   "reason": "notification issued Thursday; older than 8 hours before slot"
+  },
+  {
+   "headline": "Pakistan struggles to export surplus sugar (Arab News)",
+   "reason": "same event as 10:00 sugar-export candidate; low priority"
+  }
+ ],
+ "errors": []
+}
