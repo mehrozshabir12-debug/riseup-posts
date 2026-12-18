@@ -1,1 +1,26 @@
-{"slot": "2026-12-18T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T11:50:19+05:00"}
+{
+ "slot": "2026-12-18T12:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T11:50:19+05:00",
+ "run_finished_pkt": "2026-12-18T11:55:30+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Pakistan's IT exports rose 18% year-on-year to $2.13 billion in July-November FY27; November exports $428 million, up 20% (Khurram Schehzad via Arab News).",
+   "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-says-it-exports-rise-18-percent-to-213-billion-in-first-five-months-of-fy27-3010362", "published_at": "2026-12-18T11:01:42+05:00"}]},
+ "request_id": "2026-12-18-it-exports-18pc-2-13bn-jul-nov",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-it-exports-18pc-2-13bn-jul-nov.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 474013531, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4062106516182159192", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 474013554, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=298647074419655195", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "Slot window 11:00-13:00 empty (12:00 free). Windows 16 Dec 12:00 - 19 Dec 00:00 read OK. RiseUp day 18 Dec: 0 news, 0 TikTok before this post (10:00 slot failed to render).",
+   "previous_slot_check": "Previous slot 10:00 had no post (render failed). Last posts 17 Dec 23:00 were PUBLISHED per 10:00 run.",
+   "news_search": "Searched approved outlets (Dawn, Tribune, Geo, BR, Arab News, APP, The News). Arab News IT exports story at 11:01 PKT chosen (2h window). Not a duplicate of the last 48h (no IT exports post).",
+   "verification": "Arab News meta published 2026-12-18T06:01:42Z = 11:01:42 PKT, Islamabad. Checked: Jul-Nov IT exports $2.13bn up 18% y/y; Nov $428m up 20% y/y; Khurram Schehzad, Adviser to Finance Minister; IT ~46% of services exports.",
+   "image": "Runway nano-banana-2-lite, 1 attempt: modern software office with anonymous workers; no readable text, logos or public figures.",
+   "publish": "Request committed 11:51 PKT; awaiting_publish at 11:54. Feed card and story compared with approved 2026-11-13 Ivanhoe card: same layout. Raw URLs 200. Feed scheduled 12:00 FB+IG+TikTok, Story 12:05 FB+IG."},
+ "skipped_candidates": [{"headline": "Pakistan expects Barrick team within days for Reko Diq security talks", "reason": "duplicate of Reko Diq post 17 Dec"}],
+ "errors": []
+}
