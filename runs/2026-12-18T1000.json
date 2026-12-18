@@ -1,1 +1,63 @@
-{"slot": "2026-12-18T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T09:46:18+05:00"}
+{
+ "slot": "2026-12-18T10:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T09:46:18+05:00",
+ "run_finished_pkt": "2026-12-18T10:02:09+05:00",
+ "test_mode": false,
+ "outcome": "error_render_failed",
+ "story": {
+  "headline": "The government has allowed cumulative sugar exports of 924,000 tonnes, including 324,000 tonnes by TCP, which may buy an additional 200,000 tonnes from millers at around Rs118 per kg (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646097/sugar-exports-raised-to-924000t",
+    "published_at": "2026-12-18T06:56:42+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-18-sugar-exports-924000-tonnes-tcp",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp.jpg",
+ "freshness_window": "4h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 09:00-11:00 empty (10:00 free). Windows 16 Dec 09:00 - 18 Dec 22:00 all read OK. RiseUp day 18 Dec: 0 news, 0 TikTok so far.",
+  "previous_slot_check": "Previous slot 17 Dec 23:00: feed 473257943 FB/IG PUBLISHED; story 473257982 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP, The News. 2h window: only Arab News Barrick/Reko Diq (duplicate of 17 Dec 22:00 Reko Diq post). 4h window: Express Tribune exclusive on sugar exports (06:56 PKT) chosen. Not a duplicate of the last 48h.",
+  "verification": "Tribune meta published 2026-12-18T01:56:42Z = 06:56:42 PKT, byline Shahbaz Rana, Islamabad. Checked: cumulative exports allowed 924,000 metric tonnes incl. 324,000 by TCP; TCP may buy additional 200,000 tonnes from millers; ~Rs118/kg vs average Rs136/kg; ECC decision not officially announced.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: sugar warehouse with plain white sacks, anonymous workers loading a green truck; no text, logos or public figures.",
+  "publish": "Request committed 09:49 PKT. GitHub workflow run 50227502292 rendered card + story and committed them, but finalize returned status failed: 'media URL not reachable' for feed and story raw URLs (raw.githubusercontent CDN lag; both returned 200 at 10:02 PKT). No Metricool payloads were returned, so nothing was scheduled. A new request with a new id could not render and pass URL checks before the T+15 deadline (10:15), so the slot was not posted."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan expects Barrick team within days for Reko Diq security talks (Arab News 08:47)",
+   "reason": "duplicate: Reko Diq delay story posted 17 Dec 22:00"
+  },
+  {
+   "headline": "UBG sweeps FPCCI elections, SM Tanveer president (Tribune 01:53 PKT)",
+   "reason": "older than 8h before T; results first announced Thursday"
+  },
+  {
+   "headline": "Textile exports rise 7.21pc in Jul-Nov FY27 (Dawn/BR 05:19-05:45)",
+   "reason": "PBS data released Thursday 17 Dec; first report older than the print stories"
+  },
+  {
+   "headline": "LSM grows 1.06pc in 4MFY27 (BR 05:19)",
+   "reason": "PBS data released Thursday 17 Dec"
+  },
+  {
+   "headline": "Heavy rain, snowfall forecast in KP and Punjab (Geo 01:47)",
+   "reason": "older than 8h; same PMD event as 17 Dec 19:00 post"
+  }
+ ],
+ "errors": [
+  "results/2026-12-18-sugar-exports-924000-tonnes-tcp.json status failed: media URL not reachable: https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp.jpg; media URL not reachable: https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-sugar-exports-924000-tonnes-tcp-story.jpg"
+ ]
+}
