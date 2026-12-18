@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-18-pakistan-adb-750m-pension-ppp-loans",
+ "type": "news",
+ "headline": "Pakistan and the Asian Development Bank signed two programme loan agreements worth $750 million in Islamabad on Friday: $500 million for public sector pension reform and $250 million for public-private partnerships, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+   "published_at": "2026-12-18T19:13:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/adfe2fa8-d3c1-45fb-a9e8-09d2f7b256a7/d5a31f47-8016-4d57-a4ef-f43384a4662a/Realistic_news_photograph_of_a_formal_government_conference_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmQxN2FlYjZkYzMwODVmZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzY5NTc5OH0.0g27nd50DCmgmyP9sLHx-62QW2p75L7JRzFLCq--QYA",
+  "head1": "Pakistan, ADB Sign",
+  "head2_hl": "$750 Million",
+  "head2": "Loans",
+  "kicker": "For Pension And PPP Reforms",
+  "desc": "Pension programme gets $500 million, PPP programme $250 million.",
+  "source": "Dawn",
+  "date": "18 DEC 2026"
+ },
+ "caption": "Pakistan and ADB sign $750 million loan agreements! 📌\nAccording to Dawn, Pakistan and the Asian Development Bank signed two programme loans in Islamabad on Friday: $500 million to support public sector pension reform, including the move to a defined contribution scheme, and $250 million to promote public-private partnerships. Federal pension spending now exceeds Rs1 trillion a year.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanEconomy #ADB #PakistanNews #Pakistan",
+ "tiktok_title": "Pakistan and ADB sign $750 million loans for pension and PPP reforms",
+ "publish": {
+  "slot": "2026-12-18T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
