@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-18-psx-kse100-weekly-loss-1322-points",
+ "type": "news",
+ "headline": "The PSX benchmark KSE-100 index lost 1,322 points (0.78%) over the week despite gaining 186 points (0.11%) on Friday to close at 169,086, Express Tribune reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
+   "published_at": "2026-12-18T19:31:39+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/93f9db15-c125-49e9-af70-70ec710ab10c/c18b92d3-cf45-423a-a4ed-f25eef569347/Realistic_news_photograph_inside_a_stock_brokerage_office_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2JlNWNkY2Q5YWIzMjFiMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzcyNDg3N30.yrbsRt2urSy1i5z_NMIJRetpbpx6W41uijyTKT0v-0o",
+  "head1": "PSX Loses",
+  "head2_hl": "1,322 Points",
+  "head2": "In A Week",
+  "kicker": "KSE-100 Closes At 169,086",
+  "desc": "Index gained 186 points on Friday but ended the week lower.",
+  "source": "Express Tribune",
+  "date": "18 DEC 2026"
+ },
+ "caption": "PSX ends the week 1,322 points lower! 📌\nAccording to Express Tribune, the KSE-100 index shed 1,322 points (0.78%) this week, even after a 186-point (0.11%) gain on Friday took it to 169,086. Uncertainty around the Strait of Hormuz and oil prices weighed on sentiment, and analysts expect the market to stay range-bound in the near term.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSX #PakistanEconomy #PakistanNews #Pakistan",
+ "tiktok_title": "PSX loses 1,322 points over the week, KSE-100 closes at 169,086",
+ "publish": {
+  "slot": "2026-12-18T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
