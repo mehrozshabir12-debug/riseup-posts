@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-18-gold-down-rs2900-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan fell by Rs2,900 per tola to Rs387,336 on Friday, according to rates of the All-Pakistan Gems and Jewellers Sarafa Association reported by Business Recorder.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454268/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+   "published_at": "2026-12-18T17:06:27+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f7d42e05-e11d-4943-afcf-c68b29cd4b41/41d412bb-20c6-4d5d-b668-c7fd9cc3e85f/Realistic_news_photograph_inside_a_traditional_jewellery_sho.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMGVjZTg5NWIzZTMzNDI0MiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzc0MTQwM30.YCkFk5RbM9Wyc4ENHQ5Ekr9SCcKweNjYYYMNxtHgr78",
+  "head1": "Sone Ki Qeemat",
+  "head2_hl": "Rs2,900",
+  "head2": "Kam",
+  "kicker": "Fi Tola Ab Rs387,336",
+  "desc": "10 gram sona Rs2,486 sasta ho kar Rs332,078 ka.",
+  "source": "Business Recorder",
+  "date": "18 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein Rs2,900 fi tola ki kami! 🪙\nBusiness Recorder ke mutabiq All-Pakistan Gems and Jewellers Sarafa Association ke rates ke hisaab se Friday ko sone ki qeemat Rs2,900 kam ho kar Rs387,336 fi tola ho gayi. 10 gram sona Rs2,486 sasta ho kar Rs332,078 ka ho gaya. International market mein sona $29 kam ho kar $3,648 fi ounce raha, aur chandi Rs61 kam ho kar Rs4,728 fi tola ho gayi.\nKya aap abhi sona khareedenge ya intezar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SonaRate #PakistanNews #Business",
+ "tiktok_title": "Sone ki qeemat Rs2,900 fi tola kam, ab Rs387,336",
+ "publish": {
+  "slot": "2026-12-18T18:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
