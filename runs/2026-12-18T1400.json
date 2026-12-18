@@ -1,1 +1,63 @@
-{"slot": "2026-12-18T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T13:45:50+05:00"}
+{
+ "slot": "2026-12-18T14:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T13:45:50+05:00",
+ "run_finished_pkt": "2026-12-18T13:51:44+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan has started operating its first dedicated IoT LPWAN network, set up by PTA-licensed Dynasys Networks, which plans to expand coverage from 200 to 400 cities in 2027 (PTA via Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454252/pakistan-launches-its-first-iot-lpwan-network",
+    "published_at": "2026-12-18T13:24:30+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-18-pakistan-first-iot-lpwan-network",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-first-iot-lpwan-network.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474119620,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6783298831779805806",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474119651,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=60090735765898201",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 13:00-15:00 empty (14:00 free). Six-hour windows 16 Dec 13:45 - 19 Dec 01:45 all read OK. RiseUp day 18 Dec: 1 news, 1 TikTok before this post.",
+  "previous_slot_check": "Previous slot 12:00: feed 474013531 FB/IG/TikTok PUBLISHED; story 474013554 FB/IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Arab News, Business Recorder. 2h window: Business Recorder IoT LPWAN launch (13:24 PKT) chosen; not a duplicate of last 48h (Metricool, posted_log, celebrity_log).",
+  "verification": "BR meta published 2026-12-18T13:24:30+05:00, BR Web Desk. Checked: first dedicated IoT LPWAN, announced by PTA on Friday; set up by PTA-licensed Dynasys Networks (Private) Limited; uses smart cities, agriculture, utilities, industrial automation; expansion 200 to 400 cities in 2027.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: solar-powered sensor on pole in wheat field, anonymous farmer with phone; no text, logos or public figures.",
+  "publish": "Request committed 13:47; workflow status awaiting_publish 13:50; card and story checked against approved 2026-11-13 card (same layout); feed scheduled 14:00 FB+IG+TikTok, story 14:05 FB+IG; both PENDING on re-read."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Cabinet approves financial assistance policy for terrorism victims (Dawn 11:19)",
+   "reason": "framework approved 12 Dec and notified 14 Dec; not a fresh event"
+  }
+ ],
+ "errors": []
+}
