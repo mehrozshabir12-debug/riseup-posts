@@ -23610,5 +23610,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T16:00:00+05:00",
+  "request_id": "2026-12-18-chapman-islamabad-united-psl12",
+  "layout": "bold",
+  "headline": "New Zealand batter Mark Chapman pulled out of the IPL auction and joined Islamabad United as their second direct signing for PSL 12, which runs from March 18 to May 2, 2027, Dawn reported on Friday.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+    "published_at": "2026-12-18T14:19:00+05:00"
+   }
+  ],
+  "published": "2026-12-18T14:19:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 531637099,
+  "image": "posts/2026-12-18-chapman-islamabad-united-psl12.jpg",
+  "story": "posts/2026-12-18-chapman-islamabad-united-psl12-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

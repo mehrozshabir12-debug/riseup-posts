@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-chapman-islamabad-united-psl12",
+ "revision": 1,
+ "request": "requests/2026-12-18-chapman-islamabad-united-psl12.json",
+ "type": "news",
+ "headline": "New Zealand batter Mark Chapman pulled out of the IPL auction and joined Islamabad United as their second direct signing for PSL 12, which runs from March 18 to May 2, 2027, Dawn reported on Friday.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-18T16:00:00+05:00",
+ "target_slot": "2026-12-18T16:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-chapman-islamabad-united-psl12.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-chapman-islamabad-united-psl12-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-chapman-islamabad-united-psl12.jpg",
+  "story": "posts/2026-12-18-chapman-islamabad-united-psl12-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 531637099,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Mark Chapman ne IPL chhor kar PSL ko chun liya! 🏏\nDawn ke mutabiq New Zealand ke batter Mark Chapman IPL auction se nikal gaye hain aur Islamabad United ne Friday ko unhein PSL 12 ke liye apna doosra direct signing bana liya. Is se pehle United fast bowler Matt Henry aur England ke Jonny Bairstow ko bhi sign kar chuki hai. PSL 12, 18 March se 2 May 2027 tak khela jayega, aur player auction 23 January ko hoga.\nAap ke khayal mein Islamabad United ki yeh team kaisi lag rahi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSL12 #IslamabadUnited #Cricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-chapman-islamabad-united-psl12.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Mark Chapman ne IPL chhor kar PSL chuna, Islamabad United mein shamil",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-chapman-islamabad-united-psl12-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-18T15:50:46+05:00"
+}
