@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-pakistan-adb-750m-pension-ppp-loans",
+ "revision": 1,
+ "request": "requests/2026-12-18-pakistan-adb-750m-pension-ppp-loans.json",
+ "type": "news",
+ "headline": "Pakistan and the Asian Development Bank signed two programme loan agreements worth $750 million in Islamabad on Friday: $500 million for public sector pension reform and $250 million for public-private partnerships, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-18T20:00:00+05:00",
+ "target_slot": "2026-12-18T20:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans.jpg",
+  "story": "posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 20353789,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan and ADB sign $750 million loan agreements! 📌\nAccording to Dawn, Pakistan and the Asian Development Bank signed two programme loans in Islamabad on Friday: $500 million to support public sector pension reform, including the move to a defined contribution scheme, and $250 million to promote public-private partnerships. Federal pension spending now exceeds Rs1 trillion a year.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanEconomy #ADB #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan and ADB sign $750 million loans for pension and PPP reforms",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-18T19:51:29+05:00"
+}

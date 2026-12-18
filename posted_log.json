@@ -23739,5 +23739,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T20:00:00+05:00",
+  "request_id": "2026-12-18-pakistan-adb-750m-pension-ppp-loans",
+  "layout": "bold",
+  "headline": "Pakistan and the Asian Development Bank signed two programme loan agreements worth $750 million in Islamabad on Friday: $500 million for public sector pension reform and $250 million for public-private partnerships, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+    "published_at": "2026-12-18T19:13:00+05:00"
+   }
+  ],
+  "published": "2026-12-18T19:13:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 20353789,
+  "image": "posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans.jpg",
+  "story": "posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
