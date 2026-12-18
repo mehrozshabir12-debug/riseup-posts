@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-18-pakistan-first-iot-lpwan-network",
+ "revision": 1,
+ "request": "requests/2026-12-18-pakistan-first-iot-lpwan-network.json",
+ "type": "news",
+ "headline": "Pakistan has started operating its first dedicated IoT Low Power Wide Area Network (LPWAN), set up by PTA-licensed Dynasys Networks, which plans to expand coverage from 200 to 400 cities in 2027, the PTA announced on Friday, Business Recorder reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-18T14:00:00+05:00",
+ "target_slot": "2026-12-18T14:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-first-iot-lpwan-network.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-first-iot-lpwan-network-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-18-pakistan-first-iot-lpwan-network.jpg",
+  "story": "posts/2026-12-18-pakistan-first-iot-lpwan-network-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 97572744,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan ka pehla IoT network shuru ho gaya! 📡\nBusiness Recorder ke mutabiq PTA ne Friday ko elaan kiya ke mulk ka pehla dedicated IoT Low Power Wide Area Network (LPWAN) kaam shuru kar chuka hai. Yeh network PTA se licensed company Dynasys Networks ne lagaya hai. Is ka istemal smart cities, zarat, utilities aur industrial automation mein hoga, aur company ka mansooba hai ke 2027 mein coverage 200 se barha kar 400 shehron tak le jaye.\nAap ke khayal mein is se kis shobay ko sab se zyada faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Technology #DigitalPakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-first-iot-lpwan-network.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan ka pehla IoT network shuru, 2027 mein 400 shehron tak coverage",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-18T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-first-iot-lpwan-network-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-18T13:50:30+05:00"
+}

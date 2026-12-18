@@ -23567,5 +23567,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T14:00:00+05:00",
+  "request_id": "2026-12-18-pakistan-first-iot-lpwan-network",
+  "layout": "bold",
+  "headline": "Pakistan has started operating its first dedicated IoT Low Power Wide Area Network (LPWAN), set up by PTA-licensed Dynasys Networks, which plans to expand coverage from 200 to 400 cities in 2027, the PTA announced on Friday, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454252/pakistan-launches-its-first-iot-lpwan-network",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454252/pakistan-launches-its-first-iot-lpwan-network",
+    "published_at": "2026-12-18T13:24:30+05:00"
+   }
+  ],
+  "published": "2026-12-18T13:24:30+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 97572744,
+  "image": "posts/2026-12-18-pakistan-first-iot-lpwan-network.jpg",
+  "story": "posts/2026-12-18-pakistan-first-iot-lpwan-network-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
