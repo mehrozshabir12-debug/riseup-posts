@@ -1,1 +1,86 @@
-{"slot": "2026-12-18T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T18:46:00+05:00"}
+{
+ "slot": "2026-12-18T19:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T18:46:00+05:00",
+ "run_finished_pkt": "2026-12-18T18:53:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's short-term inflation (SPI) eased to 8.78% year-on-year in the week ending December 17, 2026, its lowest in 10 weeks, from 9.78% the previous week; the index fell 0.67% week-on-week, a sixth straight weekly decline (PBS data, Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+    "published_at": "2026-12-18T15:31:38+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-18-spi-878pc-week-dec-17",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-spi-878pc-week-dec-17.jpg",
+ "freshness_window": "4h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474515356,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5243380828376447793",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474515397,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1166712015615119238",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: 6h windows 16 Dec 18:00 to 19 Dec 07:00 all succeeded; no non-Story post at 19:00; RiseUp day 18 Dec had 4 news feed posts and 4 TikTok before this run (caps 10 / 8)",
+  "previous_slot_check": "18:00 feed 474428074 FB/IG/TikTok PUBLISHED; story 474428104 FB/IG PUBLISHED",
+  "news_search": "Dawn latest-news, Tribune, Geo, Arab News, Brecorder, APP searched; newest suitable story = PBS SPI (Dawn 15:31 PKT)",
+  "verification": "single approved outlet (Dawn), article timestamp 2026-12-18T15:31:38+05:00; all figures checked against article; last SPI post was 11 Dec (previous week's data), so new development",
+  "image": "Runway nano-banana-2-lite, 1 image, market scene, no text/public figures",
+  "publish": "GitHub render awaiting_publish; card compared with approved 2026-12-18-gold card (same layout); feed 19:00 + story 19:05 scheduled, PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM accepts special assistant Huzaifa Rehman's resignation (Dawn 17:19)",
+   "reason": "political controversy"
+  },
+  {
+   "headline": "KP Assembly to be restored after governor's rule (Dawn 17:24)",
+   "reason": "one-sided political dispute"
+  },
+  {
+   "headline": "Naqvi responds to Indian uproar over PSL (Dawn 17:06)",
+   "reason": "India-Pakistan rivalry angle"
+  },
+  {
+   "headline": "CDF Munir Karachi visit (Dawn 16:08)",
+   "reason": "military PR, not for ordinary people"
+  },
+  {
+   "headline": "Terrorism victims financial assistance policy (Dawn 11:19)",
+   "reason": "outside 8h window; Dawn/Tribune differ on approval date"
+  },
+  {
+   "headline": "Pakistan out of U19 Asia Cup",
+   "reason": "story about minors"
+  },
+  {
+   "headline": "Rain/snow forecast Punjab, KP",
+   "reason": "duplicate of 17 Dec PMD post"
+  }
+ ],
+ "errors": []
+}
