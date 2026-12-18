@@ -1,1 +1,74 @@
-{"slot": "2026-12-18T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-18T19:45:57+05:00"}
+{
+ "slot": "2026-12-18T20:00:00+05:00",
+ "riseup_day": "2026-12-18",
+ "run_started_pkt": "2026-12-18T19:45:57+05:00",
+ "run_finished_pkt": "2026-12-18T19:52:36+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan and the Asian Development Bank signed two programme loan agreements worth $750 million in Islamabad on Friday: $500 million for public sector pension reform and $250 million for public-private partnerships (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+    "published_at": "2026-12-18T19:13:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-18-pakistan-adb-750m-pension-ppp-loans",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-18-pakistan-adb-750m-pension-ppp-loans.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 474602686,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2730485651067783541",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 474602715,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2800812441334075081",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 6h windows 16 Dec 19:00 to 19 Dec 08:00 all succeeded; no non-Story post at 20:00; RiseUp day 18 Dec had 5 news feed posts and 5 TikTok before this run (caps 10 / 8)",
+  "previous_slot_check": "19:00 feed 474515356 FB/IG/TikTok PUBLISHED; story 474515397 FB/IG PUBLISHED",
+  "news_search": "Dawn, Tribune, Geo, Brecorder searched; newest suitable story = Pakistan-ADB $750m loan signing (Dawn 19:13 PKT)",
+  "verification": "single approved outlet (Dawn), article timestamp 2026-12-18T19:13+05:00; all figures checked; ADB PPP loan approval posted 25 Nov (>48h), signing + pension loan is a new development",
+  "image": "Runway nano-banana-2-lite, 1 image, anonymous officials handshake in conference room, no text/public figures",
+  "publish": "GitHub render awaiting_publish; card compared with approved 2026-11-13 ivanhoe card (same layout); feed 20:00 + story 20:05 scheduled, PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi fixes fresh milk retail price at Rs250/litre (Brecorder 14:41)",
+   "reason": "older (6h window); newer qualifying story in 2h window"
+  },
+  {
+   "headline": "Minister says Islamabad to become independent administrative unit (Dawn)",
+   "reason": "political"
+  },
+  {
+   "headline": "PM accepts aide Huzaifa Rehman's resignation (Geo)",
+   "reason": "political controversy"
+  },
+  {
+   "headline": "Pakistan posts $158mn current account deficit in Nov (Brecorder)",
+   "reason": "older than ADB story"
+  }
+ ],
+ "errors": []
+}
