@@ -23860,5 +23860,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T23:00:00+05:00",
+  "request_id": "2026-12-18-pakistan-korea-livestock-fodder-agreements",
+  "layout": "bold",
+  "headline": "Pakistan Agricultural Research Council (PARC) and Korea's KOPIA Pakistan Center signed two technical cooperation agreements for 2027-2029 in Islamabad to improve cattle breeds and fodder production, funded by Korea's Rural Development Administration (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454282/pakistan-korea-sign-two-agreements-to-improve-livestock-breeds-and-fodder-production",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454282/pakistan-korea-sign-two-agreements-to-improve-livestock-breeds-and-fodder-production",
+    "published_at": "2026-12-18T20:40:19+05:00"
+   }
+  ],
+  "published": "2026-12-18T20:40:19+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 820391745,
+  "image": "posts/2026-12-18-pakistan-korea-livestock-fodder-agreements.jpg",
+  "story": "posts/2026-12-18-pakistan-korea-livestock-fodder-agreements-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-18 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
