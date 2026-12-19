@@ -1,1 +1,34 @@
-{"slot": "2026-12-19T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T20:45:55+05:00"}
+{
+ "slot": "2026-12-19T21:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T20:45:55+05:00",
+ "run_finished_pkt": "2026-12-19T20:51:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {"headline": "Pakistan dispatched 100 tonnes of humanitarian relief to the Maldives by special cargo flight for communities hit by Cyclone Kaani (Dawn).",
+   "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani", "published_at": "2026-12-19T17:11:17+05:00"}]},
+ "request_id": "2026-12-19-pakistan-relief-maldives-cyclone",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pakistan-relief-maldives-cyclone.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "task_id": "fbaac752-3270-4af3-a507-dffe4fe67182", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 476009171, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2570240630898408916", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 476009196, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4785068287203297183", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 20:00-22:00: only 20:00 feed + 20:05 story (earlier run) and a 20:47 TikTok-only retry of the 20:00 story (not created by this run); 21:00 free. Six-hour windows 17 Dec 18:00 to 20 Dec 09:00 PKT all read OK. RiseUp day 19 Dec before this post: 6 news feed posts (10:00, 12:00, 14:02, 16:00, 19:00, 20:00), under cap 10.",
+  "previous_slot_check": "20:00 feed 475948532: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 40002 'Auto publish failed. The request parameter type is incorrect.' 20:05 story 475948549: facebook + instagram PUBLISHED. A TikTok retry (476002971, 20:47, PENDING) already exists, so no further retry.",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, The News, APP. 2h/3h windows only had India border firing (violence/India rivalry), Saudi/Houthi and R4 diplomacy (similar to 18 Dec post), fuel scheme end (posted 20:00). 4h window: Dawn Maldives relief 17:11 (chosen).",
+  "verification": "Dawn article read: published 2026-12-19T17:11:17+05:00, modified 17:38:52. 100 tonnes, NDMA with MoFA on PM directives, special cargo flight, send-off at Islamabad International Airport, cyclone struck 11 Dec, first in 150 years.",
+  "image": "Runway nano-banana-2-lite, 1 image: cargo plane loading relief pallets, anonymous workers, no text. Credits 1179 after request.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Text, figures, source and date correct. Template sha256 OK.",
+  "publish": "payloads.feed (FB+IG POST) and payloads.story (FB+IG STORY) scheduled exactly as returned; all PENDING. TikTok skipped by pipeline (daily allowance by 21:00 reached)."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan condemns killing of civilian in Indian firing along Kasur border (Geo/Tribune/Brecorder)", "reason": "Violence and India-Pakistan tension; content rules."},
+  {"headline": "Gold price rises Rs900 per tola (Brecorder 16:35)", "reason": "Older (6h window) than the chosen 4h story."},
+  {"headline": "Punjab extends smart-glasses ban 30 days (Dawn 16:11)", "reason": "Older (6h window)."},
+  {"headline": "PMD warns of heavy rain, snowfall (Tribune)", "reason": "Duplicate of 17 Dec PMD post."}
+ ],
+ "errors": ["Previous slot 20:00 TikTok ERROR 40002: Auto publish failed. The request parameter type is incorrect."]
+}
