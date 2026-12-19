@@ -1,1 +1,55 @@
-{"slot": "2026-12-19T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T17:45:43+05:00"}
+{
+ "slot": "2026-12-19T18:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T17:45:43+05:00",
+ "run_finished_pkt": "2026-12-19T17:52:27+05:00",
+ "test_mode": false,
+ "outcome": "error_rejected",
+ "story": {
+  "headline": "Gold price in Pakistan rose by Rs900 per tola to Rs388,236 on Saturday, according to rates of the All-Pakistan Gems and Jewellers Sarafa Association reported by Business Recorder.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454394/gold-price-rises-rs900-per-tola-in-pakistan",
+    "published_at": "2026-12-19T16:35:54+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-19-gold-up-rs900-tola",
+ "card_url": null,
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396, Asia/Karachi, FB/IG/TikTok connected. Slot window 17:00-19:00 empty. 6-hour windows 17 Dec 17:45 to 20 Dec 05:45 PKT all read OK. RiseUp day 19 Dec: 4 news feed posts (10:00, 12:00, 14:02, 16:00); all TikTok attempts failed (40002).",
+  "previous_slot_check": "16:00 feed 475723398: FB PUBLISHED (https://facebook.com/122185478282855502/posts/122194254860855502), IG PUBLISHED (https://www.instagram.com/p/DhILQkoFCE4/), TikTok ERROR 40002. 16:05 story 475723411 FB/IG PUBLISHED. 15:54 TikTok retry 475721002 (aata) also ERROR 40002. TikTok-only retry of 475723398 was blocked by the session's auto-mode permission check (not sent).",
+  "news_search": "Searched Dawn, Tribune, BR, Arab News, Geo. Candidates in 2h window: BR gold +Rs900/tola 16:35 (chosen), Dawn Maldives aid 17:11. Older: BSF firing (violence), JI provinces (political), Punjab smart-glasses ban.",
+  "verification": "BR article read; published 2026-12-19T16:35:54+05:00. Rs388,236/tola (+Rs900), 10g Rs332,849 (+Rs771), intl $3,657/oz (+$9), silver Rs4,766 (+Rs38).",
+  "image": "Runway nano-banana-2-lite, 1 image (brass balance scale with gold bangles, no text, no faces); credits 1191 after request.",
+  "publish": "Pipeline rejected the request as a duplicate of the 18 Dec gold post (similarity 0.61). Per runbook section 5 the run stopped; nothing scheduled."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan sends 100 tonnes of aid to cyclone-hit Maldives (Dawn 17:11)",
+   "reason": "gold story chosen first; not tried after rejection (runbook: stop after rejected)"
+  },
+  {
+   "headline": "FO condemns BSF firing that killed Pakistani farmer",
+   "reason": "violence and India-Pakistan conflict"
+  },
+  {
+   "headline": "JI's Naeem backs new provinces, Karachi megacity",
+   "reason": "political"
+  }
+ ],
+ "errors": [
+  "results/2026-12-19-gold-up-rs900-tola.json: rejected — duplicate: same story as 'Gold price in Pakistan fell by Rs2,900 per tola to Rs387,336 on Friday, accordin' (posted_log.json, similarity 0.61)",
+  "Previous slot TikTok (475723398) ERROR 40002 'Auto publish failed. The request parameter type is incorrect.'; retry createScheduledPost was blocked by auto mode permission check. Every TikTok post today has failed with 40002 — TikTok connection likely needs checking."
+ ]
+}
