@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-19-lahore-aqi-crosses-400-second-most-polluted",
+ "type": "news",
+ "headline": "Lahore ranked the world's second most polluted major city on Saturday morning in IQAir data, with its AQI reaching 417 between 7am and 8am, in the hazardous category, while Kasur topped Pakistan's ranking at 535 (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400",
+   "published_at": "2026-12-19T10:19:21+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/429fa243-7b83-4778-a10e-a90c22b776e3/5d78e95b-ac6d-425b-864f-a04eb4bd0caf/Realistic_news_photograph_of_a_busy_road_in_Lahore__Pakistan.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDNjNWY0MjJjYmUyMzdiZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzgzMzc2Mn0.uQIdzSlO3rE68XOwPU4hvACMwRVhzO-KoJW7QHeiCKU",
+  "head1": "Lahore Ki Hawa",
+  "head2_hl": "AQI 400",
+  "head2": "Se Upar",
+  "kicker": "Duniya Mein Doosra Number",
+  "desc": "IQAir: Kasur 535 AQI ke saath mulk mein sab se aage.",
+  "source": "Dawn",
+  "date": "19 DEC 2026"
+ },
+ "caption": "Lahore ki hawa phir khatarnak, AQI 400 se upar! 📌\nDawn ke mutabiq IQAir ke data mein Saturday subah Lahore duniya ke bare shehron mein aaludgi ke lihaz se doosre number par raha. Subah 7 se 8 baje ke darmiyan Lahore ka AQI 417 tak pohanch gaya, jo 'hazardous' yaani khatarnak darja hai. Pakistan mein Kasur 535 ke saath sab se aage raha, us ke baad Lahore 418 aur Sahiwal 390.\nKya aap ke shehar mein bhi smog barh gaya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Smog #PakistanNews #Pakistan",
+ "tiktok_title": "Lahore ki hawa phir khatarnak, AQI 400 se upar, duniya mein doosra number",
+ "publish": {
+  "slot": "2026-12-19T12:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
