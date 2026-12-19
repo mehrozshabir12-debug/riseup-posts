@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-19-imf-primary-surplus-target-beaten",
+ "type": "news",
+ "headline": "The IMF's fourth review report shows Pakistan posted a primary surplus of Rs3.326 trillion against a Rs2.830 trillion target, mainly through spending cuts, while the IMF added four new conditions to the $7 billion programme (Express Tribune).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646301/deep-cuts-help-pakistan-beat-imf-target",
+   "published_at": "2026-12-19T06:40:22+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2db47a27-14ba-4bf7-abcd-2086bbba12aa/261c550a-9b4e-4831-8a65-a16813a3fd28/Realistic_news_photograph_of_a_government_finance_office_in_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzRjZmI4MzM3YjM5OTZlOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzgwOTg0M30.YBJWqpnmY0fUpdl74yt3Q6VLNFQFNgCrAg_xlzZCIZk",
+  "head1": "Pakistan Beats",
+  "head2_hl": "IMF Target",
+  "head2": "",
+  "kicker": "Primary Surplus Rs3.326 Trillion",
+  "desc": "Spending cuts helped; IMF adds four new programme conditions.",
+  "source": "Express Tribune",
+  "date": "19 DEC 2026"
+ },
+ "caption": "Pakistan beats the IMF's primary surplus target! 📌\nAccording to Express Tribune, the IMF's fourth review report shows Pakistan posted a primary surplus of Rs3.326 trillion against a target of Rs2.830 trillion, beating it by Rs496 billion, mainly by cutting spending. FBR revenue fell short by over Rs1.1 trillion, and the IMF added four new conditions to the $7 billion programme, including no new tax amnesties without a cost-benefit analysis.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanEconomy #IMF #PakistanNews #Pakistan",
+ "tiktok_title": "Pakistan beats IMF primary surplus target with Rs3.326 trillion",
+ "publish": {
+  "slot": "2026-12-19T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
