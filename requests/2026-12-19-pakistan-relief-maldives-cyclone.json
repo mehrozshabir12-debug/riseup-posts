@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-19-pakistan-relief-maldives-cyclone",
+ "type": "news",
+ "headline": "Pakistan dispatched 100 tonnes of humanitarian relief to the Maldives by special cargo flight for communities hit by Cyclone Kaani, on the Prime Minister's directives, with NDMA coordinating with the Foreign Ministry (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052354/pakistan-dispatches-100-tonnes-of-humanitarian-aid-to-maldives-in-wake-of-cyclone-kaani",
+   "published_at": "2026-12-19T17:11:17+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fbaac752-3270-4af3-a507-dffe4fe67182/40d299f3-e4f3-4008-ae85-fb0de55e9158/Realistic_photo_at_an_airport_cargo_apron_in_the_late_aftern.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzhhZDM5MzliODA1MGQwMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzg1Nzk3N30.cJETT2W_XdcETPTvo-w07LhmgiuLM6-3IdUbjooMrsk",
+  "head1": "Maldives Ke Liye",
+  "head2_hl": "100 Ton",
+  "head2": "Imdad",
+  "kicker": "Cyclone Kaani Ke Baad",
+  "desc": "NDMA ne special cargo flight se imdadi saman bheja.",
+  "source": "Dawn",
+  "date": "19 DEC 2026"
+ },
+ "caption": "Pakistan ne Maldives ke liye 100 ton imdadi saman bhej diya! 🇵🇰\nDawn ke mutabiq Cyclone Kaani se mutasir logon ke liye yeh imdad Wazir-e-Azam ki hidayat par NDMA ne Foreign Office ke sath mil kar special cargo flight se bheji. Islamabad International Airport par is ki rawangi ki taqreeb hui. Maldives mein 11 December ko yeh cyclone aaya tha, jo 150 saal mein pehla cyclone hai.\nAap is qadam ke bare mein kya kehte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Maldives #HumanitarianAid",
+ "tiktok_title": "Pakistan ne Cyclone Kaani ke baad Maldives ko 100 ton imdadi saman bheja",
+ "publish": {
+  "slot": "2026-12-19T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
