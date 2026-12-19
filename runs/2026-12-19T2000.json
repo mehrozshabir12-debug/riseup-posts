@@ -1,1 +1,32 @@
-{"slot": "2026-12-19T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T19:45:40+05:00"}
+{
+ "slot": "2026-12-19T20:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T19:45:40+05:00",
+ "run_finished_pkt": "2026-12-19T19:51:28+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {"headline": "The Prime Minister's fuel relief scheme, launched on September 13, will conclude on December 20 after providing about Rs80 billion in relief to about 20 million families through some 140 million fuel tokens (Dawn).",
+   "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief", "published_at": "2026-12-19T19:02:05+05:00"}]},
+ "request_id": "2026-12-19-pm-fuel-scheme-ends-dec-20",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pm-fuel-scheme-ends-dec-20.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "task_id": "8c80b1a5-ca26-4d59-974d-06f77dd6a881", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 475948532, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5539015198632462344", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 475948549, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7741795686393990272", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 19:00-21:00: only the 19:00 feed + 19:05 story (ours, earlier run); 20:00 free. Six-hour windows 17 Dec 19:45 to 20 Dec 07:45 PKT all read OK. RiseUp day 19 Dec before this post: 5 news feed posts (10:00, 12:00, 14:02, 16:00, 19:00) - under the cap of 10; 0 TikTok published (every TikTok attempt today ERROR 40002).",
+  "previous_slot_check": "19:00 feed 475892406: facebook PUBLISHED (https://facebook.com/122185478282855502/posts/122194271126855502), instagram PUBLISHED (https://www.instagram.com/p/DhIgByulAgE/), tiktok ERROR 40002 'The request parameter type is incorrect'. 19:05 story 475892423: facebook + instagram PUBLISHED. TikTok not retried: same 40002 parameter error on every TikTok post today, a same-data retry would fail again.",
+  "news_search": "Searched Dawn, Tribune, Geo. 2h window (18:00-20:00): Dawn PM fuel scheme ends Dec 20 (19:02, chosen - affects ordinary motorcyclists/rickshaw owners), Geo IMF fuel/cross-subsidy commitment, Geo Atif Aslam album (showbiz, not needed).",
+  "verification": "Dawn article read (Kalbe Ali); published 2026-12-19T19:02:05+05:00, updated 19:04:45. Scheme launched 13 Sep, ends 20 Dec, about Rs80bn relief, about 20 million families, about 140 million fuel tokens, Rs500 weekly for motorcycle/rickshaw/Qingqi, Rs100/litre for vehicles up to 800cc. Not a duplicate of the 17 Dec petrol price cut post (different event).",
+  "image": "Runway nano-banana-2-lite, 1 image: petrol station with motorcycle, rickshaw and small car, anonymous people, no readable text. Credits 1183 after request.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, uppercase headline, yellow box, kicker, desc, source/date, icons). Text and figures correct.",
+  "publish": "payloads.feed and payloads.story scheduled exactly as returned; all providers PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan commits to IMF against fuel, cross-subsidies (Geo)", "reason": "Policy story, less direct for ordinary people than the fuel scheme ending; related IMF benchmark story already posted at 10:00."},
+  {"headline": "Atif Aslam opens up about first album in 18 years (Geo)", "reason": "Showbiz fallback not needed - qualifying news found."}
+ ],
+ "errors": ["Previous slot 19:00 TikTok ERROR 40002: Auto publish failed. The request parameter type is incorrect."]
+}
