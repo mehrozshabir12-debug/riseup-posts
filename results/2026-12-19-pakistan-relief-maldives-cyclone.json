@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-19-pakistan-relief-maldives-cyclone",
+ "revision": 1,
+ "request": "requests/2026-12-19-pakistan-relief-maldives-cyclone.json",
+ "type": "news",
+ "headline": "Pakistan dispatched 100 tonnes of humanitarian relief to the Maldives by special cargo flight for communities hit by Cyclone Kaani, on the Prime Minister's directives, with NDMA coordinating with the Foreign Ministry (Dawn).",
+ "warnings": [
+  "TikTok skipped: 6 TikTok posts on RiseUp day 2026-12-19; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-19T21:00:00+05:00",
+ "target_slot": "2026-12-19T21:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pakistan-relief-maldives-cyclone.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pakistan-relief-maldives-cyclone-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-19-pakistan-relief-maldives-cyclone.jpg",
+  "story": "posts/2026-12-19-pakistan-relief-maldives-cyclone-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 538323633,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T21:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan ne Maldives ke liye 100 ton imdadi saman bhej diya! 🇵🇰\nDawn ke mutabiq Cyclone Kaani se mutasir logon ke liye yeh imdad Wazir-e-Azam ki hidayat par NDMA ne Foreign Office ke sath mil kar special cargo flight se bheji. Islamabad International Airport par is ki rawangi ki taqreeb hui. Maldives mein 11 December ko yeh cyclone aaya tha, jo 150 saal mein pehla cyclone hai.\nAap is qadam ke bare mein kya kehte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Maldives #HumanitarianAid",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pakistan-relief-maldives-cyclone.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T21:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pakistan-relief-maldives-cyclone-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-19T20:50:07+05:00"
+}
