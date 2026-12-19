@@ -24245,5 +24245,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T23:00:00+05:00",
+  "request_id": "2026-12-19-oec-musaned-saudi-domestic-workers",
+  "layout": "bold",
+  "headline": "Pakistan's state-run Overseas Employment Corporation (OEC) has joined Saudi Arabia's Musaned platform as a certified recruitment body for domestic workers such as housemaids and drivers, a senior official announced on Saturday (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-opens-recruitment-channel-for-domestic-workers-seeking-jobs-in-saudi-arabia-3010475",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-opens-recruitment-channel-for-domestic-workers-seeking-jobs-in-saudi-arabia-3010475",
+    "published_at": "2026-12-19T17:22:40+05:00"
+   }
+  ],
+  "published": "2026-12-19T17:22:40+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 684512788,
+  "image": "posts/2026-12-19-oec-musaned-saudi-domestic-workers.jpg",
+  "story": "posts/2026-12-19-oec-musaned-saudi-domestic-workers-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
