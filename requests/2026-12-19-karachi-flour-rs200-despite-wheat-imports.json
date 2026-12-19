@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-19-karachi-flour-rs200-despite-wheat-imports",
+ "type": "news",
+ "headline": "Flour prices in Karachi have stayed unchanged, with fine flour at Rs200 per kg, despite 387,299 tonnes of wheat worth $136 million imported in October-November (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+   "published_at": "2026-12-19T06:51:56+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fc707517-903b-4826-a850-b688574c6585/893c2a43-f99f-4338-829f-7883dc73a361/Realistic_photo_of_a_small_flour_mill_shop__chakki__in_a_Kar.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTI4ZTliOWUyMmY0ZTBhYyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzgxMjc2Nn0.Ww_X_KW04PPPp2v98w0p7lp3l5Q6xF-_jcddaDPaf-k",
+  "head1": "Aata Ab Bhi",
+  "head2_hl": "Rs200",
+  "head2": "Fi Kilo",
+  "kicker": "Karachi Mein Koi Kami Nahi",
+  "desc": "387,299 ton gandum import, phir bhi qeematein wahi.",
+  "source": "Dawn",
+  "date": "19 DEC 2026"
+ },
+ "caption": "Gandum import ke bawajood aata sasta nahi hua! 📌\nDawn ke mutabiq October aur November mein $136 million ki 387,299 ton gandum import ki gayi, lekin Karachi mein aate ki qeematein wahi hain. Fine aata Rs200 aur No 2.5 aata Rs180 fi kilo bik raha hai, jabke chakki ka aata Rs200 se Rs220 fi kilo hai.\nAap ke ilaqe mein aata kitne ka mil raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #AataPrice #PakistanNews #Pakistan",
+ "tiktok_title": "Gandum import ke bawajood Karachi mein aata ab bhi Rs200 fi kilo",
+ "publish": {
+  "slot": "2026-12-19T14:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
