@@ -24074,5 +24074,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T19:00:00+05:00",
+  "request_id": "2026-12-19-sc-psychologists-family-courts",
+  "layout": "bold",
+  "headline": "The Supreme Court decided on Saturday to institutionalise psychosocial support services at family and gender-based violence courts, with the LJCP funding one qualified psychologist in each of Pakistan's 35 administrative divisions from January 1, 2027 (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+    "published_at": "2026-12-19T18:40:58+05:00"
+   }
+  ],
+  "published": "2026-12-19T18:40:58+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 2096177,
+  "image": "posts/2026-12-19-sc-psychologists-family-courts.jpg",
+  "story": "posts/2026-12-19-sc-psychologists-family-courts-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
