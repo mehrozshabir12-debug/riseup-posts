@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-19-gold-up-rs900-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose by Rs900 per tola to Rs388,236 on Saturday, according to rates of the All-Pakistan Gems and Jewellers Sarafa Association reported by Business Recorder.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454394/gold-price-rises-rs900-per-tola-in-pakistan",
+   "published_at": "2026-12-19T16:35:54+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8342d0f0-44dc-497a-b5dc-7ef875c2058d/57327cdd-c063-4b9b-911c-5c176175d616/Realistic_news_photograph__close_up_of_a_traditional_brass_h.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2EwZjNiZDg3YjBlODkwMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzgxNjc5Mn0.GROVJbnGxnMkxKrE-KpSU16d_v2tH1sNJiW54SCkJig",
+  "head1": "Sone Ki Qeemat",
+  "head2_hl": "Rs900",
+  "head2": "Barh Gayi",
+  "kicker": "Fi Tola Ab Rs388,236",
+  "desc": "10 gram sona Rs771 mehnga ho kar Rs332,849 ka.",
+  "source": "Business Recorder",
+  "date": "19 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein phir Rs900 fi tola ka izafa! 🪙\nBusiness Recorder ke mutabiq All-Pakistan Gems and Jewellers Sarafa Association ke rates ke hisaab se Saturday ko sone ki qeemat Rs900 barh kar Rs388,236 fi tola ho gayi. 10 gram sona Rs771 mehnga ho kar Rs332,849 ka ho gaya. International market mein sona $9 barh kar $3,657 fi ounce aur chandi Rs38 barh kar Rs4,766 fi tola ho gayi.\nAap ke khayal mein sone ki qeemat aage barhegi ya kam hogi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SonaRate #PakistanNews #GoldRate",
+ "tiktok_title": "Sone ki qeemat Rs900 fi tola barh gayi, ab Rs388,236",
+ "publish": {
+  "slot": "2026-12-19T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
