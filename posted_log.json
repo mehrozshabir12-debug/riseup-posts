@@ -23988,5 +23988,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T14:00:00+05:00",
+  "request_id": "2026-12-19-karachi-flour-rs200-despite-wheat-imports",
+  "layout": "bold",
+  "headline": "Flour prices in Karachi have stayed unchanged, with fine flour at Rs200 per kg, despite 387,299 tonnes of wheat worth $136 million imported in October-November (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+    "published_at": "2026-12-19T06:51:56+05:00"
+   }
+  ],
+  "published": "2026-12-19T06:51:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 121001536,
+  "image": "posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports.jpg",
+  "story": "posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 14:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-19-karachi-flour-rs200-despite-wheat-imports",
+ "revision": 1,
+ "request": "requests/2026-12-19-karachi-flour-rs200-despite-wheat-imports.json",
+ "type": "news",
+ "headline": "Flour prices in Karachi have stayed unchanged, with fine flour at Rs200 per kg, despite 387,299 tonnes of wheat worth $136 million imported in October-November (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-19T14:02:00+05:00",
+ "target_slot": "2026-12-19T14:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports.jpg",
+  "story": "posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 121001536,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T14:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Gandum import ke bawajood aata sasta nahi hua! 📌\nDawn ke mutabiq October aur November mein $136 million ki 387,299 ton gandum import ki gayi, lekin Karachi mein aate ki qeematein wahi hain. Fine aata Rs200 aur No 2.5 aata Rs180 fi kilo bik raha hai, jabke chakki ka aata Rs200 se Rs220 fi kilo hai.\nAap ke ilaqe mein aata kitne ka mil raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #AataPrice #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Gandum import ke bawajood Karachi mein aata ab bhi Rs200 fi kilo",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T14:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-19T13:56:18+05:00"
+}
