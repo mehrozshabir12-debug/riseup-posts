@@ -1,1 +1,30 @@
-{"slot": "2026-12-19T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T13:46:03+05:00"}
+{
+ "slot": "2026-12-19T14:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T13:46:03+05:00",
+ "run_finished_pkt": "2026-12-19T13:57:12+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Flour prices in Karachi have stayed unchanged, with fine flour at Rs200 per kg, despite 387,299 tonnes of wheat worth $136 million imported in October-November (Dawn).",
+           "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports", "published_at": "2026-12-19T06:51:56+05:00"}]},
+ "freshness_window": "8h",
+ "request_id": "2026-12-19-karachi-flour-rs200-despite-wheat-imports",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-karachi-flour-rs200-despite-wheat-imports.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 475637469, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1126622656659110061", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 475637485, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4244639454478055632", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "Brand 7305396, Asia/Karachi, FB/IG/TikTok connected. Slot window 13:00-15:00 empty. 6-hour windows 17 Dec 13:00 to 20 Dec 01:00 PKT all read OK. RiseUp day 19 Dec before this: 2 news feed posts (10:00, 12:00); TikTok attempts all failed (40002).",
+            "previous_slot_check": "12:00 feed 475554353: FB PUBLISHED (https://facebook.com/122185478282855502/posts/122194237142855502), IG PUBLISHED (https://www.instagram.com/p/DhHvsIOlEvf/), TikTok ERROR 40002. Retry 1: TikTok-only post 475630567 at 13:53 with same image/text/title -> ERROR again 'Auto publish failed. The request parameter type is incorrect. (40002)'. 12:05 story 475554366 FB/IG PUBLISHED.",
+            "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News, APP. Listing pages were cached copies (Dawn 10:47, BR 06:11 PKT) so no newer Pakistan story with a verifiable timestamp was found in 2h-6h windows. Chose Dawn flour story (06:51 PKT, 8h window); no flour/aata post in last 48h on Metricool.",
+            "verification": "Dawn article read; published 2026-12-19T06:51:56+05:00, modified 07:36:44. Checked: 387,299 tonnes, $136m (Oct-Nov, PBS), fine flour Rs200/kg, No 2.5 Rs180/kg, chakki Rs200-220/kg, Karachi.",
+            "image": "Runway nano-banana-2-lite, 1 image (flour chakki shop, anonymous men, no text); credits 1199 after request.",
+            "publish": "Result awaiting_publish (pipeline set 14:02 / story 14:07). Feed and story compared with approved 2026-11-13 Ivanhoe card: same layout, logo, yellow box, kicker, source line, icons. Scheduled exactly as payloads; all PENDING at 13:57."},
+ "skipped_candidates": [
+  {"headline": "Pakistan's freelancers earn $965m in five months (Geo/Dawn/BR)", "reason": "first reported 18 Dec (Geo id older than Dec 18 items), older than 8h"},
+  {"headline": "Pakistan crash out of Under-19 Asia Cup (Tribune)", "reason": "story about minors"},
+  {"headline": "Clean-air gains short-lived as pollution rebounds (Tribune)", "reason": "same smog event as 12:00 post"},
+  {"headline": "Pakistan reaffirms support for Saudi sovereignty at Berlin (Geo/Arab News)", "reason": "same Berlin meetings already posted 18 Dec 22:00; foreign-policy/conflict"}
+ ],
+ "errors": ["Previous slot TikTok (475554353): Auto publish failed. The request parameter type is incorrect. (40002) — retry 475630567 at 13:53 failed with the same error. All TikTok posts today (10:00, 11:53 retry, 12:00, 13:53 retry) failed with 40002; TikTok connection likely needs checking."]
+}
