@@ -23902,5 +23902,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T10:00:00+05:00",
+  "request_id": "2026-12-19-imf-primary-surplus-target-beaten",
+  "layout": "bold",
+  "headline": "The IMF's fourth review report shows Pakistan posted a primary surplus of Rs3.326 trillion against a Rs2.830 trillion target, mainly through spending cuts, while the IMF added four new conditions to the $7 billion programme (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646301/deep-cuts-help-pakistan-beat-imf-target",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646301/deep-cuts-help-pakistan-beat-imf-target",
+    "published_at": "2026-12-19T06:40:22+05:00"
+   }
+  ],
+  "published": "2026-12-19T06:40:22+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 305355060,
+  "image": "posts/2026-12-19-imf-primary-surplus-target-beaten.jpg",
+  "story": "posts/2026-12-19-imf-primary-surplus-target-beaten-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
