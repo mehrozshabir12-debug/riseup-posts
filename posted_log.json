@@ -24031,5 +24031,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T16:00:00+05:00",
+  "request_id": "2026-12-19-chitral-markhor-hunt-52500",
+  "layout": "bold",
+  "headline": "A Spanish hunter, Joan Birbe Foraster, paid $52,500 to hunt a markhor in Chitral Gol National Park, Lower Chitral, with 80% ($42,000) going to the local community (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
+    "published_at": "2026-12-19T13:22:55+05:00"
+   }
+  ],
+  "published": "2026-12-19T13:22:55+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 615789904,
+  "image": "posts/2026-12-19-chitral-markhor-hunt-52500.jpg",
+  "story": "posts/2026-12-19-chitral-markhor-hunt-52500-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
