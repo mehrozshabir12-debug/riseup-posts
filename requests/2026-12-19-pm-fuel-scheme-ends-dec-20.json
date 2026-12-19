@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-19-pm-fuel-scheme-ends-dec-20",
+ "type": "news",
+ "headline": "The Prime Minister's fuel relief scheme, launched on September 13, will conclude on December 20 after providing about Rs80 billion in relief to about 20 million families through some 140 million fuel tokens (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+   "published_at": "2026-12-19T19:02:05+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8c80b1a5-ca26-4d59-974d-06f77dd6a881/41b3ad19-fbce-499f-9886-210102dce97a/Realistic_news_photo_at_a_busy_petrol_station_in_a_Pakistani.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTdhZjQxNGYzZTk1ODZiZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzgxOTA4N30.9KlViEsixE_BjgRar3lDm8FhGoaQ5FzIGn8Nq7ung88",
+  "head1": "PM Fuel Scheme",
+  "head2_hl": "Khatam",
+  "head2": "",
+  "kicker": "20 December Aakhri Din",
+  "desc": "Takreeban Rs80 billion ka relief, 20 million khandanon ko faida.",
+  "source": "Dawn",
+  "date": "19 DEC 2026"
+ },
+ "caption": "PM fuel relief scheme 20 December ko khatam ho jayegi! ⛽\nDawn ke mutabiq 13 September ko shuru hone wali is scheme se takreeban Rs80 billion ka relief diya gaya. Takreeban 20 million khandanon ne lag bhag 140 million fuel tokens istemal kiye. Motorcycle, rickshaw aur Qingqi walon ko har hafte Rs500 aur 800cc tak ki gariyon ko Rs100 fi litre relief mila.\nKya aap ko is scheme se faida hua? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #FuelRelief",
+ "tiktok_title": "PM fuel relief scheme 20 December ko khatam, Rs80 billion ka relief diya gaya",
+ "publish": {
+  "slot": "2026-12-19T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
