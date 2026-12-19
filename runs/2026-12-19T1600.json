@@ -1,1 +1,72 @@
-{"slot": "2026-12-19T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T15:45:41+05:00"}
+{
+ "slot": "2026-12-19T16:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T15:45:41+05:00",
+ "run_finished_pkt": "2026-12-19T15:51:56+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "A Spanish hunter, Joan Birbe Foraster, paid $52,500 to hunt a markhor in Chitral Gol National Park, Lower Chitral, with 80% ($42,000) going to the local community (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
+    "published_at": "2026-12-19T13:22:55+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-19-chitral-markhor-hunt-52500",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-chitral-markhor-hunt-52500.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 475723398,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2187454930395022242",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 475723411,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6540287955551305434",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396, Asia/Karachi, FB/IG/TikTok connected. Slot window 15:00-17:00 empty. 6-hour windows 17 Dec 15:00 to 20 Dec 04:00 PKT all read OK. RiseUp day 19 Dec before this: 3 news feed posts (10:00, 12:00, 14:02); all TikTok attempts failed (40002).",
+  "previous_slot_check": "14:02 feed 475637469: FB PUBLISHED (https://facebook.com/122185478282855502/posts/122194247354855502), IG PUBLISHED (https://www.instagram.com/p/DhH-DF8FMSN/), TikTok ERROR 40002. Retry 1: TikTok-only post 475721002 at 15:54 with same image/text/title (PENDING at 15:51). 14:07 story 475637485 FB/IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, BR, Arab News, The News. Newest candidates: BSF firing killing farmer at Kasur border (skipped: violence/India conflict), Dawn markhor hunt 13:22 PKT (chosen, 3h window). No markhor/Chitral hunt post in last 48h (only Oct 9 permit auction in posted_log).",
+  "verification": "Dawn article (Manzoor Ali) read; published/updated 2026-12-19T13:22:55+05:00. Checked: Joan Birbe Foraster, Spanish, $52,500, Chitral Gol National Park, Lower Chitral, KP, 80% $42,000 community, 20% $10,500 provincial govt, markhor national animal.",
+  "image": "Runway nano-banana-2-lite, 1 image (live markhor on snowy Chitral slope, no people, no text); credits 1195 after request.",
+  "publish": "Result awaiting_publish (feed 16:00 / story 16:05). Feed and story compared with approved 2026-11-13 Ivanhoe card: same layout, logo, yellow box, kicker, source line, icons. Scheduled exactly as payloads; all PENDING at 15:51."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "FO condemns BSF firing that killed Pakistani farmer along Kasur border (Geo/Dawn/Tribune/BR/Arab News)",
+   "reason": "violence and India-Pakistan conflict"
+  },
+  {
+   "headline": "Milk price rises despite cut in fuel rates (Tribune)",
+   "reason": "print story, older than the chosen 13:22 Dawn story"
+  },
+  {
+   "headline": "Pakistan crash out of Under-19 Asia Cup (Tribune)",
+   "reason": "story about minors"
+  }
+ ],
+ "errors": [
+  "Previous slot TikTok (475637469): Auto publish failed. The request parameter type is incorrect. (40002) — retried as 475721002 at 15:54. All TikTok posts today have failed with 40002; TikTok connection likely needs checking."
+ ]
+}
