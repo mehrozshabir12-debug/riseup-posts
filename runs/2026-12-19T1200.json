@@ -1,1 +1,29 @@
-{"slot": "2026-12-19T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T11:46:03+05:00"}
+{
+ "slot": "2026-12-19T12:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "",
+ "run_finished_pkt": "2026-12-19T11:54:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Lahore ranked the world's second most polluted major city on Saturday morning in IQAir data, with its AQI reaching 417 between 7am and 8am (hazardous), while Kasur topped Pakistan's ranking at 535 (Dawn).",
+           "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400", "published_at": "2026-12-19T10:19:21+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-19-lahore-aqi-crosses-400-second-most-polluted",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-lahore-aqi-crosses-400-second-most-polluted.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 475554353, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4645604811428443556", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 475554366, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1682912183424925971", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "Slot window 11:00-13:00 empty (no post at 12:00); 6-hour windows 17 Dec 11:00 to 20 Dec 00:00 PKT all read OK. RiseUp day 19 Dec before this: 1 news feed post, 1 TikTok (failed, retried).",
+            "previous_slot_check": "10:00 feed 475490534: FB PUBLISHED (https://facebook.com/122185478282855502/posts/122194228634855502), IG PUBLISHED (https://www.instagram.com/p/DhHh6GeFFdO/), TikTok ERROR 'Auto publish failed. The request parameter type is incorrect. (40002)'. Retry 1: TikTok-only post 475550456 scheduled 11:53 with same image/text/title, status PENDING at 11:54. 10:05 story 475490543 FB/IG PUBLISHED.",
+            "news_search": "Newest suitable story: Dawn Lahore AQI (10:19 PKT, within 2h of T). No smog/AQI post in the last 48h on Metricool. Petrol unchanged (BR 18 Dec 21:58) is older and follows the 17 Dec petrol post; rain forecast already posted 17 Dec.",
+            "verification": "Dawn article read; article:published_time 2026-12-19T10:19:21+05:00, updated 10:23. Checked: Lahore 2nd most polluted major city (IQAir), AQI 417 at 7-8am (hazardous), Kasur 535, Lahore 418, Sahiwal 390.",
+            "image": "Runway nano-banana-2-lite, 1 image (smoggy street, anonymous masked commuters, no readable text); credits 1203 after request.",
+            "publish": "Result awaiting_publish; feed and story compared with approved 2026-11-13 Ivanhoe card: same layout, logo, yellow box, kicker, source line, icons. Feed (FB+IG+TikTok) + story scheduled exactly as payloads; all PENDING at 11:54."},
+ "skipped_candidates": [
+  {"headline": "Petrol, diesel prices remain unchanged till Dec 21 (Business Recorder 18 Dec 21:58)", "reason": "older than the Dawn story; petrol already covered 17 Dec"},
+  {"headline": "Rain, snowfall forecast across Punjab as new weather system enters (Express Tribune)", "reason": "same event as 17 Dec PMD forecast post"},
+  {"headline": "Pakistan demands action for UN peacekeepers' safety after Israeli strike (Arab News)", "reason": "conflict/violence story; air quality more relevant to ordinary people"}
+ ],
+ "errors": ["Previous slot TikTok: Auto publish failed. The request parameter type is incorrect. (40002) — retried once at 11:53"]
+}
