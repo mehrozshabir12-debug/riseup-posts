@@ -1,1 +1,30 @@
-{"slot": "2026-12-19T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T09:45:49+05:00"}
+{
+ "slot": "2026-12-19T10:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T09:45:49+05:00",
+ "run_finished_pkt": "2026-12-19T09:51:57+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "The IMF's fourth review report shows Pakistan posted a primary surplus of Rs3.326 trillion against a Rs2.830 trillion target, mainly through spending cuts, while the IMF added four new conditions to the $7 billion programme (Express Tribune).",
+           "sources": [{"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2646301/deep-cuts-help-pakistan-beat-imf-target", "published_at": "2026-12-19T06:40:22+05:00"}]},
+ "freshness_window": "4h",
+ "request_id": "2026-12-19-imf-primary-surplus-target-beaten",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-imf-primary-surplus-target-beaten.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {"feed": {"id": 475490534, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9099536249788086378", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 475490543, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1126811580757160634", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "6-hour windows 17 Dec 09:00 to 19 Dec 22:00 PKT all read OK; no post at 10:00; RiseUp day 19 Dec: 0 news feed posts and 0 TikTok before this.",
+            "previous_slot_check": "18 Dec 23:00 feed 474877934 FB/IG PUBLISHED; 23:05 story 474878019 FB/IG PUBLISHED.",
+            "news_search": "No safe non-duplicate story found within 2h/3h of T (Saturday morning; listing pages were stale cached copies). Newest suitable: Express Tribune IMF fourth review story (06:40 PKT, first report of the review released Friday evening). Not a duplicate of the last 48h.",
+            "verification": "Express Tribune article read; published 2026-12-19T01:40:22Z (06:40:22 PKT) from article:published_time; Rs2.830tr target, Rs3.326tr surplus, Rs496bn, FBR Rs1.1tr shortfall, 4 new conditions, $7bn programme checked.",
+            "image": "Runway nano-banana-2-lite, 1 image, no readable text or real faces; credits 1207 after request.",
+            "publish": "Result awaiting_publish; feed and story card compared with approved 2026-11-13 Ivanhoe card (same layout); feed (FB+IG+TikTok) + story scheduled exactly as payloads."},
+ "skipped_candidates": [
+  {"headline": "SBP launches Pakistan Economic Data Matrix (Dawn 06:51)", "reason": "valid, same window; IMF story more important"},
+  {"headline": "Karachi tops Sindh cities in air pollution, Sindh Assembly told (Dawn 06:54)", "reason": "valid, same window; IMF story more important"},
+  {"headline": "Pakistani farmer shot dead by Indian BSF in Kasur", "reason": "violence / border tension"},
+  {"headline": "PTA urges SIM verification by Dec 31 (Business Recorder 18 Dec 17:09)", "reason": "older than 8 hours"}
+ ],
+ "errors": []
+}
