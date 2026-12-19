@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-19-gold-up-rs900-tola",
+ "revision": 1,
+ "request": "requests/2026-12-19-gold-up-rs900-tola.json",
+ "status": "rejected",
+ "errors": [
+  "duplicate: same story as 'Gold price in Pakistan fell by Rs2,900 per tola to Rs387,336 on Friday, accordin' (posted_log.json, similarity 0.61)"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-19T17:51:27+05:00"
+}
