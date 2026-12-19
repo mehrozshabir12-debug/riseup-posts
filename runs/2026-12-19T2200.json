@@ -1,1 +1,81 @@
-{"slot": "2026-12-19T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T21:45:55+05:00"}
+{
+ "slot": "2026-12-19T22:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T21:45:55+05:00",
+ "run_finished_pkt": "2026-12-19T21:54:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "PCB chairman Mohsin Naqvi urged critics in Lahore to show 'sportsman spirit' over overseas players leaving the IPL for the PSL (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-cricket-boss-urges-critics-to-show-sportsman-spirit-amid-ipl-psl-player-row-3010485",
+    "published_at": "2026-12-19T19:19:28+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-19-naqvi-psl-ipl-sportsman-spirit",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "84471d7c-9b43-41b5-8460-c8dab3f00d30",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476072259,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5687583084936842035",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476072269,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6639262305447490718",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 21:00-23:00: only 21:00 feed + 21:05 story (earlier run); 22:00 free. Six-hour windows 17 Dec 18:00 to 20 Dec 12:00 PKT all read OK. RiseUp day 19 Dec before this post: 7 news feed posts (10:00, 12:00, 14:02, 16:00, 19:00, 20:00, 21:00), under cap 10.",
+  "previous_slot_check": "21:00 feed 476009171: facebook PUBLISHED, instagram PUBLISHED (no TikTok). 21:05 story 476009196: facebook + instagram PUBLISHED. No retry needed.",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, APP, The News. 2h window: nothing suitable (Geo items were foreign entertainment). 3h window: Arab News 19:19 Naqvi sportsman-spirit remarks (chosen; Tribune carried same).",
+  "verification": "Arab News article read: published 2026-12-19T19:19:28+05:00, modified 21:29:32+05:00, byline Kashif Imran. Naqvi spoke to reporters in Lahore on Saturday; quotes on sportsman spirit, commercial activity, not appropriate to threaten players; Marsh (Hyderabad Kingsmen) and Livingstone (Karachi Kings) left IPL for PSL.",
+  "image": "Runway nano-banana-2-lite, 1 image: floodlit cricket stadium at dusk, anonymous players far away, no text/logos. Credits 1175 after request.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Text, source and date correct. Template sha256 check OK.",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo) and payloads.story (FB+IG STORY) scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan opens OEC recruitment channel for domestic workers in Saudi Arabia (Arab News 17:22)",
+   "reason": "Older (6h window) than chosen 3h story."
+  },
+  {
+   "headline": "Bilawal says conspiracies afoot to divide Sindh (Dawn)",
+   "reason": "Political statement; content rules."
+  },
+  {
+   "headline": "Pakistan calls for probe into Indian BSF firing that killed farmer (Brecorder)",
+   "reason": "Violence / India-Pakistan tension."
+  },
+  {
+   "headline": "PM fuel scheme to end Dec 20 (Tribune/Geo/Brecorder)",
+   "reason": "Duplicate of 20:00 post."
+  },
+  {
+   "headline": "Milk price Rs250/litre in Karachi (Tribune 10:11)",
+   "reason": "Older than 8 hours."
+  }
+ ],
+ "errors": []
+}
