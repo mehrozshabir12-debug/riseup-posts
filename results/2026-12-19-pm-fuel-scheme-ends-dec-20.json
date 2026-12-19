@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-19-pm-fuel-scheme-ends-dec-20",
+ "revision": 1,
+ "request": "requests/2026-12-19-pm-fuel-scheme-ends-dec-20.json",
+ "type": "news",
+ "headline": "The Prime Minister's fuel relief scheme, launched on September 13, will conclude on December 20 after providing about Rs80 billion in relief to about 20 million families through some 140 million fuel tokens (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-19T20:00:00+05:00",
+ "target_slot": "2026-12-19T20:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pm-fuel-scheme-ends-dec-20.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pm-fuel-scheme-ends-dec-20-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-19-pm-fuel-scheme-ends-dec-20.jpg",
+  "story": "posts/2026-12-19-pm-fuel-scheme-ends-dec-20-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 465138993,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PM fuel relief scheme 20 December ko khatam ho jayegi! ⛽\nDawn ke mutabiq 13 September ko shuru hone wali is scheme se takreeban Rs80 billion ka relief diya gaya. Takreeban 20 million khandanon ne lag bhag 140 million fuel tokens istemal kiye. Motorcycle, rickshaw aur Qingqi walon ko har hafte Rs500 aur 800cc tak ki gariyon ko Rs100 fi litre relief mila.\nKya aap ko is scheme se faida hua? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #FuelRelief",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pm-fuel-scheme-ends-dec-20.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PM fuel relief scheme 20 December ko khatam, Rs80 billion ka relief diya gaya",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-pm-fuel-scheme-ends-dec-20-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-19T19:50:32+05:00"
+}
