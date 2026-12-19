@@ -24202,5 +24202,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "2026-12-19T22:00:00+05:00",
+  "request_id": "2026-12-19-naqvi-psl-ipl-sportsman-spirit",
+  "layout": "bold",
+  "headline": "PCB chairman Mohsin Naqvi urged critics on Saturday in Lahore to show 'sportsman spirit' over overseas players leaving the IPL for the PSL, calling it a commercial activity and saying it is not appropriate to threaten players (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-cricket-boss-urges-critics-to-show-sportsman-spirit-amid-ipl-psl-player-row-3010485",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-cricket-boss-urges-critics-to-show-sportsman-spirit-amid-ipl-psl-player-row-3010485",
+    "published_at": "2026-12-19T19:19:28+05:00"
+   }
+  ],
+  "published": "2026-12-19T19:19:28+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 296490129,
+  "image": "posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit.jpg",
+  "story": "posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-19 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

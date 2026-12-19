@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-19-naqvi-psl-ipl-sportsman-spirit",
+ "revision": 1,
+ "request": "requests/2026-12-19-naqvi-psl-ipl-sportsman-spirit.json",
+ "type": "news",
+ "headline": "PCB chairman Mohsin Naqvi urged critics on Saturday in Lahore to show 'sportsman spirit' over overseas players leaving the IPL for the PSL, calling it a commercial activity and saying it is not appropriate to threaten players (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-19T22:00:00+05:00",
+ "target_slot": "2026-12-19T22:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit.jpg",
+  "story": "posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 296490129,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PCB chairman Mohsin Naqvi ne critics se sportsman spirit dikhane ko kaha! 🏏\nArab News ke mutabiq Saturday ko Lahore mein reporters se baat karte hue Naqvi ne kaha ke IPL chhor kar PSL aane wale overseas players par aitraz nahi hona chahiye, yeh ek commercial activity hai aur players ko dhamkana munasib nahi. Australia ke Mitchell Marsh aur England ke Liam Livingstone IPL chhor kar PSL franchises mein shamil hue hain.\nAap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSL #Cricket #PakistanCricket #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PCB chairman Mohsin Naqvi: PSL aur IPL players ke masle par sportsman spirit dikhayein",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-19T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-naqvi-psl-ipl-sportsman-spirit-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-19T21:53:10+05:00"
+}
