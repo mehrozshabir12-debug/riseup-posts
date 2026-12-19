@@ -1,1 +1,79 @@
-{"slot": "2026-12-19T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-19T18:45:57+05:00"}
+{
+ "slot": "2026-12-19T19:00:00+05:00",
+ "riseup_day": "2026-12-19",
+ "run_started_pkt": "2026-12-19T18:45:49+05:00",
+ "run_finished_pkt": "2026-12-19T18:52:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "The Supreme Court decided on Saturday to institutionalise psychosocial support services at family and gender-based violence courts, with the LJCP funding one qualified psychologist in each of Pakistan's 35 administrative divisions from January 1, 2027 (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
+    "published_at": "2026-12-19T18:40:58+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-19-sc-psychologists-family-courts",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-19-sc-psychologists-family-courts.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "72bdd7ac-b096-432f-a3e4-eb771ae7242f",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 475892406,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9100557908239076831",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 475892423,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1192100617538849086",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 18:00-20:00 empty. Six-hour windows 17 Dec 18:45 to 20 Dec 06:45 PKT all read OK. RiseUp day 19 Dec before this post: 4 news feed posts (10:00, 12:00, 14:02, 16:00); 0 TikTok published (every TikTok attempt today ERROR 40002).",
+  "previous_slot_check": "18:00 slot had no post (previous run error_rejected). Nothing to verify or retry.",
+  "news_search": "Searched Dawn, Tribune, Geo, BR, Arab News, APP/The News. 2h window (17:00-19:00) candidates: Dawn SC psychologists 18:40 (chosen, most relevant to ordinary families), Tribune Russia/Tatarstan delegation 17:32, Dawn Maldives aid 17:11.",
+  "verification": "Dawn article read; published 2026-12-19T18:40:58+05:00 (Nasir Iqbal). CJP Yahya Afridi chaired; LJCP funds one qualified psychologist in each of 35 administrative divisions incl. Islamabad; services from 1 Jan 2027; family and GBV courts.",
+  "image": "Runway nano-banana-2-lite, 1 image: counselling room, two women seen from behind/face covered, no text. Credits 1187 after request.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout (logo, uppercase headline, yellow box, kicker, desc, source/date, icons). Text and figures correct.",
+  "publish": "payloads.feed and payloads.story scheduled exactly as returned; all providers PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan seeks stronger trade ties with Russia, Tatarstan (Tribune 17:32)",
+   "reason": "less relevant to ordinary people than chosen story"
+  },
+  {
+   "headline": "Pakistan sends 100 tonnes of aid to cyclone-hit Maldives (Dawn 17:11)",
+   "reason": "less relevant to ordinary people than chosen story"
+  },
+  {
+   "headline": "Punjab extends smart-glasses ban 30 days (Dawn 16:11)",
+   "reason": "outside 2h window; fresher story available"
+  },
+  {
+   "headline": "FO condemns BSF firing that killed Pakistani farmer in Kasur",
+   "reason": "violence / India-Pakistan conflict"
+  }
+ ],
+ "errors": [
+  "TikTok: every TikTok post today ERROR 40002 'Auto publish failed. The request parameter type is incorrect.' — TikTok connection likely needs checking (not caused by this run)."
+ ]
+}
