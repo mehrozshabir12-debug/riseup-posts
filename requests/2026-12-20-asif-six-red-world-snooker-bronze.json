@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-20-asif-six-red-world-snooker-bronze",
+ "type": "news",
+ "headline": "Three-time world champion Muhammad Asif of Pakistan won bronze at the Six-Red World Snooker Championship in Bangkok on Sunday after losing his semi-final 5-4 to Austria's Florian Nuessle (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646534/asif-claims-world-6-red-bronze",
+   "published_at": "2026-12-20T17:11:25+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/74143eac-a6e8-4037-b607-038b76b54fa4/9ecc050f-16ca-47c7-81fd-d808d664ff27/Realistic_news_photograph_of_an_international_snooker_champi.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWQ5MmVjNDE5ZWE1MWRmMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzkxOTQyNX0._tf81nzWwsSokOFOXQ_CQ9UIQOraIFHo580tp1aRa5I",
+  "head1": "Muhammad Asif Ne",
+  "head2_hl": "Bronze",
+  "head2": "Jeeta",
+  "kicker": "Six-Red World Snooker",
+  "desc": "Semi-final mein Austria ke Florian Nuessle se 5-4 se haare.",
+  "source": "Express Tribune",
+  "date": "20 DEC 2026"
+ },
+ "caption": "Muhammad Asif ne Six-Red World Snooker Championship mein bronze jeet liya! 📌\nExpress Tribune ke mutabiq Bangkok mein 3 baar ke world champion Muhammad Asif Sunday ko semi-final mein Austria ke Florian Nuessle se 5-4 se haar gaye, is liye unhein bronze mila. Ab Asian Six-Red Championship Monday se Bangkok mein shuru hogi.\nKya Asif agle event mein gold jeet sakenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Snooker #MuhammadAsif #PakistanSports #Pakistan",
+ "tiktok_title": "Muhammad Asif ne Six-Red World Snooker Championship mein bronze jeet liya",
+ "publish": {
+  "slot": "2026-12-20T22:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
