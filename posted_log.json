@@ -24640,5 +24640,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T21:00:00+05:00",
+  "request_id": "2026-12-20-national-t20-cup-fata-cheetahs-win",
+  "layout": "bold",
+  "headline": "On day three of the National T20 Cup Silver on Sunday, FATA Cheetahs (174/8) beat Quetta Bears (137) by 37 runs in Rawalpindi, with Fawad Arshad scoring 42 not out and taking 3/29, while Haris Khan's 4/20 helped Peshawar Markhors beat Dera Murad Jamali Ibexes by seven wickets (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646537/fawad-haris-shine-in-national-t20-cup",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646537/fawad-haris-shine-in-national-t20-cup",
+    "published_at": "2026-12-20T19:36:00+05:00"
+   }
+  ],
+  "published": "2026-12-20T19:36:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 381903793,
+  "image": "posts/2026-12-20-national-t20-cup-fata-cheetahs-win.jpg",
+  "story": "posts/2026-12-20-national-t20-cup-fata-cheetahs-win-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
