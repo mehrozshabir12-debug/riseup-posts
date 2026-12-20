@@ -1,1 +1,77 @@
-{"slot": "2026-12-20T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T17:45:45+05:00"}
+{
+ "slot": "2026-12-20T18:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T17:45:45+05:00",
+ "run_finished_pkt": "2026-12-20T17:51:10+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Prime Minister Shehbaz Sharif will visit Oman on December 21-22 for talks with Sultan Haitham bin Tariq and will inaugurate the Pakistan-Oman Business Forum in Muscat, the Foreign Office announced on Sunday (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454499/pm-shehbaz-to-visit-oman-tomorrow-for-talks-with-sultan-haitham",
+    "published_at": "2026-12-20T17:22:52+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-20-pm-shehbaz-oman-visit-dec-21-22",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pm-shehbaz-oman-visit-dec-21-22.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "ef02e256-c06a-4826-9fbc-d3db679a2336",
+   "model": "nano-banana-2-lite",
+   "credits_remaining_before": 1117
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476961367,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-209839012759845779",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476961381,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8875126416025337870",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: 8 windows 2026-12-18T17:45..2026-12-21T05:45 PKT all succeeded. Slot 18:00 free (owner's Marsh reel 476950354 at 18:30, Kohli reel 476936932 at 17:28 PUBLISHED - not touched). News posts this RiseUp day before this run: 4 (cap 10).",
+  "previous_slot_check": "16:00 feed 476854659: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 40002 'Auto publish failed. The request parameter type is incorrect.'; 16:05 story 476854678 FB+IG PUBLISHED. TikTok not retried (same 40002 on every TikTok news post since 19 Dec).",
+  "news_search": "Picked BR 17:22 PKT story (PM Oman visit Dec 21-22). Not a duplicate of last 48h.",
+  "verification": "Single approved outlet (Business Recorder), timestamp published 2026-12-20T17:22:52+05:00 / modified 17:24:04 read from article meta. Names, dates (Dec 21-22), 55th anniversary, Business Forum checked against article.",
+  "image": "Runway nano-banana-2-lite, Muscat Muttrah corniche scene, no text/people identifiable.",
+  "publish": "Workflow result awaiting_publish; TikTok skipped by pipeline (6 TikTok posts today, allowed by 18:00 = 5). Card + story compared with approved 2026-12-20 PIA card: same layout. Feed 18:00 FB+IG POST, Story 18:05 FB+IG."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Rescue 1122 deploys staff at Swat tourist spots amid snowfall (Arab News 17:35)",
+   "reason": "Same rain/snow spell (Dec 20-22) as the 12:00 Murree snowfall post - treated as duplicate event."
+  },
+  {
+   "headline": "Pakistan agrees with IMF to enhance NAB autonomy (Geo 12:32)",
+   "reason": "Older (5.5h) than the chosen 2h story."
+  },
+  {
+   "headline": "Pakistan lodges protest with India over civilian killed near Kasur border",
+   "reason": "Violence / India-Pakistan border tension - avoided per content rules."
+  },
+  {
+   "headline": "PM fuel relief scheme ends",
+   "reason": "Duplicate - posted 19 Dec."
+  }
+ ],
+ "errors": []
+}
