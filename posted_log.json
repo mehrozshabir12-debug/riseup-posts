@@ -24489,5 +24489,30 @@
     "metricool_ids": [
       476936932
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "2026-12-20T19:30:00+05:00",
+    "slug": "2026-12-20-fawad-sarwar-mitchell-marsh-paid-reel",
+    "headline": "Owner reel: Fawad Sarwar says Mitchell Marsh's $8.4m 3-year PSL contract already fully paid ($4m paid, $4.4m escrow) — Aaj Shahzeb Khanzada Ke Saath clip, both cropped into one screen, PSL-style music added — IG Reel + FB video + TikTok",
+    "topic": "Mitchell Marsh $8.4m Hyderabad Kingsmen contract paid in full",
+    "people": [
+      "Fawad Sarwar",
+      "Mitchell Marsh",
+      "Shahzeb Khanzada"
+    ],
+    "reel": true,
+    "tiktok": true,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL",
+      "tiktok": "VIDEO"
+    },
+    "video": "posts/2026-12-20-fawad-sarwar-mitchell-marsh-paid-reel.mp4 (final with music on Runway task 8b3e041c)",
+    "cover": "posts/2026-12-20-fawad-sarwar-mitchell-marsh-paid-reel-cover.jpg",
+    "source": "Geo News; Times of Islamabad; Al Jazeera",
+    "metricool_ids": [
+      476949059
+    ]
   }
 ]
