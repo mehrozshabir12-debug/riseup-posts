@@ -24598,5 +24598,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T20:00:00+05:00",
+  "request_id": "2026-12-20-psx-200bn-potential-gohar-ejaz",
+  "layout": "bold",
+  "headline": "Former caretaker commerce minister Dr Gohar Ejaz said on X on Sunday that Pakistan's stock market, now valued at about $65 billion, has the potential to reach $200 billion, and urged business houses to list on the PSX (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454501/pakistans-stock-market-has-potential-to-hit-200bn-valuation-gohar-ejaz",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454501/pakistans-stock-market-has-potential-to-hit-200bn-valuation-gohar-ejaz",
+    "published_at": "2026-12-20T18:58:54+05:00"
+   }
+  ],
+  "published": "2026-12-20T18:58:54+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 112453416,
+  "image": "posts/2026-12-20-psx-200bn-potential-gohar-ejaz.jpg",
+  "story": "posts/2026-12-20-psx-200bn-potential-gohar-ejaz-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
