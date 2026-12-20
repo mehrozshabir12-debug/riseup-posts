@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-20-murree-tourists-snowfall-forecast",
+ "type": "news",
+ "headline": "Tourists thronged Murree as the Met Office forecast rain and snowfall over the hills until December 22; 12,565 vehicles entered Murree district on Saturday and the administration set up seven tourist facilitation centres with the PDMA (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
+   "published_at": "2026-12-20T04:55:03+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a61417e4-5634-40e3-a9d9-bed542322939/319faca2-3bf3-42f5-a230-85b912f87690/Realistic_news_photo_of_a_busy_hill_station_road_in_the_pine.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDYwM2QzZmFkMjBiYjgzZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzg1OTE5NH0.HDjB6ANZOsLLwGuIsngdlI6VWfEMb0pTvPW8Qc-YDEQ",
+  "head1": "Murree Mein",
+  "head2_hl": "Barfbari",
+  "head2": "Ka Imkan",
+  "kicker": "22 December Tak Barish, Barf",
+  "desc": "Saturday ko 12,565 gariyan Murree district mein dakhil huin.",
+  "source": "Dawn",
+  "date": "20 DEC 2026"
+ },
+ "caption": "Murree mein barfbari ka imkan, sayyahon ka rush! ❄️\nDawn ke mutabiq Met Office ne pahariyon par 22 December tak barish aur barfbari ki peshgoi ki hai. Saturday ko 12,565 gariyan Murree district mein dakhil huin aur shaam tak 7,258 wapas gayin. Deputy Commissioner Agha Zaheer Abbas Shirazi ke mutabiq PDMA ke sath mil kar 7 tourist facilitation centres banaye gaye hain, aur The Mall, Jhika Gali, Kuldana aur Murree Expressway samait kai jagahon par barf hatane wali machinery tayyar rakhi ja rahi hai.\nKya aap is season Murree ja rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Murree #Snowfall #Pakistan",
+ "tiktok_title": "Murree mein barfbari ka imkan, Saturday ko 12,565 gariyan dakhil huin",
+ "publish": {
+  "slot": "2026-12-20T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
