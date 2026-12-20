@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-20-pakistan-waico-ai-summit-shanghai",
+ "type": "news",
+ "headline": "At the first council session of the World Artificial Intelligence Cooperation Organization (WAICO) in Shanghai, PVARA Chairman Bilal bin Saqib called for equitable access to AI resources for developing countries and proposed a WAICO compute-sharing platform, the information ministry said on Sunday (Arab News).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-demands-equitable-access-of-resources-at-ai-summit-in-shanghai-3010558",
+   "published_at": "2026-12-20T16:27:28+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/b70fb40c-0042-4451-a9a8-43eb98e0a30e/3efe76bd-ec05-4fee-87ed-28d4e729d24e/Realistic_news_photograph_of_a_large_modern_international_co.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZTU0YjRjYzMwMTlhZDI0MyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzk0MTMxNX0.qEf3qz9wP1VlJwI0tusMbx_oqmetOA72G6krDk0Ptqc",
+  "head1": "Pakistan Demands Fair",
+  "head2_hl": "AI Access",
+  "head2": "",
+  "kicker": "WAICO Summit In Shanghai",
+  "desc": "Pakistan proposes AI compute-sharing platform for developing countries.",
+  "source": "Arab News",
+  "date": "20 DEC 2026"
+ },
+ "caption": "Pakistan calls for fair access to AI for developing countries! 🇵🇰\nAccording to Arab News, PVARA Chairman Bilal bin Saqib spoke at the first council session of the World Artificial Intelligence Cooperation Organization (WAICO) in Shanghai, where Pakistan is one of 29 founding members. He urged that developing countries should produce AI, not just consume it, proposed a WAICO compute-sharing platform, and offered Pakistan as a pilot country for AI-based climate early warnings.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #ArtificialIntelligence #Technology #PakistanNews #Pakistan",
+ "tiktok_title": "Pakistan calls for fair AI access for developing countries at WAICO summit in Shanghai",
+ "publish": {
+  "slot": "2026-12-20T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
