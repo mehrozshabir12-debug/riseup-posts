@@ -1,1 +1,33 @@
-{"slot": "2026-12-20T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T22:45:47+05:00"}
+{
+ "slot": "2026-12-20T23:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T22:45:47+05:00",
+ "run_finished_pkt": "2026-12-20T22:56:00+05:00",
+ "test_mode": false,
+ "outcome": "skipped_no_fresh_verified_news",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: slot window 22:00-00:00 + 8 six-hour windows 2026-12-18T22:45..2026-12-21T10:45 PKT all succeeded. Slot 23:00 free. News posts this RiseUp day: 9 (10:00,12:00,14:00,16:00,18:00,19:00,20:00,21:00,22:00) of cap 10. Owner PSL reels at 17:28 and 18:30.",
+  "previous_slot_check": "22:00 feed 477221777: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 'Auto publish failed. The request parameter type is incorrect. (40002)'. 22:05 story 477221797 FB+IG PUBLISHED. A TikTok-only retry 477247011 at 22:18 (not created by this run) also failed with 40002. No further retry: every automated TikTok photo post since 19 Dec 10:00 fails with the same 40002 error (systemic, not transient), while owner video reels on TikTok publish fine.",
+  "news_search": "Searched Dawn, Tribune, Geo, BR, Arab News, The News, APP. Nothing published 15:00-23:00 PKT passed all rules (see skipped_candidates). Showbiz fallback: no fresh (<8h) showbiz update from an approved outlet found.",
+  "verification": "n/a",
+  "image": "not generated (no story passed checks)",
+  "publish": "nothing scheduled"
+ },
+ "skipped_candidates": [
+  {"headline": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan (Dawn/Tribune/Arab News/BR)", "reason": "Violence / casualties."},
+  {"headline": "FO lodges protest with India over civilian killing near Kasur (Geo/Dawn/Tribune)", "reason": "Violence / India-Pakistan border tension."},
+  {"headline": "Multan Sultans offer Travis Head record PSL deal (Geo 12:20 PKT, Dawn upd. 14:55 PKT)", "reason": "Older than 8h before T, and offer only per 'Australian media reports', unconfirmed."},
+  {"headline": "Pakistan agrees with IMF to enhance NAB autonomy (Geo 12:32 PKT)", "reason": "Older than 8h before T."},
+  {"headline": "Sindh's healthcare development suffers amid budget cuts (Tribune 19:47 PKT)", "reason": "Feature/analysis; Sindh Medical and Dental Council Act was notified 10 July 2026, not a fresh event."},
+  {"headline": "Sindh/Punjab agree Rs425 per 40kg cane price (BR 02:19 PKT, Dawn)", "reason": "Older than 8h."},
+  {"headline": "PM Oman visit (Arab News) / fuel relief scheme ends (Arab News)", "reason": "Duplicates of 20 Dec 18:00 and 19 Dec 20:00 posts."},
+  {"headline": "Atif Aslam first album in 18 years (Geo)", "reason": "Showbiz fallback: published morning of 20 Dec, older than 8h."}
+ ],
+ "errors": ["TikTok (previous slot 22:00 + retry 22:18): Auto publish failed. The request parameter type is incorrect. (40002)"]
+}
