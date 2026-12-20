@@ -24330,5 +24330,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T12:00:00+05:00",
+  "request_id": "2026-12-20-murree-tourists-snowfall-forecast",
+  "layout": "bold",
+  "headline": "Tourists thronged Murree as the Met Office forecast rain and snowfall over the hills until December 22; 12,565 vehicles entered Murree district on Saturday and the administration set up seven tourist facilitation centres with the PDMA (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
+    "published_at": "2026-12-20T04:55:03+05:00"
+   }
+  ],
+  "published": "2026-12-20T04:55:03+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 321293826,
+  "image": "posts/2026-12-20-murree-tourists-snowfall-forecast.jpg",
+  "story": "posts/2026-12-20-murree-tourists-snowfall-forecast-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
