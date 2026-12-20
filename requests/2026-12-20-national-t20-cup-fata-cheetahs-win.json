@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-20-national-t20-cup-fata-cheetahs-win",
+ "type": "news",
+ "headline": "On day three of the National T20 Cup Silver on Sunday, FATA Cheetahs (174/8) beat Quetta Bears (137) by 37 runs in Rawalpindi, with Fawad Arshad scoring 42 not out and taking 3/29, while Haris Khan's 4/20 helped Peshawar Markhors beat Dera Murad Jamali Ibexes by seven wickets (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646537/fawad-haris-shine-in-national-t20-cup",
+   "published_at": "2026-12-20T19:36:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/123c3ad3-1970-4526-90c1-a39b502dad2f/21adfa84-5480-484a-92d0-3ad6607035a0/Realistic_news_photograph_of_a_domestic_T20_cricket_match_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODZkYjhlYTdmYjA0ZWEzNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzg3NjY0N30.DbTF5Ne3tbJvuGQZrHF8Bd_UdQknG033FSb_SWOngx0",
+  "head1": "FATA Cheetahs Ki",
+  "head2_hl": "37 Runs",
+  "head2": "Se Jeet",
+  "kicker": "National T20 Cup Silver",
+  "desc": "Fawad Arshad ke naabad 42 runs aur 3 wickets.",
+  "source": "Express Tribune",
+  "date": "20 DEC 2026"
+ },
+ "caption": "National T20 Cup mein FATA Cheetahs ki 37 runs se shandar jeet! 🏏\nExpress Tribune ke mutabiq Sunday ko Rawalpindi mein FATA Cheetahs ne 174/8 runs banaye aur Quetta Bears ki poori team 137 par out ho gayi. Mohammad Naeem ne 30 balls par 56 runs banaye, jabke Fawad Arshad ne 23 balls par naabad 42 runs banaye aur 3 wickets bhi liye. Islamabad mein Haris Khan ki 4 wickets ki badaulat Peshawar Markhors ne Dera Murad Jamali Ibexes ko 7 wickets se haraya.\nDomestic cricket mein aap kis team ko support karte hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Cricket #NationalT20Cup #PakistanCricket #Pakistan",
+ "tiktok_title": "National T20 Cup: FATA Cheetahs ne Quetta Bears ko 37 runs se hara diya",
+ "publish": {
+  "slot": "2026-12-20T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
