@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-20-punjab-biometric-act-litigants",
+ "revision": 1,
+ "request": "requests/2026-12-20-punjab-biometric-act-litigants.json",
+ "type": "news",
+ "headline": "Advocate General Punjab Barrister Zafarullah has prepared a draft Punjab Biometric Act, 2026, which would make NADRA biometric verification mandatory for anyone filing a suit, petition, appeal or other proceeding in Punjab courts, to stop impersonation and fraudulent litigation (Express Tribune).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-20T10:00:00+05:00",
+ "target_slot": "2026-12-20T10:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-punjab-biometric-act-litigants.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-punjab-biometric-act-litigants-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-20-punjab-biometric-act-litigants.jpg",
+  "story": "posts/2026-12-20-punjab-biometric-act-litigants-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 281393639,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-20T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Punjab ki adalaton mein case dair karne ke liye biometric tasdeeq lazmi karne ki tayyari! 📌\nExpress Tribune ke mutabiq Advocate General Punjab Barrister Zafarullah ne \"Punjab Biometric Act, 2026\" ka draft tayyar kiya hai, jis par 18 December 2026 ki tareekh hai. Draft ke mutabiq suit, petition, appeal ya koi bhi darkhwast dair karne wale ko original CNIC ke sath NADRA ke biometric centre par fingerprint tasdeeq karwani hogi. Yeh civil, criminal, family, rent aur election samait har qism ke cases par lagu hoga. Maqsad jaali muqadmaat aur kisi aur ke naam par case dair karne ko rokna hai. Yeh abhi sirf draft hai, qanoon nahi bana.\nKya is se jaali muqadmaat ruk sakenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Punjab #Lahore",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-punjab-biometric-act-litigants.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Punjab courts mein case dair karne ke liye biometric tasdeeq lazmi karne ka draft",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-20T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-punjab-biometric-act-litigants-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-20T09:50:45+05:00"
+}

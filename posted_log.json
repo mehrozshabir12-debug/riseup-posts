@@ -24287,5 +24287,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T10:00:00+05:00",
+  "request_id": "2026-12-20-punjab-biometric-act-litigants",
+  "layout": "bold",
+  "headline": "Advocate General Punjab Barrister Zafarullah has prepared a draft Punjab Biometric Act, 2026, which would make NADRA biometric verification mandatory for anyone filing a suit, petition, appeal or other proceeding in Punjab courts, to stop impersonation and fraudulent litigation (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646440/punjab-plans-digital-identity-checks-for-litigants",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646440/punjab-plans-digital-identity-checks-for-litigants",
+    "published_at": "2026-12-20T04:28:11+05:00"
+   }
+  ],
+  "published": "2026-12-20T04:28:11+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 281393639,
+  "image": "posts/2026-12-20-punjab-biometric-act-litigants.jpg",
+  "story": "posts/2026-12-20-punjab-biometric-act-litigants-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
