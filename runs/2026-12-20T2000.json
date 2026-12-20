@@ -1,1 +1,34 @@
-{"slot": "2026-12-20T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T19:45:58+05:00"}
+{
+ "slot": "2026-12-20T20:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T19:45:58+05:00",
+ "run_finished_pkt": "2026-12-20T19:52:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Former caretaker commerce minister Dr Gohar Ejaz said on X on Sunday that Pakistan's stock market, now about $65 billion, could reach $200 billion, and urged business houses to list on the PSX (Business Recorder).",
+   "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40454501/pakistans-stock-market-has-potential-to-hit-200bn-valuation-gohar-ejaz", "published_at": "2026-12-20T18:58:54+05:00"}]},
+ "freshness_window": "2h",
+ "language": "English",
+ "request_id": "2026-12-20-psx-200bn-potential-gohar-ejaz",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-psx-200bn-potential-gohar-ejaz.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "cf587972-95e9-4d8f-bfe1-7cb2e79bf7e7", "model": "nano-banana-2-lite", "credits_remaining_after": 1109}],
+ "metricool": {
+  "feed": {"id": 477085209, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5490215726195193337", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 477085248, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5671616453181391980", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 19:00-21:00 + 10 six-hour windows 2026-12-18T19:45..2026-12-21T07:45 PKT all succeeded. Slot 20:00 free. News posts this RiseUp day before this run: 6 (cap 10).",
+  "previous_slot_check": "19:00 feed 477022420: facebook PUBLISHED, instagram PUBLISHED; 19:05 story 477022447 FB+IG PUBLISHED. No retries needed. (Older TikTok providers show 40002 errors; not part of previous slot.)",
+  "news_search": "2h window (after 18:00 PKT): Business Recorder Gohar Ejaz PSX $200bn (18:58 PKT) was the only suitable new story. Not a duplicate of last 48h (PSX weekly-loss post 18 Dec is a different event).",
+  "verification": "Single approved outlet (Business Recorder), published 2026-12-20T18:58:54+05:00, modified 19:00:56+05:00 from article meta. Checked: Gohar Ejaz former caretaker commerce minister, ~$65bn now, $200bn potential, P/E about 7, call to list on PSX.",
+  "image": "Runway nano-banana-2-lite, generic trading floor, anonymous people from behind, no readable text.",
+  "publish": "Workflow result awaiting_publish; TikTok skipped by pipeline (6 TikTok today, allowed by 20:00 = 6). Card + story compared with approved 2026-12-20 WAICO card: same layout. Feed 20:00 FB+IG POST, Story 20:05 FB+IG; verified in Metricool T-5..T+10."
+ },
+ "skipped_candidates": [
+  {"headline": "Indian U19 women's team refuses trophy from Mohsin Naqvi (Arab News 19:40 PKT)", "reason": "India-Pakistan rivalry / minors - avoided per content rules."},
+  {"headline": "Rescue 1122 deployed at Swat tourist spots amid snowfall (Arab News 17:35 PKT)", "reason": "Outside 2h window (3h); a 2h-window story existed; Murree snowfall already posted at 12:00."},
+  {"headline": "Pakistan lodges protest with India over civilian killed near Kasur border", "reason": "Violence / India-Pakistan border tension."}
+ ],
+ "errors": []
+}
