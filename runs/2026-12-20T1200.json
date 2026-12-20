@@ -1,1 +1,79 @@
-{"slot": "2026-12-20T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T11:45:55+05:00"}
+{
+ "slot": "2026-12-20T12:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T11:45:55+05:00",
+ "run_finished_pkt": "2026-12-20T11:51:36+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "8h",
+ "story": {
+  "headline": "Tourists thronged Murree as the Met Office forecast rain and snowfall over the hills until December 22; 12,565 vehicles entered Murree district on Saturday and seven tourist facilitation centres were set up with the PDMA (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052425/tourists-throng-murree-as-met-office-forecasts-snowfall-today",
+    "published_at": "2026-12-20T04:55:03+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-20-murree-tourists-snowfall-forecast",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-murree-tourists-snowfall-forecast.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "a61417e4-5634-40e3-a9d9-bed542322939",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476690366,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5218003927646319321",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476690378,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1538999492747050232",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 11:00-13:00 empty. Six-hour windows 18 Dec 11:00 to 20 Dec 23:59 PKT all read OK. RiseUp day 20 Dec: 1 news post before this one (cap 10).",
+  "previous_slot_check": "10:00 feed 476629608: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 40002 'Auto publish failed. The request parameter type is incorrect.' 10:05 story 476629618: FB+IG PUBLISHED. TikTok not retried: same 40002 error on every TikTok post and retry since 19 Dec, a same-data retry would fail again (same as earlier runs).",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Arab News, Geo/The News/APP. Nothing new and suitable in 2h-6h windows (fuel scheme end, Maldives aid, IoT, Travis Head already covered or unconfirmed). Dawn Murree story (published 04:55, updated 10:34 PKT) chosen within 8h.",
+  "verification": "Dawn article read: published 2026-12-20T04:55:03+05:00, updated 10:34:14+05:00, by Aamir Yasin. Met Office forecast rain/snow over hills until Dec 22; Saturday 12,565 vehicles entered Murree district, 7,258 exited; DC Agha Zaheer Abbas Shirazi: 7 tourist facilitation centres with PDMA; machinery at The Mall, Jhika Gali, Kuldana, Lari Adda, PC Bhurban, Murree Expressway. Last Murree/snow post was 16-17 Dec (outside 48h), this has new facts.",
+  "image": "Runway nano-banana-2-lite, 1 image: snowy hill-station road, cars from behind, anonymous tourists, yellow snow-clearing machine; no readable text. Credits 1163 after.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Text, source (Dawn) and date (20 DEC 2026) correct.",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo) at 12:00 and payloads.story (FB+IG STORY) at 12:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Govt ends PM fuel relief scheme (Tribune/Arab News/Brecorder)",
+   "reason": "Already posted 19 Dec 20:00."
+  },
+  {
+   "headline": "Pakistan dispatches aid to Maldives (Dawn)",
+   "reason": "Already posted 19 Dec 21:00."
+  },
+  {
+   "headline": "Travis Head record PSL deal (Arab News)",
+   "reason": "'Reports say' story, unconfirmed."
+  },
+  {
+   "headline": "Militants kill civilians in Balochistan (Arab News)",
+   "reason": "Violence."
+  }
+ ],
+ "errors": [
+  "Previous slot TikTok (476629608): Auto publish failed. The request parameter type is incorrect. (40002)"
+ ]
+}
