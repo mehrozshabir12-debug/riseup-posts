@@ -1,1 +1,81 @@
-{"slot": "2026-12-20T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T09:45:50+05:00"}
+{
+ "slot": "2026-12-20T10:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T09:45:50+05:00",
+ "run_finished_pkt": "2026-12-20T09:52:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "6h",
+ "story": {
+  "headline": "Advocate General Punjab has prepared a draft Punjab Biometric Act, 2026 making NADRA biometric verification mandatory for anyone filing cases in Punjab courts (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646440/punjab-plans-digital-identity-checks-for-litigants",
+    "published_at": "2026-12-20T04:28:11+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-20-punjab-biometric-act-litigants",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-punjab-biometric-act-litigants.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "96ee0c5d-1225-4027-bf9e-e997a244c176",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476629608,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2179768386474654782",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476629618,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4443318162024937734",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot 09:00-11:00 empty. Six-hour windows 18 Dec 09:00 to 20 Dec 22:00 PKT all read OK. RiseUp day 20 Dec: 0 news posts before this one (cap 10).",
+  "previous_slot_check": "19 Dec 23:00 feed 476132424: facebook PUBLISHED, instagram PUBLISHED (no TikTok). 23:05 story 476132443: FB+IG PUBLISHED. Nothing to retry.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, Brecorder, Arab News, APP. 2h-4h windows: nothing new and suitable. 6h: Tribune 04:28 Punjab Biometric Act draft (chosen).",
+  "verification": "Express Tribune article read: published 2026-12-19T23:28:11Z = 2026-12-20 04:28 PKT, byline Hasnaat Malik. Draft Punjab Biometric Act, 2026 prepared by Advocate General Punjab Barrister Zafarullah, dated 18 Dec 2026; NADRA biometric verification with original CNIC mandatory for suits, petitions, appeals etc.; civil, criminal, constitutional, commercial, family, rent and election cases; aim to stop impersonation and fraudulent litigation. Still a draft, not law (stated in caption).",
+  "image": "Runway nano-banana-2-lite, 1 image: court registry counter with anonymous man on fingerprint scanner, clerk at computer, case files; no readable text/logos. Credits 1167 after.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg and -story.jpg: same approved layout. Text, source and date correct.",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo) at 10:00 and payloads.story (FB+IG STORY) at 10:05 scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Multan Sultans offer Travis Head record $14.9mn PSL deal (Brecorder 08:35)",
+   "reason": "Unconfirmed 'reportedly' story citing Australian media; no official confirmation."
+  },
+  {
+   "headline": "Food exports surge 23.96pc (Dawn 04:51)",
+   "reason": "PBS Jul-Nov trade data already public by 19 Dec (wheat import figures posted 19 Dec 14:02); event not fresh."
+  },
+  {
+   "headline": "Gas sector circular debt rises to Rs3,631bn (Brecorder 02:19)",
+   "reason": "From IMF report already covered 19 Dec; older and less relevant."
+  },
+  {
+   "headline": "LHC: revised 2001 pension scheme can't apply retrospectively (Dawn 04:54)",
+   "reason": "Narrow ruling for 11 PAF retirees; biometric story affects more people."
+  },
+  {
+   "headline": "Pakistan warns India after Kasur border death (Tribune)",
+   "reason": "Violence / India-Pakistan tension."
+  }
+ ],
+ "errors": []
+}
