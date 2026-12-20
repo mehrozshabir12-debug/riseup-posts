@@ -1,1 +1,81 @@
-{"slot": "2026-12-20T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T13:47:51+05:00"}
+{
+ "slot": "2026-12-20T14:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T13:47:51+05:00",
+ "run_finished_pkt": "2026-12-20T13:56:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Karachi's IBA is developing PIA's privatisation into an academic case study, Privatisation Commission Chairman Muhammad Ali said (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+    "published_at": "2026-12-20T13:33:58+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-20-pia-privatisation-iba-case-study",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pia-privatisation-iba-case-study.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "b7ac6827-23fc-4131-aa72-4b5c540816b4",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476769955,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3764189266852427998",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476769978,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4315489994147214619",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 13:00-15:00 empty. Windows 18 Dec 13:00 to 21 Dec 02:00 PKT all read OK. RiseUp day 20 Dec: 2 news posts before this one (cap 10).",
+  "previous_slot_check": "12:00 feed 476690366: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 40002 'Auto publish failed. The request parameter type is incorrect.'; 12:05 story 476690378 FB+IG PUBLISHED. TikTok not retried (same 40002 on every TikTok post since 19 Dec; same-data retry would fail again).",
+  "news_search": "Dawn/Tribune/Brecorder/Arab News/Geo/APP/The News searched. Dawn PIA case-study story published 13:33 PKT chosen (2h window).",
+  "verification": "Dawn article read: published 2026-12-20T13:33:58+05:00, updated 13:35:04. Muhammad Ali (Privatisation Commission chairman, PM's adviser) said IBA Karachi developing PIA privatisation into academic case study; bid share invested in airline raised from 85pc to 92.5pc; greenshoe option; control transferred to Arif Habib Corporation-led consortium in June. Not covered in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image: plain white airliner without livery at airport apron, anonymous ground crew; no readable text/logos. Credits 1159 after.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Text, source (Dawn) and date (20 DEC 2026) correct.",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo) at 14:00 and payloads.story (FB+IG STORY) at 14:05 scheduled exactly as returned; both confirmed PENDING via getScheduledPosts."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "FO summons Indian diplomat over Pakistani farmer's killing near Kasur (Dawn 12:49)",
+   "reason": "Violence / India-Pakistan tension (consistent with earlier runs)."
+  },
+  {
+   "headline": "Food exports surge 23.96pc (Dawn)",
+   "reason": "Published 04:51 PKT, older than 8h before slot."
+  },
+  {
+   "headline": "First markhor trophy hunt in Lower Kohistan generates Rs3.3m (Dawn 12:12)",
+   "reason": "Too close to the Chitral markhor hunt post of 19 Dec 16:00 (within 48h)."
+  },
+  {
+   "headline": "Third winter spell brings rain, snowfall to K-P / PMD warning (Tribune)",
+   "reason": "Same weather event as the 12:00 Murree snowfall post."
+  },
+  {
+   "headline": "Saturday no longer holiday for schoolchildren (The News)",
+   "reason": "Old article from 2024."
+  }
+ ],
+ "errors": []
+}
