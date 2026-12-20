@@ -24467,7 +24467,7 @@
   },
   {
     "date": "2026-12-20",
-    "slot": "2026-12-20 ~17:30 PKT (post now)",
+    "slot": "2026-12-20T17:28:00+05:00",
     "slug": "2026-12-20-fawad-sarwar-virat-kohli-50-million-reel",
     "headline": "Owner reel: Hyderabad Kingsmen owner Fawad Sarwar's $50m 3-year PSL offer to Virat Kohli (Dunya Dastak with Rehan Tariq; both cropped into one screen) — IG Reel + FB video + TikTok",
     "topic": "Fawad Sarwar $50 million PSL offer to Virat Kohli",
@@ -24485,6 +24485,9 @@
     },
     "video": "posts/2026-12-20-fawad-sarwar-virat-kohli-50-million-reel.mp4",
     "cover": "posts/2026-12-20-fawad-sarwar-virat-kohli-50-million-reel-cover.jpg",
-    "source": "Dunya News Dastak; Tribune India; Hum News"
+    "source": "Dunya News Dastak; Tribune India; Hum News",
+    "metricool_ids": [
+      476936932
+    ]
   }
 ]
