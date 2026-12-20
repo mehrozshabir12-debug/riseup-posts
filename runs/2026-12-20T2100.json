@@ -1,1 +1,39 @@
-{"slot": "2026-12-20T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T20:45:43+05:00"}
+{
+ "slot": "2026-12-20T21:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T20:45:43+05:00",
+ "run_finished_pkt": "2026-12-20T20:54:28+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "On day three of the National T20 Cup Silver on Sunday, FATA Cheetahs (174/8) beat Quetta Bears (137) by 37 runs in Rawalpindi; Fawad Arshad 42* and 3/29; Haris Khan's 4/20 helped Peshawar Markhors beat Dera Murad Jamali Ibexes by seven wickets (Express Tribune).",
+   "sources": [{"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2646537/fawad-haris-shine-in-national-t20-cup", "published_at": "2026-12-20T19:36:00+05:00"}]},
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-20-national-t20-cup-fata-cheetahs-win",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-national-t20-cup-fata-cheetahs-win.jpg",
+ "image_attempts": [
+  {"attempt": 1, "result": "text in photo (brand letters on bat sticker, badge on helmet)", "runway_task": "502f2bb7-4938-44dd-af49-bb2d8acb3127", "model": "nano-banana-2-lite"},
+  {"attempt": 2, "result": "ok", "runway_task": "123c3ad3-1970-4526-90c1-a39b502dad2f", "model": "nano-banana-2-lite", "credits_remaining_after": 1101}
+ ],
+ "metricool": {
+  "feed": {"id": 477155035, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1509157232251518987", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 477155053, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1197938782772936903", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 20:00-22:00 + 10 six-hour windows 2026-12-18T20:45..2026-12-21T08:45 PKT all succeeded. Slot 21:00 free. News posts this RiseUp day before this run: 7 (cap 10).",
+  "previous_slot_check": "20:00 feed 477085209: facebook PUBLISHED, instagram PUBLISHED; 20:05 story 477085248 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "2h window (after 19:00 PKT): Express Tribune National T20 Cup Silver day-3 report (19:36 PKT) was the only suitable new story. No earlier T20 Cup post in last 48h.",
+  "verification": "Single approved outlet (Express Tribune), article:published_time 2026-12-20T14:36:00+00:00 = 19:36 PKT. Checked teams, scores (174/8, 137, 37 runs), Naeem 56 off 30, Fawad Arshad 42* off 23 and 3/29, Haris Khan 4/20, Peshawar won by 7 wickets, venues.",
+  "image": "Runway nano-banana-2-lite; attempt 1 rejected (brand letters on bat); attempt 2 generic stadium scene, plain kits, no readable text.",
+  "publish": "Workflow result awaiting_publish; TikTok skipped by pipeline (6 TikTok today, allowed by 21:00 = 6). Card + story compared with approved 2026-12-20 PSX card: same layout. Feed 21:00 FB+IG POST, Story 21:05 FB+IG; verified in Metricool T-5..T+10."
+ },
+ "skipped_candidates": [
+  {"headline": "Multan Sultans offer Travis Head record $15m PSL deal (Dawn/Reuters 13:54 PKT)", "reason": "Older (8h window) while a 2h story existed; based on unconfirmed media reports."},
+  {"headline": "Pakistan agrees with IMF to enhance NAB autonomy (Geo 12:32 PKT)", "reason": "Older than 8 hours before slot."},
+  {"headline": "Indian cricket team again refuses trophy from Pakistan official (Arab News)", "reason": "India-Pakistan rivalry / minors."},
+  {"headline": "Pakistan summons Indian envoy over Kasur border killing", "reason": "Violence / India-Pakistan border tension."},
+  {"headline": "Fuel relief scheme ends after $289m (Arab News)", "reason": "Duplicate: fuel relief scheme ending posted 19 Dec 20:00."}
+ ],
+ "errors": []
+}
