@@ -24373,5 +24373,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T14:00:00+05:00",
+  "request_id": "2026-12-20-pia-privatisation-iba-case-study",
+  "layout": "bold",
+  "headline": "Karachi's IBA is developing PIA's privatisation into an academic case study, Privatisation Commission Chairman Muhammad Ali said, citing the raised 92.5pc bid-reinvestment share and a greenshoe option as key decisions (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+    "published_at": "2026-12-20T13:33:58+05:00"
+   }
+  ],
+  "published": "2026-12-20T13:33:58+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 870904714,
+  "image": "posts/2026-12-20-pia-privatisation-iba-case-study.jpg",
+  "story": "posts/2026-12-20-pia-privatisation-iba-case-study-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-20-pia-privatisation-iba-case-study",
+ "revision": 1,
+ "request": "requests/2026-12-20-pia-privatisation-iba-case-study.json",
+ "type": "news",
+ "headline": "Karachi's IBA is developing PIA's privatisation into an academic case study, Privatisation Commission Chairman Muhammad Ali said, citing the raised 92.5pc bid-reinvestment share and a greenshoe option as key decisions (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-20T14:00:00+05:00",
+ "target_slot": "2026-12-20T14:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pia-privatisation-iba-case-study.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pia-privatisation-iba-case-study-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-20-pia-privatisation-iba-case-study.jpg",
+  "story": "posts/2026-12-20-pia-privatisation-iba-case-study-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 870904714,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-20T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PIA's privatisation is becoming a business school case study! ✈️\nAccording to Dawn, Privatisation Commission Chairman Muhammad Ali, the PM's adviser on privatisation, said Karachi's IBA is developing PIA's privatisation into an academic case study. He said raising the share of the bid amount to be invested in the airline from 85% to 92.5%, and adding a greenshoe option, encouraged higher bids and more competition. Management control of PIA was transferred to the Arif Habib Corporation-led consortium in June.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PIA #Privatisation #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pia-privatisation-iba-case-study.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PIA privatisation becomes an academic case study at Karachi's IBA",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-20T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pia-privatisation-iba-case-study-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-20T13:53:07+05:00"
+}
