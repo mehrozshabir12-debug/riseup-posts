@@ -1,1 +1,35 @@
-{"slot": "2026-12-20T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T18:45:39+05:00"}
+{
+ "slot": "2026-12-20T19:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T18:45:39+05:00",
+ "run_finished_pkt": "2026-12-20T18:54:26+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "At the first council session of WAICO in Shanghai, PVARA Chairman Bilal bin Saqib called for equitable access to AI resources for developing countries and proposed a WAICO compute-sharing platform (Arab News).",
+   "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-demands-equitable-access-of-resources-at-ai-summit-in-shanghai-3010558", "published_at": "2026-12-20T16:27:28+05:00"}]},
+ "freshness_window": "3h",
+ "language": "English",
+ "request_id": "2026-12-20-pakistan-waico-ai-summit-shanghai",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pakistan-waico-ai-summit-shanghai.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "b70fb40c-0042-4451-a9a8-43eb98e0a30e", "model": "nano-banana-2-lite", "credits_remaining_after": 1113}],
+ "metricool": {
+  "feed": {"id": 477022420, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4070581155146844103", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 477022447, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6346226705708593387", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: slot window 18:00-20:00 + 10 six-hour windows 2026-12-18T18:45..2026-12-21T06:45 PKT all succeeded. Slot 19:00 free. News posts this RiseUp day before this run: 5 (cap 10). Owner reels (Kohli 17:28, Marsh 18:30) not touched.",
+  "previous_slot_check": "18:00 feed 476961367: facebook PUBLISHED, instagram PUBLISHED; 18:05 story 476961381 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "No suitable new story found after 17:00 PKT beyond already-posted items (IoT network, PIA case study, PM Oman, fuel scheme end). Picked Arab News 16:27 PKT WAICO AI summit story (3h window). Not a duplicate of last 48h.",
+  "verification": "Single approved outlet (Arab News), published/modified 2026-12-20T11:27:28Z = 16:27:28 PKT read from article meta. Names (Bilal bin Saqib, PVARA, WAICO), 29 founding members, Shanghai, compute-sharing proposal, climate pilot offer checked against article.",
+  "image": "Runway nano-banana-2-lite, generic AI conference hall, anonymous delegates, no readable text.",
+  "publish": "Workflow result awaiting_publish; TikTok skipped by pipeline (6 TikTok posts today, allowed by 19:00 = 5). Card + story compared with approved 2026-12-20 PM Oman card: same layout. Feed 19:00 FB+IG POST, Story 19:05 FB+IG."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan lodges protest with India over civilian killed near Kasur border", "reason": "Violence / India-Pakistan border tension - avoided per content rules."},
+  {"headline": "Pakistan agrees with IMF to enhance NAB autonomy (Geo)", "reason": "Older than chosen story."},
+  {"headline": "Travis Head 'offered' record PSL deal by Multan Sultans (Geo)", "reason": "Older (~12:00 PKT); two PSL-deal owner reels already today."},
+  {"headline": "Eight injured in cylinder blast at Sanghar biryani shop (BR)", "reason": "Injury/accident story, lower relevance; chose policy/tech story."}
+ ],
+ "errors": []
+}
