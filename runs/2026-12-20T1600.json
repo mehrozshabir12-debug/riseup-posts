@@ -1,1 +1,82 @@
-{"slot": "2026-12-20T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T15:45:41+05:00"}
+{
+ "slot": "2026-12-20T16:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T15:45:41+05:00",
+ "run_finished_pkt": "2026-12-20T15:55:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Pakistan's first Internet of Things (IoT) network is now operational, Federal IT Minister Shaza Fatima Khawaja announced on X on Sunday (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454485/pakistans-first-iot-network-goes-live-minister",
+    "published_at": "2026-12-20T12:56:27+05:00"
+   },
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-rolls-out-first-iot-network-to-modernize-cities-cut-waste-and-improve-utilities-3010550",
+    "published_at": "2026-12-20T14:47:17+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-20-pakistan-first-iot-network-live",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-pakistan-first-iot-network-live.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "task_id": "f3053cec-cd21-4bd4-ae39-7d2f07cca576",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 476854659,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=354481717150565656",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 476854678,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9033458006584703237",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 15:00-17:00 empty. Windows 18 Dec 15:00 to 21 Dec 04:00 PKT all read OK. RiseUp day 20 Dec: 3 news posts before this one (cap 10).",
+  "previous_slot_check": "14:00 feed 476769955: facebook PUBLISHED, instagram PUBLISHED, tiktok ERROR 40002 'Auto publish failed. The request parameter type is incorrect.'; 14:05 story 476769978 FB+IG PUBLISHED. TikTok not retried (same 40002 on every TikTok post since 19 Dec).",
+  "news_search": "Dawn/Tribune/Brecorder/Arab News/Geo/APP/The News searched. IoT network launch (Brecorder 12:56, Arab News 14:47) chosen; first report 12:56 -> 4h window.",
+  "verification": "Brecorder article read: published/updated 2026-12-20T12:56:27+05:00. IT Minister Shaza Fatima Khawaja announced on X on Sunday that Pakistan's first IoT network is operational; uses: streetlights report faults, early water-leak detection, remote meter reading, traffic management, farmers' irrigation timing. Arab News 14:47 confirms (PTA LPWAN). Not covered in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image: city street at dusk, anonymous worker in safety vest with tablet by streetlight pole with sensor box; no readable text/logos. Credits 1155 after.",
+  "card_check": "Feed card and story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Text, source (Business Recorder) and date (20 DEC 2026) correct.",
+  "publish": "payloads.feed (FB+IG POST+TikTok photo) at 16:00 and payloads.story (FB+IG STORY) at 16:05 scheduled exactly as returned; both PENDING in createScheduledPost responses."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "FO summons Indian diplomat over farmer's killing near Kasur",
+   "reason": "Violence / India-Pakistan tension."
+  },
+  {
+   "headline": "Sindh govt cuts cane price to Rs425 per 40kg (Dawn)",
+   "reason": "Published 04:55 PKT, older than 8h before slot."
+  },
+  {
+   "headline": "Travis Head offered record PSL deal by Multan Sultans",
+   "reason": "'Reports say' - unconfirmed."
+  },
+  {
+   "headline": "Rain/snowfall forecast KP, Punjab (PMD)",
+   "reason": "Same weather event as 12:00 Murree post."
+  }
+ ],
+ "errors": []
+}
