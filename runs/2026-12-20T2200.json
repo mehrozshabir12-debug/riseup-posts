@@ -1,1 +1,36 @@
-{"slot": "2026-12-20T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-20T21:45:48+05:00"}
+{
+ "slot": "2026-12-20T22:00:00+05:00",
+ "riseup_day": "2026-12-20",
+ "run_started_pkt": "2026-12-20T21:45:48+05:00",
+ "run_finished_pkt": "2026-12-20T21:52:33+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Three-time world champion Muhammad Asif of Pakistan won bronze at the Six-Red World Snooker Championship in Bangkok on Sunday after losing his semi-final 5-4 to Austria's Florian Nuessle (Express Tribune).",
+   "sources": [{"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2646534/asif-claims-world-6-red-bronze", "published_at": "2026-12-20T17:11:25+05:00"}]},
+ "freshness_window": "6h",
+ "language": "Roman Urdu",
+ "request_id": "2026-12-20-asif-six-red-world-snooker-bronze",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-20-asif-six-red-world-snooker-bronze.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "74143eac-a6e8-4037-b607-038b76b54fa4", "model": "nano-banana-2-lite", "credits_remaining_after": 1097}],
+ "metricool": {
+  "feed": {"id": 477221777, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3032272842104224219", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 477221797, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5410177586376261248", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 21:00-23:00 + 10 six-hour windows 2026-12-18T21:45..2026-12-21T09:45 PKT all succeeded. Slot 22:00 free. News posts this RiseUp day before this run: 8 (cap 10).",
+  "previous_slot_check": "21:00 feed 477155035: facebook PUBLISHED, instagram PUBLISHED; 21:05 story 477155053 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "2h/3h/4h windows: no suitable new Pakistan story found (Iran attack on Pakistanis = violence; Kasur border killing = violence/India tension; Ahsan Iqbal MAP convention = event on 17 Dec). 6h window: Express Tribune Muhammad Asif Six-Red World bronze (17:11 PKT). No snooker post in last 48h.",
+  "verification": "Single approved outlet (Express Tribune), article:published_time 2026-12-20T12:11:25+00:00 = 17:11 PKT. Checked: three-time world champion Muhammad Asif, Six-Red World Snooker Championship (IBSF), Bangkok, semi-final lost 5-4 to Austria's Florian Nuessle, bronze; Asian Six-Red Championship starts Monday in Bangkok.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: anonymous player from behind at snooker table, no readable text or logos.",
+  "publish": "Workflow result awaiting_publish (TikTok included by pipeline). Card + story compared with approved 2026-11-13 Ivanhoe/Mari card: same layout, logo, headline box, kicker, source line and footer icons. Feed 22:00 FB+IG POST+TikTok photo, Story 22:05 FB+IG; verified PENDING in Metricool T-5..T+10."
+ },
+ "skipped_candidates": [
+  {"headline": "Four Pakistanis killed, two injured in attack in Iran's Sistan-Baluchistan (Tribune/Arab News/BR)", "reason": "Violence / casualties."},
+  {"headline": "Pakistan summons Indian envoy over civilian killing near Kasur", "reason": "Violence / India-Pakistan border tension."},
+  {"headline": "Planning minister calls for 'economic long march' (Business Recorder 14:21 PKT)", "reason": "Press release about a 17 Dec event; not fresh, political tone."},
+  {"headline": "Eight injured in cylinder blast at Sanghar biryani shop (BR)", "reason": "Accident/injury story, local; snooker result preferred for ordinary readers."},
+  {"headline": "PM's fuel subsidy scheme concludes today (BR)", "reason": "Duplicate: fuel relief scheme ending posted 19 Dec 20:00."}
+ ],
+ "errors": []
+}
