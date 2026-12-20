@@ -24416,5 +24416,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T16:00:00+05:00",
+  "request_id": "2026-12-20-pakistan-first-iot-network-live",
+  "layout": "bold",
+  "headline": "Pakistan's first Internet of Things (IoT) network is now operational, Federal IT Minister Shaza Fatima Khawaja announced on X on Sunday (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454485/pakistans-first-iot-network-goes-live-minister",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454485/pakistans-first-iot-network-goes-live-minister",
+    "published_at": "2026-12-20T12:56:27+05:00"
+   },
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-rolls-out-first-iot-network-to-modernize-cities-cut-waste-and-improve-utilities-3010550",
+    "published_at": "2026-12-20T14:47:17+05:00"
+   }
+  ],
+  "published": "2026-12-20T12:56:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 909679224,
+  "image": "posts/2026-12-20-pakistan-first-iot-network-live.jpg",
+  "story": "posts/2026-12-20-pakistan-first-iot-network-live-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-20 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
