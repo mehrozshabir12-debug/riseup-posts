@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-20-pakistan-first-iot-network-live",
+ "type": "news",
+ "headline": "Pakistan's first Internet of Things (IoT) network is now operational, Federal IT Minister Shaza Fatima Khawaja announced on X on Sunday (Business Recorder).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454485/pakistans-first-iot-network-goes-live-minister",
+   "published_at": "2026-12-20T12:56:27+05:00"
+  },
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-rolls-out-first-iot-network-to-modernize-cities-cut-waste-and-improve-utilities-3010550",
+   "published_at": "2026-12-20T14:47:17+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f3053cec-cd21-4bd4-ae39-7d2f07cca576/865ece30-e2d9-4c53-be09-10144257e12f/Realistic_news_photograph_of_a_modern_Pakistani_city_street_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzM5YmZkYjVjMzljZTcxMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzg2MDE0OX0.j7Y_bml7mtHFZGSjktTqkSHse4TQgscUtg_MDE0u6dg",
+  "head1": "Pakistan Ka Pehla",
+  "head2_hl": "IoT Network",
+  "head2": "Live",
+  "kicker": "Smart Cities Ki Taraf Qadam",
+  "desc": "Streetlights ki kharabi aur pani ki leakage ka khud pata chalega",
+  "source": "Business Recorder",
+  "date": "20 DEC 2026"
+ },
+ "caption": "Pakistan ka pehla IoT network live ho gaya! 📌\nBusiness Recorder ke mutabiq IT ki wafaqi wazir Shaza Fatima Khawaja ne Sunday ko X par bataya ke mulk ka pehla Internet of Things (IoT) network kaam shuru kar chuka hai. Is se streetlights apni kharabi khud report karengi, pani ki leakage jaldi pakri jayegi, meter reading ke liye ghar aane ki zaroorat nahi rahegi aur traffic behtar chalaya ja sakega. Kisanon ko bhi fasal ko pani dene ka sahi waqt chunne mein madad milegi.\nAap ka kya khayal hai, kya is se shehron ki zindagi behtar hogi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Technology #SmartCity",
+ "tiktok_title": "Pakistan ka pehla IoT network live, smart cities ki taraf qadam",
+ "publish": {
+  "slot": "2026-12-20T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
