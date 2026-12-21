@@ -1,1 +1,76 @@
-{"slot": "2026-12-21T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T17:45:51+05:00"}
+{
+ "slot": "2026-12-21T18:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T17:45:51+05:00",
+ "run_finished_pkt": "2026-12-21T17:53:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Oman is reviewing over 3,000 CVs to hire 100 general practitioners and some specialists from Pakistan; no recruitment yet (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/oman-seeks-to-recruit-pakistani-doctors-amid-islamabad-push-to-expand-skilled-labor-exports-3010647",
+    "published_at": "2026-12-21T16:19:16+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-oman-to-hire-100-pakistani-doctors",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-oman-to-hire-100-pakistani-doctors.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478474475,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3833866611744394797",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478474513,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8143287307641767526",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 17:00-19:00 empty; 6-hour windows 2026-12-19T17:00..2026-12-22T06:00 PKT all succeeded. News posts this RiseUp day before this run: 4 (cap 10); TikTok posts today: 4 (all ERROR 40002).",
+  "previous_slot_check": "No 17:00 slot. Last news slot 16:00 (478293683): FB+IG PUBLISHED, TikTok ERROR 40002 (systemic since 19 Dec, not retried, same as earlier runs). Story 478293703 FB+IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder. Chose Arab News 16:19 PKT Oman doctors recruitment (2h window). Not a duplicate: 20 Dec post was about the PM's Oman visit announcement; this is a separate jobs story.",
+  "verification": "Arab News article opened: published 2026-12-21T11:19:16Z = 16:19 PKT (updated 16:32). Checked: Hafiz Abdul Mannan Baig, community welfare attaché in Muscat; 100 GPs plus specialists; over 3,000 CVs under scrutiny; no recruitment yet; interviews soon, no timeline.",
+  "image": "Runway nano-banana-2-lite, 1 attempt ok (anonymous doctors in hospital corridor, no readable text). Credits ~1069.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, all text correct. Feed 18:00 FB+IG+TikTok, Story 18:05 FB+IG, all PENDING. Roman Urdu caption (jobs story, mix rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "M-10 Karachi-Hyderabad Motorway top priority, says Aleem Khan (Dawn 15:37)",
+   "reason": "older than the newer qualifying story"
+  },
+  {
+   "headline": "Pakistan's first freight train to Russia (Tribune)",
+   "reason": "published 08:55 PKT, outside 8h freshness"
+  },
+  {
+   "headline": "Reko Diq attack briefing / Lakki Marwat pipeline / Bannu curfew",
+   "reason": "security/attack stories, avoided"
+  },
+  {
+   "headline": "PM Shehbaz arrives in Oman",
+   "reason": "Oman visit already posted 20 Dec 18:00"
+  }
+ ],
+ "errors": [
+  "Note: an accidental push created branch 'claude-test-run' (same commit as the run-start log) while debugging a flaky push; deleting it was refused by the proxy. Harmless, can be deleted by the owner."
+ ]
+}
