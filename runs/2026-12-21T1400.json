@@ -1,1 +1,76 @@
-{"slot": "2026-12-21T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T13:46:00+05:00"}
+{
+ "slot": "2026-12-21T14:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T13:46:00+05:00",
+ "run_finished_pkt": "2026-12-21T13:52:53+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Pakistan Women beat West Indies by 46 runs in the third and deciding ODI at Windsor Park, Roseau, to win the series 2-1, their first women's ODI series win in the West Indies; Umm-e-Hani 4-21, player of the match and series (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695902-pakistan-women-clinch-maiden-odi-series-win-in-west-indies",
+    "published_at": "2026-12-21T10:18:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-pakistan-women-odi-series-win-west-indies",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-pakistan-women-odi-series-win-west-indies.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "dbe9c71c-2ab2-4834-b5ed-3a154b85866f"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478126582,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2763783855797548323",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478126612,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5559773404297117873",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 13:00-15:00 empty; 10 six-hour windows 2026-12-19T13:45..2026-12-22T01:45 PKT all succeeded. News posts this RiseUp day before this run: 2 (cap 10); TikTok posts today: 2 (both ERROR 40002).",
+  "previous_slot_check": "No 13:00 slot. Last news slot 12:00 (477996544): FB+IG PUBLISHED, TikTok ERROR 40002 'The request parameter type is incorrect' - systemic TikTok photo error since 19 Dec, not retried (same handling as earlier runs).",
+  "news_search": "Searched Dawn, Tribune, Geo, BR, Arab News, The News/APP. Geo IMF staff report piece (12:59 PKT) was newer but is a reprint of a The News article (first-report time unclear) and dense macro analysis; chose Geo 10:18 PKT women's cricket series win (4h window). Not a duplicate of last 48h.",
+  "verification": "Geo article opened: published 2026-12-21T10:18:29+05:00 (modified 11:04:48). Checked: Pakistan 209, WI 163 all out in 37.4 overs, won by 46 runs, series 2-1, first women's ODI series win in West Indies, Windsor Park Roseau, Umm-e-Hani 4-21 player of match and series. Tribune (12:40 PKT) confirms same figures.",
+  "image": "Runway nano-banana-2-lite, 1 image, ok (no readable text/logos/identifiable people). Credits remaining 1085 after task.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout. Feed 14:00 FB+IG+TikTok, Story 14:05 FB+IG, both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "IMF report: macro figures to worsen in FY27 (Geo 12:59, from The News)",
+   "reason": "Reprint of The News article, first-report time not established; dense analysis."
+  },
+  {
+   "headline": "PM bans gas load-shedding 6am-11pm in Balochistan cold areas (BR/APP)",
+   "reason": "Published 03:12 PKT, older than 8h before slot."
+  },
+  {
+   "headline": "5 killed as van plunges into ravine in Lower Kohistan (Dawn)",
+   "reason": "Casualties/accident."
+  },
+  {
+   "headline": "Four Pakistanis killed in attack in Iran (Geo)",
+   "reason": "Violence."
+  }
+ ],
+ "errors": []
+}
