@@ -1,1 +1,74 @@
-{"slot": "2026-12-21T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T21:46:00+05:00"}
+{
+ "slot": "2026-12-21T22:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T21:46:00+05:00",
+ "run_finished_pkt": "2026-12-21T21:52:40+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "The Senate on Monday adopted a resolution on brain drain citing Bureau of Emigration data that about 1.87 million professionals left Pakistan in three years, recommending a National Talent Retention and Engagement Policy (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+    "published_at": "2026-12-21T20:12:35+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-senate-brain-drain-187m-professionals",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-senate-brain-drain-187m-professionals.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478908249,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1794359738204012544",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478908281,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7843067072538626532",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: blogId 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 21:00-23:00 had only the 21:00 feed + 21:05 story (none at 22:00). 6-hour windows 2026-12-19T21:00..2026-12-22T10:00 PKT all succeeded. News posts this RiseUp day before this run: 8 (cap 10).",
+  "previous_slot_check": "Previous slot 21:00 feed 478801579: FB+IG PUBLISHED (https://www.instagram.com/p/DhN4D-uFD52/). Story 478801603 FB+IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, The News, Arab News, Brecorder, APP. Chose Dawn 20:12 PKT Senate brain-drain resolution (2h window, jobs/emigration story for ordinary people, no duplicate in last 48h on Metricool or logs).",
+  "verification": "Dawn article opened: published 2026-12-21 20:12:35 PKT (updated 20:13:20). Checked: Senate adopted resolution Monday; BE&OE data ~1.87 million professionals left in 3 years; 727,381 departures in 2024 and 762,499 in 2025; 2026 through October 3,605 engineers, 2,093 doctors, 1,725 teachers, 1,640 nurses; recommends National Talent Retention and Engagement Policy.",
+  "image": "Runway nano-banana-2-lite, 1 attempt ok (anonymous travellers from behind with suitcases, doctor's coat and drawings in an airport hall, plane outside; no readable text). Credits after 1057.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, all text correct. Feed 22:00 FB+IG+TikTok, Story 22:05 FB+IG, all PENDING. Roman Urdu caption (jobs/daily-life story, mix rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan proposes direct Karachi-Male shipping route, $200m trade target (Arab News 18:04)",
+   "reason": "4h window; brain-drain story fresher (2h) and more relevant to ordinary people"
+  },
+  {
+   "headline": "Gold per tola drops Rs700 to Rs387,536 (Brecorder 16:05, upd 19:32)",
+   "reason": "small daily move; fresher story available"
+  },
+  {
+   "headline": "Multan Sultans retain Sahibzada Farhan for PSL 12 (Brecorder 16:45)",
+   "reason": "6h window; fresher story available"
+  },
+  {
+   "headline": "DG ISPR / FS briefing on Reko Diq attack",
+   "reason": "security/violence"
+  }
+ ],
+ "errors": []
+}
