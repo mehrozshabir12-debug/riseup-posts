@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-21-govt-austerity-extended-march-2027",
+ "type": "news",
+ "headline": "The federal government extended its austerity and fuel conservation measures, including a 50% fuel cut for government vehicles and a ban on foreign official visits, until March 16, 2027, a cabinet division notification said on Monday (Geo News).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027",
+   "published_at": "2026-12-21T17:36:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/60479f38-7151-4d38-a4a9-64acec04dba3/b977fff4-3abc-400c-937e-7bfeb3d7a73a/Realistic_news_photograph_of_a_row_of_parked_white_governmen.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMmY3MGRhMzFhNzk2NjZjNSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzk5MjI0MX0.1LmWLywFix-TPbKLMpbT7AIIg0-r7cHr4Yg3u3LSHIU",
+  "head1": "Austerity Extended Till",
+  "head2_hl": "16 March",
+  "head2": "2027",
+  "kicker": "Govt Vehicles Fuel Cut 50%",
+  "desc": "Foreign official visits stay banned, says cabinet division.",
+  "source": "Geo News",
+  "date": "21 DEC 2026"
+ },
+ "caption": "Government austerity measures extended till March 2027! 📌\nAccording to Geo News, the federal government has extended its austerity and fuel conservation measures until March 16, 2027, under a cabinet division notification issued on Monday. Fuel allocation for administrative and non-operational government vehicles stays cut by 50%, and foreign official visits remain completely banned. The extension applies from December 17, 2026. Operational vehicles of the armed forces, civil armed forces, law enforcement agencies, essential services and the FBR are exempt.\nWill these steps really save money? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Austerity #BreakingNews",
+ "tiktok_title": "Govt extends austerity measures till March 16, 2027: 50% fuel cut for govt vehicles",
+ "publish": {
+  "slot": "2026-12-21T19:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
