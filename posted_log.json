@@ -25067,5 +25067,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T22:00:00+05:00",
+  "request_id": "2026-12-21-senate-brain-drain-187m-professionals",
+  "layout": "bold",
+  "headline": "The Senate on Monday adopted a resolution on brain drain citing Bureau of Emigration data that about 1.87 million professionals left Pakistan in three years, recommending a National Talent Retention and Engagement Policy (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+    "published_at": "2026-12-21T20:12:35+05:00"
+   }
+  ],
+  "published": "2026-12-21T20:12:35+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 784372495,
+  "image": "posts/2026-12-21-senate-brain-drain-187m-professionals.jpg",
+  "story": "posts/2026-12-21-senate-brain-drain-187m-professionals-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
