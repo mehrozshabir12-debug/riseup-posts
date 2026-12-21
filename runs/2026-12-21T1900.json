@@ -1,1 +1,69 @@
-{"slot": "2026-12-21T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T18:45:56+05:00"}
+{
+ "slot": "2026-12-21T19:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T18:45:56+05:00",
+ "run_finished_pkt": "2026-12-21T18:53:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Federal government extends austerity and fuel conservation measures (50% fuel cut for govt vehicles, ban on foreign official visits) until March 16, 2027 (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027",
+    "published_at": "2026-12-21T17:36:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-govt-austerity-extended-march-2027",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-govt-austerity-extended-march-2027.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478575529,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7374475372513965536",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478575571,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3018225331425097371",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: blogId 7305396 Asia/Karachi. Slot window 18:00-20:00 had only the 18:00 post (no post at 19:00). 6-hour windows 2026-12-19T18:00..2026-12-22T07:00 PKT all succeeded. News posts this RiseUp day before this run: 5 (cap 10). TikTok attempts today: 5 (all ERROR 40002).",
+  "previous_slot_check": "Previous slot 18:00 feed 478474475: FB+IG PUBLISHED, TikTok ERROR 40002 (systemic since 19 Dec, not retried, same as earlier runs). Story 478474513 FB+IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder. Chose Geo 17:36 PKT austerity extension (2h window, important national decision). Not a duplicate of the last 48 h.",
+  "verification": "Geo article opened: published 2026-12-21T17:36:00+05:00 (modified 17:37:52). Checked: cabinet division notification Monday; extended until March 16, 2027; 50% fuel cut for admin/non-operational govt vehicles; complete ban on foreign official visits; retrospective from Dec 17, 2026; exemptions armed forces, civil armed forces, LEAs, essential services, FBR operational vehicles.",
+  "image": "Runway nano-banana-2-lite, 1 attempt ok (white govt sedans parked at an official building, fuel dispenser, anonymous man from behind; no readable text). Credits before ~1069.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, all text correct. Pipeline skipped TikTok (pacing: 5 allowed by 19:00). Feed 19:00 FB+IG, Story 19:05 FB+IG, all PENDING. English caption (policy story, mix rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan proposes direct Karachi-Male shipping route in $200m trade push (Arab News 18:04)",
+   "reason": "austerity decision more relevant for ordinary readers in same 2h window"
+  },
+  {
+   "headline": "DG ISPR / FO briefing on Reko Diq attack",
+   "reason": "security/political, sensitive"
+  },
+  {
+   "headline": "Pakistan summons Indian envoy over civilian's killing near Kasur",
+   "reason": "India-Pakistan rivalry/violence, sensitive"
+  }
+ ],
+ "errors": []
+}
