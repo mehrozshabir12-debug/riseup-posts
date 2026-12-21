@@ -1,1 +1,74 @@
-{"slot": "2026-12-21T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T19:46:04+05:00"}
+{
+ "slot": "2026-12-21T20:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T19:46:04+05:00",
+ "run_finished_pkt": "2026-12-21T19:51:41+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Prime Minister Shehbaz Sharif on Monday directed authorities to keep gas supply uninterrupted from 6am to 11pm in Balochistan's cold areas, after CM Sarfraz Bugti raised gas shortages in Quetta and other cold regions (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646685/pm-shehbaz-directs-authorities-to-end-daytime-gas-load-shedding-in-balochistans-cold-areas",
+    "published_at": "2026-12-21T19:21:19+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-balochistan-cold-areas-gas-6am-11pm",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-balochistan-cold-areas-gas-6am-11pm.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478683004,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2815737588539147398",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478683051,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4440166872112675972",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: blogId 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 19:00-21:00 had only the 19:00 feed + 19:05 story (none at 20:00). 6-hour windows 2026-12-19T19:00..2026-12-22T08:00 PKT all succeeded. News posts this RiseUp day before this run: 6 (cap 10).",
+  "previous_slot_check": "Previous slot 19:00 feed 478575529 FB+IG PUBLISHED; story 478575571 FB+IG PUBLISHED. Nothing to retry.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, Business Recorder. Chose Express Tribune 19:21 PKT gas directive for Balochistan cold areas (2h window, daily-life story). Not a duplicate of the last 48 h.",
+  "verification": "Tribune article opened: meta published 2026-12-21T14:21:19Z = 19:21 PKT. Checked: PM directive Monday, uninterrupted gas 6am-11pm in Balochistan cold areas; CM Sarfraz Bugti called PM on Sunday about shortages in Quetta and other cold regions; SSGC schedule announced Nov 4 gave domestic consumers 8 hours/day.",
+  "image": "Runway nano-banana-2-lite, 1 attempt ok (woman in shawl from behind warming hands at gas stove with kettle, snowy mountain village through window; no readable text). Credits after ~1065.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, all text correct. Pipeline included TikTok. Feed 20:00 FB+IG+TikTok, Story 20:05 FB+IG, all PENDING. Roman Urdu caption (daily-life story, mix rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "DG ISPR / FO briefing on Reko Diq attack; retaliatory strikes",
+   "reason": "security/violence, India-Afghanistan sensitive"
+  },
+  {
+   "headline": "Govt extends austerity measures until March 2027 (Dawn)",
+   "reason": "duplicate of 19:00 post"
+  },
+  {
+   "headline": "Overseas Pakistani looted by men in police uniform in Karachi (Dawn)",
+   "reason": "crime story about private individual"
+  },
+  {
+   "headline": "Pakistan turns to sports science for Olympic push (Tribune)",
+   "reason": "gas directive more relevant for ordinary readers"
+  }
+ ],
+ "errors": []
+}
