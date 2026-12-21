@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-21-gb-balochistan-cold-kkh-closed",
+ "type": "news",
+ "headline": "Snow and rain hit upper Gilgit-Baltistan and Balochistan on Sunday with temperatures as low as minus 20°C in some areas, while the Karakoram Highway was closed after a landslide in Lower Kohistan, stranding thousands of passengers (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2052697/severe-cold-disrupts-life-in-gilgit-baltistan-balochistan",
+   "published_at": "2026-12-21T06:42:16+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/1b157298-ecd0-4900-836c-aae60b74bbbd/0ac3b6ec-71fe-4bb7-9fb8-72eb8ecac540/Realistic_news_photo_of_a_snowy_mountain_highway_in_northern.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTFlZjFmNTczMGFmY2U4ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzkzNjU5OX0.rkFB-skZ4zdnNRJWUn7UVYalWFVnNhDSwY1hqa6QLUw",
+  "head1": "Shadeed Sardi",
+  "head2_hl": "Minus 20",
+  "head2": "Degree",
+  "kicker": "GB Aur Balochistan Mein Barfbari",
+  "desc": "Landslide ke baad Karakoram Highway band, hazaron musafir phans gaye.",
+  "source": "Dawn",
+  "date": "21 DEC 2026"
+ },
+ "caption": "GB aur Balochistan mein shadeed sardi, kuch ilaqon mein paara minus 20 tak! ❄️\nDawn ke mutabiq Sunday ko Gilgit-Baltistan ke upar wale ilaqon aur Balochistan mein barfbari aur barish hui. Lower Kohistan mein landslide ke baad Karakoram Highway har qism ki traffic ke liye band kar di gayi, jis se hazaron musafir phans gaye. Logon ko pani, bijli, lakdi aur ilaj ki sahulat ki kami ka samna hai. Quetta mein tez barish se sarkon par pani bhar gaya aur taqreeban poore shehar mein bijli band rahi.\nAap ke ilaqe mein sardi ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Snowfall #Weather",
+ "tiktok_title": "GB aur Balochistan mein shadeed sardi, Karakoram Highway band",
+ "publish": {
+  "slot": "2026-12-21T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
