@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-21-skardu-mayfung-festival-of-lights",
+ "type": "news",
+ "headline": "Residents of Baltistan, including Skardu, marked the centuries-old Mayfung winter festival of lights on the year's longest night with torches, bonfires and traditional music amid snowfall (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://arabnews.pk/pakistan/in-pakistans-snow-covered-north-winter-festival-of-lights-marks-years-longest-night-3010676",
+   "published_at": "2026-12-21T20:08:48+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/d25f297e-6adf-4bc7-9654-9996a9e274f3/9726b4b3-82ea-4181-b0ce-ffeec64dc5b9/Realistic_night_photo_in_Skardu__Baltistan__northern_Pakista.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYWZlYmJkODVkZmY3MDMxZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODAyMjI3N30.Z67PV6RtPJ59W0deXlVqQdB_emFO-Ca0S-2m89ICKRM",
+  "head1": "Baltistan Mein",
+  "head2_hl": "Mayfung",
+  "head2": "Ka Jashn",
+  "kicker": "Saal Ki Lambi Tareen Raat",
+  "desc": "Barfbari mein mashalon aur alaav se roshniyon ka sadiyon purana tehwar.",
+  "source": "Arab News",
+  "date": "21 DEC 2026"
+ },
+ "caption": "Skardu mein saal ki sab se lambi raat roshniyon se jagmaga uthi! 🔥\nArab News ke mutabiq Baltistan mein barfbari ke dauran log lakri ki mashalein utha kar alaav ke gird jama hue aur rivayati music par raqs kiya. Yeh sadiyon purana \"Mayfung\" tehwar hai, jo 21 December ke aas paas saal ki sab se lambi raat aur rivayati naye saal par manaya jata hai. Tourism department ke mutabiq is saal Skardu mein aatishbazi, aasmani lanterns aur mashal juloos ka intezam hai.\nKya aap ne kabhi Mayfung dekha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Skardu #Culture",
+ "tiktok_title": "Skardu mein Mayfung: saal ki sab se lambi raat mashalon aur alaav se roshan",
+ "publish": {
+  "slot": "2026-12-21T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
