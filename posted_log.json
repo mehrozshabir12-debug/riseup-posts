@@ -25181,5 +25181,30 @@
     "metricool_ids": [
       478964215
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "2026-12-22T13:10:00+05:00",
+    "slug": "2026-12-22-qazi-touqeer-bigg-boss-20-reel",
+    "headline": "Owner reel: Qazi Touqeer loses Bigg Boss 20 finale (Yung DSA won) but wins millions of hearts (fan caption cropped) — IG Reel + FB video + TikTok",
+    "topic": "Bigg Boss 20 finale, Qazi Touqeer runner-up",
+    "people": [
+      "Qazi Touqeer",
+      "Yung DSA",
+      "Salman Khan"
+    ],
+    "reel": true,
+    "tiktok": true,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL",
+      "tiktok": "VIDEO"
+    },
+    "video": "posts/2026-12-22-qazi-touqeer-bigg-boss-20-reel.mp4",
+    "cover": "posts/2026-12-22-qazi-touqeer-bigg-boss-20-reel-cover.jpg",
+    "source": "WION; Zee News; India.com",
+    "metricool_ids": [
+      478991472
+    ]
   }
 ]
