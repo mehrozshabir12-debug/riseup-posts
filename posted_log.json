@@ -24854,5 +24854,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T16:00:00+05:00",
+  "request_id": "2026-12-21-pakistan-china-exports-30bn-target-2035",
+  "layout": "bold",
+  "headline": "Planning Minister Ahsan Iqbal said on Monday Pakistan aims to raise annual exports to China from $3 billion to $30 billion by 2035, after co-chairing the 15th Pakistan-China Joint Cooperation Committee meeting on CPEC (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-aims-to-increase-its-exports-to-china-to-30-billion-by-2035-says-minister-3010639",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-aims-to-increase-its-exports-to-china-to-30-billion-by-2035-says-minister-3010639",
+    "published_at": "2026-12-21T15:15:51+05:00"
+   }
+  ],
+  "published": "2026-12-21T15:15:51+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 922001537,
+  "image": "posts/2026-12-21-pakistan-china-exports-30bn-target-2035.jpg",
+  "story": "posts/2026-12-21-pakistan-china-exports-30bn-target-2035-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
