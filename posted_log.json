@@ -24768,5 +24768,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T12:00:00+05:00",
+  "request_id": "2026-12-21-saudi-ramadan-food-aid-180000",
+  "layout": "bold",
+  "headline": "Saudi Arabia's KSrelief will provide Ramadan food baskets to 180,000 vulnerable people in Pakistan under its 2027 It'aam 6 programme, launched in Riyadh on December 20, which will reach over 1.33 million people in 26 countries (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan",
+    "published_at": "2026-12-21T05:04:30+05:00"
+   }
+  ],
+  "published": "2026-12-21T05:04:30+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 669933620,
+  "image": "posts/2026-12-21-saudi-ramadan-food-aid-180000.jpg",
+  "story": "posts/2026-12-21-saudi-ramadan-food-aid-180000-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
