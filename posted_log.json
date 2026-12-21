@@ -24982,5 +24982,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T20:00:00+05:00",
+  "request_id": "2026-12-21-balochistan-cold-areas-gas-6am-11pm",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif on Monday directed authorities to keep gas supply uninterrupted from 6am to 11pm in Balochistan's cold areas, after CM Sarfraz Bugti raised gas shortages in Quetta and other cold regions (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646685/pm-shehbaz-directs-authorities-to-end-daytime-gas-load-shedding-in-balochistans-cold-areas",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646685/pm-shehbaz-directs-authorities-to-end-daytime-gas-load-shedding-in-balochistans-cold-areas",
+    "published_at": "2026-12-21T19:21:19+05:00"
+   }
+  ],
+  "published": "2026-12-21T19:21:19+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 257387130,
+  "image": "posts/2026-12-21-balochistan-cold-areas-gas-6am-11pm.jpg",
+  "story": "posts/2026-12-21-balochistan-cold-areas-gas-6am-11pm-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
