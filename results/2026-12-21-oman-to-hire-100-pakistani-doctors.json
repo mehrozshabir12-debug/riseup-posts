@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-21-oman-to-hire-100-pakistani-doctors",
+ "revision": 1,
+ "request": "requests/2026-12-21-oman-to-hire-100-pakistani-doctors.json",
+ "type": "news",
+ "headline": "Oman is reviewing over 3,000 CVs to hire 100 general practitioners and some specialists from Pakistan, Pakistan's community welfare attaché in Muscat told Arab News on Monday; no recruitment has been made yet.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-21T18:00:00+05:00",
+ "target_slot": "2026-12-21T18:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-oman-to-hire-100-pakistani-doctors.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-oman-to-hire-100-pakistani-doctors-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-21-oman-to-hire-100-pakistani-doctors.jpg",
+  "story": "posts/2026-12-21-oman-to-hire-100-pakistani-doctors-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 16810352,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-21T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Oman ko Pakistan se 100 doctors chahiye! 🩺\nArab News ke mutabiq Muscat mein Pakistan ke community welfare attaché Hafiz Abdul Mannan Baig ne Monday ko bataya ke Oman Pakistan se 100 general practitioners aur zaroorat ke mutabiq specialist doctors bharti karna chahta hai. 3,000 se zyada CVs bheje ja chuke hain aur un ki jaanch ho rahi hai, lekin abhi koi bharti nahi hui. Oman ke hukkam ke mutabiq interviews jald honge, magar tareekh abhi tay nahi hui.\nKya aap Oman mein kaam karna chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Oman #Doctors",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-oman-to-hire-100-pakistani-doctors.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Oman ko Pakistan se 100 doctors chahiye, 3,000 se zyada CVs ki jaanch jari",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-21T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-oman-to-hire-100-pakistani-doctors-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-21T17:51:47+05:00"
+}

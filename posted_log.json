@@ -24897,5 +24897,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T18:00:00+05:00",
+  "request_id": "2026-12-21-oman-to-hire-100-pakistani-doctors",
+  "layout": "bold",
+  "headline": "Oman is reviewing over 3,000 CVs to hire 100 general practitioners and some specialists from Pakistan, Pakistan's community welfare attaché in Muscat told Arab News on Monday; no recruitment has been made yet.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/oman-seeks-to-recruit-pakistani-doctors-amid-islamabad-push-to-expand-skilled-labor-exports-3010647",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/oman-seeks-to-recruit-pakistani-doctors-amid-islamabad-push-to-expand-skilled-labor-exports-3010647",
+    "published_at": "2026-12-21T16:19:16+05:00"
+   }
+  ],
+  "published": "2026-12-21T16:19:16+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 16810352,
+  "image": "posts/2026-12-21-oman-to-hire-100-pakistani-doctors.jpg",
+  "story": "posts/2026-12-21-oman-to-hire-100-pakistani-doctors-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
