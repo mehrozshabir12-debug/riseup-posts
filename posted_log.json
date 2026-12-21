@@ -25025,5 +25025,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T21:00:00+05:00",
+  "request_id": "2026-12-21-skardu-mayfung-festival-of-lights",
+  "layout": "bold",
+  "headline": "Residents of Baltistan, including Skardu, marked the centuries-old Mayfung winter festival of lights on the year's longest night with torches, bonfires and traditional music amid snowfall (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/in-pakistans-snow-covered-north-winter-festival-of-lights-marks-years-longest-night-3010676",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/in-pakistans-snow-covered-north-winter-festival-of-lights-marks-years-longest-night-3010676",
+    "published_at": "2026-12-21T20:08:48+05:00"
+   }
+  ],
+  "published": "2026-12-21T20:08:48+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 196284138,
+  "image": "posts/2026-12-21-skardu-mayfung-festival-of-lights.jpg",
+  "story": "posts/2026-12-21-skardu-mayfung-festival-of-lights-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
