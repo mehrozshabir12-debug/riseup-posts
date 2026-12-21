@@ -25136,9 +25136,9 @@
   },
   {
     "date": "2026-12-21",
-    "slot": "2026-12-21T23:15:00+05:00",
+    "slot": "2026-12-21T23:30:00+05:00",
     "slug": "2026-12-21-fiza-ali-musical-moment-reel",
-    "headline": "Owner reel: Fiza Ali musical moment at Udit & Aditya Narayan 'Bade Miyan Chote Miyan' London concert meet & greet (caption box cropped) — IG Reel + FB video + TikTok",
+    "headline": "Owner reel: Fiza Ali musical moment at Udit & Aditya Narayan 'Bade Miyan Chote Miyan' London concert meet & greet (caption box cropped) — IG Reel + FB video + TikTok — trimmed to 20s",
     "topic": "Fiza Ali sings at Udit/Aditya Narayan London meet and greet",
     "people": [
       "Fiza Ali",
@@ -25156,7 +25156,30 @@
     "cover": "posts/2026-12-21-fiza-ali-musical-moment-reel-cover.jpg",
     "source": "owner video (Raga Events / Jellyfish Events)",
     "metricool_ids": [
-      478953462
+      478963588
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T22:50:00+05:00",
+    "slug": "2026-12-21-shada-gujri-ramp-reel",
+    "headline": "Owner reel: Dar-e-Nijat actress Shada Gujri ramp walk (name overlay cropped) — IG Reel + FB video + TikTok",
+    "topic": "Shada Gujri ramp walk",
+    "people": [
+      "Shada Gujri"
+    ],
+    "reel": true,
+    "tiktok": true,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL",
+      "tiktok": "VIDEO"
+    },
+    "video": "posts/2026-12-21-shada-gujri-ramp-reel.mp4",
+    "cover": "posts/2026-12-21-shada-gujri-ramp-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      478964215
     ]
   }
 ]
