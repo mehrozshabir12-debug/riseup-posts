@@ -24940,5 +24940,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T19:00:00+05:00",
+  "request_id": "2026-12-21-govt-austerity-extended-march-2027",
+  "layout": "bold",
+  "headline": "The federal government extended its austerity and fuel conservation measures, including a 50% fuel cut for government vehicles and a ban on foreign official visits, until March 16, 2027, a cabinet division notification said on Monday (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027",
+    "published_at": "2026-12-21T17:36:00+05:00"
+   }
+  ],
+  "published": "2026-12-21T17:36:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 36692988,
+  "image": "posts/2026-12-21-govt-austerity-extended-march-2027.jpg",
+  "story": "posts/2026-12-21-govt-austerity-extended-march-2027-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

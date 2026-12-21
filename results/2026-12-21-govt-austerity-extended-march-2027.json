@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-21-govt-austerity-extended-march-2027",
+ "revision": 1,
+ "request": "requests/2026-12-21-govt-austerity-extended-march-2027.json",
+ "type": "news",
+ "headline": "The federal government extended its austerity and fuel conservation measures, including a 50% fuel cut for government vehicles and a ban on foreign official visits, until March 16, 2027, a cabinet division notification said on Monday (Geo News).",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-21; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-21T19:00:00+05:00",
+ "target_slot": "2026-12-21T19:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-govt-austerity-extended-march-2027.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-govt-austerity-extended-march-2027-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-21-govt-austerity-extended-march-2027.jpg",
+  "story": "posts/2026-12-21-govt-austerity-extended-march-2027-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 36692988,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-21T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Government austerity measures extended till March 2027! 📌\nAccording to Geo News, the federal government has extended its austerity and fuel conservation measures until March 16, 2027, under a cabinet division notification issued on Monday. Fuel allocation for administrative and non-operational government vehicles stays cut by 50%, and foreign official visits remain completely banned. The extension applies from December 17, 2026. Operational vehicles of the armed forces, civil armed forces, law enforcement agencies, essential services and the FBR are exempt.\nWill these steps really save money? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Austerity #BreakingNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-govt-austerity-extended-march-2027.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-21T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-govt-austerity-extended-march-2027-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-21T18:51:19+05:00"
+}
