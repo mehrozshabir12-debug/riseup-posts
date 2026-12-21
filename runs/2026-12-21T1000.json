@@ -1,1 +1,76 @@
-{"slot": "2026-12-21T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T09:45:37+05:00"}
+{
+ "slot": "2026-12-21T10:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T09:45:37+05:00",
+ "run_finished_pkt": "2026-12-21T09:54:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Snow and rain hit upper Gilgit-Baltistan and Balochistan on Sunday with temperatures as low as minus 20C in some areas; Karakoram Highway closed after a landslide in Lower Kohistan, stranding thousands (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052697/severe-cold-disrupts-life-in-gilgit-baltistan-balochistan",
+    "published_at": "2026-12-21T06:42:16+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-gb-balochistan-cold-kkh-closed",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-gb-balochistan-cold-kkh-closed.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "1b157298-ecd0-4900-836c-aae60b74bbbd"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 477907387,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7840288797456682257",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 477907404,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4711587259212776357",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 09:00-11:00 empty; 10 six-hour windows 2026-12-19T09:45..2026-12-21T21:45 PKT all succeeded. News posts this RiseUp day before this run: 0 (cap 10); TikTok posts today: 0.",
+  "previous_slot_check": "No post 09:00-10:00. Last news slot 20 Dec 22:00 (477221777): FB+IG PUBLISHED, TikTok ERROR 40002 'The request parameter type is incorrect' - already reviewed by the 23:00 run; systemic TikTok photo 40002 since 19 Dec, not retried.",
+  "news_search": "Searched Dawn, Tribune, Geo, BR, Arab News, APP. Nothing better inside 2h/3h; chose Dawn 06:42 PKT (4h window). Not a duplicate: 20 Dec 12:00 post was Murree tourist rush/forecast; this is actual snowfall in GB/Balochistan and KKH closure.",
+  "verification": "Dawn article opened; published 2026-12-21T06:42:16+05:00 (modified 09:24:54). Checked: minus 20C in some areas, KKH closed after landslide in Lower Kohistan (Mattabanda), thousands stranded, shortages of water/electricity/firewood/medical, Quetta roads flooded and power outages in nearly all of the city.",
+  "image": "Runway nano-banana-2-lite, 1 image, ok (no text/logos/public figures). Credits remaining ~1093 before task.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout. Feed 10:00 FB+IG+TikTok, Story 10:05 FB+IG, both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Four Pakistanis killed in attack in Iran (Geo/BR)",
+   "reason": "Violence / casualties."
+  },
+  {
+   "headline": "Pakistan summons Indian envoy over Kasur civilian killing",
+   "reason": "Violence / border tension; older than 8h."
+  },
+  {
+   "headline": "Shehbaz takes 170 firms to Oman (Dawn)",
+   "reason": "Same event as 20 Dec 18:00 Oman visit post."
+  },
+  {
+   "headline": "Hundreds of Punjab women missing as Jan deadline looms (Dawn 06:42)",
+   "reason": "Sensitive crime/abduction story; weather story more useful to ordinary people."
+  }
+ ],
+ "errors": []
+}
