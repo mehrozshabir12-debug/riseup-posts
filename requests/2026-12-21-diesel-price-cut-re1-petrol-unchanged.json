@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-21-diesel-price-cut-re1-petrol-unchanged",
+ "type": "news",
+ "headline": "OGRA on Monday cut the price of high-speed diesel by Re1 to Rs313 per litre and kept petrol unchanged at Rs301 per litre, effective Tuesday, December 22, 2026 (Business Recorder).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454648/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-rate-unchanged",
+   "published_at": "2026-12-21T22:06:01+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8645bcd5-1c40-4f13-bef5-4888e6c16cad/daf4ed6c-1738-4c63-8479-ab7e6ff25274/Realistic_photo_of_a_roadside_fuel_station_in_Pakistan_at_ni.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMGVjYjgyOTZkYTNlYzg5NSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5Nzk3NTA2Mn0.WmB_aItocMLp0SO5NetoTyp8guJ2gLmV77ki6W1Ai30",
+  "head1": "Diesel Sasta Hua",
+  "head2_hl": "Re1",
+  "head2": "Per Litre",
+  "kicker": "Petrol Rs301 Par Barqarar",
+  "desc": "Diesel ki nayi qeemat Rs313 per litre, kal se lagu.",
+  "source": "Business Recorder",
+  "date": "21 DEC 2026"
+ },
+ "caption": "Diesel Re1 per litre sasta, petrol ki qeemat wohi! ⛽\nBusiness Recorder ke mutabiq OGRA ne Monday ko press release mein bataya ke high-speed diesel ki qeemat Re1 kam kar ke Rs313 per litre kar di gayi hai, jo pehle Rs314 thi. Petrol ki qeemat Rs301 per litre par barqarar rakhi gayi hai. Nayi qeematein Tuesday, 22 December 2026 se lagu hongi.\nKya Re1 ki kami se aap ko koi farq parega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #Diesel",
+ "tiktok_title": "Diesel Re1 per litre sasta, nayi qeemat Rs313, petrol Rs301 par barqarar",
+ "publish": {
+  "slot": "2026-12-21T23:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
