@@ -25113,7 +25113,7 @@
   },
   {
     "date": "2026-12-21",
-    "slot": "2026-12-21 ~22:12 PKT (post now)",
+    "slot": "2026-12-21T22:13:00+05:00",
     "slug": "2026-12-21-faisal-khokhar-luxury-watches-diamonds-reel",
     "headline": "Owner reel: Punjab Sports Minister Faisal Ayub Khokhar says he loves luxury watches and diamonds (Samaa Podcast clip, ~Apr 2025; banners cropped, trimmed to 1:02) — IG Reel + FB video + TikTok",
     "topic": "Faisal Khokhar luxury watches and diamonds",
@@ -25129,6 +25129,9 @@
     },
     "video": "posts/2026-12-21-faisal-khokhar-luxury-watches-diamonds-reel.mp4",
     "cover": "posts/2026-12-21-faisal-khokhar-luxury-watches-diamonds-reel-cover.jpg",
-    "source": "Samaa Podcast"
+    "source": "Samaa Podcast",
+    "metricool_ids": [
+      478937881
+    ]
   }
 ]
