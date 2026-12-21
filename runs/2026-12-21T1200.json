@@ -1,1 +1,31 @@
-{"slot": "2026-12-21T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T11:45:51+05:00"}
+{
+ "slot": "2026-12-21T12:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T11:45:51+05:00",
+ "run_finished_pkt": "2026-12-21T11:52:02+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "8h",
+ "story": {"headline": "Saudi Arabia's KSrelief will provide Ramadan food baskets to 180,000 vulnerable people in Pakistan under its 2027 It'aam 6 programme (4.08m, 1.33m+ people in 26 countries), launched in Riyadh on 20 Dec (Geo News).",
+  "sources": [{"outlet": "Geo News", "url": "https://www.geo.tv/latest/695890-saudi-arabia-announces-ramadan-food-aid-for-180000-vulnerable-people-in-pakistan", "published_at": "2026-12-21T05:04:30+05:00"}]},
+ "request_id": "2026-12-21-saudi-ramadan-food-aid-180000",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-saudi-ramadan-food-aid-180000.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "9b1dc196-8fe1-4fa3-aa14-3f82d921d138"}],
+ "metricool": {
+  "feed": {"id": 477996544, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7644005273899780459", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 477996568, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=404979684171796144", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 11:00-13:00 empty; 10 six-hour windows 2026-12-19T11:45..2026-12-21T23:45 PKT all succeeded. News posts this RiseUp day before this run: 1 (10:00, cap 10); TikTok attempts today: 1.",
+  "previous_slot_check": "Previous news slot 10:00 (477907387): FB+IG PUBLISHED, TikTok ERROR 40002 'The request parameter type is incorrect' - same systemic TikTok photo error seen on every post since 19 Dec; not retried (retry would fail the same way).",
+  "news_search": "Searched Dawn, Tribune, BR, Geo, The News/Arab News/APP. No qualifying story inside 2h; refinery-fire notice (BR 09:58) rejected (event 18 Dec, corporate). Chose Geo 05:04 PKT (8h window). Not a duplicate of last 48h.",
+  "verification": "Geo article opened; published 2026-12-21T05:04:30+05:00 (modified 05:31:17). Checked: 180,000 people in Pakistan, It'aam 6, $14.08 million, 1.33 million+ people, 26 countries, launched 20 Dec 2026 at KSrelief HQ Riyadh, 2027 Ramadan programme.",
+  "image": "Runway nano-banana-2-lite, 1 image, ok (food distribution scene, no readable text/logos/public figures). Credits ~1089 after task.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout. Feed 12:00 FB+IG+TikTok, Story 12:05 FB+IG, both PENDING."},
+ "skipped_candidates": [
+  {"headline": "Pakistan Refinery halts crude unit after fire at plant (BR 09:58)", "reason": "Fire happened 18 Dec - event not fresh; company-specific."},
+  {"headline": "CPEC JCC to announce coal projects today (BR 03:12)", "reason": "Older than 8h before T."},
+  {"headline": "PM Shehbaz departs for Oman (Dawn)", "reason": "Same event as 20 Dec 18:00 Oman visit post."},
+  {"headline": "Pakistan summons Indian envoy over Kasur civilian killing", "reason": "Violence / border tension; already rejected by 10:00 run."}],
+ "errors": []
+}
