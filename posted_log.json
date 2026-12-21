@@ -24811,5 +24811,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T14:00:00+05:00",
+  "request_id": "2026-12-21-pakistan-women-odi-series-win-west-indies",
+  "layout": "bold",
+  "headline": "Pakistan Women beat West Indies by 46 runs in the third and deciding ODI at Windsor Park, Roseau, to win the series 2-1, their first women's ODI series win in the West Indies; Umm-e-Hani took 4-21 and was player of the match and series (Geo News).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/695902-pakistan-women-clinch-maiden-odi-series-win-in-west-indies",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/695902-pakistan-women-clinch-maiden-odi-series-win-in-west-indies",
+    "published_at": "2026-12-21T10:18:29+05:00"
+   }
+  ],
+  "published": "2026-12-21T10:18:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 210302605,
+  "image": "posts/2026-12-21-pakistan-women-odi-series-win-west-indies.jpg",
+  "story": "posts/2026-12-21-pakistan-women-odi-series-win-west-indies-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-21 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
