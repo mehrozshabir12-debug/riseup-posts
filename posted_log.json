@@ -25133,5 +25133,27 @@
     "metricool_ids": [
       478937881
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "2026-12-21T23:15:00+05:00",
+    "slug": "2026-12-21-fiza-ali-musical-moment-reel",
+    "headline": "Owner reel: Fiza Ali musical moment at Udit & Aditya Narayan 'Bade Miyan Chote Miyan' London concert meet & greet (caption box cropped) — IG Reel + FB video + TikTok",
+    "topic": "Fiza Ali sings at Udit/Aditya Narayan London meet and greet",
+    "people": [
+      "Fiza Ali",
+      "Udit Narayan",
+      "Aditya Narayan"
+    ],
+    "reel": true,
+    "tiktok": true,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL",
+      "tiktok": "VIDEO"
+    },
+    "video": "posts/2026-12-21-fiza-ali-musical-moment-reel.mp4",
+    "cover": "posts/2026-12-21-fiza-ali-musical-moment-reel-cover.jpg",
+    "source": "owner video (Raga Events / Jellyfish Events)"
   }
 ]
