@@ -1,1 +1,78 @@
-{"slot": "2026-12-21T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-21T15:45:52+05:00"}
+{
+ "slot": "2026-12-21T16:00:00+05:00",
+ "riseup_day": "2026-12-21",
+ "run_started_pkt": "2026-12-21T15:45:52+05:00",
+ "run_finished_pkt": "2026-12-21T15:54:44+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Planning Minister Ahsan Iqbal said on Monday Pakistan aims to raise annual exports to China from $3 billion to $30 billion by 2035, after co-chairing the 15th Pakistan-China JCC meeting on CPEC (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-aims-to-increase-its-exports-to-china-to-30-billion-by-2035-says-minister-3010639",
+    "published_at": "2026-12-21T15:15:51+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-21-pakistan-china-exports-30bn-target-2035",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-21-pakistan-china-exports-30bn-target-2035.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo: small name on ship hull"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 478293683,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6868315004001406510",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 478293703,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8629093550452489909",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 15:00-17:00 empty; 10 six-hour windows 2026-12-19T15:00..2026-12-22T03:00 PKT all succeeded. News posts this RiseUp day before this run: 3 (cap 10); TikTok posts today: 3 (all ERROR 40002).",
+  "previous_slot_check": "No 15:00 slot. Last news slot 14:00 (478126582): FB+IG PUBLISHED, TikTok ERROR 40002 'The request parameter type is incorrect' (systemic since 19 Dec, not retried, same as earlier runs). Story 478126612 FB+IG PUBLISHED.",
+  "news_search": "Searched Dawn, Tribune, Geo, Business Recorder, Arab News. Chose Arab News 15:15 PKT China exports target (2h window). Not a duplicate of last 48h (no CPEC/JCC post).",
+  "verification": "Arab News article opened: published 2026-12-21T10:15:51Z = 15:15:51 PKT. Checked: Ahsan Iqbal, $3bn -> $30bn by 2035, 15th JCC co-chaired with NDRC Vice Chairman Zhou Haibing, FY2025-26 imports $22.34bn / exports $2.71bn.",
+  "image": "Runway nano-banana-2-lite; attempt 1 had a small readable name on the ship hull, one retry ok. Credits remaining ~1073.",
+  "publish": "Card + story rendered by GitHub workflow; compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, all text correct. Feed 16:00 FB+IG+TikTok, Story 16:05 FB+IG, all PENDING. English caption (policy/economy story, mix rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "KSE-100 down over 1,000 points (Tribune 14:50 PKT)",
+   "reason": "intraday figures only, no close"
+  },
+  {
+   "headline": "Barrick force majeure at Reko Diq / Reko Diq attack briefing",
+   "reason": "security/attack story, avoided"
+  },
+  {
+   "headline": "Rupee gains 1.43% in 2026 (Geo)",
+   "reason": "published 01:49 PKT, older than the newer qualifying story"
+  },
+  {
+   "headline": "PM Shehbaz in Oman",
+   "reason": "Oman visit already posted 20 Dec 18:00"
+  }
+ ],
+ "errors": []
+}
