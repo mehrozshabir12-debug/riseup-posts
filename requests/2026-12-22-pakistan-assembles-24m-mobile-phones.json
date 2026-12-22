@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-22-pakistan-assembles-24m-mobile-phones",
+ "type": "news",
+ "headline": "Pakistan assembled 24.64 million mobile phones locally in January-November 2026, nearly six times the 4.31 million commercially imported in the same period, according to official and PTA data (Business Recorder).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
+   "published_at": "2026-12-22T14:51:17+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7f183a4a-115d-447a-86e2-6528077da211/8970dfff-2c10-4d78-80b0-b517ca9e2268/Realistic_photo_of_a_mobile_phone_assembly_factory_in_Pakist.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiM2Q4OGMxZDFmNDcxODFjMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODA0OTQ4OX0.VY3xxWAbwejBmep5LJI0YWtWSQJtxND3h7eryJOKUI0",
+  "head1": "Pakistan Assembles",
+  "head2_hl": "24.64m",
+  "head2": "Phones",
+  "kicker": "January To November 2026",
+  "desc": "Nearly six times the 4.31m phones imported.",
+  "source": "Business Recorder",
+  "date": "22 DEC 2026"
+ },
+ "caption": "24.64 million phones made in Pakistan in just 11 months! 📱\nAccording to Business Recorder, local plants assembled 24.64 million mobile phones from January to November 2026, nearly six times the 4.31 million commercially imported. About 10.13 million were smartphones and 14.51 million were 2G handsets, with VGO TEL the top local brand at 3.59 million.\nWould you buy a locally assembled phone? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #MadeInPakistan #Smartphones #Pakistan",
+ "tiktok_title": "Pakistan mein 11 maheene mein 24.64 million mobile phones assemble hue",
+ "publish": {
+  "slot": "2026-12-22T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
