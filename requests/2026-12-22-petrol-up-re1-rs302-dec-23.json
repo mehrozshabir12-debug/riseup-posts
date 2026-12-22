@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-22-petrol-up-re1-rs302-dec-23",
+ "type": "news",
+ "headline": "Pakistan's government raised the petrol price by Re1 to Rs302 per litre from December 23, 2026, while the high-speed diesel price stays unchanged at Rs313 per litre, under an Ogra notification issued on Tuesday (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged",
+   "published_at": "2026-12-22T21:54:08+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/af04879d-b659-4a89-bbe5-dd1975f53825/7446cebb-34df-4397-b3df-564c932d1308/Realistic_photo_at_a_busy_fuel_station_in_a_Pakistani_city_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZmEzYjQ0ZGQyOGJjMmNkMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODA4MjY1M30.3yvDWW1i6k3tqJkkN17DgBbny1lrA2D40aIsKBPdosk",
+  "head1": "Petrol Mehnga Hua",
+  "head2_hl": "Re1",
+  "head2": "Per Litre",
+  "kicker": "Diesel Rs313 Par Barqarar",
+  "desc": "Petrol ki nayi qeemat Rs302 per litre, kal se lagu.",
+  "source": "Dawn",
+  "date": "22 DEC 2026"
+ },
+ "caption": "Petrol Re1 per litre mehnga ho gaya! ⛽\nDawn ke mutabiq Ogra ne Tuesday ko notification jari kiya jis ke tehat petrol ki qeemat Re1 barha kar Rs302 per litre kar di gayi hai. High-speed diesel ki qeemat Rs313 per litre par barqarar hai. Nayi qeemat Wednesday, 23 December 2026 se lagu hogi.\nKya Re1 ke izafe se aap ka kharcha barhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #Fuel",
+ "tiktok_title": "Petrol Re1 mehnga, nayi qeemat Rs302 per litre, diesel Rs313 par barqarar",
+ "publish": {
+  "slot": "2026-12-22T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
