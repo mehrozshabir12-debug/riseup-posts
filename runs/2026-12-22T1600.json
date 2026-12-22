@@ -1,1 +1,76 @@
-{"slot": "2026-12-22T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T15:45:47+05:00"}
+{
+ "slot": "2026-12-22T16:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T15:45:47+05:00",
+ "run_finished_pkt": "2026-12-22T15:54:29+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan assembled 24.64 million mobile phones locally in January-November 2026, nearly six times the 4.31 million commercially imported (Business Recorder)",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
+    "published_at": "2026-12-22T14:51:17+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-22-pakistan-assembles-24m-mobile-phones",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-assembles-24m-mobile-phones.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "7f183a4a-115d-447a-86e2-6528077da211",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 480212032,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3073123076613293608",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 480212069,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6662668410752224516",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand settings OK (FB/IG/TikTok connected, Asia/Karachi); six-hour windows 20 Dec 15:00 - 23 Dec 04:00 PKT all read OK; no post at 16:00 (owner Honey Singh reel 16:30 untouched); news feed posts this RiseUp day before this = 3 (cap 10); TikTok today = 3 incl. 16:30 reel",
+  "previous_slot_check": "14:00 feed 480036990: facebook + instagram + tiktok PUBLISHED; 14:05 story 480037020: facebook + instagram PUBLISHED; nothing to retry",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Geo. Brecorder mobile phone assembly (14:51 PKT) chosen: technology/industry, no similar post in 48h",
+  "verification": "Brecorder article read: published/modified 2026-12-22T14:51:17+05:00, Tahir Amin; 24.64m assembled Jan-Nov 2026, 4.31m imported, 10.13m smartphones, 14.51m 2G, VGO TEL 3.59m",
+  "image": "Runway nano-banana-2-lite, 1 image (1037 credits before), phone assembly line with anonymous masked workers; no text/logos/public figures",
+  "publish": "Workflow status awaiting_publish; feed card compared with approved 2026-11-13 Ivanhoe card: same layout; story checked; scheduled payloads.feed 16:00 and payloads.story 16:05 exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq force majeure after terrorist attack (Geo)",
+   "reason": "violence/security, sensitive"
+  },
+  {
+   "headline": "Iran investigating attack killing 4 Pakistanis (Dawn/Brecorder)",
+   "reason": "violence"
+  },
+  {
+   "headline": "Naqvi on new provinces / population emergency (Geo)",
+   "reason": "political, contested"
+  },
+  {
+   "headline": "PM Shehbaz in Oman, Hormuz efforts",
+   "reason": "Oman visit already covered in last 48h"
+  }
+ ],
+ "errors": []
+}
