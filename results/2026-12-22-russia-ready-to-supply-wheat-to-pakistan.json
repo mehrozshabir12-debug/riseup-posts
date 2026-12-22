@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-22-russia-ready-to-supply-wheat-to-pakistan",
+ "revision": 1,
+ "request": "requests/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.json",
+ "type": "news",
+ "headline": "Russia's ambassador to Pakistan, Albert P. Khorev, said at a press briefing in Islamabad that Russia is ready to supply, and is supplying, wheat to Global South countries including Pakistan (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-22T18:00:00+05:00",
+ "target_slot": "2026-12-22T18:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.jpg",
+  "story": "posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 212762025,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Russia Pakistan ko gandum dene ke liye tayyar! 🌾\nArab News ke mutabiq Pakistan mein Russia ke safeer Albert P. Khorev ne Islamabad mein press briefing mein kaha ke Russia Pakistan samet Global South ke mulkon ko gandum de raha hai aur aage bhi dene ke liye tayyar hai. Pakistan ki ek sarkari agency ne 500,000 metric ton tak gandum ka international tender jari kiya hai, jis ke liye qeemat ki offers 24 December tak di ja sakti hain.\nKya is se aate ki qeemat par asar parega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Wheat #Russia",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Russia Pakistan ko gandum dene ke liye tayyar, Russi safeer ka bayan",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T17:53:32+05:00"
+}

@@ -25441,5 +25441,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T18:00:00+05:00",
+  "request_id": "2026-12-22-russia-ready-to-supply-wheat-to-pakistan",
+  "layout": "bold",
+  "headline": "Russia's ambassador to Pakistan, Albert P. Khorev, said at a press briefing in Islamabad that Russia is ready to supply, and is supplying, wheat to Global South countries including Pakistan (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/russia-ready-to-supply-wheat-to-pakistan-other-nations-amid-ukraine-conflict-ambassador-3010751",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/russia-ready-to-supply-wheat-to-pakistan-other-nations-amid-ukraine-conflict-ambassador-3010751",
+    "published_at": "2026-12-22T17:21:35+05:00"
+   }
+  ],
+  "published": "2026-12-22T17:21:35+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 212762025,
+  "image": "posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.jpg",
+  "story": "posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
