@@ -25355,5 +25355,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T14:00:00+05:00",
+  "request_id": "2026-12-22-nadra-uan-helpline-overseas-pakistanis",
+  "layout": "bold",
+  "headline": "Interior Minister Mohsin Naqvi announced on Tuesday that Nadra has set up a dedicated UAN, 111-092-786, and quadrupled its service agents for overseas Pakistanis, who can also lodge and track complaints by email, Nadra's online portal or the PakID app (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+    "published_at": "2026-12-22T12:10:46+05:00"
+   }
+  ],
+  "published": "2026-12-22T12:10:46+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 229239714,
+  "image": "posts/2026-12-22-nadra-uan-helpline-overseas-pakistanis.jpg",
+  "story": "posts/2026-12-22-nadra-uan-helpline-overseas-pakistanis-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
