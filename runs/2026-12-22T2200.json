@@ -1,1 +1,76 @@
-{"slot": "2026-12-22T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T21:45:54+05:00"}
+{
+ "slot": "2026-12-22T22:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T21:45:54+05:00",
+ "run_finished_pkt": "2026-12-22T21:52:49+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "FPCCI warned Pakistan could lose about $2.8 billion a year in exports if its EU GSP+ status is replaced by Standard GSP; average EU tariff would rise from 1.3% to 8.5% (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/commerce-body-urges-islamabad-to-file-fresh-gsp-request-to-avoid-losing-28-billion-annually-3010771",
+    "published_at": "2026-12-22T21:30:48+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-22-fpcci-gsp-plus-2-8bn-export-risk",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "38b0dc20-34eb-4ffe-a437-5d55181e201c"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 480839745,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6699343631022313469",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 480839805,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6020094211059894387",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: 6h windows 2026-12-20T21:00..2026-12-23T09:45 plus 21:00-23:00 slot window all succeeded; slot 22:00 free; today 8 news feed posts before this (cap 10); TikTok 6 before this (this is 7th, cap 8)",
+  "previous_slot_check": "21:01 gold feed 480734157 facebook+instagram PUBLISHED; story 480734200 facebook+instagram PUBLISHED",
+  "news_search": "Dawn/Tribune/Geo/BR/Arab News searched; picked Arab News FPCCI GSP+ warning (21:30 PKT, 2h window); other fresh items were Reko Diq/military, Houthi/Saudi, PM Oman visit, PTI politics",
+  "verification": "Arab News article read; timestamp 2026-12-22T21:30:48+05:00 (16:30:48Z); FPCCI, $2.8bn/yr, 1.3%->8.5%, 1 Jan 2027 checked; last GSP+ post was 23 Nov (Portugal support), different event; no duplicate in Metricool 48h",
+  "image": "Runway nano-banana-2-lite, 1 image (textile factory packing export cartons), no text/logos/real public figures",
+  "publish": "rendered by workflow (awaiting_publish); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; payloads.feed (22:00) and payloads.story (22:05) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack: Asif says military and diplomatic options available",
+   "reason": "violence/military content"
+  },
+  {
+   "headline": "Pakistan condemns Houthi attack on Saudi Jazan port",
+   "reason": "regional conflict content"
+  },
+  {
+   "headline": "PM in Oman: Omani delegation to visit next month",
+   "reason": "PM Oman visit already covered via regional context; less relevant"
+  },
+  {
+   "headline": "Lahore smog: dark particles in blood (Dawn 06:05)",
+   "reason": "older than 8h before T; informal non-peer-reviewed exercise"
+  }
+ ],
+ "errors": []
+}
