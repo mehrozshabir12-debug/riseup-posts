@@ -25484,5 +25484,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T19:00:00+05:00",
+  "request_id": "2026-12-22-boxer-waseem-wants-mike-tyson-at-pakistan-fight",
+  "layout": "bold",
+  "headline": "Pakistani boxer Mohammad Waseem wants former heavyweight champion Mike Tyson to come to Pakistan to watch his next fight, targeted for early April, with Islamabad and Karachi under consideration as venues (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646859/waseem-eyes-mike-tyson-appearance-for-pakistan-fight",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646859/waseem-eyes-mike-tyson-appearance-for-pakistan-fight",
+    "published_at": "2026-12-22T16:06:38+05:00"
+   }
+  ],
+  "published": "2026-12-22T16:06:38+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 97943597,
+  "image": "posts/2026-12-22-boxer-waseem-wants-mike-tyson-at-pakistan-fight.jpg",
+  "story": "posts/2026-12-22-boxer-waseem-wants-mike-tyson-at-pakistan-fight-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
