@@ -1,1 +1,73 @@
-{"slot": "2026-12-22T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T18:45:55+05:00"}
+{
+ "slot": "2026-12-22T19:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T18:45:55+05:00",
+ "run_finished_pkt": "2026-12-22T18:53:41+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistani boxer Mohammad Waseem wants former heavyweight champion Mike Tyson to come to Pakistan to watch his next fight, targeted for early April; Islamabad and Karachi under consideration, Lahore also an option",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646859/waseem-eyes-mike-tyson-appearance-for-pakistan-fight",
+    "published_at": "2026-12-22T16:06:38+05:00"
+   }
+  ]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-22-boxer-waseem-wants-mike-tyson-at-pakistan-fight",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-boxer-waseem-wants-mike-tyson-at-pakistan-fight.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 480502765,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3532712131662856962",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 480502794,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4630153294956572871",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All 6-hour windows 2026-12-20T18:00..2026-12-23T07:00 read OK; slot 19:00 free; news feed posts today before this run: 5 (10,12,14,16,18) — cap 10; TikTok today: 5 (3 news + 2 owner reels)",
+  "previous_slot_check": "18:00 feed 480402963 FB/IG/TikTok PUBLISHED; 18:05 story 480402988 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Brecorder, Tribune, Geo, Arab News, APP, The News. 2h window: only Dawn/Geo Steve Smith-Multan Sultans 3-year deal (17:50/17:51) — rejected, based on Australian media reports/'franchise sources', no official confirmation. 3h window: Tribune Waseem/Mike Tyson (16:06) chosen.",
+  "verification": "Single approved outlet Express Tribune (Alam Zeb Safi), article:published_time 2026-12-22T11:06:38Z = 16:06:38 PKT; facts checked: early April target, Islamabad/Karachi venues, Lahore option, 17 pro bouts, 15 wins, 10 KOs. Not a duplicate of last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 attempt (4 credits), credits remaining ~1025",
+  "publish": "Card and story checked against approved 2026-11-13 Ivanhoe card: same layout. Pipeline skipped TikTok (pacing: 5 allowed by 19:00). Feed+story scheduled via payloads exactly."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Steve Smith signs 3-year deal with Multan Sultans (Dawn 17:50, Geo 17:51, Tribune 16:54)",
+   "reason": "Unconfirmed: based on Australian media reports / franchise sources / journalist's X post, no official franchise or PCB statement"
+  },
+  {
+   "headline": "Gold price drops Rs5,900 per tola (Brecorder ~15:15)",
+   "reason": "4h window; fresher qualifying story in 3h window"
+  },
+  {
+   "headline": "Law minister calls for national emergency over population (Geo 14:55)",
+   "reason": "4h+ window"
+  },
+  {
+   "headline": "NA resolution on Quaid-i-Azam 150th anniversary (Dawn 14:02)",
+   "reason": "Older than 4h"
+  }
+ ],
+ "errors": []
+}
