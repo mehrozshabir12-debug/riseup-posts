@@ -25611,5 +25611,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T22:00:00+05:00",
+  "request_id": "2026-12-22-fpcci-gsp-plus-2-8bn-export-risk",
+  "layout": "bold",
+  "headline": "The FPCCI warned on Tuesday that Pakistan could lose about $2.8 billion a year in exports if its EU GSP+ status is replaced by the Standard GSP, with the average EU tariff on Pakistani goods rising from 1.3% to 8.5%, and urged Islamabad to file a fresh GSP+ request early (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/commerce-body-urges-islamabad-to-file-fresh-gsp-request-to-avoid-losing-28-billion-annually-3010771",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/commerce-body-urges-islamabad-to-file-fresh-gsp-request-to-avoid-losing-28-billion-annually-3010771",
+    "published_at": "2026-12-22T21:30:48+05:00"
+   }
+  ],
+  "published": "2026-12-22T21:30:48+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 782503128,
+  "image": "posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.jpg",
+  "story": "posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

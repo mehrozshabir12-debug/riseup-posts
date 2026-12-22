@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-22-fpcci-gsp-plus-2-8bn-export-risk",
+ "revision": 1,
+ "request": "requests/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.json",
+ "type": "news",
+ "headline": "The FPCCI warned on Tuesday that Pakistan could lose about $2.8 billion a year in exports if its EU GSP+ status is replaced by the Standard GSP, with the average EU tariff on Pakistani goods rising from 1.3% to 8.5%, and urged Islamabad to file a fresh GSP+ request early (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-22T22:00:00+05:00",
+ "target_slot": "2026-12-22T22:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.jpg",
+  "story": "posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 782503128,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan could lose $2.8 billion a year in exports! 📌\nAccording to Arab News, the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) warned on Tuesday that Pakistan could lose about $2.8 billion a year in exports if its EU GSP+ status is replaced by the Standard GSP. The average EU tariff on Pakistani goods would rise from 1.3% to 8.5%. The EU's new framework takes effect on January 1, 2027, and FPCCI urged Islamabad to file a fresh GSP+ request early.\nWhat should the government do? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #GSPPlus #Exports #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan could lose $2.8 billion a year in exports if EU GSP+ status ends: FPCCI",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-fpcci-gsp-plus-2-8bn-export-risk-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T21:51:51+05:00"
+}
