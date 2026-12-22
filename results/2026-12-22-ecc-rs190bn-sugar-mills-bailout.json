@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-22-ecc-rs190bn-sugar-mills-bailout",
+ "revision": 1,
+ "request": "requests/2026-12-22-ecc-rs190bn-sugar-mills-bailout.json",
+ "type": "news",
+ "headline": "The Economic Coordination Committee on Monday approved a roughly Rs190 billion bailout for sugar mills, under which TCP will buy an additional 1 million tonnes of sugar and 500,000 tonnes more may be exported, so mills can pay growers Rs425 per 40kg (Express Tribune).",
+ "warnings": [
+  "TikTok skipped: 2 TikTok posts on RiseUp day 2026-12-22; allowed by 10:00 = 1 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-22T10:00:00+05:00",
+ "target_slot": "2026-12-22T10:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout.jpg",
+  "story": "posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 427835360,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sugar mills ke liye taqreeban Rs190 billion ka bailout manzoor! 📌\nExpress Tribune ke mutabiq Economic Coordination Committee (ECC) ne Monday ko yeh faisla kiya. Trading Corporation of Pakistan (TCP) mills se mazeed 1 million ton cheeni competitive tenders ke zariye khareedegi, aur mazeed 500,000 ton cheeni export karne ki ijazat bhi di gayi hai. Maqsad yeh hai ke mills kisanon ko ganne ke Rs425 per 40kg ada kar sakein.\nKya is faisle se kisanon ko faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Sugar #Farmers",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T09:54:10+05:00"
+}

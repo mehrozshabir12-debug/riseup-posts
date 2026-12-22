@@ -25271,5 +25271,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T10:00:00+05:00",
+  "request_id": "2026-12-22-ecc-rs190bn-sugar-mills-bailout",
+  "layout": "bold",
+  "headline": "The Economic Coordination Committee on Monday approved a roughly Rs190 billion bailout for sugar mills, under which TCP will buy an additional 1 million tonnes of sugar and 500,000 tonnes more may be exported, so mills can pay growers Rs425 per 40kg (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2646775/ecc-approves-rs190b-bailout-for-sugar-mills",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2646775/ecc-approves-rs190b-bailout-for-sugar-mills",
+    "published_at": "2026-12-22T05:46:16+05:00"
+   }
+  ],
+  "published": "2026-12-22T05:46:16+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 427835360,
+  "image": "posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout.jpg",
+  "story": "posts/2026-12-22-ecc-rs190bn-sugar-mills-bailout-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
