@@ -1,1 +1,79 @@
-{"slot": "2026-12-22T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T13:46:03+05:00"}
+{
+ "slot": "2026-12-22T14:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T13:45:54+05:00",
+ "run_finished_pkt": "2026-12-22T13:53:21+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Interior Minister Mohsin Naqvi announced on Tuesday that Nadra has set up a dedicated UAN, 111-092-786, and quadrupled its service agents for overseas Pakistanis",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053004/nadra-launches-dedicated-uan-helpline-to-facilitate-overseas-pakistanis",
+    "published_at": "2026-12-22T12:10:46+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-22-nadra-uan-helpline-overseas-pakistanis",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-nadra-uan-helpline-overseas-pakistanis.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "09296b6e-93a5-4928-beba-6877d07dcdb8",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 480036990,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3485966244111628437",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 480037020,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3931009017142395085",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "six-hour windows 20 Dec 13:00 - 23 Dec 02:00 PKT all read OK; no post at 14:00 (owner Qazi Touqeer reel 13:10 and Honey Singh reel 16:30 untouched); news feed posts this RiseUp day before this = 2 (cap 10)",
+  "previous_slot_check": "12:02 feed 479905199: facebook + instagram PUBLISHED; 12:07 story 479905222: facebook + instagram PUBLISHED; nothing to retry",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Geo. Dawn Nadra UAN helpline (12:10 PKT) chosen: practical help for overseas Pakistanis; earlier Nadra posts (12 & 17 Dec) older than 48h and about other steps, this is a new development",
+  "verification": "Dawn article read: published/modified 2026-12-22T12:10:46+05:00, News Desk; Mohsin Naqvi, Tuesday, UAN 111-092-786, agents quadrupled, email/online portal/PakID app",
+  "image": "Runway nano-banana-2-lite, 1 image (1041 credits left), call centre with anonymous agents; no text/logos/public figures",
+  "publish": "Workflow status awaiting_publish; feed card compared side by side with approved 2026-11-13 Ivanhoe card: same layout (1080x1350; story 1080x1920), template checksums OK; scheduled payloads.feed 14:00 and payloads.story 14:05 exactly as returned"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Reko Diq attack / diplomats briefed (Dawn, Brecorder)",
+   "reason": "violence/security, sensitive"
+  },
+  {
+   "headline": "PM Shehbaz in Oman, ceasefire efforts (Geo)",
+   "reason": "Oman visit already posted 20 Dec"
+  },
+  {
+   "headline": "New provinces row (Geo)",
+   "reason": "political dispute"
+  },
+  {
+   "headline": "PSX trades in red (Brecorder)",
+   "reason": "intraday move"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "Several earlier TikTok providers in Metricool show ERROR 'Auto publish failed. The request parameter type is incorrect. (40002)' (20-21 Dec); not created by this run, left untouched"
+ ]
+}
