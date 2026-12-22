@@ -1,1 +1,70 @@
-{"slot": "2026-12-22T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T17:46:00+05:00"}
+{
+ "slot": "2026-12-22T18:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T17:46:00+05:00",
+ "run_finished_pkt": "2026-12-22T17:54:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Russia's ambassador Albert P. Khorev said in Islamabad that Russia is ready to supply, and is supplying, wheat to Global South countries including Pakistan; Pakistan has floated a tender for up to 500,000 tonnes of wheat",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/russia-ready-to-supply-wheat-to-pakistan-other-nations-amid-ukraine-conflict-ambassador-3010751",
+    "published_at": "2026-12-22T17:21:35+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-22-russia-ready-to-supply-wheat-to-pakistan",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-russia-ready-to-supply-wheat-to-pakistan.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "readable brand badge on truck grille (retried)"
+  },
+  {
+   "attempt": 2,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 480402963,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2709400376983963099",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 480402988,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1173077194519264378",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6-hour windows 2026-12-20T17:00..2026-12-23T06:00 read OK; slot 18:00 free; today's news feed posts before this run: 4 (10,12,14,16); TikTok today before this run: 4",
+  "previous_slot_check": "16:00 feed 480212032 FB/IG/TikTok PUBLISHED; 16:05 story 480212069 FB/IG PUBLISHED",
+  "news_search": "Searched Dawn, Brecorder, Tribune, Geo, Arab News, APP. 2h window had Arab News Russia-wheat story (17:21 PKT). Gold price drop (Brecorder 15:15) was older (3h window).",
+  "verification": "Single approved outlet Arab News, article timestamp 2026-12-22T12:21:35Z = 17:21:35 PKT; names/figures checked (Albert P. Khorev, 500,000 MT tender, offers deadline 24 Dec). Not a duplicate of last 48h (19 Dec flour/wheat-import post is a different event).",
+  "image": "Runway nano-banana-2-lite, 2 attempts (8 credits), credits remaining 1029",
+  "publish": "Card and story checked against approved 2026-11-13 Ivanhoe card: same layout; feed+story scheduled via payloads exactly"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold price drops Rs5,900 per tola (Brecorder 15:15)",
+   "reason": "older than the 2h-window candidate (freshness rule)"
+  },
+  {
+   "headline": "Population 'ticking time bomb' law minister / PM Oman Hormuz remarks",
+   "reason": "political/geopolitical statements; PM Oman visit already covered 20 Dec"
+  }
+ ],
+ "errors": []
+}
