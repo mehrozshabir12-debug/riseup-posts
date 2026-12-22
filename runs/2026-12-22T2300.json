@@ -1,1 +1,33 @@
-{"slot": "2026-12-22T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-22T22:52:01+05:00"}
+{
+ "slot": "2026-12-22T23:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "run_started_pkt": "2026-12-22T22:52:01+05:00",
+ "run_finished_pkt": "2026-12-22T22:58:38+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Petrol price raised by Re1 to Rs302 per litre from 23 Dec 2026; high-speed diesel unchanged at Rs313 (Ogra notification, Dawn).",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged", "published_at": "2026-12-22T21:54:08+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-22-petrol-up-re1-rs302-dec-23",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-petrol-up-re1-rs302-dec-23.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "af04879d-b659-4a89-bbe5-dd1975f53825"}],
+ "metricool": {
+  "feed": {"id": 480962831, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=273465414515246991", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 480962879, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6457985184503121298", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: 6h windows 2026-12-20T22:00..2026-12-23T11:00 plus 22:00-00:00 slot window all succeeded; slot 23:00 free; this is the 10th news post of RiseUp day (cap 10); pipeline skipped TikTok (pacing: 7 TikTok by 23:00)",
+  "previous_slot_check": "22:00 feed 480839745 facebook+instagram+tiktok PUBLISHED; story 480839805 facebook+instagram PUBLISHED",
+  "news_search": "Dawn/Tribune/Geo/BR/Arab News searched; picked Dawn petrol Re1 rise (21:54 PKT, 2h window); other fresh items were Reko Diq/military, police attack in KP, Houthi/Saudi, PM Oman (already covered)",
+  "verification": "Dawn article read; published 2026-12-22T21:54:08+05:00, modified 22:00:17; Rs302 petrol (+Re1), diesel Rs313 unchanged, effective 23 Dec, Ogra notification checked; new price change vs 21 Dec diesel post (genuine new development)",
+  "image": "Runway nano-banana-2-lite, 1 image (evening fuel station, attendant filling motorcycle), no readable text/logos/real public figures",
+  "publish": "rendered by workflow (awaiting_publish, slot 23:03); feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; payloads.feed (23:03) and payloads.story (23:08) scheduled exactly as returned"
+ },
+ "skipped_candidates": [
+  {"headline": "Police officer, two gunmen killed in attack in northwest Pakistan (Arab News)", "reason": "violence"},
+  {"headline": "Military action an option against India-Afghanistan nexus: Asif (Geo)", "reason": "military/political conflict content"},
+  {"headline": "Pakistan rejects India's delimitation changes in occupied Kashmir (Dawn)", "reason": "Kashmir/political, controversial"}
+ ],
+ "errors": []
+}
