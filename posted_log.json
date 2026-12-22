@@ -25313,5 +25313,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T12:00:00+05:00",
+  "request_id": "2026-12-22-karachi-kmc-3000-solar-home-kits",
+  "layout": "bold",
+  "headline": "Karachi Mayor Murtaza Wahab announced on Monday that the Karachi Metropolitan Corporation will provide more than 3,000 portable solar home kits, each with 585W solar panels, solar fans and other accessories, to electricity-deprived households, with supply to be completed within 45 days (Dawn/APP).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2052897/karachi-metropolitan-corporation-to-provide-portable-solar-home-kits-to-3000-households",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052897/karachi-metropolitan-corporation-to-provide-portable-solar-home-kits-to-3000-households",
+    "published_at": "2026-12-22T05:49:36+05:00"
+   }
+  ],
+  "published": "2026-12-22T05:49:36+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 834153869,
+  "image": "posts/2026-12-22-karachi-kmc-3000-solar-home-kits.jpg",
+  "story": "posts/2026-12-22-karachi-kmc-3000-solar-home-kits-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 12:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

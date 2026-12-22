@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-22-karachi-kmc-3000-solar-home-kits",
+ "revision": 1,
+ "request": "requests/2026-12-22-karachi-kmc-3000-solar-home-kits.json",
+ "type": "news",
+ "headline": "Karachi Mayor Murtaza Wahab announced on Monday that the Karachi Metropolitan Corporation will provide more than 3,000 portable solar home kits, each with 585W solar panels, solar fans and other accessories, to electricity-deprived households, with supply to be completed within 45 days (Dawn/APP).",
+ "warnings": [
+  "TikTok skipped: 2 TikTok posts on RiseUp day 2026-12-22; allowed by 12:00 = 2 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-22T12:02:00+05:00",
+ "target_slot": "2026-12-22T12:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-karachi-kmc-3000-solar-home-kits.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-karachi-kmc-3000-solar-home-kits-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-karachi-kmc-3000-solar-home-kits.jpg",
+  "story": "posts/2026-12-22-karachi-kmc-3000-solar-home-kits-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 834153869,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T12:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi ke bijli se mehroom gharon ko solar kits milenge! ☀️\nDawn ke mutabiq Mayor Murtaza Wahab ne Monday ko elaan kiya ke Karachi Metropolitan Corporation (KMC) 3,000 se zyada portable solar home kits degi. Har kit mein 585W solar panels, solar fans aur doosra saman shamil hoga. Mayor ne hidayat di hai ke supply 45 din mein mukammal ki jaye.\nKya aap ke ilaqe mein bhi aisi madad honi chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Karachi #SolarEnergy #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-karachi-kmc-3000-solar-home-kits.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T12:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-karachi-kmc-3000-solar-home-kits-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T11:56:57+05:00"
+}
