@@ -25526,5 +25526,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T20:00:00+05:00",
+  "request_id": "2026-12-22-pakistan-brunei-anti-drug-cooperation",
+  "layout": "bold",
+  "headline": "Pakistan and Brunei agreed in Islamabad on Tuesday to expand cooperation against drug trafficking, cybercrime and organised crime, including exchange of information and intelligence, after talks between Interior Minister Mohsin Naqvi and Brunei's Minister for Security and Law Haji Sufian bin Haji Sabtu (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+    "published_at": "2026-12-22T18:45:16+05:00"
+   }
+  ],
+  "published": "2026-12-22T18:45:16+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 919946980,
+  "image": "posts/2026-12-22-pakistan-brunei-anti-drug-cooperation.jpg",
+  "story": "posts/2026-12-22-pakistan-brunei-anti-drug-cooperation-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

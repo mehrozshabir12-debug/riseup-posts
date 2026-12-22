@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-22-pakistan-brunei-anti-drug-cooperation",
+ "revision": 1,
+ "request": "requests/2026-12-22-pakistan-brunei-anti-drug-cooperation.json",
+ "type": "news",
+ "headline": "Pakistan and Brunei agreed in Islamabad on Tuesday to expand cooperation against drug trafficking, cybercrime and organised crime, including exchange of information and intelligence, after talks between Interior Minister Mohsin Naqvi and Brunei's Minister for Security and Law Haji Sufian bin Haji Sabtu (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-22T20:00:00+05:00",
+ "target_slot": "2026-12-22T20:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-brunei-anti-drug-cooperation.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-brunei-anti-drug-cooperation-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-pakistan-brunei-anti-drug-cooperation.jpg",
+  "story": "posts/2026-12-22-pakistan-brunei-anti-drug-cooperation-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 919946980,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan and Brunei join hands against drug trafficking! 🇵🇰\nAccording to Dawn, Interior Minister Mohsin Naqvi and Brunei's Minister for Security and Law, Haji Sufian bin Haji Sabtu, met in Islamabad on Tuesday and agreed to expand cooperation against drug smuggling, cybercrime and organised crime, including the exchange of information and intelligence. Pakistan will also offer training to Brunei's law enforcement, and visa facilities for Pakistani citizens and businesspersons were discussed.\nWill this help stop drug smuggling? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Brunei #BreakingNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-brunei-anti-drug-cooperation.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan aur Brunei drug smuggling ke khilaf mil kar kaam karenge",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-brunei-anti-drug-cooperation-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T19:51:10+05:00"
+}
