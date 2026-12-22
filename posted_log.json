@@ -25398,5 +25398,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22T16:00:00+05:00",
+  "request_id": "2026-12-22-pakistan-assembles-24m-mobile-phones",
+  "layout": "bold",
+  "headline": "Pakistan assembled 24.64 million mobile phones locally in January-November 2026, nearly six times the 4.31 million commercially imported in the same period, according to official and PTA data (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
+    "published_at": "2026-12-22T14:51:17+05:00"
+   }
+  ],
+  "published": "2026-12-22T14:51:17+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 590521904,
+  "image": "posts/2026-12-22-pakistan-assembles-24m-mobile-phones.jpg",
+  "story": "posts/2026-12-22-pakistan-assembles-24m-mobile-phones-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-22 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

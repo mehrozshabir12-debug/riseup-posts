@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-22-pakistan-assembles-24m-mobile-phones",
+ "revision": 1,
+ "request": "requests/2026-12-22-pakistan-assembles-24m-mobile-phones.json",
+ "type": "news",
+ "headline": "Pakistan assembled 24.64 million mobile phones locally in January-November 2026, nearly six times the 4.31 million commercially imported in the same period, according to official and PTA data (Business Recorder).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-22T16:00:00+05:00",
+ "target_slot": "2026-12-22T16:00:00+05:00",
+ "riseup_day": "2026-12-22",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-assembles-24m-mobile-phones.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-assembles-24m-mobile-phones-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-22-pakistan-assembles-24m-mobile-phones.jpg",
+  "story": "posts/2026-12-22-pakistan-assembles-24m-mobile-phones-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 590521904,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "24.64 million phones made in Pakistan in just 11 months! 📱\nAccording to Business Recorder, local plants assembled 24.64 million mobile phones from January to November 2026, nearly six times the 4.31 million commercially imported. About 10.13 million were smartphones and 14.51 million were 2G handsets, with VGO TEL the top local brand at 3.59 million.\nWould you buy a locally assembled phone? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #MadeInPakistan #Smartphones #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-assembles-24m-mobile-phones.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan mein 11 maheene mein 24.64 million mobile phones assemble hue",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-22T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-22-pakistan-assembles-24m-mobile-phones-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-22T15:53:33+05:00"
+}
