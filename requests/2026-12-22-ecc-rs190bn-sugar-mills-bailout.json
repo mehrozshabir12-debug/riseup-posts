@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-22-ecc-rs190bn-sugar-mills-bailout",
+ "type": "news",
+ "headline": "The Economic Coordination Committee on Monday approved a roughly Rs190 billion bailout for sugar mills, under which TCP will buy an additional 1 million tonnes of sugar and 500,000 tonnes more may be exported, so mills can pay growers Rs425 per 40kg (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2646775/ecc-approves-rs190b-bailout-for-sugar-mills",
+   "published_at": "2026-12-22T05:46:16+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/6aced19f-47b2-475b-b8ff-1a3d7c9b7ee8/2a2b86f9-ace8-41a6-a860-4c4772be3bd2/Realistic_photo_of_a_large_sugar_mill_warehouse_in_rural_Pak.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiM2VmY2RlMWFmNDk1NGVjNCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODA3MTMyMn0.G_8q8gAru4jV8pamwZNYtwmfV5rZl_DgOGs13pUDOuk",
+  "head1": "Sugar Mills Ke Liye",
+  "head2_hl": "Rs190 Billion",
+  "head2": "Bailout",
+  "kicker": "ECC Ne Manzoori De Di",
+  "desc": "TCP mazeed 1 million ton cheeni khareedegi.",
+  "source": "Express Tribune",
+  "date": "22 DEC 2026"
+ },
+ "caption": "Sugar mills ke liye taqreeban Rs190 billion ka bailout manzoor! 📌\nExpress Tribune ke mutabiq Economic Coordination Committee (ECC) ne Monday ko yeh faisla kiya. Trading Corporation of Pakistan (TCP) mills se mazeed 1 million ton cheeni competitive tenders ke zariye khareedegi, aur mazeed 500,000 ton cheeni export karne ki ijazat bhi di gayi hai. Maqsad yeh hai ke mills kisanon ko ganne ke Rs425 per 40kg ada kar sakein.\nKya is faisle se kisanon ko faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Sugar #Farmers",
+ "tiktok_title": "Sugar mills ke liye Rs190 billion ka bailout, TCP 1 million ton cheeni khareedegi",
+ "publish": {
+  "slot": "2026-12-22T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
