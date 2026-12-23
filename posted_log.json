@@ -25899,5 +25899,119 @@
     "metricool_ids": [
       482096856
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T16:45:00+05:00",
+    "slug": "2026-12-23-mfc-kamyabi-ka-raaz-reel",
+    "headline": "Owner reel: MFC (Mehar Fast Food Corner) Ahmad Bhai with Rajab Butt: success secret is mother's prayers and namaz — IG Reel + FB video only (TikTok skipped: daily cap)",
+    "topic": "MFC (Mehar Fast Food Corner) Ahmad Bhai with Rajab Butt: success secret is mother's prayers and namaz",
+    "people": [
+      "Rajab Butt",
+      "Ahmad (MFC)"
+    ],
+    "reel": true,
+    "tiktok": false,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL"
+    },
+    "video": "posts/2026-12-23-mfc-kamyabi-ka-raaz-reel.mp4",
+    "cover": "posts/2026-12-23-mfc-kamyabi-ka-raaz-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      482132517
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T17:40:00+05:00",
+    "slug": "2026-12-23-ducky-bhai-mfc-elaan-reel",
+    "headline": "Owner reel: Ducky Bhai announces he will pay full setup cost for MFC's new front shop (Urdu Point mic logo blurred, interviewer cropped) — IG Reel + FB video only (TikTok skipped: daily cap)",
+    "topic": "Ducky Bhai announces he will pay full setup cost for MFC's new front shop (Urdu Point mic logo blurred, interviewer cropped)",
+    "people": [
+      "Ducky Bhai",
+      "Ahmad (MFC)"
+    ],
+    "reel": true,
+    "tiktok": false,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL"
+    },
+    "video": "posts/2026-12-23-ducky-bhai-mfc-elaan-reel.mp4",
+    "cover": "posts/2026-12-23-ducky-bhai-mfc-elaan-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      482132561
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T19:20:00+05:00",
+    "slug": "2026-12-23-nadeem-naniwala-mfc-ahmad-reel",
+    "headline": "Owner reel: Nadeem Naniwala meets MFC's Ahmad Bhai, perfume reaction (Daily Vlogs template removed) — IG Reel + FB video only (TikTok skipped: daily cap)",
+    "topic": "Nadeem Naniwala meets MFC's Ahmad Bhai, perfume reaction (Daily Vlogs template removed)",
+    "people": [
+      "Nadeem Naniwala",
+      "Ahmad (MFC)"
+    ],
+    "reel": true,
+    "tiktok": false,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL"
+    },
+    "video": "posts/2026-12-23-nadeem-naniwala-mfc-ahmad-reel.mp4",
+    "cover": "posts/2026-12-23-nadeem-naniwala-mfc-ahmad-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      482132609
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T22:15:00+05:00",
+    "slug": "2026-12-23-mfc-khuddar-insaan-reel",
+    "headline": "Owner reel: MFC's Ahmad Bhai with Rajab Butt: ghairat mand aur khuddar insaan — IG Reel + FB video only (TikTok skipped: daily cap)",
+    "topic": "MFC's Ahmad Bhai with Rajab Butt: ghairat mand aur khuddar insaan",
+    "people": [
+      "Rajab Butt",
+      "Ahmad (MFC)"
+    ],
+    "reel": true,
+    "tiktok": false,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL"
+    },
+    "video": "posts/2026-12-23-mfc-khuddar-insaan-reel.mp4",
+    "cover": "posts/2026-12-23-mfc-khuddar-insaan-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      482132668
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T23:05:00+05:00",
+    "slug": "2026-12-23-imran-khan-takabbur-reel",
+    "headline": "Owner reel: Imran Khan on avoiding arrogance (Ubaid Khan watermark removed) — IG Reel + FB video only (TikTok skipped: daily cap)",
+    "topic": "Imran Khan on avoiding arrogance (Ubaid Khan watermark removed)",
+    "people": [
+      "Imran Khan"
+    ],
+    "reel": true,
+    "tiktok": false,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL"
+    },
+    "video": "posts/2026-12-23-imran-khan-takabbur-reel.mp4",
+    "cover": "posts/2026-12-23-imran-khan-takabbur-reel-cover.jpg",
+    "source": "owner video",
+    "metricool_ids": [
+      482132718
+    ]
   }
 ]
