@@ -1,1 +1,77 @@
-{"slot": "2026-12-23T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T17:46:51+05:00"}
+{
+ "slot": "2026-12-23T18:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T17:46:51+05:00",
+ "run_finished_pkt": "2026-12-23T17:57:40+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "WWF-Pakistan said on Wednesday that Lahore's smog days have risen about 45% per decade since 2003 and December smog days about 61% per decade, despite little crop burning in December (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/lahores-smog-worsening-despite-fewer-crop-fires-in-decemberwwf-3010857",
+    "published_at": "2026-12-23T17:13:57+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-23-lahore-smog-days-up-45pc-wwf",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-lahore-smog-days-up-45pc-wwf.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "aa7f5a3d-2ad7-45ed-ba3e-4d16086297b9"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 482336640,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-810292231208025364",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 482336678,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=550541901044269899",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 17:00-19:00 has no non-Story post at 18:00 (owner reels at 17:40 and 18:30 only); 6h windows 2026-12-21T17:00..2026-12-24T06:00 all succeeded",
+  "previous_slot_check": "2026-12-23 16:00 feed (482142094) FB+IG PUBLISHED; story 16:05 (482142119) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn, Tribune, BR, Arab News searched. Picked Arab News WWF Lahore smog report (17:13 PKT, 2h window); no smog post in last 48h. Today's counts before this post: news 4 (cap 10).",
+  "verification": "Arab News article read (published 2026-12-23T12:13:57Z = 17:13 PKT): smog days +~45%/decade since 2003; December smog days +~61%/decade; 24 smog days by Dec 8 vs historical avg 14; causes transport, industry, brick kilns, households, construction dust. No earlier report of this WWF analysis found.",
+  "image": "Runway nano-banana-2-lite 4:3: smoggy Lahore road, masked anonymous commuters, motorbikes, rickshaw; no readable text/logos/public figures",
+  "publish": "pipeline awaiting_publish (warning: TikTok skipped by pipeline pacing). Feed card and story compared with approved 2026-11-13 Ivanhoe card: same layout. NOW was 17:57 (later than T-5), so pipeline set feed 18:02 / story 18:07; scheduled payloads.feed and payloads.story exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan launches digital Hajj training for 2027 pilgrims (Arab News 13:37, BR 16:29)",
+   "reason": "first report 13:37 PKT = 6h window; smog story is fresher (2h)"
+  },
+  {
+   "headline": "Pakistan strikes militant hideouts in Afghanistan",
+   "reason": "military/conflict story with disputed casualty claims; avoided"
+  },
+  {
+   "headline": "SBP closed on Friday Dec 25 (BR 15:24)",
+   "reason": "routine holiday notice, less important"
+  },
+  {
+   "headline": "JUI-F's Haideri arrested, NA speaker summons IG",
+   "reason": "political controversy"
+  }
+ ],
+ "errors": [
+  "warning: TikTok skipped by pipeline pacing (13 TikTok posts counted on RiseUp day, allowed by 18:00 = 5)"
+ ]
+}
