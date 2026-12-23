@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-23-turbat-airport-rs944m-upgrade-a320",
+ "revision": 1,
+ "request": "requests/2026-12-23-turbat-airport-rs944m-upgrade-a320.json",
+ "status": "rejected",
+ "errors": [
+  "daily cap reached: 15/15 news on RiseUp day 2026-12-23"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-23T18:53:36+05:00"
+}
