@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-23-lahore-smog-days-up-45pc-wwf",
+ "type": "news",
+ "headline": "WWF-Pakistan said on Wednesday that Lahore's smog days have risen about 45% per decade since 2003 and December smog days about 61% per decade, even though little crop burning happens in December, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/lahores-smog-worsening-despite-fewer-crop-fires-in-decemberwwf-3010857",
+   "published_at": "2026-12-23T17:13:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/aa7f5a3d-2ad7-45ed-ba3e-4d16086297b9/559da6b5-9b91-426c-8b06-651a45ec4c52/Realistic_news_photo_of_a_busy_city_road_in_Lahore__Pakistan.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZWNjNTQ1MGFkZjJlNjY3YyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODE4MTY0Mn0.ikGJOHe6iiMnDjjpuriN-vQgkbhpGq6VNVfA7SDMxnY",
+  "head1": "Lahore Mein Smog",
+  "head2_hl": "45%",
+  "head2": "Barh Gayi",
+  "kicker": "Har 10 Saal Mein Izafa",
+  "desc": "WWF-Pakistan: fasal kam jali, phir bhi December mein smog barhi.",
+  "source": "Arab News",
+  "date": "23 DEC 2026"
+ },
+ "caption": "Lahore mein smog ke din har 10 saal mein taqreeban 45% barh rahe hain! 😷\nArab News ke mutabiq WWF-Pakistan ne Wednesday ko bataya ke 2003 se Lahore mein smog ke din har dahai (10 saal) mein taqreeban 45% barhe hain. December mein fasal kam jalti hai, phir bhi December ke smog ke din har dahai mein taqreeban 61% barh gaye. 8 December tak Lahore mein 24 smog ke din ho chuke the, jabke is arse ki purani average 14 hai. WWF ke mutabiq transport, factories, bhatte aur construction ki dhool bari wajah hain.\nAap ke shehar mein smog ka kya haal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Smog #AirQuality #PakistanNews",
+ "tiktok_title": "Lahore mein smog ke din har 10 saal mein taqreeban 45% barh gaye: WWF-Pakistan",
+ "publish": {
+  "slot": "2026-12-23T18:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
