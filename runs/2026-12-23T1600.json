@@ -1,1 +1,83 @@
-{"slot": "2026-12-23T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T15:45:51+05:00"}
+{
+ "slot": "2026-12-23T16:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T15:45:51+05:00",
+ "run_finished_pkt": "2026-12-23T15:54:46+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gold price in Pakistan rose Rs1,100 per tola to Rs382,736 on Wednesday (APGJSA rates via Business Recorder); 10-gram up Rs943 to Rs328,134.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454979/gold-price-rises-rs1100-per-tola-in-pakistan",
+    "published_at": "2026-12-23T14:55:21+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-23-gold-up-rs1100-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-gold-up-rs1100-tola.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "2470ac1e-674e-4840-98d4-e4c8637909bb"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 482142094,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-928572060242916558",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 482142119,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=833708046159069852",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 15:00-17:00 empty (re-checked 15:30-16:30 before scheduling: empty); 6h windows 2026-12-21T12:00..2026-12-24T06:00 all succeeded",
+  "previous_slot_check": "2026-12-23 14:00 feed (481976755) FB+IG+TikTok PUBLISHED; story 14:05 (481976788) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn, BR, Tribune, Geo, Arab News, APP searched. Picked BR gold rise (14:55 PKT, 2h window). Last gold post was 22 Dec (Tuesday's Rs5,900 fall) - new day's rate = new development. Today's counts before this post: news 3 (cap 10), TikTok 6 incl. owner reels.",
+  "verification": "BR article read (published/modified 2026-12-23T14:55:21+05:00): per tola Rs382,736 (+Rs1,100); 10g Rs328,134 (+Rs943); international $3,602/oz (+$11); silver unchanged Rs4,605/tola; APGJSA rates; previous day Rs381,636.",
+  "image": "Runway nano-banana-2-lite 4:3, jeweller's scale with gold bangles, anonymous customer's hand; no readable text/logos/public figures",
+  "publish": "pipeline awaiting_publish (warning: TikTok skipped by pipeline pacing - 6 TikTok on day, allowed by 16:00 = 4). Feed card and story compared with approved 2026-11-13 Ivanhoe card: same layout. Scheduled payloads.feed 16:00 (FB+IG POST) and payloads.story 16:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "England to tour Pakistan for Tests in 2027-29 WTC cycle (Tribune 14:07, citing The Telegraph)",
+   "reason": "second-hand report, 'understood to be', not officially confirmed"
+  },
+  {
+   "headline": "Pakistan, Tatarstan pledge economic cooperation (Geo 15:04)",
+   "reason": "valid; gold price judged more important for ordinary people"
+  },
+  {
+   "headline": "Pakistan launches digital Hajj training via Pak Hajj app (Arab News 13:37)",
+   "reason": "valid but older (3h window); fresher qualifying story available"
+  },
+  {
+   "headline": "Karachi traffic plan for 13th Rajab procession (Geo 11:32)",
+   "reason": "religious procession, sensitive; procession starts 16:00"
+  },
+  {
+   "headline": "Pakistan strikes in Afghanistan / 20 terrorists killed in Balochistan",
+   "reason": "violence/military"
+  },
+  {
+   "headline": "JUI-F leader Haideri detained (police sources)",
+   "reason": "political, 'sources' based"
+  }
+ ],
+ "errors": []
+}
