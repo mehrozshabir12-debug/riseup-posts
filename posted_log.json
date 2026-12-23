@@ -25744,5 +25744,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T12:00:00+05:00",
+  "request_id": "2026-12-23-pakistan-oman-industrial-partnerships",
+  "layout": "bold",
+  "headline": "Pakistan and Oman agreed on Wednesday to explore industrial cooperation and better port and logistics connectivity to boost manufacturing, investment and exports, during Commerce Minister Jam Kamal Khan's meeting with OPAZ Chairman Qais bin Mohammed Al Yousef in Oman (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40454939/pakistan-oman-to-explore-industrial-partnerships-and-boost-manufacturing",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454939/pakistan-oman-to-explore-industrial-partnerships-and-boost-manufacturing",
+    "published_at": "2026-12-23T10:29:52+05:00"
+   }
+  ],
+  "published": "2026-12-23T10:29:52+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 546319404,
+  "image": "posts/2026-12-23-pakistan-oman-industrial-partnerships.jpg",
+  "story": "posts/2026-12-23-pakistan-oman-industrial-partnerships-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-23 12:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

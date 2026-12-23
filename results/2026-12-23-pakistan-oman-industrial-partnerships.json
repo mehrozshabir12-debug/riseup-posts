@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-23-pakistan-oman-industrial-partnerships",
+ "revision": 1,
+ "request": "requests/2026-12-23-pakistan-oman-industrial-partnerships.json",
+ "type": "news",
+ "headline": "Pakistan and Oman agreed on Wednesday to explore industrial cooperation and better port and logistics connectivity to boost manufacturing, investment and exports, during Commerce Minister Jam Kamal Khan's meeting with OPAZ Chairman Qais bin Mohammed Al Yousef in Oman (Business Recorder).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-23T12:03:00+05:00",
+ "target_slot": "2026-12-23T12:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pakistan-oman-industrial-partnerships.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pakistan-oman-industrial-partnerships-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-23-pakistan-oman-industrial-partnerships.jpg",
+  "story": "posts/2026-12-23-pakistan-oman-industrial-partnerships-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 546319404,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-23T12:03:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan and Oman to explore industrial partnerships! 🇵🇰\nAccording to Business Recorder, Commerce Minister Jam Kamal Khan met Qais bin Mohammed Al Yousef, Chairman of Oman's Public Authority for Special Economic Zones and Free Zones (OPAZ), during an official visit to Oman. On Wednesday both sides agreed to explore industrial cooperation and better port links to boost manufacturing, investment and exports. Al Yousef said about 78-80% of Oman's manufacturing takes place in its special economic zones.\nCan this boost Pakistan's exports? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Oman #Trade",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pakistan-oman-industrial-partnerships.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan aur Oman industrial partnership aur ports ke rabtay barhayenge",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-23T12:08:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pakistan-oman-industrial-partnerships-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-23T11:57:50+05:00"
+}
