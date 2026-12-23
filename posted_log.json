@@ -25911,17 +25911,20 @@
       "Ahmad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-24T13:10:00+05:00)"
     },
     "video": "posts/2026-12-23-mfc-kamyabi-ka-raaz-reel.mp4",
     "cover": "posts/2026-12-23-mfc-kamyabi-ka-raaz-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482132517
-    ]
+      482132517,
+      482156348
+    ],
+    "tiktok_slot": "2026-12-24T13:10:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -25934,17 +25937,20 @@
       "Ahmad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-24T19:10:00+05:00)"
     },
     "video": "posts/2026-12-23-ducky-bhai-mfc-elaan-reel.mp4",
     "cover": "posts/2026-12-23-ducky-bhai-mfc-elaan-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482132561
-    ]
+      482132561,
+      482156410
+    ],
+    "tiktok_slot": "2026-12-24T19:10:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -25957,17 +25963,20 @@
       "Ahmad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-24T10:40:00+05:00)"
     },
     "video": "posts/2026-12-23-nadeem-naniwala-mfc-ahmad-reel.mp4",
     "cover": "posts/2026-12-23-nadeem-naniwala-mfc-ahmad-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482132609
-    ]
+      482132609,
+      482156311
+    ],
+    "tiktok_slot": "2026-12-24T10:40:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -25980,17 +25989,20 @@
       "Ahmad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-24T21:40:00+05:00)"
     },
     "video": "posts/2026-12-23-mfc-khuddar-insaan-reel.mp4",
     "cover": "posts/2026-12-23-mfc-khuddar-insaan-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482132668
-    ]
+      482132668,
+      482156452
+    ],
+    "tiktok_slot": "2026-12-24T21:40:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -26002,17 +26014,20 @@
       "Imran Khan"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-25T18:40:00+05:00)"
     },
     "video": "posts/2026-12-23-imran-khan-takabbur-reel.mp4",
     "cover": "posts/2026-12-23-imran-khan-takabbur-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482132718
-    ]
+      482132718,
+      482156518
+    ],
+    "tiktok_slot": "2026-12-25T18:40:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -26066,17 +26081,20 @@
       "Mehar Ahmad Shahzad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-24T16:20:00+05:00)"
     },
     "video": "posts/2026-12-23-mfc-dil-wala-shawarma-reel.mp4",
     "cover": "posts/2026-12-23-mfc-dil-wala-shawarma-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482151032
-    ]
+      482151032,
+      482156386
+    ],
+    "tiktok_slot": "2026-12-24T16:20:00+05:00"
   },
   {
     "date": "2026-12-23",
@@ -26088,16 +26106,19 @@
       "Mehar Ahmad Shahzad (MFC)"
     ],
     "reel": true,
-    "tiktok": false,
+    "tiktok": true,
     "networks": {
       "facebook": "POST(video)",
-      "instagram": "REEL"
+      "instagram": "REEL",
+      "tiktok": "VIDEO (separate post 2026-12-25T12:10:00+05:00)"
     },
     "video": "posts/2026-12-23-mfc-ahmad-shahzad-dukaan-reel.mp4",
     "cover": "posts/2026-12-23-mfc-ahmad-shahzad-dukaan-reel-cover.jpg",
     "source": "owner video",
     "metricool_ids": [
-      482151144
-    ]
+      482151144,
+      482156477
+    ],
+    "tiktok_slot": "2026-12-25T12:10:00+05:00"
   }
 ]
