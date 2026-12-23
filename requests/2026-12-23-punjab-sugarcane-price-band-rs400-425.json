@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-punjab-sugarcane-price-band-rs400-425",
+ "type": "news",
+ "headline": "Punjab revised the minimum sugarcane purchase price for the 2026-27 crushing season to a band of Rs400 to Rs425 per 40kg, replacing the flat Rs425 set by a December 19 directive, under a notification issued on Tuesday, after which sugar mills ended their strike (Dawn, Business Recorder).",
+ "language": "Roman Urdu",
+ "sources": [
+  {"outlet": "Dawn", "url": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band", "published_at": "2026-12-23T07:05:38+05:00"},
+  {"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40454901/notification-revised-punjab-sets-sugarcane-price-at-rs400-425", "published_at": "2026-12-23T04:24:54+05:00"}
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/657c0678-b990-4b19-8b25-2058f60bc5ca/3585cd1b-9c17-4169-aaaa-7844c881dc42/Realistic_photo_of_a_sugar_mill_gate_in_rural_Punjab__Pakist.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOGU5NDkyNmNiYzk5ZjE0ZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODEwMTQ4NH0.Gd5ZTbLlD4c5RIwrULgr_RGvZzRfYDdQPCO018WjaEo",
+  "head1": "Ganne Ki Qeemat",
+  "head2_hl": "Rs400-425",
+  "head2": "Fi 40kg",
+  "kicker": "Punjab Ka Naya Notification",
+  "desc": "Pehle fixed Rs425 thi, mills ne strike khatam kar di.",
+  "source": "Dawn",
+  "date": "23 DEC 2026"
+ },
+ "caption": "Punjab mein ganne ki nayi qeemat Rs400 se Rs425 fi 40kg! 🌾\nDawn ke mutabiq Punjab Food and Consumer Protection Department ne Tuesday ko naya notification jari kiya, jis mein ganne ki kam se kam qeemat Rs400 se Rs425 fi 40kg rakhi gayi hai. 19 December ke hukum mein yeh qeemat fixed Rs425 fi 40kg thi. Notification ke baad sugar mills ne strike khatam kar di.\nKya is faisle se kisanon ko faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Sugarcane #Punjab",
+ "tiktok_title": "Punjab mein ganne ki nayi qeemat Rs400 se Rs425 fi 40kg, mills ki strike khatam",
+ "publish": {
+  "slot": "2026-12-23T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
