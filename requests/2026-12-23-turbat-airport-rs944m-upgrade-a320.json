@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-23-turbat-airport-rs944m-upgrade-a320",
+ "type": "news",
+ "headline": "The Pakistan Airports Authority announced on Wednesday that it has completed an Rs944 million upgrade of Turbat International Airport in Balochistan, which can now handle A320 aircraft, Dawn reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053248/turbat-airport-undergoes-rs944m-upgrade-becomes-capable-of-accommodating-a320-aircraft",
+   "published_at": "2026-12-23T16:46:53+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9ff26f0a-796c-48f3-95cb-c7af300eeb62/ef48ab6c-0fa4-49ed-ad76-538d88cedde6/Realistic_news_photo_of_a_small_modern_regional_airport_in_a.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNjIzZjdhYzczYTY2NTgzYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODE0NDk2N30.bl1KfAv9nrTLo_JaxQ4nkjuYTNnrSEbsK1e1W0Xa7cA",
+  "head1": "Turbat Airport Ka",
+  "head2_hl": "Rs944m",
+  "head2": "Upgrade",
+  "kicker": "Ab A320 Jahaz Utar Sakenge",
+  "desc": "PAA: terminal, check-in counters aur parking mein bara izafa.",
+  "source": "Dawn",
+  "date": "23 DEC 2026"
+ },
+ "caption": "Turbat airport can now handle A320 planes! ✈️\nAccording to Dawn, the Pakistan Airports Authority (PAA) announced on Wednesday that it has completed an Rs944 million upgrade of Turbat International Airport in Balochistan. The terminal grew from 13,500 to 23,500 sq ft, seating from 75 to 180-200 passengers, check-in counters from two to six and parking from 50 to 200 vehicles. A new terminal for international flights is also planned.\nWhat do you think? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Turbat #Balochistan #Airport #PakistanNews",
+ "tiktok_title": "Turbat airport ka Rs944 million ka upgrade mukammal, ab A320 jahaz utar sakenge",
+ "publish": {
+  "slot": "2026-12-23T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
