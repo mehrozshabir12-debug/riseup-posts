@@ -1,1 +1,35 @@
-{"slot": "2026-12-23T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T11:45:45+05:00"}
+{
+ "slot": "2026-12-23T12:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T11:46:00+05:00",
+ "run_finished_pkt": "2026-12-23T11:59:03+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Pakistan and Oman agreed on Wednesday to explore industrial cooperation and better port/logistics links to boost manufacturing, investment and exports (Commerce Minister Jam Kamal Khan met OPAZ Chairman Qais bin Mohammed Al Yousef in Oman).",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40454939/pakistan-oman-to-explore-industrial-partnerships-and-boost-manufacturing", "published_at": "2026-12-23T10:29:52+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-23-pakistan-oman-industrial-partnerships",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pakistan-oman-industrial-partnerships.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "cae7d389-468a-4053-99f0-c4d9cf02f90a"}],
+ "metricool": {
+  "feed": {"id": 481855424, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5086683375432547002", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 481855437, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3211902511322908829", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 11:00-13:00 empty; 6h windows 2026-12-21T11:00..2026-12-24T00:00 all succeeded",
+  "previous_slot_check": "2026-12-23 10:03 feed (481753963) FB+IG+TikTok PUBLISHED; story 10:08 (481753980) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn latest, Geo, BR, Tribune, Arab News searched. Picked BR Pakistan-Oman industrial partnership (10:29 PKT, 2h window). Today's counts before this post: news 1, TikTok 1.",
+  "verification": "BR article read: Commerce Minister Jam Kamal Khan, OPAZ Chairman Qais bin Mohammed Al Yousef, 78-80% of Oman manufacturing in SEZs, agreed Wednesday on industrial cooperation and port connectivity.",
+  "image": "Runway nano-banana-2-lite 4:3, seaport with cranes/containers and industrial zone; no readable text/public figures",
+  "publish": "pipeline awaiting_publish (payload 12:03); card compared with approved 2026-11-13 card: same layout. Scheduled feed 12:05 and story 12:10 (moved 2 min to keep >=5 min from NOW), payloads otherwise exact"
+ },
+ "skipped_candidates": [
+  {"headline": "KP flour price reaches Rs4,100 per 20kg (Dawn)", "reason": "Dawn article could not be opened (not in search results; fetch permission not answered), timestamp unverifiable"},
+  {"headline": "Policeman arrested over Naseebo Lal singing at police station", "reason": "first reported 22 Dec 14:04 PKT (Geo), older than 8h"},
+  {"headline": "Iran condemns attack that killed four Pakistanis", "reason": "event 19 Dec, already reported earlier; violence/casualties"},
+  {"headline": "Pakistan channels $123m export finance to SMEs (Arab News 08:24)", "reason": "older (4h window); fresher 2h story chosen"},
+  {"headline": "Pakistani airstrike in Afghanistan kills 12 (Arab News)", "reason": "military/violence, casualty claim from one side"}
+ ],
+ "errors": []
+}
