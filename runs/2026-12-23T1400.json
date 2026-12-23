@@ -1,1 +1,33 @@
-{"slot": "2026-12-23T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T13:46:00+05:00"}
+{
+ "slot": "2026-12-23T14:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T13:46:00+05:00",
+ "run_finished_pkt": "2026-12-23T13:53:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "PMD forecasts rain and snowfall in Pakistan's upper parts from Dec 25 to 27 due to a western disturbance arriving on the evening of Dec 24; daytime temperatures may fall 5-7°C.",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27", "published_at": "2026-12-23T12:28:53+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2026-12-23-pmd-rain-snowfall-dec-25-27",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pmd-rain-snowfall-dec-25-27.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "3baf97af-dcdf-4eac-9e1a-e9559f800bdc"}],
+ "metricool": {
+  "feed": {"id": 481976755, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4989803537103696875", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 481976788, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5307177624559765025", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: slot window 13:00-15:00 empty; 6h windows 2026-12-21T12:00..2026-12-24T02:00 all succeeded",
+  "previous_slot_check": "2026-12-23 12:05 feed (481855424) FB+IG+TikTok PUBLISHED; story 12:10 (481855437) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn, BR, Arab News, Geo searched. Picked Dawn PMD rain/snow forecast (12:28 PKT, 2h window). No rain/snow or Hajj post in last 48h. Today's counts before this post: news 2, TikTok 2.",
+  "verification": "Dawn article read (published 23 Dec 2026 12:28:53 +05:00, from PMD press release): western disturbance evening Dec 24; rain/snow Dec 25-27 in upper parts; Murree/GB/hills snow; Islamabad, Rawalpindi, Punjab, KP rain/thunderstorm; Sindh mostly cold and dry; day temperatures may fall 5-7°C; warnings of slippery roads, blockages, landslides; tourists advised to avoid unnecessary travel.",
+  "image": "Runway nano-banana-2-lite 4:3, snowy hill-town road with anonymous people from behind; no readable text/public figures",
+  "publish": "pipeline awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card: same layout. Scheduled payloads.feed 14:00 and payloads.story 14:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan launches digital Hajj training for 2027 pilgrims via Pak Hajj app (Arab News 13:37)", "reason": "valid; weather alert judged more important for ordinary people"},
+  {"headline": "Security forces kill 20 terrorists in Balochistan (Dawn/ISPR)", "reason": "violence/military"},
+  {"headline": "JUI-F leader Ghafoor Haideri detained (Geo, police sources)", "reason": "political, 'sources' based"}
+ ],
+ "errors": []
+}
