@@ -1,0 +1,24 @@
+{
+ "slot": "2026-12-23T22:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T21:45:48+05:00",
+ "run_finished_pkt": "2026-12-23T21:46:49+05:00",
+ "test_mode": false,
+ "outcome": "error_pipeline_cap_blocked",
+ "story": null,
+ "request_id": null,
+ "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "not done: no post possible this slot (see publish)",
+  "previous_slot_check": "19:00, 20:00, 21:00 slots had no Claude post (all blocked by the same pipeline cap); 18:00 confirmed PUBLISHED FB+IG by the 19:00 run",
+  "news_search": "not done, to save Runway credits: the pipeline would reject any news request for RiseUp day 2026-12-23",
+  "verification": "n/a",
+  "image": "not generated (no credits spent)",
+  "publish": "NOT published. automation/ and posted_log.json unchanged since cff0058 (13:01 UTC). automation/common.py DAILY_NEWS_CAP = 15; automation/rules.py day_counts() counts every posted_log.json entry of the day incl. the owner's 10 collab reels (reel: true), so 15/15 is reported although only 5 real news posts went out (owner's cap 10). automation/ and the owner's log entries are off-limits, so not changed."
+ },
+ "skipped_candidates": [],
+ "errors": ["pipeline unchanged: rules.py day_counts() counts owner reels; DAILY_NEWS_CAP=15 reached (15/15) for RiseUp day 2026-12-23"]
+}
