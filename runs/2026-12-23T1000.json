@@ -1,1 +1,34 @@
-{"slot": "2026-12-23T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T09:51:06+05:00"}
+{
+ "slot": "2026-12-23T10:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T09:51:06+05:00",
+ "run_finished_pkt": "2026-12-23T09:58:39+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Punjab revised the minimum sugarcane price for 2026-27 to a band of Rs400-Rs425 per 40kg (replacing flat Rs425 of Dec 19 directive); notification issued Tuesday; sugar mills ended strike.",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band", "published_at": "2026-12-23T07:05:38+05:00"},
+              {"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40454901/notification-revised-punjab-sets-sugarcane-price-at-rs400-425", "published_at": "2026-12-23T04:24:54+05:00"}]},
+ "freshness_window": "6h",
+ "request_id": "2026-12-23-punjab-sugarcane-price-band-rs400-425",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-punjab-sugarcane-price-band-rs400-425.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "657c0678-b990-4b19-8b25-2058f60bc5ca"}],
+ "metricool": {
+  "feed": {"id": 481753963, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5053761805347897180", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 481753980, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-162135030110728987", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 09:00-11:00 empty; 6h windows 2026-12-21T09:00..2026-12-23T22:00 all succeeded",
+  "previous_slot_check": "2026-12-22 23:03 feed (480962831) FB+IG PUBLISHED; story 23:08 (480962879) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn/Tribune/Geo/BR/Arab News searched. Picked Punjab sugarcane price band (first report BR 04:24 PKT, 6h window). Today's counts before this post: news 0, TikTok 0.",
+  "verification": "Dawn article read: band Rs400-Rs425 per 40kg, earlier Dec 19 flat Rs425, issued Tuesday by Punjab Food and Consumer Protection Department, mills ended strike. BR confirms band and Dec 22 notification.",
+  "image": "Runway nano-banana-2-lite 4:3, sugar mill gate with cane trolleys; no readable text/public figures",
+  "publish": "pipeline awaiting_publish slot 10:03; card compared with approved 2026-11-13 card: same layout; feed+story scheduled exactly as payloads"
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistan-Oman 15 MoUs, ferry/port deals (Arab News 08:59)", "reason": "event Tuesday, first reported earlier; not fresh"},
+  {"headline": "EAEU to start FTA talks with Pakistan (Tribune)", "reason": "published 22 Dec 23:18 PKT, older than 8h"},
+  {"headline": "Senate panel on infant formula controls (Tribune 09:30)", "reason": "print report of Tuesday committee meeting; lower interest, sugarcane chosen"}
+ ],
+ "errors": []
+}
