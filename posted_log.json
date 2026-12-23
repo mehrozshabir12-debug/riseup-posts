@@ -25851,5 +25851,28 @@
     "metricool_ids": [
       482075763
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "2026-12-23T21:20:00+05:00",
+    "slug": "2026-12-23-naseebo-lal-police-station-reel",
+    "headline": "Owner reel: Naseebo Lal made to sing at Shahdara Town police station; officer booked and locked up per reports (QOM branding removed) — IG Reel + FB video + TikTok",
+    "topic": "Naseebo Lal police station singing video, officer booked",
+    "people": [
+      "Naseebo Lal"
+    ],
+    "reel": true,
+    "tiktok": true,
+    "networks": {
+      "facebook": "POST(video)",
+      "instagram": "REEL",
+      "tiktok": "VIDEO"
+    },
+    "video": "posts/2026-12-23-naseebo-lal-police-station-reel.mp4",
+    "cover": "posts/2026-12-23-naseebo-lal-police-station-reel-cover.jpg",
+    "source": "QOM; social media",
+    "metricool_ids": [
+      482081929
+    ]
   }
 ]
