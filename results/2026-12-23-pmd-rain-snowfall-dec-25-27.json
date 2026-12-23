@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-23-pmd-rain-snowfall-dec-25-27",
+ "revision": 1,
+ "request": "requests/2026-12-23-pmd-rain-snowfall-dec-25-27.json",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department has forecast rain and snowfall in the country's upper parts from December 25 to 27 due to a western disturbance arriving on the evening of December 24, with daytime temperatures expected to fall by 5-7°C (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-23T14:00:00+05:00",
+ "target_slot": "2026-12-23T14:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pmd-rain-snowfall-dec-25-27.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pmd-rain-snowfall-dec-25-27-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-23-pmd-rain-snowfall-dec-25-27.jpg",
+  "story": "posts/2026-12-23-pmd-rain-snowfall-dec-25-27-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 956093963,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-23T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Barish aur barfbari ka alert! 25 se 27 December tak mulk ke upar wale hisson mein mausam badlega 🌨️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne bataya ke 24 December ki shaam ek western disturbance mulk mein dakhil hoga. Is se Islamabad, Rawalpindi, Punjab aur Khyber Pakhtunkhwa mein barish aur thunderstorm, jabke Murree, Gilgit-Baltistan aur pahari ilaqon mein barfbari ka imkan hai. Din ka temperature 5 se 7 degree tak gir sakta hai. Sindh mein mausam zyada tar thanda aur khushk rahega.\nPMD ne fisalne wali sarkon, raste band hone aur landslides se khabardar kiya hai aur sayyahon ko ghair zaroori safar se bachne ka mashwara diya hai.\nAap ke shehar mein mausam kaisa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #WeatherUpdate #Snowfall",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pmd-rain-snowfall-dec-25-27.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "25 se 27 December tak barish aur barfbari ka imkan, PMD ka alert",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-23T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-23-pmd-rain-snowfall-dec-25-27-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-23T13:52:23+05:00"
+}

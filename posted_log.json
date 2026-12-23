@@ -25787,5 +25787,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T14:00:00+05:00",
+  "request_id": "2026-12-23-pmd-rain-snowfall-dec-25-27",
+  "layout": "bold",
+  "headline": "The Pakistan Meteorological Department has forecast rain and snowfall in the country's upper parts from December 25 to 27 due to a western disturbance arriving on the evening of December 24, with daytime temperatures expected to fall by 5-7°C (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
+    "published_at": "2026-12-23T12:28:53+05:00"
+   }
+  ],
+  "published": "2026-12-23T12:28:53+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 956093963,
+  "image": "posts/2026-12-23-pmd-rain-snowfall-dec-25-27.jpg",
+  "story": "posts/2026-12-23-pmd-rain-snowfall-dec-25-27-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-23 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
