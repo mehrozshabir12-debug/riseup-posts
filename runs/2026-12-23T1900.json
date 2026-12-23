@@ -1,1 +1,32 @@
-{"slot": "2026-12-23T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-23T18:46:13+05:00"}
+{
+ "slot": "2026-12-23T19:00:00+05:00",
+ "riseup_day": "2026-12-23",
+ "run_started_pkt": "2026-12-23T18:46:13+05:00",
+ "run_finished_pkt": "2026-12-23T18:54:37+05:00",
+ "test_mode": false,
+ "outcome": "error_rejected",
+ "story": {
+  "headline": "The Pakistan Airports Authority announced on Wednesday that it has completed an Rs944 million upgrade of Turbat International Airport in Balochistan, which can now handle A320 aircraft (Dawn).",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053248/turbat-airport-undergoes-rs944m-upgrade-becomes-capable-of-accommodating-a320-aircraft", "published_at": "2026-12-23T16:46:53+05:00"}]
+ },
+ "freshness_window": "3h",
+ "request_id": "2026-12-23-turbat-airport-rs944m-upgrade-a320",
+ "card_url": null,
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "9ff26f0a-796c-48f3-95cb-c7af300eeb62"}],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: blogId 7305396 Asia/Karachi; slot window 18:00-20:00 has no non-Story post at 19:00 (owner reels 18:30 and 19:20 only); 6h windows 2026-12-21T18:00..2026-12-24T07:00 all succeeded",
+  "previous_slot_check": "18:00 slot: feed 482336640 (18:02) FB+IG PUBLISHED; story 482336678 (18:07) FB+IG PUBLISHED. No errors.",
+  "news_search": "Dawn, Tribune, BR, Arab News searched. Picked Dawn Turbat airport upgrade (16:46 PKT, 3h window). Real news feed posts today on Metricool: 5 (10:03, 12:05, 14:00, 16:00, 18:02), under the owner's cap of 10.",
+  "verification": "Dawn article read (published 2026-12-23T16:46:53+05:00): PAA completed Rs944m upgrade of Turbat International Airport; A320 capable; terminal 13,500->23,500 sq ft; seating 75->180-200; counters 2->6; belts 1->2; parking 50->200; new international terminal planned. No Turbat post in last 48h.",
+  "image": "Runway nano-banana-2-lite 4:3: desert airport with white jet and distant anonymous ground staff; no text/logos/public figures",
+  "publish": "NOT published. Pipeline rejected the request: 'daily cap reached: 15/15 news on RiseUp day 2026-12-23'. automation/rules.py day_counts() counts every posted_log.json entry of the day, including the owner's 10 collab reels (reel: true), so 5 real news + 10 owner reels = 15. automation/common.py DAILY_NEWS_CAP is still 15 (owner's rule is 10). Not edited (automation/ and owner's log entries are off-limits). No Metricool post created."
+ },
+ "skipped_candidates": [
+  {"headline": "SBP to remain closed on Friday, December 25 (BR 15:24)", "reason": "older (4h window) than Turbat story"},
+  {"headline": "Sea turtle nests threatened by urban sprawl (Arab News 17:21)", "reason": "feature, no new development today"},
+  {"headline": "Pakistan strikes in Afghanistan / Khawaja Asif statements", "reason": "military/violence, skip per content rules"}
+ ],
+ "errors": ["results/2026-12-23-turbat-airport-rs944m-upgrade-a320.json: status rejected: daily cap reached: 15/15 news on RiseUp day 2026-12-23"]
+}
