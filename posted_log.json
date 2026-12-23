@@ -25696,5 +25696,39 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T10:00:00+05:00",
+  "request_id": "2026-12-23-punjab-sugarcane-price-band-rs400-425",
+  "layout": "bold",
+  "headline": "Punjab revised the minimum sugarcane purchase price for the 2026-27 crushing season to a band of Rs400 to Rs425 per 40kg, replacing the flat Rs425 set by a December 19 directive, under a notification issued on Tuesday, after which sugar mills ended their strike (Dawn, Business Recorder).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053149/punjab-revises-sugarcane-price-band",
+    "published_at": "2026-12-23T07:05:38+05:00"
+   },
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454901/notification-revised-punjab-sets-sugarcane-price-at-rs400-425",
+    "published_at": "2026-12-23T04:24:54+05:00"
+   }
+  ],
+  "published": "2026-12-23T07:05:38+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 787586107,
+  "image": "posts/2026-12-23-punjab-sugarcane-price-band-rs400-425.jpg",
+  "story": "posts/2026-12-23-punjab-sugarcane-price-band-rs400-425-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-23 10:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
