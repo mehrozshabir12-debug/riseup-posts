@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-23-pmd-rain-snowfall-dec-25-27",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department has forecast rain and snowfall in the country's upper parts from December 25 to 27 due to a western disturbance arriving on the evening of December 24, with daytime temperatures expected to fall by 5-7°C (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
+   "published_at": "2026-12-23T12:28:53+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/3baf97af-dcdf-4eac-9e1a-e9559f800bdc/336786b6-ab8c-4db2-8cb4-83a0b96a4902/Realistic_photo_of_a_winding_mountain_road_through_a_hill_to.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzUyZDJlYTM0ODYzZTE1ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODEwNjUzMX0.GdqRbmaM6F5CvHpSTxNWaeqPdBk5UsRtzq3MNZ-aU4Y",
+  "head1": "Barish Aur Barfbari",
+  "head2_hl": "25-27 Dec",
+  "head2": "Ka Imkan",
+  "kicker": "PMD Ki Mausam Advisory",
+  "desc": "Pahari ilaqon mein barfbari, temperature 5-7 degree gir sakta hai.",
+  "source": "Dawn",
+  "date": "23 DEC 2026"
+ },
+ "caption": "Barish aur barfbari ka alert! 25 se 27 December tak mulk ke upar wale hisson mein mausam badlega 🌨️\nDawn ke mutabiq Pakistan Meteorological Department (PMD) ne bataya ke 24 December ki shaam ek western disturbance mulk mein dakhil hoga. Is se Islamabad, Rawalpindi, Punjab aur Khyber Pakhtunkhwa mein barish aur thunderstorm, jabke Murree, Gilgit-Baltistan aur pahari ilaqon mein barfbari ka imkan hai. Din ka temperature 5 se 7 degree tak gir sakta hai. Sindh mein mausam zyada tar thanda aur khushk rahega.\nPMD ne fisalne wali sarkon, raste band hone aur landslides se khabardar kiya hai aur sayyahon ko ghair zaroori safar se bachne ka mashwara diya hai.\nAap ke shehar mein mausam kaisa hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #WeatherUpdate #Snowfall",
+ "tiktok_title": "25 se 27 December tak barish aur barfbari ka imkan, PMD ka alert",
+ "publish": {
+  "slot": "2026-12-23T14:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
