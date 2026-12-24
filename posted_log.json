@@ -26607,5 +26607,30 @@
   "metricool_ids": [
    484636683
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T23:57:00+05:00",
+  "slug": "2026-12-24-haram-kamai-masjid-reel",
+  "headline": "Owner reel: Kya Haram Ki Kamai Se Masjid Banwana Jaiz Hai? (Madam Nargis interview clip)",
+  "topic": "Nargis interview clip on halal rizq and building mosques",
+  "people": [
+   "Nargis"
+  ],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video)",
+   "instagram": "REEL",
+   "tiktok": "VIDEO (separate post 2026-12-25T10:10:00+05:00)"
+  },
+  "video": "posts/2026-12-24-haram-kamai-masjid-reel.mp4",
+  "cover": "posts/2026-12-24-haram-kamai-masjid-reel-cover.jpg",
+  "source": "owner video",
+  "metricool_ids": [
+   484650222,
+   484650504
+  ],
+  "tiktok_slot": "2026-12-25T10:10:00+05:00"
  }
 ]
