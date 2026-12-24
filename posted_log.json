@@ -26586,5 +26586,26 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T23:41:00+05:00",
+  "slug": "2026-12-24-mere-dress-pe-baat-reel",
+  "headline": "Owner reel: Mere Dress Pe Baat Ki To Yahan Laraai Ho Jayegi! (podcast clip)",
+  "topic": "Podcast clip: woman in red and man in blue suit argue about commenting on her dress",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video)",
+   "instagram": "REEL",
+   "tiktok": "VIDEO"
+  },
+  "video": "posts/2026-12-24-mere-dress-pe-baat-reel.mp4",
+  "cover": "posts/2026-12-24-mere-dress-pe-baat-reel-cover.jpg",
+  "source": "owner video",
+  "metricool_ids": [
+   484636683
+  ]
  }
 ]
