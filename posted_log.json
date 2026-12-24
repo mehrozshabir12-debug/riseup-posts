@@ -26632,5 +26632,27 @@
    484650504
   ],
   "tiktok_slot": "2026-12-25T10:10:00+05:00"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T23:59:00+05:00",
+  "slug": "2026-12-24-mohsin-naqvi-haideri-reel",
+  "headline": "Owner reel: Maulana Abdul Ghafoor Ko Kyun Giraftar Kiya Gaya? Mohsin Naqvi Ne Qaumi Assembly Mein Wajah Bata Di",
+  "topic": "Mohsin Naqvi explains detention of JUI-F's Abdul Ghafoor Haideri in National Assembly",
+  "people": [
+   "Mohsin Naqvi",
+   "Abdul Ghafoor Haideri"
+  ],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video)",
+   "instagram": "REEL",
+   "tiktok": "VIDEO (separate post 2026-12-25T00:05:00+05:00)"
+  },
+  "video": "posts/2026-12-24-mohsin-naqvi-haideri-reel.mp4",
+  "cover": "posts/2026-12-24-mohsin-naqvi-haideri-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-25T00:05:00+05:00"
  }
 ]
