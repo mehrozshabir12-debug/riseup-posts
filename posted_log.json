@@ -26291,5 +26291,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T16:00:00+05:00",
+  "request_id": "2026-12-24-punjab-christmas-security-guidelines",
+  "layout": "bold",
+  "headline": "The Punjab government issued security guidelines for Christmas, Quaid-i-Azam's birth anniversary and New Year's eve, including walkthrough gates and CCTV cameras at churches, while Lahore police will deploy around 7,000 personnel, Dawn reported on 24 December 2026.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053460/punjab-govt-issues-security-guidelines-for-christmas-new-years-eve",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053460/punjab-govt-issues-security-guidelines-for-christmas-new-years-eve",
+    "published_at": "2026-12-24T13:59:43+05:00"
+   }
+  ],
+  "published": "2026-12-24T13:59:43+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 264151103,
+  "image": "posts/2026-12-24-punjab-christmas-security-guidelines.jpg",
+  "story": "posts/2026-12-24-punjab-christmas-security-guidelines-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
