@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-24-gold-up-rs4400-tola",
+ "type": "news",
+ "headline": "Gold price in Pakistan rose by Rs4,400 per tola to Rs387,136 on Thursday, December 24, 2026, according to APGJSA rates reported by Business Recorder; 10-gram gold rose Rs3,772 to Rs331,906.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455170/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+   "published_at": "2026-12-24T15:47:40+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8e3ea4e5-f117-4b85-9a27-6bb4e7dcacbe/2f9b6e36-4ba8-49e5-82d4-24ba6a803825/Realistic_photo_inside_a_traditional_Pakistani_jewellery_sho.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2E3Zjk2Nzg0ZjVhNmI4ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODI2ODAyNH0.lUyWCAH67ibYAgniEpgNVJt142FO4srC4ADbreSVr3s",
+  "head1": "Sone Mein Bara",
+  "head2_hl": "Rs4,400",
+  "head2": "Izafa",
+  "kicker": "Nayi Qeemat Rs387,136 Fi Tola",
+  "desc": "10 gram sona Rs3,772 mehnga ho kar Rs331,906 ka ho gaya.",
+  "source": "Business Recorder",
+  "date": "24 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein Rs4,400 fi tola ka bara izafa! 🪙\nBusiness Recorder ke mutabiq All-Pakistan Gems and Jewellers Sarafa Association ke rates ke hisaab se Thursday ko sone ki qeemat Rs4,400 barh kar Rs387,136 fi tola ho gayi. 10 gram sona Rs3,772 mehnga ho kar Rs331,906 ka ho gaya. International market mein sona $44 barh kar $3,646 fi ounce ho gaya, aur chandi Rs120 barh kar Rs4,725 fi tola ho gayi.\nKya sona abhi khareedna chahiye ya intezar karna behtar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #SonaRate #PakistanNews #GoldRate",
+ "tiktok_title": "Sone ki qeemat Rs4,400 fi tola barh gayi, ab Rs387,136",
+ "publish": {
+  "slot": "2026-12-24T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
