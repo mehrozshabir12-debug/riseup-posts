@@ -1,1 +1,29 @@
-{"slot": "2026-12-24T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T09:46:46+05:00"}
+{
+ "slot": "2026-12-24T10:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T09:46:46+05:00",
+ "run_finished_pkt": "2026-12-24T09:55:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {"headline": "The Pakistan Medical Association has questioned the readiness of Pakistan's Border Health Services to detect and contain Mers-CoV at airports, seaports and land border crossings, Dawn reported on 24 December 2026.",
+           "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points", "published_at": "2026-12-24T06:51:26+05:00"}]},
+ "request_id": "2026-12-24-pma-mers-screening-entry-points",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pma-mers-screening-entry-points.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (Runway task 9e9b7948-82d6-4e90-8d7d-110505400ab9, nano-banana-2-lite; only tiny illegible signage at edges)"}],
+ "metricool": {"feed": {"id": 483668956, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6665874896920821529", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 483668970, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3834660424066876107", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "OK: 6-hour windows 22 Dec 09:00 to 24 Dec 22:00 all succeeded. 10:00 slot free (only owner TikTok reel at 10:40). RiseUp day 2026-12-24: 0 news so far; owner TikTok reels scheduled today at 10:40, 13:10, 16:20, 19:10, 21:40. Pipeline day_counts 2026-12-24 = news 0, star 0, tiktok 0.",
+            "previous_slot_check": "No Claude post at 23:00 / 22:00 / 21:00 / 20:00 / 19:00 on 23 Dec (pipeline cap). Last Claude news 23 Dec 18:02 feed + 18:07 story: FB PUBLISHED, IG PUBLISHED. All 22-23 Dec posts PUBLISHED, no ERROR.",
+            "news_search": "Fresh morning news scarce. Rejected: Afghan strike on N. Waziristan (unverified casualty claims, military); PSX 23 Dec session (old event); PDMA Murree/Galiyat advisory and Geo rain forecast (same event as 23 Dec 14:00 PMD post); Brecorder 04:40 print items (re-runs of 23 Dec events); APP items (pages not reachable). Picked Dawn PMA Mers-CoV statement, first published 06:51 PKT today, no earlier report found.",
+            "verification": "1 approved outlet (Dawn), timestamp from page meta 2026-12-24T06:51:26+05:00 (modified 09:25). WHO: China confirmed 3 MERS cases incl. 1 death; PMA demands thermal imaging, RT-PCR, 24h staff, isolation wards - all from article. Not a duplicate of last 48h or logs.",
+            "image": "1 Runway image, nano-banana-2-lite, 4:3, airport health screening scene, anonymous people.",
+            "publish": "results status awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, text correct. payloads.feed 10:00 (FB POST + IG POST + TikTok photo) and payloads.story 10:05 (FB+IG Story) scheduled exactly as returned; all PENDING."},
+ "skipped_candidates": [
+  {"headline": "Afghanistan says it struck Pakistani intelligence facility (Arab News 08:47)", "reason": "military, unverified casualty figures"},
+  {"headline": "PSX gives up initial gains amid volatility (Express Tribune)", "reason": "23 Dec session, event older than 8h"},
+  {"headline": "PDMA: landslide/avalanche risk Murree, Galiyat Dec 25-27", "reason": "same weather event already posted 23 Dec 14:00; published 23 Dec 18:58"}
+ ],
+ "errors": []
+}
