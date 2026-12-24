@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-24-pma-mers-screening-entry-points",
+ "revision": 1,
+ "request": "requests/2026-12-24-pma-mers-screening-entry-points.json",
+ "type": "news",
+ "headline": "The Pakistan Medical Association has questioned the readiness of Pakistan's Border Health Services to detect and contain Mers-CoV at airports, seaports and land border crossings, Dawn reported on 24 December 2026.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-24T10:00:00+05:00",
+ "target_slot": "2026-12-24T10:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pma-mers-screening-entry-points.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pma-mers-screening-entry-points-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-24-pma-mers-screening-entry-points.jpg",
+  "story": "posts/2026-12-24-pma-mers-screening-entry-points-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 38925312,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "MERS virus: kya Pakistan ke airports tayyar hain? 📌\nDawn ke mutabiq Pakistan Medical Association (PMA) ne airports, seaports aur zameeni sarhadi raston par MERS-CoV ki pehchaan aur rok-thaam ki tayyari par sawal uthaya hai. WHO ke mutabiq China mein MERS ke 3 cases ki tasdeeq hui hai, jin mein 1 maut shamil hai. PMA ne thermal screening, RT-PCR testing, 24 ghante trained staff aur alag isolation wards ka mutalba kiya hai.\nAap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #MERS #HealthNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pma-mers-screening-entry-points.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "MERS virus: PMA ne airports par screening ki tayyari par sawal uthaye",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pma-mers-screening-entry-points-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-24T09:54:33+05:00"
+}

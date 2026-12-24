@@ -26162,5 +26162,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T10:00:00+05:00",
+  "request_id": "2026-12-24-pma-mers-screening-entry-points",
+  "layout": "bold",
+  "headline": "The Pakistan Medical Association has questioned the readiness of Pakistan's Border Health Services to detect and contain Mers-CoV at airports, seaports and land border crossings, Dawn reported on 24 December 2026.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+    "published_at": "2026-12-24T06:51:26+05:00"
+   }
+  ],
+  "published": "2026-12-24T06:51:26+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 38925312,
+  "image": "posts/2026-12-24-pma-mers-screening-entry-points.jpg",
+  "story": "posts/2026-12-24-pma-mers-screening-entry-points-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
