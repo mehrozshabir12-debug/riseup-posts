@@ -1,1 +1,73 @@
-{"slot": "2026-12-24T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T22:46:00+05:00"}
+{
+ "slot": "2026-12-24T23:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T22:46:00+05:00",
+ "run_finished_pkt": "2026-12-24T22:55:40+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pindiz signed former Australia batter David Warner for PSL 12 as their third direct signing, after Matthew Short and Riley Meredith (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696421-pindiz-sign-australias-david-warner-for-psl-12-as-third-direct-signing",
+    "published_at": "2026-12-24T21:42:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-24-pindiz-sign-david-warner-psl12",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pindiz-sign-david-warner-psl12.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "1f7e824d-82ae-46b7-9dd8-07064f482e00",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484578081,
+   "publish_at": "2026-12-24T23:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1309525566555440701",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484578107,
+   "publish_at": "2026-12-24T23:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7824048258415636531",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 22 Dec 22:00 - 25 Dec 11:00 (6h each) all succeeded; no non-Story post at 23:00; news count this RiseUp day before this run: 9 (cap 10) -> this is the 10th; TikTok count today >=8 so no TikTok.",
+  "previous_slot_check": "22:00 UK travel feed 484490974 FB+IG PUBLISHED; story 484490999 FB+IG PUBLISHED.",
+  "news_search": "Dawn/Geo/Tribune/BR/Arab News searched. Newest suitable: Geo PSL 12 Warner signing (21:42 PKT, updated 22:09). Khyber funeral suicide blast (violence, changing casualty figures), defence production bill / Afghan airstrike claims / India remarks (political/security) skipped. BR mobile ARPU story (15:45) older.",
+  "verification": "Geo article read; meta published 2026-12-24T21:42:00+05:00, modified 22:09:04+05:00; Warner, Pindiz, PSL 12, third direct signing, Matthew Short, Riley Meredith all from article. Criticism angle left out.",
+  "image": "Runway nano-banana-2-lite, floodlit stadium, anonymous batter from behind, no readable text/logos; 2182 credits left after generation.",
+  "publish": "Card checked against posts/2026-12-24-uk-travel-advice-pakistan-online-posts.jpg: same approved layout, text correct. Feed 23:00 FB+IG, Story 23:05 FB+IG, payloads as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral prayers in Khyber",
+   "reason": "violence, casualty figures still changing"
+  },
+  {
+   "headline": "Defence production bill passes Senate",
+   "reason": "political/security"
+  },
+  {
+   "headline": "Pakistan mobile ARPU rises to Rs360 (BR 15:45)",
+   "reason": "older than Warner story"
+  }
+ ],
+ "errors": []
+}
