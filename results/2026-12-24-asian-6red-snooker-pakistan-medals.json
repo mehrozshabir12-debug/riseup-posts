@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-24-asian-6red-snooker-pakistan-medals",
+ "revision": 1,
+ "request": "requests/2026-12-24-asian-6red-snooker-pakistan-medals.json",
+ "type": "news",
+ "headline": "Pakistan's Rana Irfan won gold at the Asian 6-Red Snooker Championship 2026 in Bangkok on Thursday, beating Muhammad Asif 6-3 in an all-Pakistan final; Asif took silver and Asjad Iqbal bronze, Express Tribune reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-24T19:00:00+05:00",
+ "target_slot": "2026-12-24T19:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-asian-6red-snooker-pakistan-medals.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-asian-6red-snooker-pakistan-medals-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-24-asian-6red-snooker-pakistan-medals.jpg",
+  "story": "posts/2026-12-24-asian-6red-snooker-pakistan-medals-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 410746761,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Snooker mein Pakistan ka kamaal! Gold, silver aur bronze teeno Pakistan ne jeete 🏆🇵🇰\nExpress Tribune ke mutabiq Bangkok mein Asian 6-Red Snooker Championship ke all-Pakistan final mein Rana Irfan ne teen baar ke world champion Muhammad Asif ko 6-3 se hara kar gold medal jeet liya. Muhammad Asif ko silver aur Asjad Iqbal ko bronze medal mila.\nAap in khiladiyon ko kya paigham dena chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Snooker #PakistanSports #ProudPakistan #Bangkok",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-asian-6red-snooker-pakistan-medals.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-asian-6red-snooker-pakistan-medals-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-24T18:52:26+05:00"
+}

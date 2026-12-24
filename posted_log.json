@@ -26375,5 +26375,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T19:00:00+05:00",
+  "request_id": "2026-12-24-asian-6red-snooker-pakistan-medals",
+  "layout": "bold",
+  "headline": "Pakistan's Rana Irfan won gold at the Asian 6-Red Snooker Championship 2026 in Bangkok on Thursday, beating Muhammad Asif 6-3 in an all-Pakistan final; Asif took silver and Asjad Iqbal bronze, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2647247/pakistan-sweep-asian-6-red-medals",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647247/pakistan-sweep-asian-6-red-medals",
+    "published_at": "2026-12-24T18:38:21+05:00"
+   }
+  ],
+  "published": "2026-12-24T18:38:21+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 410746761,
+  "image": "posts/2026-12-24-asian-6red-snooker-pakistan-medals.jpg",
+  "story": "posts/2026-12-24-asian-6red-snooker-pakistan-medals-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
