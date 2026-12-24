@@ -1,1 +1,78 @@
-{"slot": "2026-12-24T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T11:46:37+05:00"}
+{
+ "slot": "2026-12-24T12:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T11:46:37+05:00",
+ "run_finished_pkt": "2026-12-24T11:56:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan's Ministry of Commerce held a strategic dialogue with international buying and sourcing offices, including those of Adidas, IKEA and Lidl & Kaufland, to expand textile sourcing from Pakistan, Business Recorder reported on 24 December 2026.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455138/pakistan-seeks-greater-textile-sourcing-from-global-fashion-and-retail-buyers",
+    "published_at": "2026-12-24T10:39:43+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-24-commerce-ministry-global-textile-buyers",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-commerce-ministry-global-textile-buyers.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (readable sewing-machine brand logo) - Runway task 4a20cfdf-4dd7-4158-a588-6c715fef4e80"
+  },
+  {
+   "attempt": 2,
+   "result": "ok (Runway task 96eb06f5-b3dd-4802-9043-faaa70acb638, nano-banana-2-lite)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 483763822,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8028020310254729881",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 483763836,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6959275659449645290",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: slot window 11:00-13:00 empty; 6-hour windows 22 Dec 11:00 to 24 Dec 23:59 all succeeded. RiseUp day 2026-12-24: 1 news so far (10:00); TikTok today: 10:00 news + owner TikTok reels 10:40, 13:10, 16:20, 19:10, 21:40 (this post makes 7).",
+  "previous_slot_check": "10:00 feed 483668956 FB/IG/TikTok PUBLISHED; 10:05 story 483668970 FB/IG PUBLISHED. No ERROR in last 48h.",
+  "news_search": "Searched Dawn, Tribune, Geo, Brecorder, Arab News, APP, The News. Picked Brecorder 10:39 PKT (ministry statement issued Thursday) - newest qualifying story within 2h of slot.",
+  "verification": "1 approved outlet (Business Recorder), page timestamp 2026-12-24T10:39:43+05:00. Chair Rana Ihsaan Afzal Khan; buyers incl. Adidas, IKEA, Lidl & Kaufland, Target Global; roadshows/expos proposal and ministry agreement - all from article. Not a duplicate of last 48h or logs.",
+  "image": "2 Runway images (nano-banana-2-lite, 4:3); first rejected for readable brand logo, second used: garment warehouse, anonymous workers from behind.",
+  "publish": "results status awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, text correct. payloads.feed 12:01 (FB POST + IG POST + TikTok photo) and payloads.story 12:06 (FB+IG Story) scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan picks Raiffeisen, Alvarez & Marsal to advise on PESCO/HAZECO/LESCO/MEPCO privatisation (Arab News 10:25)",
+   "reason": "PC board decision announced Wednesday; already in Tribune/Brecorder print - first report likely older than 8h"
+  },
+  {
+   "headline": "12,000 Safe City cameras for Karachi (Dawn 06:51)",
+   "reason": "CM meeting held Wednesday; event first reported before the 8h window"
+  },
+  {
+   "headline": "ECNEC approves Rs73.8b for PakSat-2 (Tribune)",
+   "reason": "print re-run of earlier event"
+  },
+  {
+   "headline": "Afghanistan/Pakistan cross-border strikes",
+   "reason": "military, unverified casualty figures"
+  }
+ ],
+ "errors": []
+}
