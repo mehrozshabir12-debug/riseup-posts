@@ -26544,5 +26544,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T23:00:00+05:00",
+  "request_id": "2026-12-24-pindiz-sign-david-warner-psl12",
+  "layout": "bold",
+  "headline": "Pindiz have signed former Australia batter David Warner for PSL 12 as their third direct signing, after Matthew Short and Riley Meredith, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696421-pindiz-sign-australias-david-warner-for-psl-12-as-third-direct-signing",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696421-pindiz-sign-australias-david-warner-for-psl-12-as-third-direct-signing",
+    "published_at": "2026-12-24T21:42:00+05:00"
+   }
+  ],
+  "published": "2026-12-24T21:42:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 13487473,
+  "image": "posts/2026-12-24-pindiz-sign-david-warner-psl12.jpg",
+  "story": "posts/2026-12-24-pindiz-sign-david-warner-psl12-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
