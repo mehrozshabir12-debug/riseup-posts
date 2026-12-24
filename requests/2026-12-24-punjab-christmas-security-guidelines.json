@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-24-punjab-christmas-security-guidelines",
+ "type": "news",
+ "headline": "The Punjab government issued security guidelines for Christmas, Quaid-i-Azam's birth anniversary and New Year's eve, including walkthrough gates and CCTV cameras at churches, while Lahore police will deploy around 7,000 personnel, Dawn reported on 24 December 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053460/punjab-govt-issues-security-guidelines-for-christmas-new-years-eve",
+   "published_at": "2026-12-24T13:59:43+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/01b7efc7-d7d6-40d7-a48d-8121ac812085/04a68a00-9e1d-4139-bea5-0865b63c2e1b/Realistic_news_photograph_at_dusk_outside_a_old_brick_church.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWI4MjBkMDg5YzI0OTgxMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODIxMzg5Nn0.TKE0pm0HdkElyweBsRlgxz65FvegdNE34ruiLPcft2I",
+  "head1": "Christmas Par",
+  "head2_hl": "Sakht",
+  "head2": "Security",
+  "kicker": "Punjab Govt Ki Nayi Hidayat",
+  "desc": "Lahore mein taqreeban 7,000 police ahlkar tainaat honge.",
+  "source": "Dawn",
+  "date": "24 DEC 2026"
+ },
+ "caption": "Christmas aur New Year par Punjab mein sakht security! 📌\nDawn ke mutabiq Punjab Home Department ne Christmas, Quaid-e-Azam ki salgirah aur New Year ke liye security hidayat jari ki hain. Girja gharon par walkthrough gates, CCTV cameras aur searchlights lagayi jayengi, aur one-wheeling aur laparwahi se gari chalane par \"zero tolerance\" hogi. Lahore police shehar bhar mein taqreeban 7,000 ahlkar tainaat karegi.\nKya aap in intezamat se mutmaeen hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Punjab #Lahore",
+ "tiktok_title": "Christmas aur New Year par Punjab mein sakht security, Lahore mein 7,000 police ahlkar",
+ "publish": {
+  "slot": "2026-12-24T16:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
