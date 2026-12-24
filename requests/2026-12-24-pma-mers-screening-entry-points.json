@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-24-pma-mers-screening-entry-points",
+ "type": "news",
+ "headline": "The Pakistan Medical Association has questioned the readiness of Pakistan's Border Health Services to detect and contain Mers-CoV at airports, seaports and land border crossings, Dawn reported on 24 December 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+   "published_at": "2026-12-24T06:51:26+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9e9b7948-82d6-4e90-8d7d-110505400ab9/6a0f146b-7991-4c19-80c5-7d1782b083fc/Realistic_news_photograph_inside_a_modern_Pakistani_internat.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMGY1ZTFlODVmM2EwYjRhZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODI1MjAzN30.U3hMXzuTRgCdHd1VJ_xkFDTnQFKxzgVCzLPWdYuyIwM",
+  "head1": "MERS Virus",
+  "head2_hl": "Tayyari",
+  "head2": "Par Sawal",
+  "kicker": "PMA Ka Airports Screening Mutalba",
+  "desc": "China mein 3 cases, 1 maut; PMA ne sakht screening maangi.",
+  "source": "Dawn",
+  "date": "24 DEC 2026"
+ },
+ "caption": "MERS virus: kya Pakistan ke airports tayyar hain? 📌\nDawn ke mutabiq Pakistan Medical Association (PMA) ne airports, seaports aur zameeni sarhadi raston par MERS-CoV ki pehchaan aur rok-thaam ki tayyari par sawal uthaya hai. WHO ke mutabiq China mein MERS ke 3 cases ki tasdeeq hui hai, jin mein 1 maut shamil hai. PMA ne thermal screening, RT-PCR testing, 24 ghante trained staff aur alag isolation wards ka mutalba kiya hai.\nAap ka kya khayal hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #MERS #HealthNews #Pakistan",
+ "tiktok_title": "MERS virus: PMA ne airports par screening ki tayyari par sawal uthaye",
+ "publish": {
+  "slot": "2026-12-24T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
