@@ -26502,5 +26502,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T22:00:00+05:00",
+  "request_id": "2026-12-24-uk-travel-advice-pakistan-online-posts",
+  "layout": "bold",
+  "headline": "Britain's FCDO updated its Pakistan travel advice on December 23, warning that Pakistan's restrictions on political expression, including online posts, could also apply to activity abroad, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/uk-warns-travelers-to-pakistan-of-arrest-over-social-media-posts-made-abroad-3010953",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/uk-warns-travelers-to-pakistan-of-arrest-over-social-media-posts-made-abroad-3010953",
+    "published_at": "2026-12-24T16:37:59+05:00"
+   }
+  ],
+  "published": "2026-12-24T16:37:59+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 414518272,
+  "image": "posts/2026-12-24-uk-travel-advice-pakistan-online-posts.jpg",
+  "story": "posts/2026-12-24-uk-travel-advice-pakistan-online-posts-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
