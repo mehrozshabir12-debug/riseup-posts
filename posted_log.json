@@ -26248,5 +26248,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T14:00:00+05:00",
+  "request_id": "2026-12-24-zeeshan-ali-space-station-video",
+  "layout": "bold",
+  "headline": "Chinese state media CGTN released footage of Pakistani astronaut Zeeshan Ali aboard China's Tiangong space station, showing him eating an apple in microgravity and showing his sleeping area, Geo News reported on 24 December 2026.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696364-watch-floating-astronaut-zeeshan-ali-offers-glimpse-into-life-in-space",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696364-watch-floating-astronaut-zeeshan-ali-offers-glimpse-into-life-in-space",
+    "published_at": "2026-12-24T12:13:00+05:00"
+   }
+  ],
+  "published": "2026-12-24T12:13:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 229872437,
+  "image": "posts/2026-12-24-zeeshan-ali-space-station-video.jpg",
+  "story": "posts/2026-12-24-zeeshan-ali-space-station-video-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
