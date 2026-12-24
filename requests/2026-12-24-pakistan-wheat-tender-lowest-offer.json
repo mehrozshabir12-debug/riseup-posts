@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-24-pakistan-wheat-tender-lowest-offer",
+ "type": "news",
+ "headline": "The lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton cost and freight, European traders said; TCP has not yet made a purchase, Arab News (Reuters) reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://arabnews.pk/pakistan/lowest-offer-in-pakistan-wheat-tender-at-32577-a-ton-traders-say-3010968",
+   "published_at": "2026-12-24T19:01:54+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7392fed0-3903-48d3-a6d9-f6e28938d02a/723e4efc-eb50-4dad-8106-7418021e75c3/Realistic_close_up_photo_at_a_seaport_dock__golden_wheat_gra.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2I2ZWRhMGJhODVlZjFlYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODIyMzYyN30.mLoSKthUPoRcI33K6TF4fP_eiTSxSZgkblYqxHtwXn8",
+  "head1": "Pakistan Wheat Tender",
+  "head2_hl": "$325.77",
+  "head2": "A Ton",
+  "kicker": "Lowest Offer So Far",
+  "desc": "TCP seeks 500,000 tons; decision expected in coming days.",
+  "source": "Arab News",
+  "date": "24 DEC 2026"
+ },
+ "caption": "Pakistan's wheat import tender: lowest offer $325.77 a ton! 🌾\nAccording to Arab News (Reuters), the lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton, cost and freight included, European traders said. About 13 trading houses took part, with offers up to around $349 a ton. TCP has not made a purchase yet, and a decision is expected in the coming days. The wheat must reach Pakistan by March 7.\nWill wheat imports help keep atta prices in check? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Wheat #Atta #Pakistan",
+ "tiktok_title": "Pakistan wheat tender: lowest offer $325.77 a ton",
+ "publish": {
+  "slot": "2026-12-24T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
