@@ -1,1 +1,77 @@
-{"slot": "2026-12-24T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T19:45:55+05:00"}
+{
+ "slot": "2026-12-24T20:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T19:45:55+05:00",
+ "run_finished_pkt": "2026-12-24T19:54:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "The lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton C&F, European traders said; TCP has not yet bought (Arab News/Reuters).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/lowest-offer-in-pakistan-wheat-tender-at-32577-a-ton-traders-say-3010968",
+    "published_at": "2026-12-24T19:01:54+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-24-pakistan-wheat-tender-lowest-offer",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (ship name on hull)",
+   "runway_task": "5abc814d-4d64-4f11-b986-cfb418138e5c",
+   "model": "nano-banana-2-lite"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "runway_task": "7392fed0-3903-48d3-a6d9-f6e28938d02a",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484321445,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8414315052864128686",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484321470,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7443368500971456551",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 22 Dec 19:00 to 25 Dec 07:50 all OK. No non-Story post at 20:00. News posts this RiseUp day before this: 6 (10:00,12:01,14:00,16:00,18:01,19:00) -> this is 7 of 10. TikTok cap (8) already reached incl. owner's 19:10/21:40 TikTok posts -> FB+IG only.",
+  "previous_slot_check": "19:00 feed 484240237 FB+IG PUBLISHED; 19:05 story 484240262 FB+IG PUBLISHED. Owner's 19:10 TikTok post AWAITING_CONFIRMATION (not ours, untouched).",
+  "news_search": "Picked newest suitable story (Arab News 19:01 PKT). Rejected: Khyber funeral blast (violence, changing casualty figures); ACLED conflict index (18:05, older, conflict/security sensitive); Afghan strikes stories (military/political); UK travel advisory (older, posted check, political).",
+  "verification": "Single approved outlet (Arab News, Reuters copy); meta published 2026-12-24T14:01:54Z = 19:01 PKT; $325.77, 500,000 t, ~13 houses, up to ~$349, March 7, TCP no purchase yet all checked against article. Not a duplicate: 22 Dec post was about Russia offering wheat, a different event.",
+  "image": "Runway nano-banana-2-lite; attempt 1 had ship name text, retried once; attempt 2 clean (grain port scene, anonymous workers).",
+  "publish": "Pipeline awaiting_publish; card+story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Language English (trade/international story; previous post Roman Urdu). Scheduled payloads.feed 20:00 and payloads.story 20:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral in Khyber",
+   "reason": "violence; casualty figures changing"
+  },
+  {
+   "headline": "Pakistan 6th most conflict-affected country (ACLED)",
+   "reason": "older than chosen story; security-sensitive"
+  },
+  {
+   "headline": "Pakistan strikes in Afghanistan / India criticism",
+   "reason": "military/political"
+  }
+ ],
+ "errors": []
+}
