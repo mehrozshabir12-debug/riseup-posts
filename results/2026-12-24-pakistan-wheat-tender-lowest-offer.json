@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-24-pakistan-wheat-tender-lowest-offer",
+ "revision": 1,
+ "request": "requests/2026-12-24-pakistan-wheat-tender-lowest-offer.json",
+ "type": "news",
+ "headline": "The lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton cost and freight, European traders said; TCP has not yet made a purchase, Arab News (Reuters) reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-24T20:00:00+05:00",
+ "target_slot": "2026-12-24T20:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pakistan-wheat-tender-lowest-offer-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg",
+  "story": "posts/2026-12-24-pakistan-wheat-tender-lowest-offer-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 890225166,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan's wheat import tender: lowest offer $325.77 a ton! 🌾\nAccording to Arab News (Reuters), the lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton, cost and freight included, European traders said. About 13 trading houses took part, with offers up to around $349 a ton. TCP has not made a purchase yet, and a decision is expected in the coming days. The wheat must reach Pakistan by March 7.\nWill wheat imports help keep atta prices in check? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Wheat #Atta #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-pakistan-wheat-tender-lowest-offer-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-24T19:52:50+05:00"
+}

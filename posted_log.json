@@ -26417,5 +26417,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T20:00:00+05:00",
+  "request_id": "2026-12-24-pakistan-wheat-tender-lowest-offer",
+  "layout": "bold",
+  "headline": "The lowest offer in Pakistan's tender to buy 500,000 metric tons of wheat was about $325.77 a ton cost and freight, European traders said; TCP has not yet made a purchase, Arab News (Reuters) reported.",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/lowest-offer-in-pakistan-wheat-tender-at-32577-a-ton-traders-say-3010968",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/lowest-offer-in-pakistan-wheat-tender-at-32577-a-ton-traders-say-3010968",
+    "published_at": "2026-12-24T19:01:54+05:00"
+   }
+  ],
+  "published": "2026-12-24T19:01:54+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 890225166,
+  "image": "posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg",
+  "story": "posts/2026-12-24-pakistan-wheat-tender-lowest-offer-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
