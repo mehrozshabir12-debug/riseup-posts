@@ -1,1 +1,82 @@
-{"slot": "2026-12-24T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T13:46:00+05:00"}
+{
+ "slot": "2026-12-24T14:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T13:46:00+05:00",
+ "run_finished_pkt": "2026-12-24T13:53:22+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Chinese state media CGTN released footage of Pakistani astronaut Zeeshan Ali aboard China's Tiangong space station, showing him eating an apple in microgravity and showing his sleeping area, Geo News reported on 24 December 2026.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696364-watch-floating-astronaut-zeeshan-ali-offers-glimpse-into-life-in-space",
+    "published_at": "2026-12-24T12:13:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-24-zeeshan-ali-space-station-video",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-zeeshan-ali-space-station-video.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok (Runway task 1a2375b0-c521-4fcb-882f-1b9529ada2da, nano-banana-2-lite)"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 483871458,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8423480013434238556",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 483871485,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5545537155675372996",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 13:00-15:00: only owner TikTok reel 13:10 (no post at 14:00). 6-hour windows 22 Dec 12:00 to 25 Dec 06:00 all succeeded. RiseUp day 2026-12-24: 2 news so far (10:00, 12:01); TikTok today: 10:00, 10:40, 12:01, 13:10, 16:20, 19:10, 21:40 = 7, this post makes 8 (cap reached for later slots).",
+  "previous_slot_check": "12:01 feed 483763822 FB/IG/TikTok PUBLISHED; 12:06 story 483763836 FB/IG PUBLISHED. No ERROR in last 48h.",
+  "news_search": "Searched Dawn, Tribune, Brecorder, Geo, Arab News, APP, The News. Picked Geo News 12:13 PKT (CGTN footage released Thursday) - newest safe story for ordinary readers within 2h of slot.",
+  "verification": "1 approved outlet (Geo News), page meta published 2026-12-24T12:13:00+05:00, modified 12:14:44. Name Zeeshan Ali, Tiangong station, CGTN footage, apple in microgravity, family photo, sleeping area, first Pakistani in orbit, 5 days aboard - all from article. Last Zeeshan Ali post 2 Dec (outside 48h); new development.",
+  "image": "1 Runway image (nano-banana-2-lite, 4:3): anonymous astronaut from behind in station module, floating apple, Earth window; no readable text/logos.",
+  "publish": "results status awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, text correct; story checked. payloads.feed 14:00 (FB POST + IG POST + TikTok photo) and payloads.story 14:05 (FB+IG Story) scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide blast at funeral prayers in Khyber (Dawn/Geo/Tribune, 13:xx)",
+   "reason": "violence; casualty figures still changing across outlets (10-17 dead)"
+  },
+  {
+   "headline": "Afghan Taliban airstrike claims / Pakistan rebuttal",
+   "reason": "military, unverifiable claims"
+  },
+  {
+   "headline": "Apple Pay entry opens door for global payment players - BPC chief (Brecorder 13:21)",
+   "reason": "company-executive interview; weaker for ordinary readers than astronaut story"
+  },
+  {
+   "headline": "Landslide kills two near Skardu, KKH traffic to China suspended (Dawn 07:24)",
+   "reason": "landslide happened Wednesday - first report outside 8h window"
+  },
+  {
+   "headline": "Petrol/diesel up Re1 for Dec 24 (Tribune)",
+   "reason": "published 23 Dec 21:56 PKT, outside 8h; page contradicts itself (Rs302 vs Rs303)"
+  },
+  {
+   "headline": "Pakistan-Saudi Makkah defence alliance meeting (Geo/Dawn)",
+   "reason": "defence/military topic"
+  }
+ ],
+ "errors": []
+}
