@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-24-zeeshan-ali-space-station-video",
+ "type": "news",
+ "headline": "Chinese state media CGTN released footage of Pakistani astronaut Zeeshan Ali aboard China's Tiangong space station, showing him eating an apple in microgravity and showing his sleeping area, Geo News reported on 24 December 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696364-watch-floating-astronaut-zeeshan-ali-offers-glimpse-into-life-in-space",
+   "published_at": "2026-12-24T12:13:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/1a2375b0-c521-4fcb-882f-1b9529ada2da/3e325804-6d51-46d9-8f62-03eaaeb11aa4/Realistic_news_photograph_inside_a_modern_space_station_modu.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiY2U2ZTVjNTcwYWFhMzNhMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODIzODI5NX0.wp7AYqHFRSphHeHSMJvltOAIDeq2htNjpGHy9lvS6SE",
+  "head1": "Zeeshan Ali Ki",
+  "head2_hl": "Space",
+  "head2": "Video",
+  "kicker": "Tiangong Ki Zindagi Dikhayi",
+  "desc": "CGTN ki video mein Zeeshan Ali khala mein seb khate nazar aaye.",
+  "source": "Geo News",
+  "date": "24 DEC 2026"
+ },
+ "caption": "Pakistani astronaut Zeeshan Ali ne space station ki zindagi dikha di! 🚀\nGeo News ke mutabiq China ke sarkari media CGTN ne nayi video jari ki hai. Is mein Zeeshan Ali China ke Tiangong space station par hawa mein tairte seb ko khate, apni family photo aur woh jagah dikhate hain jahan woh sote the. Zeeshan Ali orbit mein jane wale pehle Pakistani hain aur unhon ne station par 5 din guzare.\nKya aap bhi kabhi space jana chahenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Space #ZeeshanAli",
+ "tiktok_title": "Pakistani astronaut Zeeshan Ali ki space station se nayi video",
+ "publish": {
+  "slot": "2026-12-24T14:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
