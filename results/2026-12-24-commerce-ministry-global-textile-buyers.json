@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-24-commerce-ministry-global-textile-buyers",
+ "revision": 1,
+ "request": "requests/2026-12-24-commerce-ministry-global-textile-buyers.json",
+ "type": "news",
+ "headline": "Pakistan's Ministry of Commerce held a strategic dialogue with international buying and sourcing offices, including those of Adidas, IKEA and Lidl & Kaufland, to expand textile sourcing from Pakistan, Business Recorder reported on 24 December 2026.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-24T12:01:00+05:00",
+ "target_slot": "2026-12-24T12:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-commerce-ministry-global-textile-buyers.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-commerce-ministry-global-textile-buyers-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-24-commerce-ministry-global-textile-buyers.jpg",
+  "story": "posts/2026-12-24-commerce-ministry-global-textile-buyers-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 938579983,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T12:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan wants global brands to buy more textiles from it! 🇵🇰\nAccording to Business Recorder, the Ministry of Commerce held a strategic dialogue with the buying and sourcing offices of international brands, including Adidas, IKEA, Lidl & Kaufland and Target Global, to expand sourcing from Pakistan. The meeting was chaired by Rana Ihsaan Afzal Khan, Coordinator to the Prime Minister on Commerce and Industries. Buyers proposed brand-specific roadshows and visits to local expos, and the ministry agreed to work on both.\nCan more export orders bring more jobs to Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Textile #Exports #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-commerce-ministry-global-textile-buyers.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Pakistan seeks more textile orders from global brands like Adidas, IKEA and Lidl",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T12:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-commerce-ministry-global-textile-buyers-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-24T11:55:38+05:00"
+}

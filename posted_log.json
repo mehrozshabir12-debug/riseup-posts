@@ -26205,5 +26205,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T12:00:00+05:00",
+  "request_id": "2026-12-24-commerce-ministry-global-textile-buyers",
+  "layout": "bold",
+  "headline": "Pakistan's Ministry of Commerce held a strategic dialogue with international buying and sourcing offices, including those of Adidas, IKEA and Lidl & Kaufland, to expand textile sourcing from Pakistan, Business Recorder reported on 24 December 2026.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455138/pakistan-seeks-greater-textile-sourcing-from-global-fashion-and-retail-buyers",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455138/pakistan-seeks-greater-textile-sourcing-from-global-fashion-and-retail-buyers",
+    "published_at": "2026-12-24T10:39:43+05:00"
+   }
+  ],
+  "published": "2026-12-24T10:39:43+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 938579983,
+  "image": "posts/2026-12-24-commerce-ministry-global-textile-buyers.jpg",
+  "story": "posts/2026-12-24-commerce-ministry-global-textile-buyers-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 12:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
