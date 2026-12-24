@@ -26333,5 +26333,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T18:00:00+05:00",
+  "request_id": "2026-12-24-ecnec-paksat2-space-center",
+  "layout": "bold",
+  "headline": "ECNEC, chaired by Deputy PM Ishaq Dar, approved two space projects worth Rs73.35 billion, the revised Pakistan Space Center and the PakSat-2 communications satellite due for launch in 2029, Arab News reported on 24 December 2026.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-approves-new-space-projects-to-expand-domestic-satellite-capabilities-3010948",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-approves-new-space-projects-to-expand-domestic-satellite-capabilities-3010948",
+    "published_at": "2026-12-24T15:57:04+05:00"
+   }
+  ],
+  "published": "2026-12-24T15:57:04+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 371572276,
+  "image": "posts/2026-12-24-ecnec-paksat2-space-center.jpg",
+  "story": "posts/2026-12-24-ecnec-paksat2-space-center-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-24 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

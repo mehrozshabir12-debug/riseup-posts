@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-24-ecnec-paksat2-space-center",
+ "revision": 1,
+ "request": "requests/2026-12-24-ecnec-paksat2-space-center.json",
+ "type": "news",
+ "headline": "ECNEC, chaired by Deputy PM Ishaq Dar, approved two space projects worth Rs73.35 billion, the revised Pakistan Space Center and the PakSat-2 communications satellite due for launch in 2029, Arab News reported on 24 December 2026.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-24T18:01:00+05:00",
+ "target_slot": "2026-12-24T18:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-ecnec-paksat2-space-center.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-ecnec-paksat2-space-center-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-24-ecnec-paksat2-space-center.jpg",
+  "story": "posts/2026-12-24-ecnec-paksat2-space-center-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 371572276,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T18:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan approves Rs73.35 billion for new space projects! 🛰️\nAccording to Arab News, ECNEC, chaired by Deputy PM Ishaq Dar, approved two space projects on Thursday. The revised Pakistan Space Center (Rs36.75 billion) will set up a local satellite manufacturing and testing facility by June 2030. PakSat-2 (Rs36.6 billion), a communications satellite to replace PakSat-1R, is set to launch in 2029 with ground stations in Lahore and Karachi.\nShould Pakistan build more of its own space technology? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Space #PakSat2",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-ecnec-paksat2-space-center.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-24T18:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-ecnec-paksat2-space-center-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-24T17:55:52+05:00"
+}
