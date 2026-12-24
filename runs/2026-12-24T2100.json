@@ -1,1 +1,74 @@
-{"slot": "2026-12-24T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T20:53:09+05:00"}
+{
+ "slot": "2026-12-24T21:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T20:53:09+05:00",
+ "run_finished_pkt": "2026-12-24T20:59:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gold price in Pakistan rose Rs4,400 per tola to Rs387,136 on Thursday (APGJSA rates via Business Recorder); 10-gram up Rs3,772 to Rs331,906.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455170/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+    "published_at": "2026-12-24T15:47:40+05:00"
+   }
+  ]
+ },
+ "freshness_window": "6h",
+ "request_id": "2026-12-24-gold-up-rs4400-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-gold-up-rs4400-tola.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "8e3ea4e5-f117-4b85-9a27-6bb4e7dcacbe",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484414290,
+   "publish_at": "2026-12-24T21:04:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1134628185574100194",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484414310,
+   "publish_at": "2026-12-24T21:09:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8655239337285600133",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 22 Dec 20:00 - 25 Dec 09:00 all succeeded; no non-Story post at 21:00 (owner's MFC TikTok reel at 21:40 left untouched); news count this RiseUp day before this run: 7 (cap 10).",
+  "previous_slot_check": "20:00 wheat tender feed 484321445 FB+IG PUBLISHED; story 484321470 FB+IG PUBLISHED.",
+  "news_search": "Khyber funeral suicide blast (violence, casualty figures still changing), Afghan Taliban airstrike claims / India remarks (security/political), PSX intraday 10:00 (older than 8h) skipped. Gold Rs4,400 rise is today's new price development (last gold post 23 Dec was Rs1,100).",
+  "verification": "Business Recorder article read; published 2026-12-24T15:47:40+05:00; figures consistent with 23 Dec rate (382,736+4,400=387,136; 328,134+3,772=331,906).",
+  "image": "Runway nano-banana-2-lite, jewellery shop scene, no readable text, no public figures.",
+  "publish": "Card checked against posts/2026-12-23-gold-up-rs1100-tola.jpg: same approved layout. Payload times from pipeline (NOW+5 rule): feed 21:04, story 21:09."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral prayers in Khyber",
+   "reason": "violence; casualty figures still changing"
+  },
+  {
+   "headline": "Pakistan rejects Afghan Taliban airstrike claims",
+   "reason": "security/political"
+  },
+  {
+   "headline": "PSX KSE-100 up 250 points",
+   "reason": "10:00 intraday, older than 8h"
+  }
+ ],
+ "errors": []
+}
