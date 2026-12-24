@@ -1,1 +1,71 @@
-{"slot": "2026-12-24T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T18:46:12+05:00"}
+{
+ "slot": "2026-12-24T19:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T18:45:56+05:00",
+ "run_finished_pkt": "2026-12-24T18:53:49+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's Rana Irfan won gold at the Asian 6-Red Snooker Championship 2026 in Bangkok, beating Muhammad Asif 6-3 in an all-Pakistan final; Asif silver, Asjad Iqbal bronze.",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647247/pakistan-sweep-asian-6-red-medals",
+    "published_at": "2026-12-24T18:38:21+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-24-asian-6red-snooker-pakistan-medals",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-asian-6red-snooker-pakistan-medals.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "8a9d4f59-01ec-4e19-97cd-715a5f318fa1",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484240237,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4449960312667852596",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484240262,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4642353637081528187",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. 6h windows 22 Dec 18:00 to 25 Dec 07:00 all OK. No non-Story post at 19:00 (owner's TikTok-only MFC post at 19:10 left untouched). News posts today before this: 5 (10:00,12:01,14:00,16:00,18:01). TikTok posts this RiseUp day: 8 incl. owner's pending 19:10 and 21:40 -> TikTok cap reached, this post FB+IG only.",
+  "previous_slot_check": "18:01 feed 484163487 FB+IG PUBLISHED; 18:06 story 484163522 FB+IG PUBLISHED.",
+  "news_search": "Picked newest suitable story (Tribune 18:38 PKT). Rejected: Khyber funeral suicide blast (violence, casualty figures still changing); UK FCDO travel advisory (Arab News 16:37, older and politically sensitive); gold +Rs4,400 (BR 15:47, older; gold posted 22 and 23 Dec).",
+  "verification": "Single approved outlet (Express Tribune), article timestamp 2026-12-24T13:38:21Z = 18:38 PKT; names, score 6-3, medals checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, generic snooker table, no text/faces.",
+  "publish": "Pipeline awaiting_publish; card+story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Scheduled payloads.feed 19:00 and payloads.story 19:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral in Khyber",
+   "reason": "violence; casualty figures changing"
+  },
+  {
+   "headline": "UK warns travellers to Pakistan over social media posts",
+   "reason": "older than chosen story; political sensitivity"
+  },
+  {
+   "headline": "Gold up Rs4,400 per tola",
+   "reason": "older than chosen story"
+  }
+ ],
+ "errors": []
+}
