@@ -1,1 +1,72 @@
-{"slot": "2026-12-24T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T17:45:52+05:00"}
+{
+ "slot": "2026-12-24T18:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T17:45:52+05:00",
+ "run_finished_pkt": "2026-12-24T17:58:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "ECNEC, chaired by Deputy PM Ishaq Dar, approved two space projects worth Rs73.35 billion, the revised Pakistan Space Center and the PakSat-2 communications satellite due for launch in 2029, Arab News reported on 24 December 2026.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-approves-new-space-projects-to-expand-domestic-satellite-capabilities-3010948",
+    "published_at": "2026-12-24T15:57:04+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-24-ecnec-paksat2-space-center",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-ecnec-paksat2-space-center.jpg",
+ "freshness_window": "3h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "50506819-2236-4afb-9580-7e152c5e2dc6",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484163487,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5675710758332745257",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484163522,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8628132989981405539",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6h windows NOW-48h..NOW+12h read OK; no non-Story post at 18:00. Today's news feed posts before this: 4 (10:00,12:01,14:00,16:00) -> this is #5 of 10. TikTok today: 8 incl. pending owner reels at 19:10 and 21:40 -> TikTok cap reached, so FB+IG only.",
+  "previous_slot_check": "16:00 feed (FB+IG) PUBLISHED, 16:05 Story (FB+IG) PUBLISHED; no errors.",
+  "news_search": "Picked ECNEC space projects (Arab News 15:57 PKT, ~2h before T, 3h window). No new space-funding post in last 48h (14:00 post was a different event: Zeeshan Ali space-station video).",
+  "verification": "Arab News article read: published 2026-12-24T10:57:04Z (15:57 PKT), modified 11:28Z. Rs73.35bn total; Space Center Rs36.75bn by June 2030; PakSat-2 Rs36.6bn, launch 2029, replaces PakSat-1R, ground stations Lahore/Karachi; ECNEC chaired by Ishaq Dar, Thursday.",
+  "image": "Runway nano-banana-2-lite, 1 image, cleanroom satellite scene, no text/logos/real people.",
+  "card_check": "Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical layout (logo, headline, yellow box, kicker, desc, source/date, icons). All text correct. Story card in approved story style.",
+  "publish": "createScheduledPost feed 18:01 + story 18:06 with payloads exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral prayers in Khyber (Dawn)",
+   "reason": "violence; casualty figures still changing"
+  },
+  {
+   "headline": "UK FCDO warns travellers to Pakistan of arrest over social media posts made abroad (Arab News 16:37)",
+   "reason": "politically sensitive (political expression/PECA) and involves private individuals convicted; skipped for neutrality"
+  },
+  {
+   "headline": "Defence production bill passes National Assembly (Dawn)",
+   "reason": "military/political topic; less relevant to ordinary people"
+  }
+ ],
+ "errors": []
+}
