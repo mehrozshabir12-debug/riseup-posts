@@ -1,1 +1,77 @@
-{"slot": "2026-12-24T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T21:46:26+05:00"}
+{
+ "slot": "2026-12-24T22:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T21:46:26+05:00",
+ "run_finished_pkt": "2026-12-24T21:54:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Britain's FCDO updated its Pakistan travel advice (Dec 23): Pakistan's restrictions on political expression, including online posts, could also apply to activity abroad; travellers advised to check nationality status.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/uk-warns-travelers-to-pakistan-of-arrest-over-social-media-posts-made-abroad-3010953",
+    "published_at": "2026-12-24T16:37:59+05:00"
+   }
+  ]
+ },
+ "freshness_window": "6h",
+ "request_id": "2026-12-24-uk-travel-advice-pakistan-online-posts",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-uk-travel-advice-pakistan-online-posts.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "df7a597a-5622-4f51-b640-28d0fd48d849",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 484490974,
+   "publish_at": "2026-12-24T22:00:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8008996279947970367",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 484490999,
+   "publish_at": "2026-12-24T22:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=468545480640974125",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 22 Dec 21:00 - 25 Dec 10:00 all succeeded; no non-Story post at 22:00 (owner's MFC TikTok reel at 21:40 untouched); news count this RiseUp day before this run: 8 (cap 10); TikTok count today 9 (>=8) so no TikTok.",
+  "previous_slot_check": "21:00 gold feed 484414290 FB+IG PUBLISHED, TikTok AWAITING_CONFIRMATION (published id); story 484414310 FB+IG PUBLISHED.",
+  "news_search": "Dawn/Tribune/Geo/The News/BR/Arab News searched. Newest suitable: Arab News UK FCDO advisory 16:37 PKT. Khyber blast (violence, changing casualties), Afghan airstrike claims / India remarks (security/political), surveillance ordinance & defence bill (political), PDMA Murree landslide risk (same weather event as 23 Dec PMD post), conflict-monitor ranking (security) skipped. SECP 82 offenders list (BR 15:04) older.",
+  "verification": "Arab News article read; meta published 2026-12-24T11:37:59Z = 16:37:59 PKT; all facts (FCDO, Dec 23 update, nationality status advice) from article.",
+  "image": "Runway nano-banana-2-lite, airport hall traveller from behind, no readable text, no public figures; 2186 credits left.",
+  "publish": "Card checked against posts/2026-12-24-pakistan-wheat-tender-lowest-offer.jpg: same approved layout. Feed 22:00 FB+IG, Story 22:05 FB+IG, payloads as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Suicide attack at funeral prayers in Khyber",
+   "reason": "violence; casualty figures still changing"
+  },
+  {
+   "headline": "Pakistan rejects Afghan Taliban airstrike claims",
+   "reason": "security/political"
+  },
+  {
+   "headline": "Landslide, avalanche risk Murree/Galiyat Dec 25-27 (PDMA)",
+   "reason": "same weather event as 23 Dec PMD post"
+  },
+  {
+   "headline": "SECP names 82 illegal deposit-taking offenders",
+   "reason": "older (15:04) than chosen story"
+  }
+ ],
+ "errors": []
+}
