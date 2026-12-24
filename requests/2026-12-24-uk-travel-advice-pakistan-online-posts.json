@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-24-uk-travel-advice-pakistan-online-posts",
+ "type": "news",
+ "headline": "Britain's FCDO updated its Pakistan travel advice on December 23, warning that Pakistan's restrictions on political expression, including online posts, could also apply to activity abroad, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://arabnews.pk/pakistan/uk-warns-travelers-to-pakistan-of-arrest-over-social-media-posts-made-abroad-3010953",
+   "published_at": "2026-12-24T16:37:59+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/df7a597a-5622-4f51-b640-28d0fd48d849/75e052ab-7669-4f93-a443-59d30fcc2c8c/Realistic_photo_inside_a_modern_international_airport_arriva.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDM5ZDYxMTIxZTQ1MDhjZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODI4NzM3OH0.my9XQ3aKYnD9i2z6hm-VJRDz-GEbetZ-tDF7olnyj80",
+  "head1": "UK Travel Warning",
+  "head2_hl": "Online Posts",
+  "head2": "",
+  "kicker": "For Travellers To Pakistan",
+  "desc": "Posts made abroad could lead to legal action, FCDO says",
+  "source": "Arab News",
+  "date": "24 DEC 2026"
+ },
+ "caption": "UK warns travellers to Pakistan about online posts! 📌\nAccording to Arab News, Britain's Foreign, Commonwealth and Development Office (FCDO) updated its Pakistan travel advice on December 23. It says travellers could face questioning, arrest or detention if authorities see their activities as a threat, and that Pakistan's restrictions on political expression, including online posts, could also apply to activity abroad. Pakistani authorities may treat people with ties to Pakistan as Pakistani citizens even if they travel on a British passport, so the FCDO advises travellers to check their nationality status before travelling.\nAre you or your family planning a trip to Pakistan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #TravelAdvisory #OverseasPakistanis",
+ "tiktok_title": "UK travel advice: online posts made abroad could matter in Pakistan",
+ "publish": {
+  "slot": "2026-12-24T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
