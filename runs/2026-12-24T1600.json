@@ -1,1 +1,37 @@
-{"slot": "2026-12-24T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-24T15:46:00+05:00"}
+{
+ "slot": "2026-12-24T16:00:00+05:00",
+ "riseup_day": "2026-12-24",
+ "run_started_pkt": "2026-12-24T15:46:00+05:00",
+ "run_finished_pkt": "2026-12-24T15:55:13+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "The Punjab government issued security guidelines for Christmas, Quaid-i-Azam's birth anniversary and New Year's eve, including walkthrough gates and CCTV cameras at churches, while Lahore police will deploy around 7,000 personnel, Dawn reported on 24 December 2026.",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053460/punjab-govt-issues-security-guidelines-for-christmas-new-years-eve", "published_at": "2026-12-24T13:59:43+05:00"}]
+ },
+ "request_id": "2026-12-24-punjab-christmas-security-guidelines",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-24-punjab-christmas-security-guidelines.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok (Runway task 01b7efc7-d7d6-40d7-a48d-8121ac812085, nano-banana-2-lite)"}],
+ "metricool": {
+  "feed": {"id": 484011719, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9144864337359910164", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 484011734, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-496047082851383494", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: blogId 7305396 Asia/Karachi. Slot window 15:00-17:00: only owner TikTok reel 16:20 (no post at 16:00). 6-hour windows 22 Dec 15:00 to 25 Dec 04:00 all succeeded. RiseUp day 2026-12-24 news so far: 10:00, 12:01, 14:00 = 3 (this is 4th of 10). TikTok today: 10:00, 10:40, 12:01, 13:10, 14:00 + scheduled 16:20, 19:10, 21:40 = 8 (cap reached) -> TikTok left out of this post.",
+  "previous_slot_check": "14:00 feed 483871458 FB/IG/TikTok PUBLISHED; 14:05 story 483871485 FB/IG PUBLISHED. No ERROR in last 48h.",
+  "news_search": "Searched Dawn, Brecorder, Geo, Tribune, Arab News, APP, The News. Nothing safe within 2h; picked Dawn 13:59 PKT Punjab Christmas/New Year security guidelines (3h window).",
+  "verification": "1 approved outlet (Dawn), page meta published 2026-12-24T13:59:43+05:00, updated 14:14:57. Punjab Home Department notification dated Dec 21; walkthrough gates, CCTV, searchlights at churches; zero tolerance on one-wheeling and reckless driving; Lahore police around 7,000 personnel - all quoted from article. Not posted before (48h Metricool + posted_log).",
+  "image": "1 Runway image (nano-banana-2-lite, 4:3): brick church at dusk with Christmas lights, walkthrough gate, anonymous police, families; no readable text/logos, no weapons.",
+  "publish": "results status awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg - same approved layout, text correct; story checked. payloads.feed 16:00 (FB POST + IG POST) and payloads.story 16:05 (FB+IG Story) scheduled exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "Suicide blast at funeral prayers in Khyber (Dawn/Geo/Tribune/Arab News)", "reason": "violence; casualty figures differ across outlets (10-21 dead)"},
+  {"headline": "Pakistan rejects Afghan Taliban airstrike claims", "reason": "military/border conflict, political"},
+  {"headline": "ECNEC approves Rs73.8b for PakSat-2, space centre (Tribune 09:48)", "reason": "meeting was Wednesday 23 Dec; first report older than 8h"},
+  {"headline": "Pakistan extends austerity measures (Arab News)", "reason": "published 22 Dec, too old"},
+  {"headline": "Digital Hajj training for 2027 pilgrims (Brecorder)", "reason": "published 23 Dec 16:29, older than 8h"}
+ ],
+ "errors": []
+}
