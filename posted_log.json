@@ -26696,5 +26696,34 @@
    484823084
   ],
   "tiktok_slot": "2026-12-25T16:40:00+05:00"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T10:00:00+05:00",
+  "request_id": "2026-12-25-quaid-150th-birth-anniversary-celebrations",
+  "layout": "bold",
+  "headline": "Pakistan marked Quaid-e-Azam Muhammad Ali Jinnah's 150th birth anniversary with a 21-gun salute at dawn in all provincial capitals, special prayers and a change of guard ceremony at Mazar-e-Quaid, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696459-president-pm-urge-nation-to-uphold-quaids-democratic-ideals-on-150th-birth-anniversary",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696459-president-pm-urge-nation-to-uphold-quaids-democratic-ideals-on-150th-birth-anniversary",
+    "published_at": "2026-12-25T09:35:00+05:00"
+   }
+  ],
+  "published": "2026-12-25T09:35:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 959013642,
+  "image": "posts/2026-12-25-quaid-150th-birth-anniversary-celebrations.jpg",
+  "story": "posts/2026-12-25-quaid-150th-birth-anniversary-celebrations-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
