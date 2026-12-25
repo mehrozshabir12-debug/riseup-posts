@@ -26927,5 +26927,26 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T19:20:00+05:00",
+  "slug": "2026-12-25-naseebo-lal-khamoshi-reel",
+  "headline": "Owner reel: Naseebo Lal Ne Khamoshi Tor Di! Police Ne Gaane Ka Nahi Kaha Tha",
+  "topic": "Naseebo Lal's own video statement: police did not ask her to sing at Shahdara Town station",
+  "people": [
+   "Naseebo Lal"
+  ],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-25T19:20:00+05:00",
+   "instagram": "REEL 2026-12-25T19:40:00+05:00",
+   "tiktok": "VIDEO 2026-12-26T10:10:00+05:00"
+  },
+  "video": "posts/2026-12-25-naseebo-lal-khamoshi-reel.mp4",
+  "cover": "posts/2026-12-25-naseebo-lal-khamoshi-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-26T10:10:00+05:00"
  }
 ]
