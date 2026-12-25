@@ -26738,5 +26738,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T12:00:00+05:00",
+  "request_id": "2026-12-25-christmas-celebrated-across-pakistan",
+  "layout": "bold",
+  "headline": "Christians across Pakistan celebrated Christmas on December 25 with special prayer services in churches amid tightened security, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+    "published_at": "2026-12-25T10:21:00+05:00"
+   }
+  ],
+  "published": "2026-12-25T10:21:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 86422313,
+  "image": "posts/2026-12-25-christmas-celebrated-across-pakistan.jpg",
+  "story": "posts/2026-12-25-christmas-celebrated-across-pakistan-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
