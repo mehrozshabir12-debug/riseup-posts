@@ -1,1 +1,81 @@
-{"slot": "2026-12-25T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T17:46:00+05:00"}
+{
+ "slot": "2026-12-25T18:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T17:46:00+05:00",
+ "run_finished_pkt": "2026-12-25T17:56:23+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Worshippers in Peshawar sang Christmas carols in Pashto to spread a message of peace and religious harmony, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/pashto-christmas-carols-spread-message-of-peace-harmony-among-pakistanis-in-peshawar-3011046",
+    "published_at": "2026-12-25T17:28:28+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-25-peshawar-pashto-christmas-carols",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-peshawar-pashto-christmas-carols.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485509887,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8119870037539569731",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485509905,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2086250377652227493",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows read OK (T-1h..T+1h and 6-hour windows NOW-48h..NOW+12h). No non-Story post at 18:00 (owner's BMRrrrr reel pieces at 17:40 TikTok, 18:20 FB, 18:50 IG and 18:40 TikTok left untouched). News today before this run: 4/10.",
+  "previous_slot_check": "16:00 feed 485409286 FB/IG/TikTok PUBLISHED; story 485409309 FB/IG PUBLISHED. No retries needed.",
+  "news_search": "Holiday (Quaid Day/Christmas), very few fresh Pakistan stories after 10:00 PKT. Picked Arab News Pashto carols feature published 17:28 PKT.",
+  "verification": "Single approved outlet (Arab News), meta published 2026-12-25T12:28:28Z = 17:28 PKT (modified 17:30). Peshawar, Pashto carols, priest Haroon Ilyas/Arshad Gulzar quotes, singer Danial Shaukat 5-6 years checked against article. Distinct from 12:00 Christmas-across-Pakistan post and 16:00 Lahore bakery post (different event/place).",
+  "image": "Runway nano-banana-2-lite, 1 attempt (task a69222a5-ef41-4e01-adfd-340e0f0e5d6b), no text/logos/real people.",
+  "publish": "Workflow result awaiting_publish; pipeline skipped TikTok (pacing warning: 5 allowed by 18:00). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Results ready 17:55 PKT (< T-5), so feed scheduled 18:01 and story 18:06 (NOW+5 rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "IMF inflows lift reserves to $27.6b (Tribune)",
+   "reason": "SBP data released Thursday 24 Dec; published 2026-12-25 01:55 PKT, outside 8h window"
+  },
+  {
+   "headline": "PM Shehbaz arrives in Karachi for Jinnah's 150th anniversary (Tribune 11:47)",
+   "reason": "same event as 10:00 Quaid 150th anniversary post"
+  },
+  {
+   "headline": "SBP issues special Rs150 coin (Dawn 07:39)",
+   "reason": "older than 8h before slot; part of Quaid day coverage"
+  },
+  {
+   "headline": "Marsh explains PSL move over IPL (Geo)",
+   "reason": "not a fresh event (signing first reported Dec 14)"
+  },
+  {
+   "headline": "Pakistani envoy's talks with Taliban confirm fate of Habibi (Geo)",
+   "reason": "security/sources-based, sensitive"
+  },
+  {
+   "headline": "Khyber suicide attack follow-ups",
+   "reason": "graphic violence / casualty news, avoided"
+  }
+ ],
+ "errors": []
+}
