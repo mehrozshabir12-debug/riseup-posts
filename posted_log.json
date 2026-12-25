@@ -27032,5 +27032,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T21:00:00+05:00",
+  "request_id": "2026-12-25-kp-rain-snowfall-alert-dec27",
+  "layout": "bold",
+  "headline": "Khyber Pakhtunkhwa's PDMA has forecast rain and snowfall in the province through December 27, recorded -8°C in Kalam and urged people to avoid unnecessary travel, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/authorities-urge-caution-as-rain-snowfall-forecast-in-pakistans-northwest-through-dec-27-3011042",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/authorities-urge-caution-as-rain-snowfall-forecast-in-pakistans-northwest-through-dec-27-3011042",
+    "published_at": "2026-12-25T16:36:04+05:00"
+   }
+  ],
+  "published": "2026-12-25T16:36:04+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 795208039,
+  "image": "posts/2026-12-25-kp-rain-snowfall-alert-dec27.jpg",
+  "story": "posts/2026-12-25-kp-rain-snowfall-alert-dec27-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 21:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
