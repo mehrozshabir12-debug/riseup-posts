@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-25-lahore-147-year-bakery-christmas-cake",
+ "type": "news",
+ "headline": "A 147-year-old Lahore bakery, S. Mohkam-ud-Din & Sons Bakers in Anarkali, run by a Muslim family, still bakes Christmas plum cake from a Victorian family recipe, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/at-147-year-old-lahore-bakery-muslim-family-keeps-victorian-christmas-tradition-alive-3011030",
+   "published_at": "2026-12-25T13:40:29+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/16ab90b2-18a0-428d-abcc-df916f0a3710/ba5d24a9-e276-41f0-a5a1-f953ade31f60/Realistic_photo_inside_a_small_old_fashioned_family_bakery_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWVmMDU1NzQ0NmYwYmZlMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODMxNzA0NH0.EuCV3w93nNomAeYBRnDE5Wr_95uJN4KLmnvUF8vzhwM",
+  "head1": "147 Saal Purani Bakery",
+  "head2_hl": "Victorian",
+  "head2": "Plum Cake",
+  "kicker": "Christmas Ki Purani Riwayat",
+  "desc": "Anarkali ki bakery aaj bhi dada ki recipe se cake banati hai",
+  "source": "Arab News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "147 saal purani bakery, aaj bhi dada ki recipe se Christmas cake! 🎄\nArab News ke mutabiq Lahore ke Anarkali mein Neela Gumbad ke qareeb S. Mohkam-ud-Din & Sons Bakers 1879 se qaim hai. Ek Musalman khandan ki teesri peerhi ke Mohkem Naqvi aaj bhi apne dada ki Victorian recipe se kishmish, santre ke chhilke, zafran aur masalon wala plum cake banate hain. Purane gahak barson se yahan cake lene aate hain.\nKya aap ne kabhi yahan ka plum cake khaya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Christmas #PakistanNews #Pakistan",
+ "tiktok_title": "Lahore ki 147 saal purani bakery ka Victorian Christmas plum cake",
+ "publish": {
+  "slot": "2026-12-25T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
