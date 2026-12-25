@@ -26948,5 +26948,34 @@
   "cover": "posts/2026-12-25-naseebo-lal-khamoshi-reel-cover.jpg",
   "source": "owner video",
   "tiktok_slot": "2026-12-26T10:10:00+05:00"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T19:00:00+05:00",
+  "request_id": "2026-12-25-pakistan-closes-al-jazeera-islamabad-office",
+  "layout": "bold",
+  "headline": "Pakistan's government ordered the closure of Al Jazeera's Islamabad office, saying its 2016 and 2017 permissions had lapsed, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeera-office-months-after-tightening-oversight-of-foreign-media-3011050",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeera-office-months-after-tightening-oversight-of-foreign-media-3011050",
+    "published_at": "2026-12-25T18:22:57+05:00"
+   }
+  ],
+  "published": "2026-12-25T18:22:57+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 262037329,
+  "image": "posts/2026-12-25-pakistan-closes-al-jazeera-islamabad-office.jpg",
+  "story": "posts/2026-12-25-pakistan-closes-al-jazeera-islamabad-office-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
