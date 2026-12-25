@@ -1,1 +1,71 @@
-{"slot": "2026-12-25T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T11:45:55+05:00"}
+{
+ "slot": "2026-12-25T12:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T11:45:55+05:00",
+ "run_finished_pkt": "2026-12-25T11:54:46+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Christians across Pakistan celebrated Christmas on December 25 with special prayer services in churches amid tightened security, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+    "published_at": "2026-12-25T10:21:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-25-christmas-celebrated-across-pakistan",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-christmas-celebrated-across-pakistan.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "e10b2f86-a8d9-47ce-b01c-24546427d927",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485226356,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8551693683711258914",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485226366,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5342954791954370480",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Windows 11:00-13:00 and 6h windows 23 Dec 11:45 to 25 Dec 23:45 all OK. No non-Story post at 12:00 (owner TikTok video at 12:10 untouched). News posts this RiseUp day before this: 1 -> this is 2 of 10.",
+  "previous_slot_check": "10:00 feed 485157924 FB+IG PUBLISHED; 10:05 story 485157938 FB+IG PUBLISHED.",
+  "news_search": "Picked Geo News 10:21 PKT Christmas celebrations story. Rejected: petrol Rs2 increase (OGRA, Brecorder 24 Dec 22:04, older than 8h); Khyber funeral suicide attack (violence); Afghan strikes / India remarks (military/political); JUI-F protest, opposition letter (political); PM Christmas/Quaid ceremony statement (overlaps 10:00 Quaid post); rain/snow forecast (already posted 23 Dec).",
+  "verification": "Single approved outlet (Geo News, APP copy); meta published 2026-12-25T10:21:00+05:00, modified 10:23. Celebrations with special prayers, large turnout in Lahore churches, tightened security, PM greetings, President's 'no place for religious hatred' remark all checked against article. Not a duplicate: 24 Dec post was Punjab security guidelines (plans), this is the celebration itself.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: church interior with Christmas tree, anonymous worshippers from behind, no text.",
+  "publish": "Pipeline awaiting_publish; TikTok skipped by pipeline pacing (2 TikTok on the day, allowed by 12:00 = 2). Card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Language Roman Urdu. Scheduled payloads.feed 12:00 and payloads.story 12:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "OGRA raises petrol by Rs2 to Rs305 till Dec 28",
+   "reason": "first reported 24 Dec 22:04 PKT, older than 8h"
+  },
+  {
+   "headline": "Khyber funeral suicide attack toll",
+   "reason": "violence"
+  },
+  {
+   "headline": "PM vows minority rights at Quaid 150th ceremony",
+   "reason": "overlaps 10:00 Quaid anniversary post"
+  }
+ ],
+ "errors": []
+}
