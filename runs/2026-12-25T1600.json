@@ -1,1 +1,78 @@
-{"slot": "2026-12-25T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T15:46:00+05:00"}
+{
+ "slot": "2026-12-25T16:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T15:46:00+05:00",
+ "run_finished_pkt": "2026-12-25T15:56:47+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "A 147-year-old Lahore bakery, S. Mohkam-ud-Din & Sons Bakers in Anarkali, run by a Muslim family, still bakes Christmas plum cake from a Victorian family recipe, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/at-147-year-old-lahore-bakery-muslim-family-keeps-victorian-christmas-tradition-alive-3011030",
+    "published_at": "2026-12-25T13:40:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-25-lahore-147-year-bakery-christmas-cake",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-lahore-147-year-bakery-christmas-cake.jpg",
+ "freshness_window": "3h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485409286,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5779440476253473552",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485409309,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2377266076894643439",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6-hour windows NOW-48h..NOW+12h read OK. No non-Story post at 16:00 (owner reel at 16:40 IG+TikTok untouched). News today before this run: 3/10. TikTok today incl. this post: 6/8.",
+  "previous_slot_check": "14:00 feed 485313681 FB/IG/TikTok PUBLISHED; story 485313699 FB/IG PUBLISHED. No retries needed.",
+  "news_search": "Holiday (Quaid Day/Christmas), few fresh stories. Picked Arab News feature published 13:40 PKT today (within 3h of slot).",
+  "verification": "Single approved outlet (Arab News), article timestamp 2026-12-25T08:40:29Z = 13:40 PKT; bakery name, Anarkali/Neela Gumbad, est. 1879, Mohkem Naqvi third generation, grandfather's Victorian recipe, ingredients all checked against article. Distinct from 12:00 Christmas-celebrations post (different event).",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos/real people.",
+  "publish": "Workflow result awaiting_publish; feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Results finished at 15:56 PKT (< T-5), so feed scheduled 16:02 and story 16:07 (NOW+5 rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Fog shuts motorways, 62 flights cancelled, Lahore AQI 384 (Tribune)",
+   "reason": "first reported 2026-12-24 21:05 PKT, older than 8h before slot"
+  },
+  {
+   "headline": "SECP names 82 illegal deposit-taking companies (Dawn)",
+   "reason": "press conference Thursday Dec 24; Dawn print 04:57 PKT, outside 8h window"
+  },
+  {
+   "headline": "Mitchell Marsh explains PSL move over IPL (Arab News 14:41)",
+   "reason": "signing first reported Dec 14; podcast comments from Thursday - not a fresh event"
+  },
+  {
+   "headline": "Pakistan rejects India's criticism of strikes in Afghanistan (Geo)",
+   "reason": "security/India-Pakistan political statement; sensitive, avoided"
+  },
+  {
+   "headline": "Gold rates",
+   "reason": "no new rate today (holiday); last update Dec 24"
+  }
+ ],
+ "errors": []
+}
