@@ -1,1 +1,33 @@
-{"slot": "2026-12-25T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T20:45:55+05:00"}
+{
+ "slot": "2026-12-25T21:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T20:45:55+05:00",
+ "run_finished_pkt": "2026-12-25T20:57:06+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Khyber Pakhtunkhwa's PDMA has forecast rain and snowfall in the province through December 27, recorded -8°C in Kalam and urged people to avoid unnecessary travel, Arab News reported.",
+   "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/authorities-urge-caution-as-rain-snowfall-forecast-in-pakistans-northwest-through-dec-27-3011042", "published_at": "2026-12-25T16:36:04+05:00"}]},
+ "request_id": "2026-12-25-kp-rain-snowfall-alert-dec27",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-kp-rain-snowfall-alert-dec27.jpg",
+ "freshness_window": "6h",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 485680388, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6615639607082895383", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 485680415, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1951588586003608558", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi. All windows read OK (T-1h..T+1h and six-hour windows 23 Dec 20:45 .. 26 Dec 08:45). No non-Story post at 21:00. News today before this run: 7/10.",
+  "previous_slot_check": "20:00 feed 485619190 FB/IG PUBLISHED; story 485619204 FB/IG PUBLISHED. No retries needed.",
+  "news_search": "Searched Dawn, Geo, Tribune, The News, Brecorder, Arab News, APP. Freshest qualifying story not already posted: Arab News, KP PDMA rain/snowfall advisory through Dec 27, 16:36 PKT. No snowfall/PDMA post in last 48h (fog/motorway post at 20:00 is a different event).",
+  "verification": "Single approved outlet (Arab News, Rehmat Mehsud), published 2026-12-25T11:36:04Z = 16:36 PKT; PDMA KP, Dec 27, -8°C Kalam, district names, road closure/landslide risk, snow chains advice checked against the article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt (task 075be4e4-698c-4dd9-8047-75215f980e07), snowy mountain road, anonymous people, no readable text/logos. Credits remaining 2125.",
+  "publish": "Workflow result awaiting_publish; pipeline skipped TikTok (pacing: 6 TikTok posts, allowed by 21:00 = 6). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 21:02, story 21:07 as returned in payloads."
+ },
+ "skipped_candidates": [
+  {"headline": "PM Shehbaz Christmas / Quaid anniversary messages", "reason": "already covered today (Christmas and Quaid posts)"},
+  {"headline": "Pakistan closes Al Jazeera office; civil servants social media order", "reason": "already posted today"},
+  {"headline": "K-P governor: no talks with those who reject Constitution (Tribune)", "reason": "political statement, lower public value"}
+ ],
+ "errors": []
+}
