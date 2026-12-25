@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-25-kp-rain-snowfall-alert-dec27",
+ "type": "news",
+ "headline": "Khyber Pakhtunkhwa's PDMA has forecast rain and snowfall in the province through December 27, recorded -8°C in Kalam and urged people to avoid unnecessary travel, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/authorities-urge-caution-as-rain-snowfall-forecast-in-pakistans-northwest-through-dec-27-3011042",
+   "published_at": "2026-12-25T16:36:04+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/075be4e4-698c-4dd9-8047-75215f980e07/b3cf2992-ffea-4401-b93d-265140d55b0e/Realistic_photo_of_a_snowy_mountain_road_in_the_Swat_valley_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTQxNDVhMjc2YWU5OTI2NyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODMzNDExOX0.kRTijD8G6ggPBDX84IyXHqfUidqJilDo-bSpSZK5YU8",
+  "head1": "KP Mein Barish",
+  "head2_hl": "Barfbari",
+  "head2": "Ka Alert",
+  "kicker": "27 December Tak Jari",
+  "desc": "PDMA: Kalam mein -8°C, ghair zaroori safar se bachein",
+  "source": "Arab News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Pahari ilaqon ka safar? Pehle ye alert zaroor parhein! ❄️\nArab News ke mutabiq Khyber Pakhtunkhwa ki PDMA ne 27 December tak barish aur barfbari ki peshgoi ki hai. Swat, Kalam, Chitral, Dir, Naran, Kaghan aur Mansehra samet kai ilaqon mein barfbari, jabke Peshawar, Mardan aur Kohat mein barish aur thandi hawaon ka imkaan hai. Kalam mein darja hararat -8°C record kiya gaya hai. PDMA ne kaha hai ke sarkein band ho sakti hain aur landslide ka khatra hai, is liye ghair zaroori safar se bachein aur gaari mein snow chains, garam kapre aur khana saath rakhein.\nKya aap is mausam mein pahari ilaqon ka safar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Snowfall #WeatherAlert",
+ "tiktok_title": "KP mein 27 December tak barish aur barfbari, Kalam mein -8°C, PDMA alert",
+ "publish": {
+  "slot": "2026-12-25T21:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
