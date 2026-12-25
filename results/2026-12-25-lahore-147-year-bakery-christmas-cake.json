@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-25-lahore-147-year-bakery-christmas-cake",
+ "revision": 1,
+ "request": "requests/2026-12-25-lahore-147-year-bakery-christmas-cake.json",
+ "type": "news",
+ "headline": "A 147-year-old Lahore bakery, S. Mohkam-ud-Din & Sons Bakers in Anarkali, run by a Muslim family, still bakes Christmas plum cake from a Victorian family recipe, Arab News reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-25T16:01:00+05:00",
+ "target_slot": "2026-12-25T16:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-lahore-147-year-bakery-christmas-cake.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-lahore-147-year-bakery-christmas-cake-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-25-lahore-147-year-bakery-christmas-cake.jpg",
+  "story": "posts/2026-12-25-lahore-147-year-bakery-christmas-cake-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 13930989,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T16:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "147 saal purani bakery, aaj bhi dada ki recipe se Christmas cake! 🎄\nArab News ke mutabiq Lahore ke Anarkali mein Neela Gumbad ke qareeb S. Mohkam-ud-Din & Sons Bakers 1879 se qaim hai. Ek Musalman khandan ki teesri peerhi ke Mohkem Naqvi aaj bhi apne dada ki Victorian recipe se kishmish, santre ke chhilke, zafran aur masalon wala plum cake banate hain. Purane gahak barson se yahan cake lene aate hain.\nKya aap ne kabhi yahan ka plum cake khaya hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Lahore #Christmas #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-lahore-147-year-bakery-christmas-cake.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Lahore ki 147 saal purani bakery ka Victorian Christmas plum cake",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T16:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-lahore-147-year-bakery-christmas-cake-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-25T15:55:51+05:00"
+}

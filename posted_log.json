@@ -26823,5 +26823,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T16:00:00+05:00",
+  "request_id": "2026-12-25-lahore-147-year-bakery-christmas-cake",
+  "layout": "bold",
+  "headline": "A 147-year-old Lahore bakery, S. Mohkam-ud-Din & Sons Bakers in Anarkali, run by a Muslim family, still bakes Christmas plum cake from a Victorian family recipe, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/at-147-year-old-lahore-bakery-muslim-family-keeps-victorian-christmas-tradition-alive-3011030",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/at-147-year-old-lahore-bakery-muslim-family-keeps-victorian-christmas-tradition-alive-3011030",
+    "published_at": "2026-12-25T13:40:29+05:00"
+   }
+  ],
+  "published": "2026-12-25T13:40:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 13930989,
+  "image": "posts/2026-12-25-lahore-147-year-bakery-christmas-cake.jpg",
+  "story": "posts/2026-12-25-lahore-147-year-bakery-christmas-cake-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 16:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
