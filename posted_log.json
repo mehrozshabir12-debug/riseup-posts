@@ -26885,5 +26885,34 @@
   "cover": "posts/2026-12-25-bmrrrr-trend-reel-cover.jpg",
   "source": "owner video",
   "tiktok_slot": "2026-12-25T17:40:00+05:00"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T18:00:00+05:00",
+  "request_id": "2026-12-25-peshawar-pashto-christmas-carols",
+  "layout": "bold",
+  "headline": "Worshippers in Peshawar sang Christmas carols in Pashto to spread a message of peace and religious harmony, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://arabnews.pk/pakistan/pashto-christmas-carols-spread-message-of-peace-harmony-among-pakistanis-in-peshawar-3011046",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://arabnews.pk/pakistan/pashto-christmas-carols-spread-message-of-peace-harmony-among-pakistanis-in-peshawar-3011046",
+    "published_at": "2026-12-25T17:28:28+05:00"
+   }
+  ],
+  "published": "2026-12-25T17:28:28+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 899449855,
+  "image": "posts/2026-12-25-peshawar-pashto-christmas-carols.jpg",
+  "story": "posts/2026-12-25-peshawar-pashto-christmas-carols-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
