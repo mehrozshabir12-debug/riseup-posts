@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-25-pakistan-closes-al-jazeera-islamabad-office",
+ "type": "news",
+ "headline": "Pakistan's government ordered the closure of Al Jazeera's Islamabad office, saying its 2016 and 2017 permissions had lapsed, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeera-office-months-after-tightening-oversight-of-foreign-media-3011050",
+   "published_at": "2026-12-25T18:22:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2618b8f3-9a59-4ec2-9437-deff344f290a/9d0c2168-e5e9-46dc-89ab-1c3bbfa5edeb/Realistic_photo_of_an_empty_foreign_news_bureau_office_in_Is.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDE4ZDFhZjI5MWU1MTc5OSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODMxMDUxNH0.oBmcQQ7oWMu6AaMrwuKYt2FG3WVpJCRARNoy3NMeyas",
+  "head1": "Al Jazeera Office",
+  "head2_hl": "Closed",
+  "head2": "In Pakistan",
+  "kicker": "Govt Says Approval Lapsed",
+  "desc": "Islamabad office permissions from 2016 and 2017 no longer valid",
+  "source": "Arab News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Pakistan orders closure of Al Jazeera's Islamabad office! 📌\nAccording to Arab News, an official government notification says Al Jazeera's 2016 and 2017 permissions for its Islamabad liaison office have lapsed and are no longer valid. The government said it sent repeated reminders, but the approval was not renewed.\nWhat do you think about this decision? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #BreakingNews #Islamabad",
+ "tiktok_title": "Pakistan orders closure of Al Jazeera's Islamabad office",
+ "publish": {
+  "slot": "2026-12-25T19:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
