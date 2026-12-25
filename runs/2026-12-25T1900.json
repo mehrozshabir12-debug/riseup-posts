@@ -1,1 +1,69 @@
-{"slot": "2026-12-25T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T18:46:00+05:00"}
+{
+ "slot": "2026-12-25T19:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T18:46:00+05:00",
+ "run_finished_pkt": "2026-12-25T18:57:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's government ordered the closure of Al Jazeera's Islamabad office, saying its 2016 and 2017 permissions had lapsed, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeera-office-months-after-tightening-oversight-of-foreign-media-3011050",
+    "published_at": "2026-12-25T18:22:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-25-pakistan-closes-al-jazeera-islamabad-office",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-pakistan-closes-al-jazeera-islamabad-office.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485562089,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3944218200294181995",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485562106,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6340214183942310505",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows read OK (T-1h..T+1h and windows covering NOW-48h..NOW+12h; 20:00-07:00 empty). No non-Story post at 19:00 (owner's Naseebo Lal reel at 19:20 FB / 19:40 IG and other owner reels left untouched). News today before this run: 5/10.",
+  "previous_slot_check": "18:00 feed 485509887 FB/IG PUBLISHED; story 485509905 FB/IG PUBLISHED. No retries needed.",
+  "news_search": "Holiday, slow news. Searched Dawn, Geo, Tribune, Arab News, APP, The News, Brecorder. Freshest qualifying story: Arab News Al Jazeera office closure, 18:22 PKT. No earlier report of the closure found.",
+  "verification": "Single approved outlet (Arab News, Waseem Abbasi), meta published 2026-12-25T13:22:57Z = 18:22 PKT; based on official government notification. 2016/2017 permissions lapsed, repeated reminders, not renewed - checked against article. Not a duplicate of last 48h posts.",
+  "image": "Runway nano-banana-2-lite, 1 attempt (task 2618b8f3-9a59-4ec2-9437-deff344f290a), empty newsroom, no text/logos/people. Credits remaining 2158.",
+  "publish": "Workflow result awaiting_publish; pipeline skipped TikTok (pacing: 6 TikTok posts, allowed by 19:00 = 5). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Results ready 18:54 PKT, so feed scheduled 19:01 and story 19:06 (NOW+5 rule)."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "KP PDMA warns of rain/snowfall through Dec 27 (Arab News 16:36)",
+   "reason": "older than the 18:22 story; PMD forecast for Dec 25-27 first reported earlier (Dawn)"
+  },
+  {
+   "headline": "Khyber suicide attack follow-ups",
+   "reason": "graphic violence / casualty news, avoided"
+  },
+  {
+   "headline": "President, PM Christmas messages (Dawn)",
+   "reason": "same event as 12:00 Christmas post"
+  }
+ ],
+ "errors": []
+}
