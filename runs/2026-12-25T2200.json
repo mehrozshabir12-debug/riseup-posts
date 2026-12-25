@@ -1,1 +1,34 @@
-{"slot": "2026-12-25T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T21:46:00+05:00"}
+{
+ "slot": "2026-12-25T22:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T21:46:00+05:00",
+ "run_finished_pkt": "2026-12-25T21:54:56+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Australia T20 captain Mitchell Marsh said the PSL's shorter schedule, more time with his family and his international goals led him to leave the IPL and join Hyderabad Kingsmen on a three-year deal, Dawn reported.",
+   "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2053713", "published_at": "2026-12-25T14:57:44+05:00"}]},
+ "request_id": "2026-12-25-mitchell-marsh-explains-psl-switch",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-mitchell-marsh-explains-psl-switch.jpg",
+ "freshness_window": "8h",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 485742907, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3283177209459000262", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 485742929, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2484408867726970804", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All windows read OK (T-1h..T+1h and six-hour windows 23 Dec 21:45 .. 26 Dec 09:45). No non-Story post at 22:00. News today before this run: 8/10.",
+  "previous_slot_check": "21:00 feed 485680388 FB/IG PUBLISHED; story 485680415 FB/IG PUBLISHED. No retries needed.",
+  "news_search": "Searched Dawn, Geo, Tribune, The News, Brecorder, Arab News, APP. Nothing fresher (2-6h) that passed the rules and was not already covered; best qualifying story: Mitchell Marsh explains PSL switch (Dawn/Reuters 14:57 PKT, also Tribune 15:48, Geo). No Marsh post in last 48h (24 Dec Warner/Pindiz post is a different event).",
+  "verification": "Single approved outlet Dawn (Reuters), published 2026-12-25T14:57:44+05:00 (modified 15:03). Checked: Marsh Australia T20 captain, three-year Hyderabad Kingsmen deal reportedly $8.47m, shorter schedule, second child, 'amazing opportunity', ACA State of Play podcast, PSL starts March 18, nine days before IPL.",
+  "image": "Runway nano-banana-2-lite, 1 attempt (task 82a02e09-0d28-4ddf-81fc-c10c8c999ff1), night cricket stadium, anonymous fans/players, no readable text or logos. Credits remaining 2121.",
+  "publish": "Workflow result awaiting_publish (TikTok included by pipeline). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; story card also approved style. Feed 22:00 and story 22:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {"headline": "Pakistani envoy's talks with Taliban helped confirm fate of Habibi (Geo)", "reason": "based on 'sources'"},
+  {"headline": "Christmas / Quaid anniversary pictures and messages", "reason": "already covered today"},
+  {"headline": "Karachi braces for colder nights (Dawn 04:58)", "reason": "older than 8 hours"},
+  {"headline": "K-P governor: no talks with those who reject Constitution (Tribune)", "reason": "political statement, lower public value"}
+ ],
+ "errors": []
+}
