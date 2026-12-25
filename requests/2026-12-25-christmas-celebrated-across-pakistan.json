@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-25-christmas-celebrated-across-pakistan",
+ "type": "news",
+ "headline": "Christians across Pakistan celebrated Christmas on December 25 with special prayer services in churches amid tightened security, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+   "published_at": "2026-12-25T10:21:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/e10b2f86-a8d9-47ce-b01c-24546427d927/9c044ad4-2934-4bcd-acf2-adf104684959/Realistic_photo_inside_a_simple_church_in_Pakistan_decorated.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzVjZDIxMzIxYWQ5M2FmNSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODM0NDYyNn0.y03vW6fx9NXPbqLqDZTX56tohisfIfeilDXTu8kl7Hk",
+  "head1": "Mulk Bhar Mein",
+  "head2_hl": "Christmas",
+  "head2": "Ka Jashn",
+  "kicker": "Girja Gharon Mein Khaas Duaein",
+  "desc": "Lahore ke girja gharon mein ibadat karne walon ka bara hujoom",
+  "source": "Geo News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Pakistan bhar mein Christmas ka jashn! 🎄\nGeo News ke mutabiq aaj Christian community ne mulk bhar ke girja gharon mein khaas duaon ke saath Christmas manaya. Lahore ke girja gharon mein bari tadaad mein log ibadat ke liye aaye, aur girja gharon ke gird security sakht rahi. Wazir-e-Azam Shehbaz Sharif ne Christmas ki mubarakbad di, aur Sadar Asif Ali Zardari ne kaha ke mulk mein mazhabi nafrat ki koi jagah nahi.\nAap apne Christian dosto ko Christmas ki mubarakbad kaise dete hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Christmas #MerryChristmas #PakistanNews #Pakistan",
+ "tiktok_title": "Pakistan bhar mein Christmas ka jashn, girja gharon mein khaas duaein",
+ "publish": {
+  "slot": "2026-12-25T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
