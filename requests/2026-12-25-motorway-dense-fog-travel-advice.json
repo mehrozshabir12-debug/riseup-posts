@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-25-motorway-dense-fog-travel-advice",
+ "type": "news",
+ "headline": "Federal Communications Minister Abdul Aleem Khan expressed concern over dense fog disrupting motorway travel and urged people to avoid unnecessary travel in bad weather, especially at night, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+   "published_at": "2026-12-25T19:08:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5196cc3a-fbff-404a-bdce-e60857a043f9/056439fc-0cb7-4c5f-a6b9-1d1411c65256/Realistic_photo_of_a_wide_Pakistani_motorway_at_dusk_covered.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzNjNDU1YTM0Yjk3ZmUyNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODM0MTc5NX0.x2X2eW037A68LmBTORJnihmIEcDiPRpxZcDhVC6gBwk",
+  "head1": "Motorway Par",
+  "head2_hl": "Dhund",
+  "head2": "Ka Khatra",
+  "kicker": "Wafaqi Wazir Ki Apeel",
+  "desc": "Raat ko ghair zaroori safar se bachein, motorway police se maloomat lein",
+  "source": "Dawn",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Dhund mein motorway par safar? Pehle ye zaroor parhein! 🌫️\nDawn ke mutabiq Wafaqi Wazir Muwasalat Abdul Aleem Khan ne motorways par shadeed dhund se safar mein rukawat par fikr ka izhar kiya hai. Unhon ne awam se apeel ki ke kharab mausam mein, khaas kar raat ko, ghair zaroori safar se bachein aur safar se pehle motorway police se mausam aur sarak ki maloomat lein. Un ka kehna hai ke dhund mein nazar zero tak gir sakti hai, is liye traffic ko kuch der ke liye motorway se hataana zaroori ho sakta hai.\nKya aap ne bhi dhund mein safar ki mushkil jheli hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Fog #Motorway",
+ "tiktok_title": "Motorway par dhund: raat ko ghair zaroori safar se bachein, wazir ki apeel",
+ "publish": {
+  "slot": "2026-12-25T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
