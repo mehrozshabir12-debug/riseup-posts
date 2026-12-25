@@ -1,1 +1,72 @@
-{"slot": "2026-12-25T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T13:46:28+05:00"}
+{
+ "slot": "2026-12-25T14:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T13:45:50+05:00",
+ "run_finished_pkt": "2026-12-25T13:54:12+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's government has ordered 138 civil servants to immediately shut their social media accounts over alleged personal publicity, warning of disciplinary action for non-compliance, Arab News reported.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-orders-civil-servants-to-shut-social-media-accounts-over-alleged-self-promotion-3011021",
+    "published_at": "2026-12-25T12:00:04+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-25-civil-servants-ordered-shut-social-media",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-civil-servants-ordered-shut-social-media.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "46be5316-fbc0-4caf-9c69-f87be0208b73",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485313681,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7166370803184548962",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485313699,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6740885165238405751",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Window 13:00-15:00 plus 6h windows 23 Dec 13:45 to 26 Dec 01:45 all OK. No non-Story post at 14:00 (owner draft Hira Faisal reel at 14:10 untouched). News posts this RiseUp day before this: 2 -> this is 3 of 10.",
+  "previous_slot_check": "12:00 feed 485226356 FB+IG PUBLISHED; 12:05 story 485226366 FB+IG PUBLISHED.",
+  "news_search": "Picked Arab News 12:00 PKT civil servants social media order. Rejected: KP funeral suicide blast (violence); Afghan airstrike claims / India criticism (military/political); Haideri detention, defence production bill (political); PM SEZ meeting (BR 05:12, less relevant for ordinary people); petrol Rs2 (older than 8h); Quaid/Christmas statements (already posted today); rain/snow forecast (posted 23 Dec).",
+  "verification": "Single approved outlet (Arab News, Waseem Abbasi), meta published/modified 2026-12-25T07:00:04Z = 12:00:04 PKT. Checked: 138 officers targeted (more than 100), immediate closure over alleged personal publicity, federal/provincial compliance, disciplinary action possible, Civil Servants (Conduct) Rules require personal and official accounts be kept separate. Not a duplicate of last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: government office desk, official from behind, plain green desk flag, no readable text.",
+  "publish": "Pipeline awaiting_publish with TikTok included. Card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Language English (policy story; day mix). Scheduled payloads.feed 14:00 and payloads.story 14:05 exactly as returned; no reel, no music."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "At least 27 killed in KP funeral suicide blast",
+   "reason": "violence"
+  },
+  {
+   "headline": "PM asks authorities to make SEZs operational",
+   "reason": "less relevant; civil servants story fresher"
+  },
+  {
+   "headline": "Govt raises petrol by Rs2",
+   "reason": "older than 8h"
+  }
+ ],
+ "errors": []
+}
