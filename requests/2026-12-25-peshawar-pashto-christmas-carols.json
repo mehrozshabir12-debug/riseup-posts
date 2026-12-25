@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-25-peshawar-pashto-christmas-carols",
+ "type": "news",
+ "headline": "Worshippers in Peshawar sang Christmas carols in Pashto to spread a message of peace and religious harmony, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://arabnews.pk/pakistan/pashto-christmas-carols-spread-message-of-peace-harmony-among-pakistanis-in-peshawar-3011046",
+   "published_at": "2026-12-25T17:28:28+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a69222a5-ef41-4e01-adfd-340e0f0e5d6b/5956a335-f7a9-4e0f-8363-c2f934b4d848/Realistic_photo_inside_a_modest_brick_church_in_northwest_Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzQyNTA1YWRmNGE3YzgzMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODMzMzc0MX0.lmlYC_nAwpoFkhxADyh2gprGDzN-lqorZ0H4hQazTvM",
+  "head1": "Peshawar Mein Pashto",
+  "head2_hl": "Christmas",
+  "head2": "Carols",
+  "kicker": "Aman Aur Bhai Chare Ka Paigham",
+  "desc": "Masihi biradari ne Pashto zabaan mein aman ke geet gaaye",
+  "source": "Arab News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Peshawar mein Pashto zabaan mein Christmas carols! 🎄\nArab News ke mutabiq Peshawar mein Masihi biradari ne Christmas par Pashto zabaan mein carols gaaye, jin ka paigham aman, mohabbat aur mazhabi ham-aahangi hai. Church ke rehnuma kehte hain ke apni zabaan mein geet gaane se paigham har kisi tak aasani se pohanchta hai. Pashto singer Danial Shaukat 5-6 saal se ye carols ga rahe hain.\nAap ko ye andaaz kaisa laga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Peshawar #Christmas #PakistanNews #Pakistan",
+ "tiktok_title": "Peshawar mein Pashto zabaan mein Christmas carols, aman ka paigham",
+ "publish": {
+  "slot": "2026-12-25T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
