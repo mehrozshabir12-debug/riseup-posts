@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-25-babusar-astore-heavy-snowfall-roads-closed",
+ "revision": 1,
+ "request": "requests/2026-12-25-babusar-astore-heavy-snowfall-roads-closed.json",
+ "type": "news",
+ "headline": "Over five feet of snow fell at Babusar Top and over four feet in upper Astore, where all connecting roads are closed and residents are stranded with food and fodder shortages reported, Geo News reported.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-25; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-25T23:00:00+05:00",
+ "target_slot": "2026-12-25T23:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed.jpg",
+  "story": "posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 812847602,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Babusar Top par 5 feet se zyada barf! ❄️\nGeo News ke mutabiq Babusar Top par 5 feet se zyada aur upper Astore mein 4 feet se zyada barf pari hai. Astore ke tamam raste band hain aur log apne ilaqon mein phans gaye hain. Wahan khane aur maweshiyon ke chare ki kami ki khabrein bhi hain. Mehkama Mosmiyat ke mutabiq Saturday ko bhi Gilgit-Baltistan aur upper Khyber Pakhtunkhwa mein barish aur barfbari ka imkaan hai.\nKya aap in dinon pahari ilaqon ka safar kar rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Snowfall #WeatherUpdate #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-babusar-astore-heavy-snowfall-roads-closed-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-25T22:52:28+05:00"
+}
