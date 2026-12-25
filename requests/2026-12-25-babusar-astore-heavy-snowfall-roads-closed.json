@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-25-babusar-astore-heavy-snowfall-roads-closed",
+ "type": "news",
+ "headline": "Over five feet of snow fell at Babusar Top and over four feet in upper Astore, where all connecting roads are closed and residents are stranded with food and fodder shortages reported, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696514-snowfall-cuts-off-northern-areas-fog-shuts-motorways-lightning-kills-two",
+   "published_at": "2026-12-25T21:27:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/cf1b5744-7b63-4854-82b1-a5fc31f13a65/9d7f16c0-5aea-4d75-93b1-184688fec45e/Realistic_photo_of_a_high_mountain_pass_road_in_northern_Pak.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWRmOTg3Nzg0NDQ3NTAyMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODM3NDAwOH0.OUUiDAsXOGihhTOr-_4PQDcAJVhSDc1KSjANVnf0BQ0",
+  "head1": "Babusar Top Par",
+  "head2_hl": "5 Feet",
+  "head2": "Se Zyada Barf",
+  "kicker": "Astore Ke Tamam Raste Band",
+  "desc": "Upper Astore mein 4 feet se zyada barf, log phans gaye",
+  "source": "Geo News",
+  "date": "25 DEC 2026"
+ },
+ "caption": "Babusar Top par 5 feet se zyada barf! ❄️\nGeo News ke mutabiq Babusar Top par 5 feet se zyada aur upper Astore mein 4 feet se zyada barf pari hai. Astore ke tamam raste band hain aur log apne ilaqon mein phans gaye hain. Wahan khane aur maweshiyon ke chare ki kami ki khabrein bhi hain. Mehkama Mosmiyat ke mutabiq Saturday ko bhi Gilgit-Baltistan aur upper Khyber Pakhtunkhwa mein barish aur barfbari ka imkaan hai.\nKya aap in dinon pahari ilaqon ka safar kar rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Snowfall #WeatherUpdate #Pakistan",
+ "tiktok_title": "Babusar Top par 5 feet se zyada barf, Astore ke tamam raste band",
+ "publish": {
+  "slot": "2026-12-25T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
