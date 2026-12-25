@@ -27074,5 +27074,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T22:00:00+05:00",
+  "request_id": "2026-12-25-mitchell-marsh-explains-psl-switch",
+  "layout": "bold",
+  "headline": "Australia T20 captain Mitchell Marsh said the PSL's shorter schedule, more time with his family and his international goals led him to leave the IPL and join Hyderabad Kingsmen on a three-year deal, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053713",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053713",
+    "published_at": "2026-12-25T14:57:44+05:00"
+   }
+  ],
+  "published": "2026-12-25T14:57:44+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 501094599,
+  "image": "posts/2026-12-25-mitchell-marsh-explains-psl-switch.jpg",
+  "story": "posts/2026-12-25-mitchell-marsh-explains-psl-switch-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

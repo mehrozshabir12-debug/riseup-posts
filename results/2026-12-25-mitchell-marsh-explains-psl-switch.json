@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-25-mitchell-marsh-explains-psl-switch",
+ "revision": 1,
+ "request": "requests/2026-12-25-mitchell-marsh-explains-psl-switch.json",
+ "type": "news",
+ "headline": "Australia T20 captain Mitchell Marsh said the PSL's shorter schedule, more time with his family and his international goals led him to leave the IPL and join Hyderabad Kingsmen on a three-year deal, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-25T22:00:00+05:00",
+ "target_slot": "2026-12-25T22:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-mitchell-marsh-explains-psl-switch.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-mitchell-marsh-explains-psl-switch-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-25-mitchell-marsh-explains-psl-switch.jpg",
+  "story": "posts/2026-12-25-mitchell-marsh-explains-psl-switch-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 501094599,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Australia ke T20 captain ne IPL chhor kar PSL kyun chuna? 🏏\nDawn ke mutabiq Mitchell Marsh ne kaha hai ke PSL ka chhota schedule, family ke saath zyada waqt aur international cricket ke goals is faisle ki wajah hain. Haal hi mein un ke haan doosre bachche ki paidaish hui hai. Marsh ne Hyderabad Kingsmen ke saath 3 saal ka muahida kiya hai, jis ki maaliyat taqreeban $8.47 million batayi jaati hai. Unhon ne is move ko apne aur apni family ke liye \"amazing opportunity\" kaha. PSL ka agla season 18 March se shuru hoga, IPL se 9 din pehle.\nAap PSL mein Marsh ko khelta dekhne ke liye kitne excited hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PSL #Cricket #MitchellMarsh #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-mitchell-marsh-explains-psl-switch.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Mitchell Marsh ne IPL chhor kar PSL kyun chuna? Chhota season aur family time",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-25T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-mitchell-marsh-explains-psl-switch-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-25T21:54:06+05:00"
+}
