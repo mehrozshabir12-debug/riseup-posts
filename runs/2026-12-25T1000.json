@@ -1,1 +1,71 @@
-{"slot": "2026-12-25T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T09:45:46+05:00"}
+{
+ "slot": "2026-12-25T10:00:00+05:00",
+ "riseup_day": "2026-12-25",
+ "run_started_pkt": "2026-12-25T09:45:46+05:00",
+ "run_finished_pkt": "2026-12-25T09:54:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan marked Quaid-e-Azam Muhammad Ali Jinnah's 150th birth anniversary with a 21-gun salute at dawn in all provincial capitals, special prayers and a change of guard ceremony at Mazar-e-Quaid (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696459-president-pm-urge-nation-to-uphold-quaids-democratic-ideals-on-150th-birth-anniversary",
+    "published_at": "2026-12-25T09:35:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-25-quaid-150th-birth-anniversary-celebrations",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-quaid-150th-birth-anniversary-celebrations.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "c463b4d7-fd3a-463b-8568-993e4cd1467d",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 485157924,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-483888801422096649",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 485157938,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2341672727245404763",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. 6h windows 23 Dec 09:00 to 25 Dec 21:45 all OK. No non-Story post at 10:00 (owner posts at 10:10 TikTok and 10:20 FB, untouched). News posts this RiseUp day before this: 0 -> this is 1 of 10.",
+  "previous_slot_check": "23:00 (24 Dec) feed 484578081 FB+IG PUBLISHED; 23:05 story 484578107 FB+IG PUBLISHED.",
+  "news_search": "Picked Geo News 09:35 PKT Quaid 150th anniversary story. Rejected: Rs150 Quaid coin (first reported Brecorder 24 Dec 21:19, older than 8h; Dawn 04:56 is print re-run); fog/smog motorway closures (first reported 24 Dec 21:05, Tribune 09:24 is re-run); Khyber funeral attack (violence); Afghan strike claims / JUI-F protests (military/political).",
+  "verification": "Single approved outlet (Geo News); meta published 2026-12-25T09:35:00+05:00, modified 09:42; 150th anniversary, 21-gun salute at dawn in all provincial capitals, special prayers, change of guard at Mazar-e-Quaid, seminars/exhibitions/cultural programmes all checked against article. Not a duplicate of last 48 h.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: flags and anonymous crowd before a white dome at sunrise, no text.",
+  "publish": "Pipeline awaiting_publish; TikTok skipped by pipeline pacing (2 TikTok posts already on the day, allowed by 10:00 = 1). Card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Language Roman Urdu. Scheduled payloads.feed 10:00 and payloads.story 10:05 exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "SBP Rs150 commemorative coin for Quaid's 150th birthday",
+   "reason": "first reported 24 Dec 21:19 PKT, older than 8h"
+  },
+  {
+   "headline": "Fog/smog close motorways, 62 flights cancelled",
+   "reason": "first reported 24 Dec 21:05 PKT, older than 8h"
+  },
+  {
+   "headline": "Suicide attack at funeral in Khyber",
+   "reason": "violence; casualty figures changing"
+  }
+ ],
+ "errors": []
+}
