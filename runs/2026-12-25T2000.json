@@ -1,1 +1,69 @@
-{"slot": "2026-12-25T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-25T19:46:36+05:00"}
+{
+  "slot": "2026-12-25T20:00:00+05:00",
+  "riseup_day": "2026-12-25",
+  "run_started_pkt": "2026-12-25T19:46:36+05:00",
+  "run_finished_pkt": "2026-12-25T19:55:46+05:00",
+  "test_mode": false,
+  "outcome": "scheduled",
+  "story": {
+    "headline": "Federal Communications Minister Abdul Aleem Khan expressed concern over dense fog disrupting motorway travel and urged people to avoid unnecessary travel in bad weather, especially at night, Dawn reported.",
+    "sources": [
+      {
+        "outlet": "Dawn",
+        "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+        "published_at": "2026-12-25T19:08:00+05:00"
+      }
+    ]
+  },
+  "request_id": "2026-12-25-motorway-dense-fog-travel-advice",
+  "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-25-motorway-dense-fog-travel-advice.jpg",
+  "freshness_window": "2h",
+  "image_attempts": [
+    {
+      "attempt": 1,
+      "result": "ok"
+    }
+  ],
+  "metricool": {
+    "feed": {
+      "id": 485619190,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4619661374448159143",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    },
+    "story": {
+      "id": 485619204,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6811518989215745901",
+      "networks": {
+        "facebook": "PENDING",
+        "instagram": "PENDING"
+      }
+    }
+  },
+  "music": "none",
+  "stages": {
+    "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. All windows read OK (T-1h..T+1h, and six-hour windows 23 Dec 19:45 .. 26 Dec 07:45). No non-Story post at 20:00. News today before this run: 6/10.",
+    "previous_slot_check": "19:00 feed 485562089 FB/IG PUBLISHED; story 485562106 FB/IG PUBLISHED. No retries needed.",
+    "news_search": "Searched Dawn, Geo, Tribune, Arab News, The News, Brecorder, APP. Freshest qualifying story: Dawn, minister fog/motorway advisory, 19:08 PKT. No fog/motorway post in last 48h.",
+    "verification": "Single approved outlet (Dawn, Syed Irfan Raza), published 2026-12-25 19:08 PKT; minister name, appeal to avoid night travel, zero visibility, temporary diversion, motorway police info checked against article.",
+    "image": "Runway nano-banana-2-lite, 1 attempt (task 5196cc3a-fbff-404a-bdce-e60857a043f9), foggy motorway, no text/logos/people. Credits remaining 2154.",
+    "publish": "Workflow result awaiting_publish; pipeline skipped TikTok (pacing: 6 TikTok posts, allowed by 20:00 = 6). Feed card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed 20:01, story 20:06 as returned in payloads."
+  },
+  "skipped_candidates": [
+    {
+      "headline": "PM Shehbaz pledges resources to empower youth (Brecorder)",
+      "reason": "general political statement, lower public value"
+    },
+    {
+      "headline": "Khyber suicide attack follow-ups",
+      "reason": "violence / casualty news, avoided"
+    },
+    {
+      "headline": "Christmas / Quaid anniversary items",
+      "reason": "same events already posted today"
+    }
+  ],
+  "errors": []
+}
