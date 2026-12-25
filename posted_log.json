@@ -26990,5 +26990,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T20:00:00+05:00",
+  "request_id": "2026-12-25-motorway-dense-fog-travel-advice",
+  "layout": "bold",
+  "headline": "Federal Communications Minister Abdul Aleem Khan expressed concern over dense fog disrupting motorway travel and urged people to avoid unnecessary travel in bad weather, especially at night, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+    "published_at": "2026-12-25T19:08:00+05:00"
+   }
+  ],
+  "published": "2026-12-25T19:08:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 397643921,
+  "image": "posts/2026-12-25-motorway-dense-fog-travel-advice.jpg",
+  "story": "posts/2026-12-25-motorway-dense-fog-travel-advice-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-25 20:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
