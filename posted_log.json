@@ -27159,5 +27159,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T10:00:00+05:00",
+  "request_id": "2026-12-26-salt-portrait-quaid-150th-amir-hussain",
+  "layout": "bold",
+  "headline": "Denmark-born artist of Pakistani origin Amir Hussain made a portrait of Quaid-e-Azam Muhammad Ali Jinnah from fine salt grains and green food colouring in four hours to mark his 150th birth anniversary, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/denmark-born-artist-honors-pakistans-founding-father-with-salt-portrait-3011094",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/denmark-born-artist-honors-pakistans-founding-father-with-salt-portrait-3011094",
+    "published_at": "2026-12-26T08:45:06+05:00"
+   }
+  ],
+  "published": "2026-12-26T08:45:06+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 330241082,
+  "image": "posts/2026-12-26-salt-portrait-quaid-150th-amir-hussain.jpg",
+  "story": "posts/2026-12-26-salt-portrait-quaid-150th-amir-hussain-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 10:07 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
