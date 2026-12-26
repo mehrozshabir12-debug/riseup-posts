@@ -27456,5 +27456,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T19:00:00+05:00",
+  "request_id": "2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling",
+  "layout": "bold",
+  "headline": "Pakistan Customs announced on Saturday, December 26, 2026, that it arrested two people, including an airport ground-handling staffer, over a bid to smuggle SAR 487,500 and AED 51,500 (about Rs 40 million) out of the country through Islamabad airport (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-customs-arrests-two-over-saudi-uae-currency-smuggling-bid-at-islamabad-airport-3011129",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-customs-arrests-two-over-saudi-uae-currency-smuggling-bid-at-islamabad-airport-3011129",
+    "published_at": "2026-12-26T18:10:27+05:00"
+   }
+  ],
+  "published": "2026-12-26T18:10:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 406305623,
+  "image": "posts/2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling.jpg",
+  "story": "posts/2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
