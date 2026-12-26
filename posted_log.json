@@ -27393,5 +27393,26 @@
   "cover": "posts/2026-12-26-nabeel-gabol-bank-reel-cover.jpg",
   "source": "owner video",
   "tiktok_slot": "2026-12-26T19:50:00+05:00"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T19:10:00+05:00",
+  "slug": "2026-12-26-harvard-professor-islam-reel",
+  "headline": "Owner reel: 80 Saal Ki Umar Mein Harvard Ke Professor Ne Islam Qubool Kar Liya!",
+  "topic": "Dr. John Miner, 80, Harvard professor, embraces Islam at University of Jordan (Al Jazeera)",
+  "people": [
+   "John Miner"
+  ],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-26T19:10:00+05:00",
+   "instagram": "REEL 2026-12-26T20:10:00+05:00",
+   "tiktok": "VIDEO 2026-12-26T20:40:00+05:00"
+  },
+  "video": "posts/2026-12-26-harvard-professor-islam-reel.mp4",
+  "cover": "posts/2026-12-26-harvard-professor-islam-reel-cover.jpg",
+  "source": "owner video; Al Jazeera",
+  "tiktok_slot": "2026-12-26T20:40:00+05:00"
  }
 ]
