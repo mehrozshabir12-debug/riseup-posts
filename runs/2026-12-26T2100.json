@@ -1,1 +1,75 @@
-{"slot": "2026-12-26T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T20:45:54+05:00"}
+{
+ "slot": "2026-12-26T21:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T20:45:54+05:00",
+ "run_finished_pkt": "2026-12-26T20:54:07+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PMD said Karachi's minimum temperature on Friday night was 11°C, not 0°C; a technical glitch showed 0°C on its website. Colder weekend expected: Sunday min 9-11°C, Monday 8-10°C (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+    "published_at": "2026-12-26T20:07:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-26-karachi-not-0c-pmd-technical-glitch",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-karachi-not-0c-pmd-technical-glitch.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "83065610-66db-4f2c-9bb5-3dce5d1c00c3",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 486930867,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8767584871681929240",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 486930889,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7133666585281971918",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Slot window 20:00-22:00: only our 20:01 feed/20:06 story and owner posts at 20:10 (IG reel) and 20:40 (TikTok) -> 21:00 free. All windows 24 Dec 20:45 - 27 Dec 08:45 read OK (last window 20:45-08:45 empty). RiseUp day 26 Dec before this: 7 news posts (10:07,12:00,14:00,16:00,18:01,19:00,20:01); cap 10.",
+  "previous_slot_check": "20:00 Markhors feed 486865274 FB+IG PUBLISHED; story 486865298 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Picked Dawn 20:07 PKT PMD Karachi 0°C clarification (2h window). Not a duplicate: earlier posts were motorway fog, KP/GB snowfall - different event; 'Karachi braces for colder weather' was never posted.",
+  "verification": "Single approved outlet (Dawn), byline/meta 2026-12-26T20:07:29+05:00. 11°C (not 0°C), PMD X post at 4pm, technical glitch on website, forecast Sun 9-11°C / Mon 8-10°C - all checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: misty Karachi seafront, tea stall, anonymous people from behind in shawls; no text/logos/identifiable people.",
+  "publish": "Card+story rendered by workflow; compared with approved 2026-11-13 Ivanhoe/Mari card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). Roman Urdu caption, neutral hashtags. Pipeline omitted TikTok (TikTok pacing: 7 today, 6 allowed by 21:00). Feed 21:00 and Story 21:05 scheduled exactly as payloads; both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "KP govt plans surveillance system to protect forests from wildfires (Geo, ~18:27)",
+   "reason": "older and lower reader interest"
+  },
+  {
+   "headline": "Pakistan hopes new year will bring good news on Gulf ceasefire (Geo)",
+   "reason": "less direct relevance than Karachi weather; not opened"
+  },
+  {
+   "headline": "Al Jazeera says office closure serious escalation (Arab News)",
+   "reason": "follow-up of Al Jazeera closure already posted 25 Dec"
+  },
+  {
+   "headline": "Militant drone attack kills cop in northwest (Arab News)",
+   "reason": "violence/casualty story"
+  }
+ ],
+ "errors": []
+}
