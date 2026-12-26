@@ -1,1 +1,40 @@
-{"slot": "2026-12-26T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T19:46:52+05:00"}
+{
+ "slot": "2026-12-26T20:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "",
+ "run_finished_pkt": "2026-12-26T19:56:29+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Peshawar Markhors were crowned National T20 Cup Silver champions on Saturday, December 26, 2026, beating Peshawar Panthers by 30 runs at Arbab Niaz Stadium, Peshawar; Muhammad Amir Barki took 5-13 and Mohammad Rizwan's 60 could not save the Panthers (Express Tribune).",
+  "sources": [{"outlet": "Express Tribune", "url": "https://tribune.com.pk/story/2647514/markhors-crowned-national-t20-cup-silver-champions", "published_at": "2026-12-26T18:07:30+05:00"}]
+ },
+ "request_id": "2026-12-26-peshawar-markhors-win-national-t20-cup-silver",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.jpg",
+ "image_attempts": [
+  {"attempt": 1, "result": "text in photo (semi-readable advertising-board lettering on boundary boards)", "runway_task": "1eca7aaf-efa9-4546-baa9-a87157c9f104", "model": "nano-banana-2-lite"},
+  {"attempt": 2, "result": "ok", "runway_task": "9c7d34ab-e4d1-46e0-8220-77543f1c3c4e", "model": "nano-banana-2-lite"}
+ ],
+ "metricool": {
+  "feed": {"id": 486865274, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1403859530808115905", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 486865298, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=518836972743639582", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 19:00-21:00: no post at 20:00 (owner posts at 19:10, 19:30, 19:50, 20:10, 20:40 left untouched) -> slot free; all 6h windows 24 Dec 19:45 - 27 Dec 07:45 read OK. RiseUp day 26 Dec before this: 6 news posts (10:00-19:00); cap 10.",
+  "previous_slot_check": "19:00 customs smuggling feed 486796416 FB+IG PUBLISHED; story 486796439 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Picked Peshawar Markhors National T20 Cup Silver title (Express Tribune 18:07 PKT) - 2h window. Earlier group-stage T20 Cup post on 20 Dec is a different event (title match is new). Other candidates in skipped.",
+  "verification": "Single approved outlet (Express Tribune), meta published_time 2026-12-26T13:07:30Z = 18:07:30 PKT. Markhors 181-6, Panthers 151-9, won by 30 runs, Arbab Niaz Stadium Peshawar, Muhammad Amir Barki 5-13 player of the match, Mohammad Rizwan 60 - all checked against article.",
+  "image": "Runway nano-banana-2-lite, 2 attempts: 1st had semi-readable boundary-board lettering; 2nd anonymous cricketers in plain green kits celebrating near stumps, white fence, no text/logos/identifiable people.",
+  "publish": "Card+story rendered by workflow; compared with approved 2026-11-13 Ivanhoe/Mari card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). Roman Urdu caption, neutral hashtags. Pipeline omitted TikTok (daily TikTok limit). Feed 20:01 and Story 20:06 scheduled exactly as payloads (pipeline set 20:01 because run reached publish after T-5); both PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "President Zardari signs 4 bills incl. Federal Government Real Estate Management Authority Act (Dawn 18:08)", "reason": "fresh and valid, but cricket title more relevant for ordinary readers"},
+  {"headline": "KP govt plans Rs256.78m surveillance system to protect forests from wildfires (Geo/APP 18:27)", "reason": "fresh and valid; lower reader interest"},
+  {"headline": "PSL overseas spending driven by market reality, says Multan Sultans owner (Dawn/Reuters 16:42)", "reason": "older (4h window) and opinion piece"},
+  {"headline": "Karachi braces for colder weather (Geo 10:50)", "reason": "older than 8 hours before slot"},
+  {"headline": "Militant drone attack kills cop in northwest Pakistan (Arab News)", "reason": "violence/casualty story, skipped"}
+ ],
+ "errors": []
+}
