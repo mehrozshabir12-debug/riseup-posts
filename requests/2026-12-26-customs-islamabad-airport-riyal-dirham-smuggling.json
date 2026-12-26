@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling",
+ "type": "news",
+ "headline": "Pakistan Customs announced on Saturday, December 26, 2026, that it arrested two people, including an airport ground-handling staffer, over a bid to smuggle SAR 487,500 and AED 51,500 (about Rs 40 million) out of the country through Islamabad airport (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-customs-arrests-two-over-saudi-uae-currency-smuggling-bid-at-islamabad-airport-3011129",
+   "published_at": "2026-12-26T18:10:27+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/789de742-a55c-4c4c-a5a4-21a2af1c8bab/bd8fbb6c-07a4-4815-a846-faedd32e8cd2/Realistic_news_photo_inside_an_airport_customs_inspection_ar.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmIwNjg3ZDU4ZDRmODAzNCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ0MTMwMX0.LpacJUqkTIqLoYQal7w6iScEnN_Rq6lXdBarFSY5pDM",
+  "head1": "Currency Smuggling Bid",
+  "head2_hl": "Rs40 Million",
+  "head2": "Seized",
+  "kicker": "Islamabad Airport, 2 Arrested",
+  "desc": "Customs recovers SAR 487,500 and AED 51,500 from passenger",
+  "source": "Arab News",
+  "date": "26 DEC 2026"
+ },
+ "caption": "Islamabad airport par Rs40 million ki currency smuggling nakaam! ✈️\nArab News ke mutabiq Pakistan Customs ne airport ke ek ground-handling staff member samet do afraad ko giraftar kar liya hai. Ek musafir se 487,500 Saudi riyal aur 51,500 UAE dirham baramad hue, jin ki qeemat taqreeban Rs40 million hai. Mulzimon ke khilaf case darj kiya ja raha hai aur mazeed tehqeeqat jaari hai.\nAap ke khayal mein aisi smuggling kaise rokni chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Islamabad #BreakingNews",
+ "tiktok_title": "Islamabad airport par Rs40 million ki currency smuggling nakaam, 2 giraftar",
+ "publish": {
+  "slot": "2026-12-26T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
