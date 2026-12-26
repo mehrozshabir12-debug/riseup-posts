@@ -1,1 +1,78 @@
-{"slot": "2026-12-26T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T21:52:36+05:00"}
+{
+ "slot": "2026-12-26T22:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T21:52:36+05:00",
+ "run_finished_pkt": "2026-12-26T22:03:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "President Asif Ali Zardari assented to four bills: National Commission on the Rights of the Child (Amendment) Bill 2026, Qanun-e-Shahadat (Amendment) Bill 2026, Seed (Amendment) Bill 2026 and Federal Government Real Estate Management Authority Bill 2026 (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455400/president-assents-to-four-bills-amendment-in-federal-shariat-court-service-rules",
+    "published_at": "2026-12-26T19:22:24+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-26-president-assents-four-bills-seed-real-estate",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-president-assents-four-bills-seed-real-estate.jpg",
+ "freshness_window": "3h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task": "ddea7bf5-bbb7-48f7-8262-0525246d51df"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 487016312,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6602693600709004253",
+   "publicationDate": "2026-12-26T22:08:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 487016344,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4505965995511598789",
+   "publicationDate": "2026-12-26T22:13:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All 6h windows 24 Dec 21:00 - 27 Dec 10:00 read OK; no non-Story post at 22:00; news today 8 before this (9th of 10).",
+  "previous_slot_check": "21:00 feed 486930867 FB+IG PUBLISHED; 21:05 story 486930889 FB+IG PUBLISHED.",
+  "news_search": "No suitable story within 2h; 3h window: Business Recorder 19:22 PKT president assents to four bills. Not a duplicate of last 48h.",
+  "verification": "Single approved outlet (Business Recorder), timestamp from article meta 2026-12-26T19:22:24+05:00; bill names checked.",
+  "image": "Runway nano-banana-2-lite, 1 image, no readable text/people.",
+  "publish": "Pipeline result awaiting_publish (TikTok skipped by pipeline: 7/7 allowed by 22:00). Card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout. Feed + Story scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi temperature expected to drop to single digit tomorrow: PMD (Business Recorder 20:45)",
+   "reason": "same event as 21:00 PMD Karachi post (duplicate)"
+  },
+  {
+   "headline": "Police arrest two over murder of woman TikToker in KP (Arab News)",
+   "reason": "crime/violence"
+  },
+  {
+   "headline": "PSL overseas splurge driven by market reality: Multan Sultans owner (Dawn 16:42)",
+   "reason": "older (5h+) and PSL/Marsh angle posted 25 Dec"
+  },
+  {
+   "headline": "PTI demands restoration of K-P govt / PTI accuses India (Tribune/Dawn)",
+   "reason": "one-sided political"
+  }
+ ],
+ "errors": []
+}
