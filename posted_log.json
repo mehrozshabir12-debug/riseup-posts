@@ -27540,5 +27540,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T21:00:00+05:00",
+  "request_id": "2026-12-26-karachi-not-0c-pmd-technical-glitch",
+  "layout": "bold",
+  "headline": "The Pakistan Meteorological Department said Karachi's minimum temperature on Friday night was 11°C, not 0°C, after a technical glitch showed 0°C on its website; colder weather is expected over the weekend (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+    "published_at": "2026-12-26T20:07:29+05:00"
+   }
+  ],
+  "published": "2026-12-26T20:07:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 361325473,
+  "image": "posts/2026-12-26-karachi-not-0c-pmd-technical-glitch.jpg",
+  "story": "posts/2026-12-26-karachi-not-0c-pmd-technical-glitch-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
