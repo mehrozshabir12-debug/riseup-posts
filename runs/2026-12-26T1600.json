@@ -1,1 +1,71 @@
-{"slot": "2026-12-26T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T15:45:57+05:00"}
+{
+ "slot": "2026-12-26T16:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T15:45:57+05:00",
+ "run_finished_pkt": "2026-12-26T15:55:19+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan's FIA said on Saturday, December 26, 2026, that it arrested a suspect in Karachi accused of belonging to a network that lured Pakistanis with fake overseas job offers, moved them to Iran via illegal sea routes, then kidnapped and tortured them and demanded ransom from their families (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-suspect-accused-of-trafficking-citizens-to-iran-holding-them-hostage-3011112",
+    "published_at": "2026-12-26T15:34:58+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-26-fia-arrests-iran-trafficking-suspect-karachi",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "a4b61b8b-2e8c-4196-b91a-fab2d1aa2b1b",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 486606107,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1341487605798584006",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 486606125,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4542848325715249253",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 15:00-17:00: only owner's Aye Rooh-e-Quaid FB video at 16:10 (id 486543215, not at 16:00, left untouched) -> 16:00 slot free; all 6h windows 24 Dec 15:45 - 27 Dec 03:45 read OK. RiseUp day 26 Dec before this: 3 news posts (10:00, 12:00, 14:00).",
+  "previous_slot_check": "14:00 gold feed 486508900 FB+IG+TikTok PUBLISHED (https://www.instagram.com/p/DhZ_FXlDQXT/); story 486508919 FB+IG PUBLISHED. 12:00 and 10:00 posts PUBLISHED. No retries needed.",
+  "news_search": "Picked Arab News FIA trafficking arrest published 15:34 PKT (2h window). No trafficking/FIA-Iran story on the page in last 48h.",
+  "verification": "Single approved outlet (Arab News), meta published_time 2026-12-26T10:34:58Z = 15:34:58 PKT. FIA Anti-Human Trafficking Circle statement Saturday; arrest in Karachi; fake overseas job offers, illegal sea routes to Iran, kidnapping/torture, ransom from families; further investigation underway - all checked against article. Suspect (private individual) not named in card/caption.",
+  "image": "Runway nano-banana-2-lite, 1 image: wooden fishing boat at rocky jetty at dusk, three anonymous men seen from behind with bags; no text/logos/faces/violence",
+  "publish": "Card+story rendered by workflow; compared with approved 2026-12-26 gold card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). Roman Urdu caption. Pipeline skipped TikTok (warning: 5 TikTok posts on RiseUp day, allowed by 16:00 = 4). Feed 16:00 and Story 16:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Heavy snowfall cuts off parts of Gilgit-Baltistan (Dawn)",
+   "reason": "same event as Babusar/Astore snow post 25 Dec 22:00"
+  },
+  {
+   "headline": "Militant drone attack in northwest Pakistan (Arab News)",
+   "reason": "violence/casualty story"
+  },
+  {
+   "headline": "Karachi Port berths largest-draft vessel (Dawn/Business Recorder ~13:17)",
+   "reason": "older than the 2h-window FIA story"
+  }
+ ],
+ "errors": []
+}
