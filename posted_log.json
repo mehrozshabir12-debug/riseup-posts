@@ -27624,5 +27624,29 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-26T19:10:00+05:00",
+  "slug": "2026-12-27-28vi-tarmeem-reel",
+  "headline": "Owner reel: Hukumat Ki Muddat 5 Se 4 Saal? 28vi Tarmeem Par Sahafi Ka Dawa!",
+  "topic": "28th Amendment claim: government tenure may be cut from five to four years (journalist's claim)",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-27T18:20:00+05:00",
+   "instagram": "REEL 2026-12-27T18:50:00+05:00",
+   "tiktok": "VIDEO 2026-12-27T10:10:00+05:00"
+  },
+  "video": "posts/2026-12-27-28vi-tarmeem-reel.mp4",
+  "cover": "posts/2026-12-27-28vi-tarmeem-reel-cover.jpg",
+  "source": "owner video; Daily Qudrat",
+  "tiktok_slot": "2026-12-27T10:10:00+05:00",
+  "metricool_ids": {
+   "tiktok": 487079045,
+   "facebook": 487079062,
+   "instagram": 487079075
+  }
  }
 ]
