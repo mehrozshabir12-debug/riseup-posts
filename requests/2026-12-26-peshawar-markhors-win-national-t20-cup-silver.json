@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-26-peshawar-markhors-win-national-t20-cup-silver",
+ "type": "news",
+ "headline": "Peshawar Markhors were crowned National T20 Cup Silver champions on Saturday, December 26, 2026, beating Peshawar Panthers by 30 runs at Arbab Niaz Stadium, Peshawar; Muhammad Amir Barki took 5-13 and Mohammad Rizwan's 60 could not save the Panthers (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2647514/markhors-crowned-national-t20-cup-silver-champions",
+   "published_at": "2026-12-26T18:07:30+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9c7d34ab-e4d1-46e0-8220-77543f1c3c4e/d633214b-a1ba-4d58-a2e7-6f2b7e7c1b93/Realistic_news_photo_on_a_green_cricket_ground_in_late_after.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNTg1YmQ2N2Y1MjNjNTc5OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ2NDg5NX0.GQ54jnefYQHzk4mpreUKljPeg2_1zhynxgNmMk9yuoM",
+  "head1": "Peshawar Markhors Win",
+  "head2_hl": "T20 Cup",
+  "head2": "Silver",
+  "kicker": "Panthers Beaten By 30 Runs",
+  "desc": "Amir Barki takes 5-13, Rizwan's 60 not enough",
+  "source": "Express Tribune",
+  "date": "26 DEC 2026"
+ },
+ "caption": "Peshawar Markhors ban gaye National T20 Cup Silver ke champion! 🏏\nExpress Tribune ke mutabiq Arbab Niaz Stadium, Peshawar mein Markhors ne 181-6 banaye aur Peshawar Panthers ko 30 runs se hara diya. Muhammad Amir Barki ne sirf 13 runs de kar 5 wickets liye aur player of the match bane. Panthers ki taraf se Mohammad Rizwan ne 60 runs banaye, lekin team 151-9 tak hi pohanch saki.\nAap ke khayal mein is tournament ka sab se behtareen player kaun tha? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Cricket #PakistanCricket #Peshawar #PakistanNews",
+ "tiktok_title": "Peshawar Markhors National T20 Cup Silver champion, Panthers ko 30 runs se hara diya",
+ "publish": {
+  "slot": "2026-12-26T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
