@@ -1,1 +1,73 @@
-{"slot": "2026-12-26T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T22:45:45+05:00"}
+{
+ "slot": "2026-12-26T23:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T22:45:45+05:00",
+ "run_finished_pkt": "2026-12-26T22:56:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Karachi fishermen ended a weeklong strike on Saturday after talks with Balochistan authorities over 30+ seized Sindh fishing vessels; daily losses estimated at about Rs1.5 billion (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/sindh-fishermen-end-weeklong-strike-after-talks-with-balochistan-authorities-over-seized-vessels-officials-3011143",
+    "published_at": "2026-12-26T22:13:24+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-26-karachi-fishermen-end-weeklong-strike",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-karachi-fishermen-end-weeklong-strike.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (boat names 'AL-HUSSAINI')",
+   "runway_task": "0f8cdf36-0b09-4897-823c-84a60bcb056d",
+   "model": "nano-banana-2-lite"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "runway_task": "a6295cef-b47c-4c3b-9863-61437f4ff662",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 487080093,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6744192201337817905",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 487080110,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8069576393210574254",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 22:00-00:00: only our 22:08 feed / 22:13 story -> 23:00 free. All windows 24 Dec 22:00 - 27 Dec 11:00 read OK. RiseUp day 26 Dec before this: 9 news posts; this is #10 (cap 10). TikTok already 8 on Metricool today -> no TikTok (pipeline also skipped TikTok).",
+  "previous_slot_check": "22:00 President bills feed 487016312 FB+IG PUBLISHED; story 487016344 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Picked Arab News 22:13 PKT Sindh fishermen end weeklong strike (2h window). Not a duplicate of last 48h. Other candidates: Geo/APP KP forest surveillance (18:27, less relevant), Geo Gulf ceasefire hopes (international/diplomatic).",
+  "verification": "Single approved outlet (Arab News, byline Sibte Hassan), meta published 2026-12-26T17:13:24Z = 22:13 PKT. 30+ seized vessels, Hussain Aslam Bhatti (special assistant to Sindh CM), ~Rs1.5 billion/day preliminary loss estimate, markets to reopen, further talks on vessels' return - all checked against the article.",
+  "image": "Runway nano-banana-2-lite 4:3; attempt 1 had readable boat names, single retry clean (no text, no public figures).",
+  "publish": "Request committed 22:49, result awaiting_publish 22:55. Card checked vs approved 2026-11-13 Ivanhoe card: same layout. NOW was past T-5, so feed at 23:01 and story at 23:06 (payloads otherwise unchanged). Both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "KP govt plans forest surveillance system (Geo/APP 18:27)",
+   "reason": "older and less important than the fishermen story"
+  },
+  {
+   "headline": "Pakistan hopes new year brings Gulf ceasefire news (Geo)",
+   "reason": "diplomatic/international, lower relevance to ordinary people"
+  }
+ ],
+ "errors": []
+}
