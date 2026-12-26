@@ -27202,5 +27202,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T12:00:00+05:00",
+  "request_id": "2026-12-26-real-estate-tops-asset-classes-2026-ahl",
+  "layout": "bold",
+  "headline": "Residential property returned 21.8% in 2026 to become Pakistan's best-performing asset class, while gold fell 16.5% and the KSE-100 fell 3.8%, according to an Arif Habib Limited report cited by Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455387/real-estate-beats-stocks-gold-and-bonds-to-top-pakistans-asset-classes-in-2026-report",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455387/real-estate-beats-stocks-gold-and-bonds-to-top-pakistans-asset-classes-in-2026-report",
+    "published_at": "2026-12-26T11:01:34+05:00"
+   }
+  ],
+  "published": "2026-12-26T11:01:34+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 137211904,
+  "image": "posts/2026-12-26-real-estate-tops-asset-classes-2026-ahl.jpg",
+  "story": "posts/2026-12-26-real-estate-tops-asset-classes-2026-ahl-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
