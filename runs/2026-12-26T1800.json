@@ -1,1 +1,85 @@
-{"slot": "2026-12-26T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T17:46:45+05:00"}
+{
+ "slot": "2026-12-26T18:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T17:46:45+05:00",
+ "run_finished_pkt": "2026-12-26T17:56:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "6h",
+ "story": {
+  "headline": "Container vessel MSC MICOL berthed at South Asia Pakistan Terminals in Karachi Port on Saturday, December 26, 2026, with a record draft of 15.90 metres, the deepest in the port's history (previous record 15.75 metres), Maritime Affairs Minister Junaid Anwar Chaudhry said (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455392/karachi-port-accommodates-deepest-draft-container-vessel-in-its-history",
+    "published_at": "2026-12-26T13:17:29+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-26-karachi-port-record-draft-msc-micol",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-karachi-port-record-draft-msc-micol.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (ship name on hull)",
+   "runway_task": "6b6b086f-a341-4ee4-b0c1-87737bd1046f",
+   "model": "nano-banana-2-lite"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "runway_task": "ca5cf045-d9f7-4406-a9f6-d07ba3245f12",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 486730243,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3494095126531651828",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 486730263,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5190252701507538574",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 17:00-19:00: only owner's reel/video posts at 17:30, 17:40, 18:10, 18:15 (draft), 18:20, 18:50 - none at 18:00, all left untouched -> slot free; all 6h windows 24 Dec 17:45 - 27 Dec 05:45 read OK. RiseUp day 26 Dec before this: 4 news posts (10:00, 12:00, 14:00, 16:00); cap 10.",
+  "previous_slot_check": "16:00 FIA feed 486606107 FB+IG PUBLISHED; story 486606125 FB+IG PUBLISHED. 14:00 and 12:00 posts PUBLISHED. No retries needed.",
+  "news_search": "Picked Karachi Port record-draft vessel (first report Business Recorder 13:17 PKT; Dawn 13:32; Arab News update 17:03) - 6h window. No port/shipping story on the page in last 48h. Nothing fresher within 2-4h passed the rules (see skipped).",
+  "verification": "Single approved outlet (Business Recorder), meta published/modified 2026-12-26T13:17:29+05:00. MSC MICOL, draft 15.90 m (previous record 15.75 m), port limit raised to 16 m from 15 m by KPT dredging, 399.90 m x 61.30 m, 24,070 TEUs, berthed at SAPT, minister Junaid Anwar Chaudhry - all checked against article (also matches Dawn and Arab News).",
+  "image": "Runway nano-banana-2-lite, 2 attempts: #1 had a readable ship name on the hull -> one retry; #2 aerial view of container ship at terminal with gantry cranes, no text/logos/identifiable people.",
+  "publish": "Card+story rendered by workflow; compared with approved 2026-11-13 Ivanhoe/Mari card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). English caption (business story; day mix). Pipeline skipped TikTok (7 TikTok posts on RiseUp day, allowed by 18:00 = 5). Feed 18:01 and Story 18:06 scheduled exactly as payloads; both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi braces for colder weather (Geo 10:50)",
+   "reason": "older than port story; weather already covered by fog/snow posts"
+  },
+  {
+   "headline": "PM hopes new year brings Gulf ceasefire news (Geo 10:16)",
+   "reason": "older; political statement"
+  },
+  {
+   "headline": "Militant drone attack in northwest Pakistan (Arab News)",
+   "reason": "violence/casualty story"
+  },
+  {
+   "headline": "Four Pakistanis killed in attack in southeast Iran (Arab News)",
+   "reason": "violence/casualty story"
+  },
+  {
+   "headline": "Dense fog motorway closures (Arab News)",
+   "reason": "duplicate of 25 Dec motorway fog post"
+  }
+ ],
+ "errors": []
+}
