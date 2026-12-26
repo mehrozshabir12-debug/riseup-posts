@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-26-karachi-not-0c-pmd-technical-glitch",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department said Karachi's minimum temperature on Friday night was 11°C, not 0°C, after a technical glitch showed 0°C on its website; colder weather is expected over the weekend (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+   "published_at": "2026-12-26T20:07:29+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/83065610-66db-4f2c-9bb5-3dce5d1c00c3/d1af90c6-552e-4792-9495-561b8abef571/Realistic_photo_of_a_chilly_winter_morning_on_a_Karachi_seas.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMmZmZWE3MjJjZThlZjQ2OCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ3MjQ4Mn0.LWa-4Ouv2p_1hjTbhdwOW99WBMB4iKhBooy5DY7G0hw",
+  "head1": "Karachi Ka Paara",
+  "head2_hl": "11 Degree",
+  "head2": "Tha",
+  "kicker": "0 Degree Technical Ghalti Thi",
+  "desc": "PMD website par technical glitch se 0 degree dikhaya gaya",
+  "source": "Dawn",
+  "date": "26 DEC 2026"
+ },
+ "caption": "Kya Karachi mein paara 0 degree tak gir gaya? Nahi! ❄️\nDawn ke mutabiq Mehkama Mosmiyat (PMD) ne wazahat ki hai ke Karachi mein pichli raat kam se kam darja hararat 11°C tha, 0°C nahi. PMD ki website par technical glitch ki wajah se 0°C dikhaya gaya tha, jo foran theek kar diya gaya. Weekend par sardi barhne ka imkaan hai: Itwaar ko kam se kam paara 9 se 11°C aur Peer ko 8 se 10°C tak ja sakta hai.\nAap ke shehar mein aaj kitni sardi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #KarachiWeather #PakistanNews #Pakistan",
+ "tiktok_title": "Karachi mein 0 degree nahi, 11 degree tha: PMD ki wazahat",
+ "publish": {
+  "slot": "2026-12-26T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
