@@ -27414,5 +27414,34 @@
   "cover": "posts/2026-12-26-harvard-professor-islam-reel-cover.jpg",
   "source": "owner video; Al Jazeera",
   "tiktok_slot": "2026-12-26T20:40:00+05:00"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T18:00:00+05:00",
+  "request_id": "2026-12-26-karachi-port-record-draft-msc-micol",
+  "layout": "bold",
+  "headline": "Container vessel MSC MICOL berthed at South Asia Pakistan Terminals in Karachi Port on Saturday, December 26, 2026, with a record draft of 15.90 metres, the deepest in the port's history (previous record 15.75 metres), Maritime Affairs Minister Junaid Anwar Chaudhry said (Business Recorder).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455392/karachi-port-accommodates-deepest-draft-container-vessel-in-its-history",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455392/karachi-port-accommodates-deepest-draft-container-vessel-in-its-history",
+    "published_at": "2026-12-26T13:17:29+05:00"
+   }
+  ],
+  "published": "2026-12-26T13:17:29+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 153272902,
+  "image": "posts/2026-12-26-karachi-port-record-draft-msc-micol.jpg",
+  "story": "posts/2026-12-26-karachi-port-record-draft-msc-micol-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 18:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
