@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-26-president-assents-four-bills-seed-real-estate",
+ "revision": 1,
+ "request": "requests/2026-12-26-president-assents-four-bills-seed-real-estate.json",
+ "type": "news",
+ "headline": "President Asif Ali Zardari assented to four bills — the National Commission on the Rights of the Child (Amendment) Bill 2026, the Qanun-e-Shahadat (Amendment) Bill 2026, the Seed (Amendment) Bill 2026 and the Federal Government Real Estate Management Authority Bill 2026 — Business Recorder reported.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-26; allowed by 22:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-26T22:08:00+05:00",
+ "target_slot": "2026-12-26T22:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-president-assents-four-bills-seed-real-estate.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-president-assents-four-bills-seed-real-estate-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-26-president-assents-four-bills-seed-real-estate.jpg",
+  "story": "posts/2026-12-26-president-assents-four-bills-seed-real-estate-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 831965807,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T22:08:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "President approves 4 new bills! 📝\nAccording to Business Recorder, President Asif Ali Zardari has signed four bills into law. They include a new authority for seed certification and testing, a federal real estate management authority, forensic evidence under the Qanun-e-Shahadat law, and wider representation in the National Commission on the Rights of the Child.\nWhich of these laws matters most to you? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #BreakingNews #NewLaws",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-president-assents-four-bills-seed-real-estate.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T22:13:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-president-assents-four-bills-seed-real-estate-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-26T22:02:06+05:00"
+}

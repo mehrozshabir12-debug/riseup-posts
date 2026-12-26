@@ -27582,5 +27582,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T22:00:00+05:00",
+  "request_id": "2026-12-26-president-assents-four-bills-seed-real-estate",
+  "layout": "bold",
+  "headline": "President Asif Ali Zardari assented to four bills — the National Commission on the Rights of the Child (Amendment) Bill 2026, the Qanun-e-Shahadat (Amendment) Bill 2026, the Seed (Amendment) Bill 2026 and the Federal Government Real Estate Management Authority Bill 2026 — Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455400/president-assents-to-four-bills-amendment-in-federal-shariat-court-service-rules",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455400/president-assents-to-four-bills-amendment-in-federal-shariat-court-service-rules",
+    "published_at": "2026-12-26T19:22:24+05:00"
+   }
+  ],
+  "published": "2026-12-26T19:22:24+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 831965807,
+  "image": "posts/2026-12-26-president-assents-four-bills-seed-real-estate.jpg",
+  "story": "posts/2026-12-26-president-assents-four-bills-seed-real-estate-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 22:08 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
