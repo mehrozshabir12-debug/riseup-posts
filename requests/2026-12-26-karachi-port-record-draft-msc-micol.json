@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-26-karachi-port-record-draft-msc-micol",
+ "type": "news",
+ "headline": "Container vessel MSC MICOL berthed at South Asia Pakistan Terminals in Karachi Port on Saturday, December 26, 2026, with a record draft of 15.90 metres, the deepest in the port's history (previous record 15.75 metres), Maritime Affairs Minister Junaid Anwar Chaudhry said (Business Recorder).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455392/karachi-port-accommodates-deepest-draft-container-vessel-in-its-history",
+   "published_at": "2026-12-26T13:17:29+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/ca5cf045-d9f7-4406-a9f6-d07ba3245f12/b998869a-ae5c-40c1-aef2-12350357ec31/Realistic_news_photo__aerial_wide_view__a_giant_container_sh.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMGVjMjliNjFkOGViYmFlMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQyODM4NX0.ihz0wg5bONI_5eJJX9cyUGllu4UuW2beB4BV_j5oaTU",
+  "head1": "Karachi Port Record",
+  "head2_hl": "15.90m",
+  "head2": "Draft",
+  "kicker": "Deepest-Draft Ship Ever",
+  "desc": "MSC MICOL berths at SAPT, beating previous 15.75m record",
+  "source": "Business Recorder",
+  "date": "26 DEC 2026"
+ },
+ "caption": "Karachi Port sets a new record! 🚢\nAccording to Business Recorder, the container ship MSC MICOL berthed at South Asia Pakistan Terminals with a draft of 15.90 metres, the deepest in the port's history. The previous record was 15.75 metres. Maritime Affairs Minister Junaid Anwar Chaudhry said KPT dredging has raised the port's limit to 16 metres, up from 15 metres. The ship is 399.90 m long and can carry 24,070 TEUs.\nCan Karachi become a big regional shipping hub? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Karachi #KarachiPort",
+ "tiktok_title": "Karachi Port record: MSC MICOL berths with 15.90m draft",
+ "publish": {
+  "slot": "2026-12-26T18:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
