@@ -27498,5 +27498,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T20:00:00+05:00",
+  "request_id": "2026-12-26-peshawar-markhors-win-national-t20-cup-silver",
+  "layout": "bold",
+  "headline": "Peshawar Markhors were crowned National T20 Cup Silver champions on Saturday, December 26, 2026, beating Peshawar Panthers by 30 runs at Arbab Niaz Stadium, Peshawar; Muhammad Amir Barki took 5-13 and Mohammad Rizwan's 60 could not save the Panthers (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2647514/markhors-crowned-national-t20-cup-silver-champions",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647514/markhors-crowned-national-t20-cup-silver-champions",
+    "published_at": "2026-12-26T18:07:30+05:00"
+   }
+  ],
+  "published": "2026-12-26T18:07:30+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 105023454,
+  "image": "posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.jpg",
+  "story": "posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 20:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

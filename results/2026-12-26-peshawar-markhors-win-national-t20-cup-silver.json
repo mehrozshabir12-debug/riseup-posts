@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-26-peshawar-markhors-win-national-t20-cup-silver",
+ "revision": 1,
+ "request": "requests/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.json",
+ "type": "news",
+ "headline": "Peshawar Markhors were crowned National T20 Cup Silver champions on Saturday, December 26, 2026, beating Peshawar Panthers by 30 runs at Arbab Niaz Stadium, Peshawar; Muhammad Amir Barki took 5-13 and Mohammad Rizwan's 60 could not save the Panthers (Express Tribune).",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-26; allowed by 20:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-26T20:01:00+05:00",
+ "target_slot": "2026-12-26T20:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.jpg",
+  "story": "posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 105023454,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T20:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Peshawar Markhors ban gaye National T20 Cup Silver ke champion! 🏏\nExpress Tribune ke mutabiq Arbab Niaz Stadium, Peshawar mein Markhors ne 181-6 banaye aur Peshawar Panthers ko 30 runs se hara diya. Muhammad Amir Barki ne sirf 13 runs de kar 5 wickets liye aur player of the match bane. Panthers ki taraf se Mohammad Rizwan ne 60 runs banaye, lekin team 151-9 tak hi pohanch saki.\nAap ke khayal mein is tournament ka sab se behtareen player kaun tha? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Cricket #PakistanCricket #Peshawar #PakistanNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T20:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-peshawar-markhors-win-national-t20-cup-silver-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-26T19:55:20+05:00"
+}
