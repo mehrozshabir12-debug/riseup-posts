@@ -27648,5 +27648,34 @@
    "facebook": 487079062,
    "instagram": 487079075
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T23:00:00+05:00",
+  "request_id": "2026-12-26-karachi-fishermen-end-weeklong-strike",
+  "layout": "bold",
+  "headline": "Karachi fishermen ended a weeklong strike on Saturday after talks with Balochistan authorities over more than 30 seized Sindh fishing vessels; Sindh CM's special assistant Hussain Aslam Bhatti estimated daily losses at about Rs1.5 billion (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/sindh-fishermen-end-weeklong-strike-after-talks-with-balochistan-authorities-over-seized-vessels-officials-3011143",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/sindh-fishermen-end-weeklong-strike-after-talks-with-balochistan-authorities-over-seized-vessels-officials-3011143",
+    "published_at": "2026-12-26T22:13:24+05:00"
+   }
+  ],
+  "published": "2026-12-26T22:13:24+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 532416970,
+  "image": "posts/2026-12-26-karachi-fishermen-end-weeklong-strike.jpg",
+  "story": "posts/2026-12-26-karachi-fishermen-end-weeklong-strike-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
