@@ -27690,5 +27690,29 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T19:10:00+05:00",
+  "slug": "2026-12-27-bara-dhamaka-reel",
+  "headline": "Owner reel: Janaza Parhne Aaye Thay, Khud Janaza Ban Gaye. Bara: 21 Shaheed",
+  "topic": "Bara (Khyber) Qambar Khel funeral suicide blast, 24 Dec 2026, 21 killed per FIR",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-27T19:10:00+05:00",
+   "instagram": "REEL 2026-12-27T19:40:00+05:00",
+   "tiktok": "VIDEO 2026-12-27T17:40:00+05:00"
+  },
+  "video": "posts/2026-12-27-bara-dhamaka-reel.mp4",
+  "cover": "posts/2026-12-27-bara-dhamaka-reel-cover.jpg",
+  "source": "owner video; Dawn",
+  "tiktok_slot": "2026-12-27T17:40:00+05:00",
+  "metricool_ids": {
+   "tiktok": 487115512,
+   "facebook": 487115562,
+   "instagram": 487115605
+  }
  }
 ]
