@@ -1,1 +1,36 @@
-{"slot": "2026-12-26T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T18:46:38+05:00"}
+{
+ "slot": "2026-12-26T19:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T18:46:38+05:00",
+ "run_finished_pkt": "2026-12-26T18:54:59+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan Customs announced on Saturday, December 26, 2026, that it arrested two people, including an airport ground-handling staffer, over a bid to smuggle SAR 487,500 and AED 51,500 (about Rs 40 million) out of the country through Islamabad airport (Arab News).",
+  "sources": [{"outlet": "Arab News", "url": "https://www.arabnews.pk/pakistan/pakistan-customs-arrests-two-over-saudi-uae-currency-smuggling-bid-at-islamabad-airport-3011129", "published_at": "2026-12-26T18:10:27+05:00"}]
+ },
+ "request_id": "2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-customs-islamabad-airport-riyal-dirham-smuggling.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "789de742-a55c-4c4c-a5a4-21a2af1c8bab", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 486796416, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5437190001323913462", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 486796439, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8002736476167844837", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 18:00-20:00: no post at 19:00 (owner posts at 18:10, 18:15 draft, 18:20, 18:50, 19:10, 19:30, 19:50 left untouched) -> slot free; all 6h windows 24 Dec 18:45 - 27 Dec 06:45 read OK. RiseUp day 26 Dec before this: 5 news posts (10:00-18:00); cap 10.",
+  "previous_slot_check": "18:00 Karachi Port feed 486730243 FB+IG PUBLISHED; story 486730263 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Picked Customs currency smuggling bid at Islamabad airport (Arab News 18:10 PKT) - 2h window. No smuggling/customs story on page in last 48h (FIA Iran trafficking at 16:00 is a different event). Other fresh candidates noted in skipped.",
+  "verification": "Single approved outlet (Arab News), meta published/modified 2026-12-26T13:10:27Z = 18:10:27 PKT. Two arrested incl. ground-handling staffer, SAR 487,500 + AED 51,500 recovered from one outbound passenger, valued Rs 40 million (~$148,000), case being registered, currency seized under law - all checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 attempt: customs officer from behind checking suitcase with banknote bundles in airport hall; no readable text, logos or identifiable people.",
+  "publish": "Card+story rendered by workflow; compared with approved 2026-11-13 Ivanhoe/Mari card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). Roman Urdu caption. Pipeline skipped TikTok (7 TikTok posts on RiseUp day, allowed by 19:00 = 5). Feed 19:00 and Story 19:05 scheduled exactly as payloads; both PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "President Zardari signs 4 bills incl. Federal Government Real Estate Management Authority Act (Dawn 18:08)", "reason": "fresh and valid, but customs smuggling story more relevant for ordinary readers"},
+  {"headline": "ADB: Pakistan NPL ratio falls to 4.85% (Dawn 18:18)", "reason": "report published early December; less relevant"},
+  {"headline": "Heavy snowfall brings GB to a standstill (Dawn)", "reason": "duplicate of Babusar/Astore snow post of 25 Dec"},
+  {"headline": "Militant drone attack kills cop in northwest Pakistan (Arab News)", "reason": "violence/casualty story, skipped"}
+ ],
+ "errors": []
+}
