@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-26-fia-arrests-iran-trafficking-suspect-karachi",
+ "type": "news",
+ "headline": "Pakistan's FIA said on Saturday, December 26, 2026, that it arrested a suspect in Karachi accused of belonging to a network that lured Pakistanis with fake overseas job offers, moved them to Iran via illegal sea routes, then kidnapped and tortured them and demanded ransom from their families (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-suspect-accused-of-trafficking-citizens-to-iran-holding-them-hostage-3011112",
+   "published_at": "2026-12-26T15:34:58+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a4b61b8b-2e8c-4196-b91a-fab2d1aa2b1b/41ac6689-0fa6-4fd1-a4d3-7f3c9ec66a5e/Realistic_news_photo__a_small_wooden_fishing_boat_moored_at_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZjdlZDhlYTY5ZjBhMWRlOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQwMTcwMn0.uHoJLn6C52XVv6rtIMNYKFBbOZcYBO8MGYvjAqyM44k",
+  "head1": "Iran Mein Naukri Ka Jhansa",
+  "head2_hl": "FIA",
+  "head2": "Ki Karwai",
+  "kicker": "Karachi Se Mulzim Giraftar",
+  "desc": "Iran mein qaid kar ke gharwalon se paise maangne ka ilzam.",
+  "source": "Arab News",
+  "date": "26 DEC 2026"
+ },
+ "caption": "Bahar naukri ka jhansa, aur phir Iran mein qaid! ⚠️\nArab News ke mutabiq FIA ne Saturday ko Karachi se ek mulzim ko giraftar kiya hai. FIA ke mutabiq woh aise giroh ka hissa hai jo naukri ke jhoote wade kar ke Pakistaniyon ko ghair qanooni samandari raste se Iran bhejta tha. Wahan unhein agwa kar ke tashaddud kiya jata aur gharwalon se rihai ke liye bari raqam maangi jati thi. FIA ka kehna hai ke mazeed giraftariyon ke liye tehqiqat jari hai.\nKya aap ne kabhi aisi jaali naukri ki offer dekhi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #FIA #HumanTrafficking #Pakistan",
+ "tiktok_title": "Naukri ka jhansa de kar Iran bhejne wala mulzim Karachi se giraftar",
+ "publish": {
+  "slot": "2026-12-26T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
