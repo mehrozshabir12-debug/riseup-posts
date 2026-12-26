@@ -27372,5 +27372,26 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T17:30:00+05:00",
+  "slug": "2026-12-26-nabeel-gabol-bank-reel",
+  "headline": "Owner reel: Nabeel Gabol Ne 6 Lakh Ke Account Par Bank Manager Ki Shikayat Kar Di!",
+  "topic": "Nabeel Gabol complains about a bank manager over his Rs6 lakh account (claim from source clip, not independently verified)",
+  "people": [
+   "Nabeel Gabol"
+  ],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-26T17:30:00+05:00",
+   "instagram": "REEL 2026-12-26T19:30:00+05:00",
+   "tiktok": "VIDEO 2026-12-26T19:50:00+05:00"
+  },
+  "video": "posts/2026-12-26-nabeel-gabol-bank-reel.mp4",
+  "cover": "posts/2026-12-26-nabeel-gabol-bank-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-26T19:50:00+05:00"
  }
 ]
