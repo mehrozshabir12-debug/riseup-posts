@@ -1,1 +1,22 @@
-{"slot": "2026-12-26T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-26T13:45:52+05:00"}
+{"slot": "2026-12-26T14:00:00+05:00", "riseup_day": "2026-12-26",
+ "run_started_pkt": "2026-12-26T13:45:52+05:00", "run_finished_pkt": "2026-12-26T13:55:23+05:00",
+ "test_mode": false, "outcome": "scheduled", "freshness_window": "2h",
+ "story": {"headline": "Gold price in Pakistan fell by Rs1,000 per tola to Rs386,136 on Saturday, December 26, 2026, according to APGJSA rates reported by Business Recorder; 10-gram gold fell Rs857 to Rs331,049.",
+           "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40455391/gold-price-per-tola-drops-by-rs1000-in-pakistan", "published_at": "2026-12-26T12:07:18+05:00"}]},
+ "request_id": "2026-12-26-gold-down-rs1000-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-gold-down-rs1000-tola.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "94e21f88-8a39-465e-839b-29ef5349326b", "model": "nano-banana-2-lite"}],
+ "metricool": {"feed": {"id": 486508900, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1061518085112680343", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 486508919, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1943801947355135238", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 13:00-15:00 empty; all 6h windows 24 Dec 13:45 - 27 Dec 01:45 read OK. RiseUp day 26 Dec before this: 2 news posts (10:00, 12:00), TikTok 3 (salt portrait, Naseebo Lal video, real estate).",
+            "previous_slot_check": "12:00 real-estate feed 486425506 FB+IG PUBLISHED, TikTok AWAITING_CONFIRMATION (Published:7723504416372197396); story 486425515 FB+IG PUBLISHED. 10:00 posts PUBLISHED. No retries needed.",
+            "news_search": "Picked Business Recorder gold rate story published 12:07 PKT (updated 12:59) - 2h window. Last gold post was 24 Dec (Rs4,400 rise); today's Rs1,000 fall is a new development (first rates after 25 Dec holiday).",
+            "verification": "Single approved outlet (Business Recorder), meta timestamp 2026-12-26T12:07:18+05:00. Tola Rs386,136 (-Rs1,000 from Rs387,136), 10g Rs331,049 (-Rs857 from Rs331,906), international $3,636/oz (-$10), silver Rs4,752/tola (+Rs27) checked against article body; arithmetic consistent.",
+            "image": "Runway nano-banana-2-lite, 1 image: gold bangles on red velvet tray at bazaar jewellery counter, woman's hands, face cropped; no text/logos/identifiable people",
+            "publish": "Card+story rendered by workflow; compared with approved 2026-12-26 real-estate card: identical layout (logo, headline, yellow box, kicker, desc, source line, icons). Roman Urdu caption. Feed 14:00 and Story 14:05 scheduled exactly as payloads."},
+ "skipped_candidates": [
+   {"headline": "Karachi Port berths deepest-draft vessel MSC MICOL (Business Recorder, 13:17)", "reason": "gold price more relevant to ordinary people; kept as option for a later slot"},
+   {"headline": "PM hopes new year brings Gulf ceasefire good news (Geo)", "reason": "remarks from 25 Dec; considered by 12:00 run"},
+   {"headline": "Al Jazeera office closure reaction", "reason": "covered 25 Dec"}],
+ "errors": []}
