@@ -27330,5 +27330,34 @@
   "cover": "posts/2026-12-27-nameer-khan-aunty-reel-cover.jpg",
   "source": "owner video",
   "tiktok_slot": "2026-12-27T10:10:00+05:00"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T16:00:00+05:00",
+  "request_id": "2026-12-26-fia-arrests-iran-trafficking-suspect-karachi",
+  "layout": "bold",
+  "headline": "Pakistan's FIA said on Saturday, December 26, 2026, that it arrested a suspect in Karachi accused of belonging to a network that lured Pakistanis with fake overseas job offers, moved them to Iran via illegal sea routes, then kidnapped and tortured them and demanded ransom from their families (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-arrests-suspect-accused-of-trafficking-citizens-to-iran-holding-them-hostage-3011112",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-arrests-suspect-accused-of-trafficking-citizens-to-iran-holding-them-hostage-3011112",
+    "published_at": "2026-12-26T15:34:58+05:00"
+   }
+  ],
+  "published": "2026-12-26T15:34:58+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 968266384,
+  "image": "posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.jpg",
+  "story": "posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-26 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

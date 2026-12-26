@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-26-fia-arrests-iran-trafficking-suspect-karachi",
+ "revision": 1,
+ "request": "requests/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.json",
+ "type": "news",
+ "headline": "Pakistan's FIA said on Saturday, December 26, 2026, that it arrested a suspect in Karachi accused of belonging to a network that lured Pakistanis with fake overseas job offers, moved them to Iran via illegal sea routes, then kidnapped and tortured them and demanded ransom from their families (Arab News).",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-26; allowed by 16:00 = 4 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-26T16:00:00+05:00",
+ "target_slot": "2026-12-26T16:00:00+05:00",
+ "riseup_day": "2026-12-26",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.jpg",
+  "story": "posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 968266384,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Bahar naukri ka jhansa, aur phir Iran mein qaid! ⚠️\nArab News ke mutabiq FIA ne Saturday ko Karachi se ek mulzim ko giraftar kiya hai. FIA ke mutabiq woh aise giroh ka hissa hai jo naukri ke jhoote wade kar ke Pakistaniyon ko ghair qanooni samandari raste se Iran bhejta tha. Wahan unhein agwa kar ke tashaddud kiya jata aur gharwalon se rihai ke liye bari raqam maangi jati thi. FIA ka kehna hai ke mazeed giraftariyon ke liye tehqiqat jari hai.\nKya aap ne kabhi aisi jaali naukri ki offer dekhi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #FIA #HumanTrafficking #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-26T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-26-fia-arrests-iran-trafficking-suspect-karachi-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-26T15:54:11+05:00"
+}
