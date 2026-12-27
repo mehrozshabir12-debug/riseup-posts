@@ -1,1 +1,80 @@
-{"slot": "2026-12-27T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T19:46:26+05:00"}
+{
+ "slot": "2026-12-27T20:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T19:46:26+05:00",
+ "run_finished_pkt": "2026-12-27T19:54:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Arab News: 254 police personnel killed in militant attacks in Khyber Pakhtunkhwa in 2026, up from 159 in 2025 (around 60% increase); 552 injured.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205",
+    "published_at": "2026-12-27T19:39:07+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-kp-police-254-shaheed-2026",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-kp-police-254-shaheed-2026.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "c11fd0b4-0319-4bab-9ac0-4dbdeb520d87",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 488295508,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4617594517196849315",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 488295530,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5670354322665552778",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Windows 19:00-21:00 and all 6h windows 25 Dec 19:00 - 28 Dec 08:00 read OK. No post at 20:00 -> slot free. RiseUp day 27 Dec: 7 news photo posts before this (#8 of 10). TikTok 5 on the day; pipeline kept TikTok (under 8).",
+  "previous_slot_check": "19:00 slot: Chenab feed 488221658 FB+IG PUBLISHED, story 488221678 FB+IG PUBLISHED. Owner's Bara FB 19:10 / IG reel 19:40 PUBLISHED. No retries needed.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, BR, APP, The News. Dawn/Geo listing pages were cached/stale. Newest qualifying story: Arab News 19:39 PKT KP police 2026 figures (2h window).",
+  "verification": "Single approved outlet (Arab News), meta published 2026-12-27T14:39:07Z = 19:39:07 PKT. Checked: 254 police killed in 2026 vs 159 in 2025 (~60%), 552 injured, KP police chief Zulfiqar Hameed called 2026 a year of 'preparedness'. No KP police year-figures post in last 48h (Bara blast reel is a different event).",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (mountain police check post at dusk, anonymous officers from behind, no weapons, no text). Credits ~2029.",
+  "publish": "Request committed 19:49, result awaiting_publish 19:53. Feed card and story compared with approved 2026-11-13 Ivanhoe card: same layout, text correct. Feed scheduled 20:00, story 20:05, all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Multan Sultans owner slams ECB chief (Tribune 17:26)",
+   "reason": "older (3h window) and a dispute/accusation story"
+  },
+  {
+   "headline": "Govt proposes splitting DISCO distribution and supply (Tribune 13:42)",
+   "reason": "older (8h window); policy paper proposal"
+  },
+  {
+   "headline": "Met Office forecasts more rain/snow (Arab News 12:12)",
+   "reason": "older; snow/weather already posted today"
+  },
+  {
+   "headline": "Pakistan demands halt to Houthi attacks after Riyadh strike (Geo 03:18)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "Zardari / Bilawal Benazir anniversary speeches",
+   "reason": "party political"
+  }
+ ],
+ "errors": []
+}
