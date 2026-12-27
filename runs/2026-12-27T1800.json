@@ -1,1 +1,36 @@
-{"slot": "2026-12-27T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T17:46:02+05:00"}
+{
+ "slot": "2026-12-27T18:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T17:46:02+05:00",
+ "run_finished_pkt": "2026-12-27T17:59:56+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {"headline": "Petroleum Minister Ali Pervaiz Malik said in Lahore on Sunday that a transparent public LPG auction, open to anyone and televised live, will begin next month, with proceeds funding cheap LPG cylinders for lower-income people.",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says", "published_at": "2026-12-27T15:07:11+05:00"}]},
+ "request_id": "2026-12-27-lpg-auction-live-tv-january",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-lpg-auction-live-tv-january.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "0e60b3d2-3eb0-463f-aa26-df57b8e03bd7", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 488149531, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8715440979810274490", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 488149561, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5667861695066520730", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 17:00-19:00: no post at 18:00 (owner's 28th-amendment video FB 18:20 / IG reel 18:50, Bara TikTok 17:40) -> slot free. All 6h windows 25 Dec 17:00 - 28 Dec 06:00 read OK. RiseUp day 27 Dec: 5 news photo posts before this (#6 of 10). TikTok skipped by pipeline (5 on the day, allowed by 18:00 = 5).",
+  "previous_slot_check": "16:00 slot: President's Cup feed 488014732 FB+IG PUBLISHED, story 488014746 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Searched Dawn, Geo, Tribune, BR, Arab News, APP/The News. No qualifying story in 2h window (cached listing pages stale); picked Dawn 15:07 PKT LPG auction (3h window).",
+  "verification": "Single approved outlet (Dawn), article meta published 2026-12-27T15:07:11+05:00. Checked: minister Ali Pervaiz Malik, Lahore, Sunday; transparent auction from next month/January; open to anyone, on camera, televised live; proceeds for cheap LPG cylinders for lower-income people. No LPG post in last 48h.",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (LPG cylinder depot, worker from behind, anonymous people, no readable text). Credits remaining ~2041.",
+  "publish": "Request committed 17:49, result awaiting_publish 17:53 (TikTok skipped by cap). Feed card and story checked vs approved 2026-11-13 Ivanhoe card: same layout, text correct. Scheduling done at 17:59 (after T-5), so feed at NOW+5 = 18:06 and story 18:11, both PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "K-III pipeline nears operation for Lyari (BR)", "reason": "published 02:08 PKT, older than 8h; political remarks"},
+  {"headline": "Four Pakistanis killed in attack in southeast Iran (Arab News)", "reason": "published 20 Dec"},
+  {"headline": "Pakistan condemns Houthi strike on Riyadh (Geo)", "reason": "published 03:18 PKT, older than 8h"},
+  {"headline": "Benazir Bhutto 19th death anniversary / Bilawal speech", "reason": "party political event"},
+  {"headline": "Army rescues 19 in AJK snow (BR)", "reason": "same ongoing snow event already posted"},
+  {"headline": "Parliament to decide new provinces, says minister (Geo)", "reason": "political, contested"}
+ ],
+ "errors": []
+}
