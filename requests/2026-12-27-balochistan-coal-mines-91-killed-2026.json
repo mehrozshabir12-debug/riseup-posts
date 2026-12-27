@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-27-balochistan-coal-mines-91-killed-2026",
+ "type": "news",
+ "headline": "Balochistan's Mines and Minerals Department data show 91 coal miners were killed and 15 injured in 43 mine accidents in the province in 2026, including 34 in a single explosion at Sorange on July 30 (Express Tribune).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
+   "published_at": "2026-12-27T09:31:11+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/8df3f14c-6796-4c6c-a560-c496fdb2340c/9d5bb146-abfd-431b-8853-6f8909ecb4d0/Realistic_documentary_photo_of_the_entrance_of_a_small_coal_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOGM0NjFkN2M4YWViYzE4ZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ1ODEwOH0.l-yfr7-NzEXipmR3b-DB_SerZM7X3DHrfvwps6697jM",
+  "head1": "Koyle Ki Kanon Mein",
+  "head2_hl": "91 Mazdoor",
+  "head2": "Jaan Bahaq",
+  "kicker": "Balochistan: 2026 Mein 43 Haadsay",
+  "desc": "Mines Department ke mutabiq 15 mazdoor zakhmi bhi hue",
+  "source": "Express Tribune",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Balochistan ki koyle ki kanon mein is saal 91 mazdoor jaan se gaye 📌\nExpress Tribune ke mutabiq Mines and Minerals Department ke data ke hisaab se 2026 mein 43 haadson mein 91 mazdoor jaan bahaq aur 15 zakhmi hue. Sab se bara haadsa 30 July ko Sorange mein hua, jahan ek dhamake mein 34 mazdoor jaan bahaq hue. Is saal 45 kanein band ki gayin aur 144 qanooni karwaiyan ki gayin.\nKanon mein mazdooron ki hifazat ke liye kya hona chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Balochistan #CoalMiners #PakistanNews #Pakistan",
+ "tiktok_title": "Balochistan ki koyle ki kanon mein 2026 mein 91 mazdoor jaan bahaq",
+ "publish": {
+  "slot": "2026-12-27T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
