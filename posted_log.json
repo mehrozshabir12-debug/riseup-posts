@@ -28081,5 +28081,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T21:00:00+05:00",
+  "request_id": "2026-12-27-balochistan-road-accidents-447-deaths-2026",
+  "layout": "bold",
+  "headline": "Arab News reports that Balochistan recorded over 25,000 road accidents from January 1 to December 22, 2026, killing 447 people, up from 430 deaths in 2025, according to a MERC 1122 report; Zhob had the most deaths (56) and most accidents happened on the Quetta-Karachi Highway.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/over-25000-road-accidents-killed-447-in-pakistans-balochistan-in-2026-report-3011192",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/over-25000-road-accidents-killed-447-in-pakistans-balochistan-in-2026-report-3011192",
+    "published_at": "2026-12-27T16:45:42+05:00"
+   }
+  ],
+  "published": "2026-12-27T16:45:42+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 114113262,
+  "image": "posts/2026-12-27-balochistan-road-accidents-447-deaths-2026.jpg",
+  "story": "posts/2026-12-27-balochistan-road-accidents-447-deaths-2026-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 21:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
