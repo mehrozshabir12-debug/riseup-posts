@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-27-pakistan-muslim-states-sudan-border-concern",
+ "type": "news",
+ "headline": "Arab News reports that Pakistan, Saudi Arabia, Türkiye, Egypt, Kuwait and Qatar issued a joint statement on Sunday expressing concern over fighting near the Sudan-Ethiopia border, backing Sudan's sovereignty and unity and urging all parties to avoid steps that could widen the conflict.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-5-other-muslim-states-voice-concern-amid-fighting-near-sudan-ethiopia-border-3011220",
+   "published_at": "2026-12-27T22:26:19+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/10be0f12-2c35-420b-beab-61fad33ebf42/2d4e8117-0e01-4680-ba04-9285d7753515/Realistic_documentary_photo_of_an_empty_formal_diplomatic_me.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZmFhNTgwMWQwM2E2MjcxYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODU2NDYzN30.UpKnHJntZC1GF3YvUdOXvagqy-17UuluWXk1E7YORZQ",
+  "head1": "Pakistan, 5 Muslim States",
+  "head2_hl": "Concerned",
+  "head2": "On Sudan",
+  "kicker": "Fighting Near Ethiopia Border",
+  "desc": "Joint statement backs Sudan's unity, urges no wider conflict",
+  "source": "Arab News",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Pakistan and 5 Muslim countries raise concern over Sudan border fighting 📌\nAccording to Arab News, Pakistan, Saudi Arabia, Türkiye, Egypt, Kuwait and Qatar issued a joint statement on Sunday over fighting near the Sudan-Ethiopia border. They backed Sudan's sovereignty and unity, urged all parties to avoid steps that could widen the conflict, and supported a Sudanese-led political settlement.\nCan diplomacy bring peace to Sudan? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Sudan #BreakingNews",
+ "tiktok_title": "Pakistan and 5 Muslim states voice concern over Sudan border fighting",
+ "publish": {
+  "slot": "2026-12-27T23:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
