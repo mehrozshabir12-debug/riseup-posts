@@ -27802,27 +27802,25 @@
  {
   "date": "2026-12-27",
   "slot": "2026-12-27T15:00:00+05:00",
-  "request_id": "2026-12-27-sharda-pull-toot-gaya",
-  "slug": "2026-12-27-sharda-pull-toot-gaya",
-  "layout": "bold",
-  "headline": "Owner request: iron bridge over the Neelum River at Sharda collapsed on 26 Dec 2026 while people cleared snow; more than 20 fell, 20 rescued (Express Tribune)",
-  "topic": "Sharda bridge collapse, Neelum Valley",
-  "source_outlet": "Express Tribune",
-  "source": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
-  "sources": [
-   {
-    "outlet": "Express Tribune",
-    "url": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
-    "published_at": "2026-12-27T00:41:00+05:00"
-   }
-  ],
-  "published": "2026-12-27T00:41:00+05:00",
-  "language": "Roman Urdu",
-  "scene": "ai_photo",
-  "image": "posts/2026-12-27-sharda-pull-toot-gaya.jpg",
-  "story": "posts/2026-12-27-sharda-pull-toot-gaya-story.jpg",
+  "slug": "2026-12-27-sharda-rescue-reel",
+  "headline": "Owner reel: Sharda Pull Haadsa, Andhere Aur Barf Mein Zindagi Ki Jang",
+  "topic": "Sharda bridge collapse over Neelum River, Neelum Valley, 26 Dec 2026, more than 20 fell",
+  "people": [],
+  "reel": true,
   "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-27T15:00:00+05:00",
+   "instagram": "REEL 2026-12-27T15:00:00+05:00",
+   "tiktok": "VIDEO 2026-12-27T15:00:00+05:00"
+  },
+  "video": "posts/2026-12-27-sharda-rescue-reel.mp4",
+  "cover": "posts/2026-12-27-sharda-rescue-reel-cover.jpg",
+  "source": "owner video; Express Tribune; ARY News",
   "tiktok_slot": "2026-12-27T15:00:00+05:00",
-  "scheduled": "2026-12-27 15:00 PKT"
+  "metricool_ids": {
+   "tiktok": 487893456,
+   "facebook": 487893456,
+   "instagram": 487893456
+  }
  }
 ]
