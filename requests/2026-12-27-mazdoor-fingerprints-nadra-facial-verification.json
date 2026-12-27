@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-27-mazdoor-fingerprints-nadra-facial-verification",
+ "type": "news",
+ "headline": "Arab News reports that Pakistani manual labourers whose fingerprints have worn away face problems with SIM cards, banks and BISP payments; NADRA spokesperson Syed Shabahat Ali said they can re-record fingerprints at a NADRA office or ask banks for facial verification.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistani-manual-laborers-struggle-to-access-banks-welfare-as-fingerprints-fade-3011169",
+   "published_at": "2026-12-27T09:27:45+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/73a37390-5284-40f2-ba39-347121680679/9c5b37e2-faf7-4bed-803b-d36805162dc8/Realistic_documentary_photo__close_up_of_the_rough__callouse.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYjA4ZmJiNmU4ZjlmNTNjNSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ4ODA0Nn0.6QqWyEidWLSCQiH70dJj9bO5lDYtZId6Dl8QBe46oc0",
+  "head1": "Fingerprints Mit Gaye?",
+  "head2_hl": "NADRA",
+  "head2": "Ka Hal",
+  "kicker": "Chehre Se Tasdeeq Mumkin",
+  "desc": "Mazdooron ko SIM, bank aur imdad mein mushkil",
+  "source": "Arab News",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Mehnat se ungliyon ke nishan mit gaye? NADRA ka hal jaan lein! 📌\nArab News ke mutabiq mazdooron, painters aur gharelu kaam karne walon ke fingerprints saalon ki mehnat se ghis jate hain. Is wajah se unhein SIM card, bank aur BISP ki imdad mein mushkil hoti hai. NADRA ke spokesperson Syed Shabahat Ali ke mutabiq aise log NADRA office mein apne fingerprints dobara record karwa sakte hain, ya bank se chehre ke zariye tasdeeq (facial verification) karwa sakte hain.\nKya aap ke kisi jaanne wale ke saath aisa hua hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #NADRA #Pakistan #PakistanNews #Mazdoor",
+ "tiktok_title": "Fingerprints mit gaye? NADRA office ya facial verification se hal",
+ "publish": {
+  "slot": "2026-12-27T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
