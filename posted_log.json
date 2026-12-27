@@ -28123,5 +28123,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T22:00:00+05:00",
+  "request_id": "2026-12-27-islamabad-dengue-cases-96-percent-decline",
+  "layout": "bold",
+  "headline": "APP reports that the District Health Office Islamabad recorded a 96.6 per cent decline in reported dengue cases in 2026 compared with 2025, crediting continuous monitoring, timely field interventions and coordinated work by dengue control teams.",
+  "source_outlet": "APP",
+  "source": "https://www.app.com.pk/national/islamabad-records-96-6-decline-in-dengue-cases-in-2026/",
+  "sources": [
+   {
+    "outlet": "APP",
+    "url": "https://www.app.com.pk/national/islamabad-records-96-6-decline-in-dengue-cases-in-2026/",
+    "published_at": "2026-12-27T20:23:27+05:00"
+   }
+  ],
+  "published": "2026-12-27T20:23:27+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 539417905,
+  "image": "posts/2026-12-27-islamabad-dengue-cases-96-percent-decline.jpg",
+  "story": "posts/2026-12-27-islamabad-dengue-cases-96-percent-decline-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
