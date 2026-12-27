@@ -1,1 +1,75 @@
-{"slot": "2026-12-27T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T15:46:07+05:00"}
+{
+ "slot": "2026-12-27T16:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T15:46:07+05:00",
+ "run_finished_pkt": "2026-12-27T15:54:02+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PCB: President's Cup One-Day 2026-27 starts in Karachi on 28 Dec; 8 departmental teams, 31 matches, final 12 Jan; Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi expected to feature.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455499/babar-rizwan-shaheen-to-feature-in-presidents-cup-starting-monday",
+    "published_at": "2026-12-27T14:59:37+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "440df0ab-c067-4ccd-9089-4cb6dfbaec31",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 488014732,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7764194562662875449",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 488014746,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2266038522470970430",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi. Slot window 15:00-17:00: only owner's Sharda reel at 15:00, nothing at 16:00 -> slot free. All 6h windows 25 Dec 15:00 - 28 Dec 04:00 read OK. RiseUp day 27 Dec: 4 news photo posts before this (#5 of 10). TikTok: pipeline skipped (5 on the day, allowed by 16:00 = 4).",
+  "previous_slot_check": "14:00 slot: NADRA fingerprints feed 487905807 FB+IG PUBLISHED, story 487905823 FB+IG PUBLISHED; 14:10 Sharda photo 487909126 FB+IG+TikTok PUBLISHED. No retries needed.",
+  "news_search": "Picked Business Recorder 14:59 PKT President's Cup story (2h window). Searched Arab News, BR, Dawn, Tribune, Geo, APP.",
+  "verification": "Single approved outlet (Business Recorder), article meta published 2026-12-27 14:59:37 +05:00. Checked: start Mon 28 Dec Karachi, 8 departmental teams, 31 List-A matches, final 12 Jan, Babar/Rizwan/Shaheen expected, KRL (Shaheen) vs SNGPL (Rizwan) in opening round.",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (generic domestic cricket match, bowler from behind, no text, no identifiable faces). Credits remaining 2045.",
+  "publish": "Request committed 15:48, result awaiting_publish 15:53. Feed card and story checked vs approved 2026-11-13 Ivanhoe card: same layout, text correct. Feed 16:00, story 16:05, both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Govt orders 138 civil servants to shut social media accounts (Arab News)",
+   "reason": "published 25 Dec, older than 8h"
+  },
+  {
+   "headline": "Pakistan settle for Asian snooker bronze (Express Tribune 13:38)",
+   "reason": "loss to India; frame scores in article inconsistent"
+  },
+  {
+   "headline": "Leepa Valley snow rescue / Met Office snowfall",
+   "reason": "same ongoing snow event already posted"
+  },
+  {
+   "headline": "KP records 1,740 terrorism incidents in 2026",
+   "reason": "report first out earlier, older than 8h; sensitive"
+  }
+ ],
+ "errors": []
+}
