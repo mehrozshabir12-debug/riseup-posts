@@ -27846,5 +27846,34 @@
    "facebook": 487899606,
    "instagram": 487899606
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T14:00:00+05:00",
+  "request_id": "2026-12-27-mazdoor-fingerprints-nadra-facial-verification",
+  "layout": "bold",
+  "headline": "Arab News reports that Pakistani manual labourers whose fingerprints have worn away face problems with SIM cards, banks and BISP payments; NADRA spokesperson Syed Shabahat Ali said they can re-record fingerprints at a NADRA office or ask banks for facial verification.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistani-manual-laborers-struggle-to-access-banks-welfare-as-fingerprints-fade-3011169",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistani-manual-laborers-struggle-to-access-banks-welfare-as-fingerprints-fade-3011169",
+    "published_at": "2026-12-27T09:27:45+05:00"
+   }
+  ],
+  "published": "2026-12-27T09:27:45+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 125645513,
+  "image": "posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.jpg",
+  "story": "posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

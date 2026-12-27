@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-mazdoor-fingerprints-nadra-facial-verification",
+ "revision": 1,
+ "request": "requests/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.json",
+ "type": "news",
+ "headline": "Arab News reports that Pakistani manual labourers whose fingerprints have worn away face problems with SIM cards, banks and BISP payments; NADRA spokesperson Syed Shabahat Ali said they can re-record fingerprints at a NADRA office or ask banks for facial verification.",
+ "warnings": [
+  "TikTok skipped: 4 TikTok posts on RiseUp day 2026-12-27; allowed by 14:00 = 3 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T14:00:00+05:00",
+ "target_slot": "2026-12-27T14:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.jpg",
+  "story": "posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 125645513,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Mehnat se ungliyon ke nishan mit gaye? NADRA ka hal jaan lein! 📌\nArab News ke mutabiq mazdooron, painters aur gharelu kaam karne walon ke fingerprints saalon ki mehnat se ghis jate hain. Is wajah se unhein SIM card, bank aur BISP ki imdad mein mushkil hoti hai. NADRA ke spokesperson Syed Shabahat Ali ke mutabiq aise log NADRA office mein apne fingerprints dobara record karwa sakte hain, ya bank se chehre ke zariye tasdeeq (facial verification) karwa sakte hain.\nKya aap ke kisi jaanne wale ke saath aisa hua hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #NADRA #Pakistan #PakistanNews #Mazdoor",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T13:54:02+05:00"
+}
