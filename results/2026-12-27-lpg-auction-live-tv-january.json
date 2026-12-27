@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-lpg-auction-live-tv-january",
+ "revision": 1,
+ "request": "requests/2026-12-27-lpg-auction-live-tv-january.json",
+ "type": "news",
+ "headline": "Petroleum Minister Ali Pervaiz Malik said in Lahore on Sunday that a transparent public LPG auction, open to anyone and televised live, will begin next month, with the proceeds funding cheap LPG cylinders for lower-income people, Dawn reported.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-27; allowed by 18:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T18:00:00+05:00",
+ "target_slot": "2026-12-27T18:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-lpg-auction-live-tv-january.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-lpg-auction-live-tv-january-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-lpg-auction-live-tv-january.jpg",
+  "story": "posts/2026-12-27-lpg-auction-live-tv-january-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 921734851,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Open LPG auction, live on TV! 📌\nAccording to Dawn, Petroleum Minister Ali Pervaiz Malik said in Lahore on Sunday that a transparent LPG auction will begin next month. Anyone can take part, it will be held on camera and broadcast live, and the money raised will fund cheap LPG cylinders for lower-income people.\nWill this help bring LPG prices down? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #LPG #BreakingNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-lpg-auction-live-tv-january.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-lpg-auction-live-tv-january-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T17:53:34+05:00"
+}

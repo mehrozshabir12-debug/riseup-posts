@@ -27954,5 +27954,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T18:00:00+05:00",
+  "request_id": "2026-12-27-lpg-auction-live-tv-january",
+  "layout": "bold",
+  "headline": "Petroleum Minister Ali Pervaiz Malik said in Lahore on Sunday that a transparent public LPG auction, open to anyone and televised live, will begin next month, with the proceeds funding cheap LPG cylinders for lower-income people, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+    "published_at": "2026-12-27T15:07:11+05:00"
+   }
+  ],
+  "published": "2026-12-27T15:07:11+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 921734851,
+  "image": "posts/2026-12-27-lpg-auction-live-tv-january.jpg",
+  "story": "posts/2026-12-27-lpg-auction-live-tv-january-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
