@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-27-kp-police-254-shaheed-2026",
+ "type": "news",
+ "headline": "Arab News reports that 254 police personnel were killed in militant attacks in Khyber Pakhtunkhwa in 2026, up from 159 in 2025, an increase of around 60 percent, while 552 police personnel were injured, according to KP police figures.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205",
+   "published_at": "2026-12-27T19:39:07+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/c11fd0b4-0319-4bab-9ac0-4dbdeb520d87/e1b31b25-1a7f-45a1-b1bc-9ef1ab050aed/Realistic_documentary_photo_of_a_police_check_post_on_a_moun.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzAxMjA2NjI5ODI0NGYwMSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODUzNDc1NH0.Pop88qkZmbd7IRRBv3bvS1kMJdiq7Z2ielG71PerUws",
+  "head1": "KP Police Ke",
+  "head2_hl": "254 Jawan",
+  "head2": "Shaheed",
+  "kicker": "2025 Se Taqreeban 60% Zyada",
+  "desc": "2026 mein 552 police ahlkar zakhmi bhi hue",
+  "source": "Arab News",
+  "date": "27 DEC 2026"
+ },
+ "caption": "KP Police ke liye bhaari saal: 254 jawan shaheed 📌\nArab News ke mutabiq Khyber Pakhtunkhwa mein 2026 ke dauran shiddat pasandon ke hamlon mein 254 police ahlkar shaheed hue. 2025 mein yeh tadaad 159 thi, yani taqreeban 60 percent izafa. Is saal 552 police ahlkar zakhmi bhi hue. KP Police ke sarbarah Zulfiqar Hameed ne 2026 ko \"tayyari\" ka saal qarar diya.\nIn bahadur jawanon ke liye aap kya kehna chahenge? Comment mein likhein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #KhyberPakhtunkhwa #Peshawar",
+ "tiktok_title": "KP mein 2026 ke dauran 254 police jawan shaheed, taqreeban 60% izafa",
+ "publish": {
+  "slot": "2026-12-27T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
