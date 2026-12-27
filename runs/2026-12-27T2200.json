@@ -1,1 +1,35 @@
-{"slot": "2026-12-27T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T21:46:18+05:00"}
+{
+ "slot": "2026-12-27T22:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T21:46:18+05:00",
+ "run_finished_pkt": "2026-12-27T21:56:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "APP: DHO Islamabad recorded a 96.6 per cent decline in reported dengue cases in 2026 compared with 2025, crediting continuous monitoring and field interventions.",
+  "sources": [{"outlet": "APP", "url": "https://www.app.com.pk/national/islamabad-records-96-6-decline-in-dengue-cases-in-2026/", "published_at": "2026-12-27T20:23:27+05:00"}]
+ },
+ "request_id": "2026-12-27-islamabad-dengue-cases-96-percent-decline",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-islamabad-dengue-cases-96-percent-decline.jpg",
+ "freshness_window": "2h",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 488460056, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-439158849671705520", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 488460082, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8566173879468405671", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 25 Dec 21:45 to 28 Dec 09:45 all read in 6h windows; slot 22:00 free; 9th news post of RiseUp day (cap 10).",
+  "previous_slot_check": "21:01 feed 488379350 FB/IG PUBLISHED; 21:06 story 488379387 FB/IG PUBLISHED.",
+  "news_search": "APP national page (20:23 PKT) gave Islamabad dengue 96.6% decline, within 2h window; not a duplicate (no dengue post in 48h).",
+  "verification": "Single approved outlet (APP), timestamp from article meta 2026-12-27T20:23:27+05:00 (modified 20:39); figure 96.6%, DHO Islamabad, DG Health Dr Zaeem Zia checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 835b2ecb-e2cf-4527-9e4d-663a1c523c3a, anonymous health workers, no text/logos/public figures.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Render finished 21:55, so feed at 22:02 (NOW+5 rule) and Story 22:07, payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [
+  {"headline": "Zardari: Karachi is Sindh's jugular vein (Geo 17:33)", "reason": "older, political/divisive new-provinces topic; fresher non-political story available"},
+  {"headline": "ECB chief questions PSL spending; Multan Sultans owner responds (Dawn 26 Dec 23:20)", "reason": "older than 8h, controversy"},
+  {"headline": "Four POs killed in CCD encounter (APP 20:19)", "reason": "violence"}
+ ],
+ "errors": []
+}
