@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi",
+ "type": "news",
+ "headline": "Business Recorder reports that the PCB announced the President's Cup One-Day tournament 2026-27 starts in Karachi on Monday, December 28, with eight departmental teams playing 31 matches until the January 12 final, and Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi expected to feature.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455499/babar-rizwan-shaheen-to-feature-in-presidents-cup-starting-monday",
+   "published_at": "2026-12-27T14:59:37+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/440df0ab-c067-4ccd-9089-4cb6dfbaec31/313afd5d-b1df-4629-9503-dbee2d67fff2/Realistic_documentary_photo_of_a_domestic_one_day_cricket_ma.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZGVkZGM4ZGI2ODY5MDFlMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODUzMjgyN30.A3mSKUotsZgkTwSQcT6x0A8AwDeci-dOIwNyz3Pk-eI",
+  "head1": "Babar, Rizwan, Shaheen",
+  "head2_hl": "President's Cup",
+  "head2": "Mein",
+  "kicker": "28 December Se Aghaz",
+  "desc": "8 teams, 31 matches, final 12 January ko",
+  "source": "Business Recorder",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Babar, Rizwan aur Shaheen ab President's Cup mein! 🏏\nBusiness Recorder ke mutabiq PCB ne elaan kiya hai ke President's Cup One-Day tournament 28 December se Karachi mein shuru hoga. 8 departmental teams 31 matches khelengi aur final 12 January ko hoga. Babar Azam, Mohammad Rizwan aur Shaheen Shah Afridi ke khelne ki umeed hai. Pehle hi din Shaheen ki team KRL ka muqabla Rizwan ki team SNGPL se hoga.\nAap kis team ko support karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanCricket #PresidentsCup #Cricket #Pakistan",
+ "tiktok_title": "Babar, Rizwan, Shaheen President's Cup mein! 28 December se Karachi mein aghaz",
+ "publish": {
+  "slot": "2026-12-27T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
