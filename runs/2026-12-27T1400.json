@@ -1,1 +1,83 @@
-{"slot": "2026-12-27T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T13:46:16+05:00"}
+{
+ "slot": "2026-12-27T14:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T13:46:16+05:00",
+ "run_finished_pkt": "2026-12-27T13:55:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "6h",
+ "story": {
+  "headline": "Arab News: manual labourers whose fingerprints have worn away struggle with SIM cards, banks and BISP payments; NADRA spokesperson Syed Shabahat Ali says they can re-record fingerprints at a NADRA office or ask banks for facial verification.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistani-manual-laborers-struggle-to-access-banks-welfare-as-fingerprints-fade-3011169",
+    "published_at": "2026-12-27T09:27:45+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-mazdoor-fingerprints-nadra-facial-verification",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-mazdoor-fingerprints-nadra-facial-verification.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "73a37390-5284-40f2-ba39-347121680679",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 487905807,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6723071860370225557",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 487905823,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8719976445654710711",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 13:00-15:00: no post at 14:00 (owner's Sharda reel + draft at 15:00 only) -> slot free. All windows 25 Dec 12:00 - 28 Dec 02:00 read OK. RiseUp day 27 Dec: 2 news posts before this (#3 of 10). TikTok: pipeline skipped TikTok (4 on the day, allowed by 14:00 = 3).",
+  "previous_slot_check": "12:00 slot: Faisalabad EPA feed 487802116 FB+IG PUBLISHED; story 487802134 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "No qualifying story in 2h-4h windows (see skipped). Picked Arab News 09:27 PKT fingerprints/NADRA story (6h window).",
+  "verification": "Single approved outlet (Arab News PK), meta published_time 2026-12-27T04:27:45Z = 09:27 PKT. Checked: worn fingerprints of labourers, SIM/bank/BISP problems, NADRA spokesperson Syed Shabahat Ali on re-recording fingerprints at NADRA office and facial verification at banks.",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (worn hand on plain fingerprint scanner, no face, no text).",
+  "publish": "Request committed 13:49, result awaiting_publish 13:54. Feed card and story checked vs approved 2026-11-13 Ivanhoe card: same layout, text correct. Feed 14:00, story 14:05, both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "14 travellers rescued in AJK Leepa Valley after snowfall (Dawn 13:11)",
+   "reason": "same ongoing snowfall event; owner's Sharda bridge reel at 15:00"
+  },
+  {
+   "headline": "Met Office forecasts more rain, snowfall in upper parts (Arab News 12:12)",
+   "reason": "same ongoing snow event already posted"
+  },
+  {
+   "headline": "Pakistan orders timely wheat imports (Arab News 13:23)",
+   "reason": "Dar steering committee meeting first reported by Business Recorder 02:08 PKT (>8h before T)"
+  },
+  {
+   "headline": "KP records 1,740 terrorism incidents in 2026 (Business Recorder 10:49)",
+   "reason": "report issued Saturday; first report likely older than 8h"
+  },
+  {
+   "headline": "Pakistan condemns Houthi attack on Riyadh (Geo 03:18)",
+   "reason": "FO statement on Saturday; older than 8h"
+  },
+  {
+   "headline": "596 of 778 PSDP projects delayed (Arab News 08:36)",
+   "reason": "fingerprints story more useful for ordinary people"
+  }
+ ],
+ "errors": []
+}
