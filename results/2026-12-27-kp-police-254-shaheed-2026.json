@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-27-kp-police-254-shaheed-2026",
+ "revision": 1,
+ "request": "requests/2026-12-27-kp-police-254-shaheed-2026.json",
+ "type": "news",
+ "headline": "Arab News reports that 254 police personnel were killed in militant attacks in Khyber Pakhtunkhwa in 2026, up from 159 in 2025, an increase of around 60 percent, while 552 police personnel were injured, according to KP police figures.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-27T20:00:00+05:00",
+ "target_slot": "2026-12-27T20:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-kp-police-254-shaheed-2026.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-kp-police-254-shaheed-2026-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-kp-police-254-shaheed-2026.jpg",
+  "story": "posts/2026-12-27-kp-police-254-shaheed-2026-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 24128506,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T20:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "KP Police ke liye bhaari saal: 254 jawan shaheed 📌\nArab News ke mutabiq Khyber Pakhtunkhwa mein 2026 ke dauran shiddat pasandon ke hamlon mein 254 police ahlkar shaheed hue. 2025 mein yeh tadaad 159 thi, yani taqreeban 60 percent izafa. Is saal 552 police ahlkar zakhmi bhi hue. KP Police ke sarbarah Zulfiqar Hameed ne 2026 ko \"tayyari\" ka saal qarar diya.\nIn bahadur jawanon ke liye aap kya kehna chahenge? Comment mein likhein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #KhyberPakhtunkhwa #Peshawar",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-kp-police-254-shaheed-2026.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "KP mein 2026 ke dauran 254 police jawan shaheed, taqreeban 60% izafa",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T20:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-kp-police-254-shaheed-2026-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T19:53:31+05:00"
+}

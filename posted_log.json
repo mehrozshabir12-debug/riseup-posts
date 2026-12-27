@@ -28038,5 +28038,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T20:00:00+05:00",
+  "request_id": "2026-12-27-kp-police-254-shaheed-2026",
+  "layout": "bold",
+  "headline": "Arab News reports that 254 police personnel were killed in militant attacks in Khyber Pakhtunkhwa in 2026, up from 159 in 2025, an increase of around 60 percent, while 552 police personnel were injured, according to KP police figures.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-khyber-pakhtunkhwa-records-60-percent-increase-in-police-killings-in-2026-3011205",
+    "published_at": "2026-12-27T19:39:07+05:00"
+   }
+  ],
+  "published": "2026-12-27T19:39:07+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 24128506,
+  "image": "posts/2026-12-27-kp-police-254-shaheed-2026.jpg",
+  "story": "posts/2026-12-27-kp-police-254-shaheed-2026-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 20:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
