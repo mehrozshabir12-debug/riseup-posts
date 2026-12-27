@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-balochistan-coal-mines-91-killed-2026",
+ "revision": 1,
+ "request": "requests/2026-12-27-balochistan-coal-mines-91-killed-2026.json",
+ "type": "news",
+ "headline": "Balochistan's Mines and Minerals Department data show 91 coal miners were killed and 15 injured in 43 mine accidents in the province in 2026, including 34 in a single explosion at Sorange on July 30 (Express Tribune).",
+ "warnings": [
+  "TikTok skipped: 2 TikTok posts on RiseUp day 2026-12-27; allowed by 10:00 = 1 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T10:00:00+05:00",
+ "target_slot": "2026-12-27T10:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-coal-mines-91-killed-2026.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-coal-mines-91-killed-2026-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-balochistan-coal-mines-91-killed-2026.jpg",
+  "story": "posts/2026-12-27-balochistan-coal-mines-91-killed-2026-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 596744859,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Balochistan ki koyle ki kanon mein is saal 91 mazdoor jaan se gaye 📌\nExpress Tribune ke mutabiq Mines and Minerals Department ke data ke hisaab se 2026 mein 43 haadson mein 91 mazdoor jaan bahaq aur 15 zakhmi hue. Sab se bara haadsa 30 July ko Sorange mein hua, jahan ek dhamake mein 34 mazdoor jaan bahaq hue. Is saal 45 kanein band ki gayin aur 144 qanooni karwaiyan ki gayin.\nKanon mein mazdooron ki hifazat ke liye kya hona chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Balochistan #CoalMiners #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-coal-mines-91-killed-2026.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-coal-mines-91-killed-2026-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T09:54:44+05:00"
+}

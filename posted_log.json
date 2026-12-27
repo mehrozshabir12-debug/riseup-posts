@@ -27714,5 +27714,34 @@
    "facebook": 487115562,
    "instagram": 487115605
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T10:00:00+05:00",
+  "request_id": "2026-12-27-balochistan-coal-mines-91-killed-2026",
+  "layout": "bold",
+  "headline": "Balochistan's Mines and Minerals Department data show 91 coal miners were killed and 15 injured in 43 mine accidents in the province in 2026, including 34 in a single explosion at Sorange on July 30 (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
+    "published_at": "2026-12-27T09:31:11+05:00"
+   }
+  ],
+  "published": "2026-12-27T09:31:11+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 596744859,
+  "image": "posts/2026-12-27-balochistan-coal-mines-91-killed-2026.jpg",
+  "story": "posts/2026-12-27-balochistan-coal-mines-91-killed-2026-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
