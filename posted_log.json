@@ -27996,5 +27996,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T19:00:00+05:00",
+  "request_id": "2026-12-27-chenab-low-flood-marala-khanki",
+  "layout": "bold",
+  "headline": "Dawn reports that the Chenab river was in low flood at Punjab's Marala and Khanki headworks on Sunday after rain in the catchment areas and water released from India's Salal Dam, with the FFD's 4pm update showing Marala's flow receding and low flood continuing at 144,184 cusecs while all other rivers in Punjab flowed normally.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-khanki-in-low-flood-after-rains-release-of-water-from-india",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-khanki-in-low-flood-after-rains-release-of-water-from-india",
+    "published_at": "2026-12-27T16:56:03+05:00"
+   }
+  ],
+  "published": "2026-12-27T16:56:03+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 933612561,
+  "image": "posts/2026-12-27-chenab-low-flood-marala-khanki.jpg",
+  "story": "posts/2026-12-27-chenab-low-flood-marala-khanki-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 19:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

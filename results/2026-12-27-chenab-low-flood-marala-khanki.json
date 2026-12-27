@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-chenab-low-flood-marala-khanki",
+ "revision": 1,
+ "request": "requests/2026-12-27-chenab-low-flood-marala-khanki.json",
+ "type": "news",
+ "headline": "Dawn reports that the Chenab river was in low flood at Punjab's Marala and Khanki headworks on Sunday after rain in the catchment areas and water released from India's Salal Dam, with the FFD's 4pm update showing Marala's flow receding and low flood continuing at 144,184 cusecs while all other rivers in Punjab flowed normally.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-27; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T19:02:00+05:00",
+ "target_slot": "2026-12-27T19:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-chenab-low-flood-marala-khanki.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-chenab-low-flood-marala-khanki-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-chenab-low-flood-marala-khanki.jpg",
+  "story": "posts/2026-12-27-chenab-low-flood-marala-khanki-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 933612561,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T19:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Darya-e-Chenab mein low flood! 🌊\nDawn ke mutabiq Sunday ko Darya-e-Chenab Marala aur Khanki headworks par low flood mein tha. Is ki wajah catchment ilaqon mein barish aur India ke Salal Dam se chhora gaya pani hai. Flood Forecasting Division ke 4 baje ke update ke mutabiq Marala par pani kam hona shuru ho gaya hai aur low flood 144,184 cusecs par jari hai. Punjab Irrigation Department ke ek afsar ke mutabiq abhi khatre wali baat nahi, lekin pani barhta raha to medium ya high flood bhi ho sakta hai. Punjab ke baqi tamam darya normal beh rahe hain.\nKya aap ke ilaqe mein bhi barish hui? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Chenab #Punjab",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-chenab-low-flood-marala-khanki.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T19:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-chenab-low-flood-marala-khanki-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T18:56:42+05:00"
+}
