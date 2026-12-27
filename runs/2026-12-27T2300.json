@@ -1,1 +1,74 @@
-{"slot": "2026-12-27T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T22:46:06+05:00"}
+{
+ "slot": "2026-12-27T23:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T22:46:06+05:00",
+ "run_finished_pkt": "2026-12-27T22:55:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Arab News: Pakistan, Saudi Arabia, Türkiye, Egypt, Kuwait and Qatar issued a joint statement expressing concern over fighting near the Sudan-Ethiopia border, backing Sudan's sovereignty and unity.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-5-other-muslim-states-voice-concern-amid-fighting-near-sudan-ethiopia-border-3011220",
+    "published_at": "2026-12-27T22:26:19+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-pakistan-muslim-states-sudan-border-concern",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-pakistan-muslim-states-sudan-border-concern.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 488542521,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6217537684629835248",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 488542589,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3958774648113378266",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 25 Dec 22:00 to 28 Dec 11:00 all read in 6h windows; slot 23:00 free; 10th news post of RiseUp day (cap 10).",
+  "previous_slot_check": "22:02 feed 488460056 FB/IG PUBLISHED, TikTok AWAITING_CONFIRMATION (not an error); 22:07 story FB/IG PUBLISHED.",
+  "news_search": "Arab News 22:26 PKT joint statement on Sudan-Ethiopia border fighting, within 2h window; no Sudan post in last 48h. Domestic evening items were political, violent or older than 8h.",
+  "verification": "Single approved outlet (Arab News), timestamp from article metadata 2026-12-27T17:26:19Z = 22:26 PKT; six countries, Gallabat clashes, statement points checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 10be0f12-2c35-420b-beab-61fad33ebf42, empty conference room, no text/logos/flags/people.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Pipeline skipped TikTok (7/7 allowed by 23:00). payloads.feed at 23:00 and payloads.story at 23:05 scheduled exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Zardari: Karachi is Sindh's jugular vein / new provinces debate",
+   "reason": "political/divisive"
+  },
+  {
+   "headline": "Four POs killed in CCD encounter (APP 20:19)",
+   "reason": "violence"
+  },
+  {
+   "headline": "Met Office forecasts more rain, snowfall (Arab News 12:12)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "Judicial commission into placer gold contracts: Governor KP (APP 20:19)",
+   "reason": "political statement"
+  }
+ ],
+ "errors": []
+}
