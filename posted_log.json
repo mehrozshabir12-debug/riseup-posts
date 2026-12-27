@@ -27875,5 +27875,29 @@
   "music": null,
   "publish_status": "awaiting_publish",
   "metricool_ids": {}
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T14:10:00+05:00",
+  "request_id": "2026-12-27-sharda-pull-photo",
+  "slug": "2026-12-27-sharda-pull-photo",
+  "layout": "bold",
+  "headline": "Owner request: Sharda bridge over the Neelum River collapsed on 26 Dec 2026 while snow was being cleared; SDMA: 23 on bridge, 8 fell, 7 rescued, 1 missing",
+  "topic": "Sharda bridge collapse, Neelum Valley",
+  "source_outlet": "SDMA",
+  "source": "https://dailyaaj.com.pk/news/166551",
+  "sources": [
+   {
+    "outlet": "SDMA AJK via Daily Aaj",
+    "url": "https://dailyaaj.com.pk/news/166551"
+   }
+  ],
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "image": "posts/2026-12-27-sharda-pull-photo.jpg",
+  "story": "posts/2026-12-27-sharda-pull-photo-story.jpg",
+  "tiktok": true,
+  "tiktok_slot": "2026-12-27T14:10:00+05:00",
+  "scheduled": "2026-12-27 14:10 PKT"
  }
 ]
