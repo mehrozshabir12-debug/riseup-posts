@@ -1,1 +1,35 @@
-{"slot": "2026-12-27T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T18:46:02+05:00"}
+{
+ "slot": "2026-12-27T19:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T18:46:02+05:00",
+ "run_finished_pkt": "2026-12-27T18:57:55+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {"headline": "The Chenab was in low flood at Punjab's Marala and Khanki headworks on Sunday after rain in the catchments and water released from India's Salal Dam; FFD's 4pm update showed Marala receding, low flood continuing at 144,184 cusecs, other Punjab rivers normal.",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-khanki-in-low-flood-after-rains-release-of-water-from-india", "published_at": "2026-12-27T16:56:03+05:00"}]},
+ "request_id": "2026-12-27-chenab-low-flood-marala-khanki",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-chenab-low-flood-marala-khanki.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "40bcb57c-0b14-4245-af15-4be788fafa67", "model": "nano-banana-2-lite"}],
+ "metricool": {
+  "feed": {"id": 488221658, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8658016845494467618", "networks": {"facebook": "PENDING", "instagram": "PENDING"}},
+  "story": {"id": 488221678, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8729303046489001513", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Window 18:00-20:00: no post at 19:00 (owner's Bara FB post 19:10 / IG reel 19:40, 28th-amendment IG reel 18:50) -> slot free. All 6h windows 25 Dec 18:00 - 28 Dec 07:00 read OK. RiseUp day 27 Dec: 6 news photo posts before this (#7 of 10). TikTok skipped by pipeline (5 on the day, allowed by 19:00 = 5).",
+  "previous_slot_check": "18:00 slot: LPG feed 488149531 FB+IG PUBLISHED, story 488149561 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Searched Dawn, Geo, Tribune, BR, Arab News, APP. Listing pages cached/stale; no qualifying story in 2h window. Picked Dawn 16:56 PKT Chenab low flood (3h window).",
+  "verification": "Single approved outlet (Dawn), meta published 2026-12-27T16:56:03+05:00, modified 17:12. Checked: Marala and Khanki low flood Sunday; cause catchment rain + Salal Dam release; FFD 4pm: receding, low flood at 144,184 cusecs; irrigation official: not dangerous yet, could become medium/high if levels rise; other Punjab rivers normal. No Chenab post in last 48h.",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (barrage with muddy high water, anonymous villagers in shawls, no text). Credits remaining ~2033.",
+  "publish": "Request committed 18:50, result awaiting_publish by 18:57 (TikTok skipped by cap). Feed card and story checked vs approved 2026-11-13 Ivanhoe card: same layout, text correct. Scheduled at 18:57 (after T-5), so feed 19:04 and story 19:09 (>= NOW+5), both PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "Balochistan MERC 1122: 447 killed in 25,603 road accidents in 2026 (Arab News 16:45)", "reason": "Chenab flood more urgent for ordinary people; also mismatched injury figures in article"},
+  {"headline": "Over 70% of PSDP projects delayed, says Ahsan Iqbal (Arab News)", "reason": "published 08:36 PKT, older than 8h"},
+  {"headline": "Farmers threaten nationwide protests (Dawn)", "reason": "published 05:44 PKT, older than 8h; protest"},
+  {"headline": "Army rescues 14 in Leepa Valley snow (Dawn/Tribune)", "reason": "same ongoing snow event already posted"},
+  {"headline": "Bilawal speech on Benazir anniversary", "reason": "party political event"}
+ ],
+ "errors": []
+}
