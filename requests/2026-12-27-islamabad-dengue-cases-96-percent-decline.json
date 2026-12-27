@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-27-islamabad-dengue-cases-96-percent-decline",
+ "type": "news",
+ "headline": "APP reports that the District Health Office Islamabad recorded a 96.6 per cent decline in reported dengue cases in 2026 compared with 2025, crediting continuous monitoring, timely field interventions and coordinated work by dengue control teams.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "APP",
+   "url": "https://www.app.com.pk/national/islamabad-records-96-6-decline-in-dengue-cases-in-2026/",
+   "published_at": "2026-12-27T20:23:27+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/835b2ecb-e2cf-4527-9e4d-663a1c523c3a/84b83ebf-d200-4b3c-ab59-86b9f7d256d0/Realistic_documentary_photo_of_a_quiet_residential_street_in.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYzhhOGM1NGFlNmEyMDZhMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODUxNjU1NH0.Zq7hnLkgTCkYhKv2EbZS4-cXV1lrE0GwwI7l_e3ZFA4",
+  "head1": "Islamabad Mein Dengue",
+  "head2_hl": "96.6%",
+  "head2": "Kami",
+  "kicker": "2025 Ke Muqable Mein",
+  "desc": "DHO Islamabad: musalsal nigrani aur field teams ka kaam",
+  "source": "APP",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Islamabad mein dengue ke cases mein 96.6% kami! 📌\nAPP ke mutabiq District Health Office (DHO) Islamabad ne bataya hai ke 2025 ke muqable mein 2026 mein dengue ke reported cases mein 96.6 percent kami aayi. DHO ne is ka credit musalsal nigrani, waqt par field karwaiyon aur dengue control teams ke mil kar kaam ko diya. DG Health Dr Zaeem Zia ne focal persons, entomologists aur field staff ko certificates diye.\nAap ke ilaqe mein dengue se bachao ke liye kya kiya jata hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Islamabad #Dengue #Health",
+ "tiktok_title": "Islamabad mein 2026 ke dauran dengue cases mein 96.6% kami",
+ "publish": {
+  "slot": "2026-12-27T22:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
