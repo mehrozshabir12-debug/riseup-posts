@@ -1,1 +1,71 @@
-{"slot": "2026-12-27T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T11:46:20+05:00"}
+{
+ "slot": "2026-12-27T12:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T11:46:20+05:00",
+ "run_finished_pkt": "2026-12-27T11:54:54+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "Punjab EPA fined 39 sizing units in Faisalabad Rs4.7 million in total for burning second-hand clothes, plastic and other waste as fuel; owners summoned (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647617/epa-fines-39-factories-over-waste-burning",
+    "published_at": "2026-12-27T09:36:50+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-faisalabad-epa-fines-39-factories-waste-burning",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "35885879-7dca-49bc-835d-8000e113b53e",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 487802116,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1985513906165100789",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 487802134,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4330800059910475331",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 11:00-13:00 empty -> slot free. All 6h windows 25 Dec 06:00 - 28 Dec 00:00 read OK. RiseUp day 27 Dec: 1 news post before this (#2 of 10). TikTok: 2 owner TikTok videos today; pipeline skipped TikTok (allowed by 12:00 = 2).",
+  "previous_slot_check": "10:00 slot: coal mines feed 487721318 FB+IG PUBLISHED; story 487721347 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Searched Tribune, Dawn, Geo, Arab News, BR, APP. Nothing suitable published after 10:00 PKT found; picked Tribune EPA Faisalabad story (09:36 PKT, 3h window). Not a duplicate of last 48h.",
+  "verification": "Express Tribune article read; article:published_time 2026-12-27T04:36:50Z = 09:36:50 PKT; 39 units, Rs4.7 million, Faisalabad, owners summoned all from article.",
+  "image": "Runway nano-banana-2-lite 4:3, 1 attempt, no text/logos/public figures.",
+  "publish": "Results awaiting_publish; card compared with 2026-12-27 coal card: same approved layout. Feed scheduled 12:01 (6 min margin from NOW 11:54), story 12:06, payloads otherwise exact. Verified PENDING in Metricool."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan condemns Houthi missile attack on Riyadh (Geo, 03:18 PKT)",
+   "reason": "older (8h window edge), less relevant to ordinary people than EPA story"
+  },
+  {
+   "headline": "Karachi temperature to drop to single digit (BR)",
+   "reason": "near-duplicate of 26 Dec 21:00 Karachi temperature post"
+  },
+  {
+   "headline": "PPP Larkana Benazir anniversary / JUI-F governor rule / PTI demands",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
