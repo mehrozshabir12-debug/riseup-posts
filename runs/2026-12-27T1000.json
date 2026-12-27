@@ -1,1 +1,71 @@
-{"slot": "2026-12-27T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T09:46:29+05:00"}
+{
+ "slot": "2026-12-27T10:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T09:46:29+05:00",
+ "run_finished_pkt": "2026-12-27T09:55:56+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Balochistan Mines and Minerals Department data: 91 coal miners killed and 15 injured in 43 accidents in 2026, incl. 34 in the 30 July Sorange explosion (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
+    "published_at": "2026-12-27T09:31:11+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-balochistan-coal-mines-91-killed-2026",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-coal-mines-91-killed-2026.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "8df3f14c-6796-4c6c-a560-c496fdb2340c",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 487721318,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-327443814565394496",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 487721347,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6024067792256716710",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB+IG+TikTok connected. Slot window 09:00-11:00: only owner's TikTok-only video at 10:10 (not at 10:00) -> slot free. All 6h windows 25 Dec 09:00 - 27 Dec 22:00 read OK. RiseUp day 27 Dec: 0 news posts before this (#1 of 10). TikTok: 2 owner TikTok videos today; pipeline skipped TikTok (allowed by 10:00 = 1).",
+  "previous_slot_check": "23:00 (26 Dec) fishermen feed 487080093 FB+IG PUBLISHED; story 487080110 FB+IG PUBLISHED. No retries needed.",
+  "news_search": "Picked Express Tribune 09:31 PKT Balochistan coal mine deaths 2026 (2h window). Other candidates: Dawn GB heavy snow (05:43, upd 07:41) - same ongoing snow event already posted 25 Dec (Babusar/Astore, KP PDMA alert); Tribune wheat imports (03:56, meeting first reported Saturday - likely >8h); Tribune Islamabad housing societies (09:21, less important).",
+  "verification": "Single approved outlet (Express Tribune, byline Shoaib Raisani, Quetta), meta published 2026-12-27T04:31:11Z = 09:31 PKT. Figures from Mines and Minerals Department: 91 killed, 15 injured, 43 incidents in 2026; 34 killed Sorange 30 July; 45 mines closed, 144 legal actions - all checked.",
+  "image": "Runway nano-banana-2-lite 4:3, attempt 1 clean (mine entrance, two anonymous miners from behind, no text).",
+  "publish": "Request committed 09:51, result awaiting_publish 09:54. Card checked vs approved 2026-11-13 Ivanhoe card: same layout. NOW (09:55:20) was past T-5, so feed at 10:01 and story at 10:06 (payloads otherwise unchanged). Both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes (Dawn 05:43)",
+   "reason": "same ongoing snowfall event already posted on 25 Dec"
+  },
+  {
+   "headline": "Govt plans wheat imports amid protest (Tribune 03:56)",
+   "reason": "steering committee met Saturday; first report likely older than 8h"
+  },
+  {
+   "headline": "Ministry moves against 10 housing societies (Tribune 09:21)",
+   "reason": "less important for ordinary people"
+  }
+ ],
+ "errors": []
+}
