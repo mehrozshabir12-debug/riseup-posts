@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi",
+ "revision": 1,
+ "request": "requests/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.json",
+ "type": "news",
+ "headline": "Business Recorder reports that the PCB announced the President's Cup One-Day tournament 2026-27 starts in Karachi on Monday, December 28, with eight departmental teams playing 31 matches until the January 12 final, and Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi expected to feature.",
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2026-12-27; allowed by 16:00 = 4 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T16:00:00+05:00",
+ "target_slot": "2026-12-27T16:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.jpg",
+  "story": "posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 266989793,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Babar, Rizwan aur Shaheen ab President's Cup mein! 🏏\nBusiness Recorder ke mutabiq PCB ne elaan kiya hai ke President's Cup One-Day tournament 28 December se Karachi mein shuru hoga. 8 departmental teams 31 matches khelengi aur final 12 January ko hoga. Babar Azam, Mohammad Rizwan aur Shaheen Shah Afridi ke khelne ki umeed hai. Pehle hi din Shaheen ki team KRL ka muqabla Rizwan ki team SNGPL se hoga.\nAap kis team ko support karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanCricket #PresidentsCup #Cricket #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T15:53:05+05:00"
+}

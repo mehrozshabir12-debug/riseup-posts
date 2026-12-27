@@ -27912,5 +27912,34 @@
   "tiktok": true,
   "tiktok_slot": "2026-12-27T14:10:00+05:00",
   "scheduled": "2026-12-27 14:10 PKT"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T16:00:00+05:00",
+  "request_id": "2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi",
+  "layout": "bold",
+  "headline": "Business Recorder reports that the PCB announced the President's Cup One-Day tournament 2026-27 starts in Karachi on Monday, December 28, with eight departmental teams playing 31 matches until the January 12 final, and Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi expected to feature.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455499/babar-rizwan-shaheen-to-feature-in-presidents-cup-starting-monday",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455499/babar-rizwan-shaheen-to-feature-in-presidents-cup-starting-monday",
+    "published_at": "2026-12-27T14:59:37+05:00"
+   }
+  ],
+  "published": "2026-12-27T14:59:37+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 266989793,
+  "image": "posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi.jpg",
+  "story": "posts/2026-12-27-presidents-cup-babar-rizwan-shaheen-karachi-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
