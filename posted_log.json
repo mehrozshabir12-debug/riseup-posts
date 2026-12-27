@@ -27801,10 +27801,34 @@
  },
  {
   "date": "2026-12-27",
-  "slot": "2026-12-27T15:00:00+05:00",
+  "slot": "2026-12-27T13:52:00+05:00",
   "slug": "2026-12-27-sharda-rescue-reel",
   "headline": "Owner reel: Sharda Pull Haadsa, Andhere Aur Barf Mein Zindagi Ki Jang",
-  "topic": "Sharda bridge collapse over Neelum River, Neelum Valley, 26 Dec 2026, more than 20 fell",
+  "topic": "Sharda bridge collapse over Neelum River, 26 Dec 2026; SDMA: 23 on bridge, 8 fell, 7 rescued, 1 missing",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-27T13:52:00+05:00",
+   "instagram": "REEL 2026-12-27T13:52:00+05:00",
+   "tiktok": "VIDEO 2026-12-27T13:52:00+05:00"
+  },
+  "video": "posts/2026-12-27-sharda-rescue-reel.mp4",
+  "cover": "posts/2026-12-27-sharda-rescue-reel-cover.jpg",
+  "source": "owner video; Express Tribune; ARY News",
+  "tiktok_slot": "2026-12-27T13:52:00+05:00",
+  "metricool_ids": {
+   "tiktok": 487899413,
+   "facebook": 487899413,
+   "instagram": 487899413
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T15:00:00+05:00",
+  "slug": "2026-12-27-sharda-pull-manzar-reel",
+  "headline": "Owner reel: Sharda Pull Haadsa, Dil Dehla Dene Wala Manzar",
+  "topic": "Sharda bridge collapse over Neelum River, 26 Dec 2026; SDMA: 23 on bridge, 8 fell, 7 rescued, 1 missing",
   "people": [],
   "reel": true,
   "tiktok": true,
@@ -27813,14 +27837,14 @@
    "instagram": "REEL 2026-12-27T15:00:00+05:00",
    "tiktok": "VIDEO 2026-12-27T15:00:00+05:00"
   },
-  "video": "posts/2026-12-27-sharda-rescue-reel.mp4",
-  "cover": "posts/2026-12-27-sharda-rescue-reel-cover.jpg",
-  "source": "owner video; Express Tribune; ARY News",
+  "video": "posts/2026-12-27-sharda-pull-manzar-reel.mp4",
+  "cover": "posts/2026-12-27-sharda-pull-manzar-reel-cover.jpg",
+  "source": "owner video; SDMA AJK via Daily Aaj",
   "tiktok_slot": "2026-12-27T15:00:00+05:00",
   "metricool_ids": {
-   "tiktok": 487893456,
-   "facebook": 487893456,
-   "instagram": 487893456
+   "tiktok": 487899606,
+   "facebook": 487899606,
+   "instagram": 487899606
   }
  }
 ]
