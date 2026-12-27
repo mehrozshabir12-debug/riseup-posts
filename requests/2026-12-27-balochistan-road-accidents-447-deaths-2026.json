@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-27-balochistan-road-accidents-447-deaths-2026",
+ "type": "news",
+ "headline": "Arab News reports that Balochistan recorded over 25,000 road accidents from January 1 to December 22, 2026, killing 447 people, up from 430 deaths in 2025, according to a MERC 1122 report; Zhob had the most deaths (56) and most accidents happened on the Quetta-Karachi Highway.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/over-25000-road-accidents-killed-447-in-pakistans-balochistan-in-2026-report-3011192",
+   "published_at": "2026-12-27T16:45:42+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/cfe726fc-8bc7-4a5c-a5b7-061b179d8509/eda10682-3699-4d7b-8d53-0d651b9d9917/Realistic_documentary_photo_of_a_long_single_lane_highway_wi.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYTIzYzc3MTFiZWI3MzRkNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODUxNDgzM30.B1Qro3voF_5WuDniAacePyViojVnT75FWRh_DRSbkPc",
+  "head1": "Balochistan Ki Sarkon Par",
+  "head2_hl": "447",
+  "head2": "Jaanein Gayin",
+  "kicker": "25,000 Se Zyada Haadse",
+  "desc": "MERC 1122 report: zyada haadse Quetta-Karachi Highway par",
+  "source": "Arab News",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Balochistan ki sarkon par 2026 mein 447 jaanein chali gayin 📌\nArab News ke mutabiq MERC 1122 ki report ke hisaab se Balochistan mein 1 January se 22 December 2026 tak 25,000 se zyada road accidents hue, jin mein 447 log jaan se gaye. 2025 mein yeh tadaad 430 thi. Sab se zyada amwaat Zhob mein (56) huin, aur zyada tar haadse Quetta-Karachi Highway par hue.\nSafar mein ehtiyat ke liye aap kya mashwara denge? Comment mein likhein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Balochistan #RoadSafety",
+ "tiktok_title": "Balochistan mein 2026 ke dauran road accidents mein 447 jaanein gayin",
+ "publish": {
+  "slot": "2026-12-27T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
