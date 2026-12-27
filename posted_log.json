@@ -28166,5 +28166,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T23:00:00+05:00",
+  "request_id": "2026-12-27-pakistan-muslim-states-sudan-border-concern",
+  "layout": "bold",
+  "headline": "Arab News reports that Pakistan, Saudi Arabia, Türkiye, Egypt, Kuwait and Qatar issued a joint statement on Sunday expressing concern over fighting near the Sudan-Ethiopia border, backing Sudan's sovereignty and unity and urging all parties to avoid steps that could widen the conflict.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-5-other-muslim-states-voice-concern-amid-fighting-near-sudan-ethiopia-border-3011220",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-5-other-muslim-states-voice-concern-amid-fighting-near-sudan-ethiopia-border-3011220",
+    "published_at": "2026-12-27T22:26:19+05:00"
+   }
+  ],
+  "published": "2026-12-27T22:26:19+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 72660569,
+  "image": "posts/2026-12-27-pakistan-muslim-states-sudan-border-concern.jpg",
+  "story": "posts/2026-12-27-pakistan-muslim-states-sudan-border-concern-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
