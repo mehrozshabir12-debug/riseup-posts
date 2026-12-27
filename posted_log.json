@@ -27756,5 +27756,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T12:00:00+05:00",
+  "request_id": "2026-12-27-faisalabad-epa-fines-39-factories-waste-burning",
+  "layout": "bold",
+  "headline": "Punjab's Environment Protection Agency fined 39 sizing units in Faisalabad a total of Rs4.7 million for allegedly burning second-hand clothes, plastic and other waste as fuel, and summoned their owners for hearings (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2647617/epa-fines-39-factories-over-waste-burning",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647617/epa-fines-39-factories-over-waste-burning",
+    "published_at": "2026-12-27T09:36:50+05:00"
+   }
+  ],
+  "published": "2026-12-27T09:36:50+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 828077866,
+  "image": "posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.jpg",
+  "story": "posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-27 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

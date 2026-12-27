@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-faisalabad-epa-fines-39-factories-waste-burning",
+ "revision": 1,
+ "request": "requests/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.json",
+ "type": "news",
+ "headline": "Punjab's Environment Protection Agency fined 39 sizing units in Faisalabad a total of Rs4.7 million for allegedly burning second-hand clothes, plastic and other waste as fuel, and summoned their owners for hearings (Express Tribune).",
+ "warnings": [
+  "TikTok skipped: 2 TikTok posts on RiseUp day 2026-12-27; allowed by 12:00 = 2 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-27T12:00:00+05:00",
+ "target_slot": "2026-12-27T12:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.jpg",
+  "story": "posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 828077866,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Faisalabad mein kachra jalane wali 39 factories par Rs4.7 million jurmana! 🏭\nExpress Tribune ke mutabiq Environment Protection Agency (EPA) ne Faisalabad mein 39 sizing units par purane kapre, plastic aur doosra kachra indhan ke taur par jalane ke ilzam mein kul Rs4.7 million jurmana kiya hai. Un ke maalikon ko sunwai ke liye bhi bulaya gaya hai. Ilaqe ke logon ne dhuen se gale ki infection aur saans ki takleef ki shikayat ki thi.\nKya aap ke ilaqe mein bhi dhuen ka masla hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Faisalabad #CleanAir #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-27T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-faisalabad-epa-fines-39-factories-waste-burning-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-27T11:53:43+05:00"
+}
