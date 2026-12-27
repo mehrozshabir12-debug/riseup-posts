@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-27-chenab-low-flood-marala-khanki",
+ "type": "news",
+ "headline": "Dawn reports that the Chenab river was in low flood at Punjab's Marala and Khanki headworks on Sunday after rain in the catchment areas and water released from India's Salal Dam, with the FFD's 4pm update showing Marala's flow receding and low flood continuing at 144,184 cusecs while all other rivers in Punjab flowed normally.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-khanki-in-low-flood-after-rains-release-of-water-from-india",
+   "published_at": "2026-12-27T16:56:03+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/40bcb57c-0b14-4245-af15-4be788fafa67/653f4b12-b082-4064-97b7-ae154f6e2721/Realistic_documentary_photo_of_a_wide_river_in_Punjab__Pakis.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTJhMTk4Mjc3ZjRmZjVmZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODQ4NzMzNX0.zK6WfOQDqQo3L0ojBTzloL_BuOjyqkwbK9vHkC6nsCo",
+  "head1": "Darya-e-Chenab Mein",
+  "head2_hl": "Low Flood",
+  "head2": "",
+  "kicker": "Marala Aur Khanki Par",
+  "desc": "Marala par 144,184 cusecs, abhi khatre wali baat nahi",
+  "source": "Dawn",
+  "date": "27 DEC 2026"
+ },
+ "caption": "Darya-e-Chenab mein low flood! 🌊\nDawn ke mutabiq Sunday ko Darya-e-Chenab Marala aur Khanki headworks par low flood mein tha. Is ki wajah catchment ilaqon mein barish aur India ke Salal Dam se chhora gaya pani hai. Flood Forecasting Division ke 4 baje ke update ke mutabiq Marala par pani kam hona shuru ho gaya hai aur low flood 144,184 cusecs par jari hai. Punjab Irrigation Department ke ek afsar ke mutabiq abhi khatre wali baat nahi, lekin pani barhta raha to medium ya high flood bhi ho sakta hai. Punjab ke baqi tamam darya normal beh rahe hain.\nKya aap ke ilaqe mein bhi barish hui? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Chenab #Punjab",
+ "tiktok_title": "Darya-e-Chenab Marala aur Khanki par low flood, baqi darya normal",
+ "publish": {
+  "slot": "2026-12-27T19:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
