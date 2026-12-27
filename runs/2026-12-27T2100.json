@@ -1,1 +1,77 @@
-{"slot": "2026-12-27T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-27T20:46:03+05:00"}
+{
+ "slot": "2026-12-27T21:00:00+05:00",
+ "riseup_day": "2026-12-27",
+ "run_started_pkt": "2026-12-27T20:46:03+05:00",
+ "run_finished_pkt": "2026-12-27T20:56:25+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Arab News: Balochistan recorded over 25,000 road accidents from 1 Jan to 22 Dec 2026, killing 447 (430 in 2025), per MERC 1122 report; Zhob most deaths (56), most accidents on Quetta-Karachi Highway.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/over-25000-road-accidents-killed-447-in-pakistans-balochistan-in-2026-report-3011192",
+    "published_at": "2026-12-27T16:45:42+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-27-balochistan-road-accidents-447-deaths-2026",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-27-balochistan-road-accidents-447-deaths-2026.jpg",
+ "freshness_window": "6h",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 488379350,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4266761071923972366",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 488379387,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6738229300375239390",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: windows 25 Dec 20:00 to 28 Dec 09:00 all read; slot 21:00 free; 8th news post of RiseUp day (cap 10).",
+  "previous_slot_check": "20:00 feed 488295508 FB/IG/TikTok PUBLISHED; 20:05 story 488295530 FB/IG PUBLISHED.",
+  "news_search": "No suitable approved-outlet story found within 2h/3h/4h; picked Arab News Balochistan road-accident report (16:45 PKT, 6h window).",
+  "verification": "Single approved outlet (Arab News), timestamp from article meta 2026-12-27T11:45:42Z; all figures checked; injured figure omitted (article gives inconsistent numbers).",
+  "image": "Runway nano-banana-2-lite 4:3, task cfe726fc-8bc7-4a5c-a5b7-061b179d8509, no text/faces of public figures.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Pipeline skipped TikTok (hourly allowance 6 by 21:00). Feed 21:01 + Story 21:06 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PMD forecasts more rain/snow in upper parts (Arab News 12:12)",
+   "reason": "older than 8h freshness and snow topic already covered today"
+  },
+  {
+   "headline": "14 travellers rescued in Leepa Valley (Dawn 13:11)",
+   "reason": "snow topic already covered today (Sharda bridge)"
+  },
+  {
+   "headline": "Pakistan condemns Houthi missile attack on Riyadh (Geo 03:18)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "K-III pipeline nears operation (Business Recorder 02:08)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "Al Jazeera Islamabad bureau closed",
+   "reason": "from 25 Dec, old"
+  }
+ ],
+ "errors": []
+}
