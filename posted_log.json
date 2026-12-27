@@ -27798,5 +27798,31 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T15:00:00+05:00",
+  "request_id": "2026-12-27-sharda-pull-toot-gaya",
+  "slug": "2026-12-27-sharda-pull-toot-gaya",
+  "layout": "bold",
+  "headline": "Owner request: iron bridge over the Neelum River at Sharda collapsed on 26 Dec 2026 while people cleared snow; more than 20 fell, 20 rescued (Express Tribune)",
+  "topic": "Sharda bridge collapse, Neelum Valley",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
+    "published_at": "2026-12-27T00:41:00+05:00"
+   }
+  ],
+  "published": "2026-12-27T00:41:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "image": "posts/2026-12-27-sharda-pull-toot-gaya.jpg",
+  "story": "posts/2026-12-27-sharda-pull-toot-gaya-story.jpg",
+  "tiktok": true,
+  "tiktok_slot": "2026-12-27T15:00:00+05:00",
+  "scheduled": "2026-12-27 15:00 PKT"
  }
 ]
