@@ -1,1 +1,69 @@
-{"slot": "2026-12-28T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T17:46:26+05:00"}
+{
+ "slot": "2026-12-28T18:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T17:46:26+05:00",
+ "run_finished_pkt": "2026-12-28T17:57:05+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Arab News: Interior Minister Naqvi announced in Lahore a pre-departure immigration system from January 1 for first-time Pakistani travellers (checks at airports or FIA directorates) to avoid offloading; FIA says 66,000+ were offloaded in 2025 vs 35,000 in 2024.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-to-introduce-pre-departure-immigration-checks-for-first-time-travelers-from-jan-1-3011277",
+    "published_at": "2026-12-28T17:32:11+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-pre-departure-immigration-first-time-travellers",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-pre-departure-immigration-first-time-travellers.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "fd8c8101-0a3b-48c6-a546-fc822dd0ef8d"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 489935094,
+   "publicationDate": "2026-12-28T18:02:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8309677093480975893",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 489935322,
+   "publicationDate": "2026-12-28T18:07:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5501392726236444955",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "complete: 10 windows 2026-12-26T17:00..2026-12-29T06:00 PKT all succeeded; no non-Story post at 18:00 (owner posts at 18:10 TikTok, 18:15 IG reel left untouched); news posts this RiseUp day before this run = 4 (10,12,14,16); TikTok = 7",
+  "previous_slot_check": "16:02 feed 489734590 FB+IG PUBLISHED; 16:07 story 489734626 FB+IG PUBLISHED",
+  "news_search": "Arab News pre-departure immigration story published 17:32 PKT, within 2h window; no duplicate in last 48h",
+  "verification": "single approved outlet (Arab News), timestamp from article metadata 2026-12-28T12:32:11Z; all names/numbers/dates checked",
+  "image": "1 Runway image, no text/logos/public figures",
+  "publish": "pipeline awaiting_publish; card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou(.jpg/-story.jpg): same approved layout; TikTok skipped by pipeline (7 on day, allowed by 18:00 = 5); feed + story scheduled exactly as payloads"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "5 killed as coach plunges into ravine in Chitral (Dawn)",
+   "reason": "not chosen; travel-rule story more useful to ordinary people"
+  },
+  {
+   "headline": "Three cops killed in attacks (Arab News)",
+   "reason": "violence"
+  }
+ ],
+ "errors": []
+}
