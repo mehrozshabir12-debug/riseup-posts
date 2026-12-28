@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-pakistan-refinery-restarts-after-fire",
+ "type": "news",
+ "headline": "Business Recorder reports that Pakistan Refinery Limited told the Pakistan Stock Exchange it restarted refinery operations on December 27, nine days after a December 18 fire in the furnace area of its crude distillation unit forced a shutdown.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown",
+   "published_at": "2026-12-28T10:27:13+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/1d449eaa-2cc8-4292-9bd6-8312e619c893/c834f8be-639a-4dc4-b6bf-7dbe36fbb2b2/Realistic_documentary_photo_of_a_large_oil_refinery_in_dayli.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTA2YTQ3ZDIxMDNlNWRjOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODU0NjI1OH0.dFbQ5hbFmNsA4BxmOS7yGhCI49EH1Pg58s7od_TZ9yg",
+  "head1": "Pakistan Refinery",
+  "head2_hl": "Restarts",
+  "head2": "Operations",
+  "kicker": "Nine Days After Fire",
+  "desc": "Operations resume after December 18 fire in furnace area",
+  "source": "Business Recorder",
+  "date": "28 DEC 2026"
+ },
+ "caption": "Pakistan Refinery is back in operation after the fire 🏭\nAccording to Business Recorder, Pakistan Refinery Limited (PRL) told the Pakistan Stock Exchange that it restarted refinery operations on December 27, nine days after a fire on December 18 in the furnace area of its crude distillation unit. The refinery has a capacity of 50,000 barrels per day and is working on a project to double it to 100,000 barrels per day.\nWhat do you think, does Pakistan need more refineries? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Karachi #Energy",
+ "tiktok_title": "Pakistan Refinery restarts operations nine days after fire",
+ "publish": {
+  "slot": "2026-12-28T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
