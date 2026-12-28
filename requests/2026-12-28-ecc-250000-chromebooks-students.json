@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-ecc-250000-chromebooks-students",
+ "type": "news",
+ "headline": "Arab News reports that Pakistan's Economic Coordination Committee on Monday approved Rs1.5 billion to distribute 250,000 of the 500,000 Chromebooks donated by the TT Care Foundation to high-achieving students at public schools, educational foundations and madrasas, with internet charges included, alongside Rs129 billion for the power sector's circular debt.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-approves-467-million-to-clear-power-sectors-circular-debt-3011303",
+   "published_at": "2026-12-28T21:19:15+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a21985c1-daf8-4567-a56c-2050435a8280/ab6a12bc-084c-492b-a9ac-0d23bcf13c1e/Realistic_documentary_photo_of_a_bright_Pakistani_public_sch.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOWM2ZTI3ZWI0N2Q2OGU4NiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODU2NzI3NX0.AR7ZLr2z3eF3qrxLTHSrW8RVzrsvAsi6_FoQT3nhwt8",
+  "head1": "250,000 Students Ko",
+  "head2_hl": "Chromebooks",
+  "head2": "",
+  "kicker": "ECC Ne Rs1.5 Billion Manzoor Kiye",
+  "desc": "Public schools aur madaris ke behtareen students ko milenge",
+  "source": "Arab News",
+  "date": "28 DEC 2026"
+ },
+ "caption": "250,000 students ko milenge Chromebooks! 💻\nArab News ke mutabiq Monday ko Economic Coordination Committee (ECC) ne TT Care Foundation ki taraf se atiya ki gayi 500,000 Chromebooks mein se 250,000 students tak pohanchane ke liye Rs1.5 billion manzoor kar diye. Yeh laptops public schools, educational foundations aur madaris ke behtareen students ko milenge, aur internet charges bhi shamil honge. ECC ne power sector ke circular debt ke liye Rs129 billion bhi manzoor kiye.\nAap ke khayal mein is se students ko kitna faida hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Education #Students",
+ "tiktok_title": "250,000 students ko milenge Chromebooks, ECC ne Rs1.5 billion manzoor kiye",
+ "publish": {
+  "slot": "2026-12-28T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
