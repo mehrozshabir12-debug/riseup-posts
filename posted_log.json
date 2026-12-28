@@ -28559,5 +28559,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T20:00:00+05:00",
+  "request_id": "2026-12-28-psx-kse100-closes-487-points-lower",
+  "layout": "bold",
+  "headline": "Business Recorder reports that the PSX benchmark KSE-100 index closed 487.37 points (0.29%) lower at 166,739.28 on Monday after opening higher and selling off in the second half of the session.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455607/psx-equities-settles-nearly-500-points-lower",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455607/psx-equities-settles-nearly-500-points-lower",
+    "published_at": "2026-12-28T16:07:47+05:00"
+   }
+  ],
+  "published": "2026-12-28T16:07:47+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 283755632,
+  "image": "posts/2026-12-28-psx-kse100-closes-487-points-lower.jpg",
+  "story": "posts/2026-12-28-psx-kse100-closes-487-points-lower-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 20:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
