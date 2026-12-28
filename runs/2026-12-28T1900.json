@@ -1,1 +1,81 @@
-{"slot": "2026-12-28T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T18:45:58+05:00"}
+{
+ "slot": "2026-12-28T19:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T18:45:58+05:00",
+ "run_finished_pkt": "2026-12-28T18:57:49+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Business Recorder (citing Rescue 1122): at least 6 killed, 11 injured as a passenger van from Booni (Upper Chitral) to Lower Chitral plunged into a ravine near Burns, Lower Chitral, on Monday.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455656/six-killed-11-injured-as-passenger-van-plunges-into-ravine-in-lower-chitral",
+    "published_at": "2026-12-28T17:37:17+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-lower-chitral-van-ravine-six-killed",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-lower-chitral-van-ravine-six-killed.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "6dab4856-410d-432e-b0d3-b6a6a9ebe3ab"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 490043521,
+   "publicationDate": "2026-12-28T19:02:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6984174547185977362",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 490043563,
+   "publicationDate": "2026-12-28T19:07:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1783451058464994401",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "complete: slot window 18:00-20:00 + 10 six-hour windows 2026-12-26T18:00..2026-12-29T12:00 PKT all succeeded; no non-Story post at 19:00 (owner's draft Dulhan FB post at 19:10 and IG reel 19:40, Mahnoor IG reel 18:50 left untouched); news posts this RiseUp day before this run = 5 (10,12,14,16,18); TikTok = 7",
+  "previous_slot_check": "18:02 feed 489935094 FB+IG PUBLISHED; 18:07 story 489935322 FB+IG PUBLISHED",
+  "news_search": "Business Recorder Lower Chitral van story published 17:37 PKT, within 2h window; not posted before (18:00 run had only considered Dawn's earlier version, not posted); no duplicate in last 48h on Metricool/posted_log",
+  "verification": "single approved outlet (Business Recorder), timestamp from article meta 2026-12-28T17:37:17+05:00; names/numbers/places checked (6 killed, 11 injured, 17 aboard, Burns, Booni, DHQ Lower Chitral)",
+  "image": "1 Runway image (nano-banana-2-lite): rescue workers and ambulance on snowy mountain road, no text/logos/public figures/wreckage",
+  "publish": "pipeline awaiting_publish; card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou(.jpg/-story.jpg): same approved layout; TikTok skipped by pipeline (7 on day, allowed by 19:00 = 5); feed + story scheduled exactly as payloads"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz assures AJK of support amid snowfall (Dawn 12:34)",
+   "reason": "AJK snowfall/Neelum bridge already covered in last 48h; older than 6h"
+  },
+  {
+   "headline": "Iran received US message after Pakistan mediation (Arab News 14:44)",
+   "reason": "article body has no Pakistan role; foreign politics"
+  },
+  {
+   "headline": "Rupee gains Re0.01 to 276.10 (Business Recorder 16:27)",
+   "reason": "negligible move"
+  },
+  {
+   "headline": "Hangu IBO / Kohat checkpost attack",
+   "reason": "violence"
+  },
+  {
+   "headline": "MQM-P / Zardari Sindh division remarks",
+   "reason": "one-sided political row"
+  }
+ ],
+ "errors": []
+}
