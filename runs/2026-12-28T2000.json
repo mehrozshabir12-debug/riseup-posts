@@ -1,1 +1,85 @@
-{"slot": "2026-12-28T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T19:46:32+05:00"}
+{
+ "slot": "2026-12-28T20:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T19:46:30+05:00",
+ "run_finished_pkt": "2026-12-28T19:59:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Business Recorder: PSX benchmark KSE-100 closed 487.37 points (0.29%) lower at 166,739.28 on Monday after opening higher and selling off in the second half.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455607/psx-equities-settles-nearly-500-points-lower",
+    "published_at": "2026-12-28T16:07:47+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-psx-kse100-closes-487-points-lower",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-psx-kse100-closes-487-points-lower.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "e203aeef-20f9-41de-98f2-2903c6850dcf"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 490151625,
+   "publicationDate": "2026-12-28T20:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7188491114129109703",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 490151668,
+   "publicationDate": "2026-12-28T20:10:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7061662048312837021",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "complete: brand settings OK (FB, IG, TikTok connected, Asia/Karachi); slot window 19:00-21:00 + 11 six-hour windows 2026-12-26T18:00..2026-12-29T12:00 PKT all succeeded; no non-Story post at 20:00 (owner's draft Dulhan posts at 18:40/19:10/19:40 left untouched); news posts this RiseUp day before this run = 6 (10,12,14,16,18,19); TikTok = 7",
+  "previous_slot_check": "19:02 feed 490043521 FB+IG PUBLISHED; 19:07 story 490043563 FB+IG PUBLISHED",
+  "news_search": "No qualifying story within 2h/3h windows found (outlet listing pages served stale cached copies; fresh items were political rows over new provinces, militancy/security operations, or duplicates). Business Recorder PSX closing report (updated 16:07 PKT with closing figures) within 4h; no PSX post in last 48h.",
+  "verification": "single approved outlet (Business Recorder), meta modified_time 2026-12-28T16:07:47+05:00 (published 10:04:50, updated with close); figures checked: close 166,739.28, -487.37 pts, -0.29%, opened higher then sold off in second half, year-end caution and rollover adjustments",
+  "image": "1 Runway image (nano-banana-2-lite): anonymous traders in a brokerage room with abstract red charts; no readable text/logos/public figures",
+  "publish": "pipeline awaiting_publish; card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; TikTok skipped by pipeline (7 on day, allowed by 20:00 = 6); feed + story scheduled with payload content; time moved from 20:03/20:08 to 20:05/20:10 to keep the 5-minute minimum from NOW"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "MQM-P / PPP / Tarar rows over new provinces and Sindh division (Geo, Tribune, Dawn)",
+   "reason": "one-sided political attacks"
+  },
+  {
+   "headline": "Police killed in Kohat checkpost attack; terrorists killed in Hangu IBO",
+   "reason": "violence/military operations"
+  },
+  {
+   "headline": "Peshawar youth customise vintage cars (Arab News 15:29)",
+   "reason": "older than PSX close (6h window), soft feature"
+  },
+  {
+   "headline": "Pakistan to compete in 11 Asian Indoor Games disciplines (Tribune 14:41)",
+   "reason": "older (6h window)"
+  },
+  {
+   "headline": "TRG Pakistan wins arbitration vs former CEO (Business Recorder 16:05)",
+   "reason": "background involves sexual-assault allegations; corporate legal story"
+  },
+  {
+   "headline": "NCCIA summons Shehzad Ghias over remarks",
+   "reason": "controversy"
+  }
+ ],
+ "errors": []
+}
