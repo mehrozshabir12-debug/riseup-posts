@@ -28517,5 +28517,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T19:00:00+05:00",
+  "request_id": "2026-12-28-lower-chitral-van-ravine-six-killed",
+  "layout": "bold",
+  "headline": "Business Recorder reports, citing Rescue 1122, that at least six people were killed and 11 injured when a passenger van travelling from Booni in Upper Chitral to Lower Chitral plunged into a deep ravine near Burns in Lower Chitral on Monday.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455656/six-killed-11-injured-as-passenger-van-plunges-into-ravine-in-lower-chitral",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455656/six-killed-11-injured-as-passenger-van-plunges-into-ravine-in-lower-chitral",
+    "published_at": "2026-12-28T17:37:17+05:00"
+   }
+  ],
+  "published": "2026-12-28T17:37:17+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 187006755,
+  "image": "posts/2026-12-28-lower-chitral-van-ravine-six-killed.jpg",
+  "story": "posts/2026-12-28-lower-chitral-van-ravine-six-killed-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 19:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
