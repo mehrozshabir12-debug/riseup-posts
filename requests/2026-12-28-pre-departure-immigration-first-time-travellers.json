@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-pre-departure-immigration-first-time-travellers",
+ "type": "news",
+ "headline": "Arab News reports that Interior Minister Naqvi announced in Lahore on Monday a pre-departure immigration system from January 1 for Pakistanis travelling abroad for the first time, so they can complete immigration checks at airports or FIA directorates before departure and avoid being offloaded.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-to-introduce-pre-departure-immigration-checks-for-first-time-travelers-from-jan-1-3011277",
+   "published_at": "2026-12-28T17:32:11+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fd8c8101-0a3b-48c6-a546-fc822dd0ef8d/2ba7b32d-633b-4189-9956-74de77c2a0f1/Realistic_documentary_photo_inside_a_busy_Pakistani_internat.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYjc1NGJmMTQzZDNjZDI0MiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODYxOTY2OH0.eixFnkTIxnYE3RS-76Znqfh985pxmRhYUG3AAoaqDP4",
+  "head1": "Naya Immigration Nizam",
+  "head2_hl": "1 January",
+  "head2": "Se",
+  "kicker": "Pehli Dafa Bahar Jane Walay",
+  "desc": "Immigration check rawangi se pehle, airport ya FIA directorate mein",
+  "source": "Arab News",
+  "date": "28 DEC 2026"
+ },
+ "caption": "Pehli dafa bahar ja rahe hain? 1 January se naya immigration nizam! ✈️\nArab News ke mutabiq Interior Minister Naqvi ne Monday ko Lahore mein elaan kiya ke pehli dafa bahar jane walay Pakistani rawangi se pehle hi immigration check karwa sakenge. Yeh check airports ya FIA directorates mein hoga, taake musafiron ko airport par offload na kiya jaye. FIA ke mutabiq 2025 mein 66,000 se zyada musafir offload kiye gaye, jab ke 2024 mein yeh tadaad 35,000 thi.\nKya aap ya aap ka koi jaanne wala kabhi offload hua hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #FIA #Travel",
+ "tiktok_title": "1 January se pehli dafa bahar jane walon ke liye naya immigration nizam",
+ "publish": {
+  "slot": "2026-12-28T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
