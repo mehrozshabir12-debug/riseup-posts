@@ -1,1 +1,30 @@
-{"slot": "2026-12-28T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T13:46:04+05:00"}
+{
+ "slot": "2026-12-28T14:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T13:45:53+05:00",
+ "run_finished_pkt": "2026-12-28T13:56:36+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {"headline": "Business Recorder: gold price in Pakistan fell Rs3,600 per tola on Monday to Rs382,536 (APGJSA); 10 grams fell Rs3,087 to Rs327,962.",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40455624/gold-price-drops-by-rs2700-per-tola-in-pakistan", "published_at": "2026-12-28T12:43:00+05:00"}]},
+ "request_id": "2026-12-28-gold-price-falls-rs3600-tola",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-gold-price-falls-rs3600-tola.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok"}],
+ "metricool": {
+  "feed": {"id": 489558028, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4295390669464187364", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 489558049, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7867460639410142019", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 13:00-15:00 28 Dec and 26 Dec 12:00 to 29 Dec 02:00 all read; slot 14:00 free; 3rd news post of RiseUp day 28 Dec (cap 10), TikTok 3/8.",
+  "previous_slot_check": "12:01 feed 489422928 FB/IG/TikTok PUBLISHED; 12:06 story 489422949 FB/IG PUBLISHED. 10:01/10:06 also PUBLISHED.",
+  "news_search": "Brecorder gold article updated 12:43 PKT (2h window). Last gold post was 26 Dec (Saturday rate) - new day's rate change = new development. Other candidates: political rhetoric (Karachi province row), cold-spell Tribune piece (11:53 PKT) kept as alternative.",
+  "verification": "Single approved outlet Business Recorder, updated 2026-12-28 12:43 PKT; Rs3,600 drop to Rs382,536/tola, 10g -Rs3,087 to Rs327,962, international -$36 to $3,600/oz, silver -Rs100 to Rs4,652, APGJSA all checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 4a578023-3b37-439f-8df5-970bc14ac041, jewellery shop counter with anonymous jeweller and customer, no text/logos.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Results ready 13:55 PKT (after T-5), so per section 0 feed scheduled 14:02 and story 14:07; payloads otherwise exactly as returned."},
+ "skipped_candidates": [
+  {"headline": "Ministers/PPP/MQM-P rhetoric on new provinces", "reason": "political statements"},
+  {"headline": "Karachi shivers at 5.4C (Tribune)", "reason": "valid, but gold price story more relevant and fresher"}],
+ "errors": []
+}
