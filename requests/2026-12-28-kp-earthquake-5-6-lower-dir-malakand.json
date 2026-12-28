@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-kp-earthquake-5-6-lower-dir-malakand",
+ "type": "news",
+ "headline": "A 5.6-magnitude earthquake, centred in Afghanistan's Hindu Kush region at a depth of 225 km, jolted Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat early Monday; no casualties or damage were reported (Geo News, citing PMD's National Seismic Monitoring Centre).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
+   "published_at": "2026-12-28T04:01:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/6f7105fc-d6eb-476b-a39c-6d16263e1ca6/28f9a7b6-2ad2-404f-8d35-e55a4953ae3f/Realistic_photo_of_a_quiet_hillside_town_in_northern_Pakista.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMWUzNDI2NDRlMWI1ODU4MCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODU4Njk0OH0.NQkuCu95s-dLw0GwpYl_73egvfs5UQl_PwqGuhXDHSE",
+  "head1": "KP Mein Zalzala",
+  "head2_hl": "5.6",
+  "head2": "Shiddat",
+  "kicker": "Koi Nuqsan Report Nahi Hua",
+  "desc": "Lower Dir, Malakand, Swat aur Peshawar mein jhatke mehsoos hue",
+  "source": "Geo News",
+  "date": "28 DEC 2026"
+ },
+ "caption": "KP mein 5.6 shiddat ka zalzala, log gharon se bahar nikal aaye! 🌍\nGeo News ke mutabiq Monday subah Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral aur Swat mein zalzale ke jhatke mehsoos kiye gaye. PMD ke National Seismic Monitoring Centre ke mutabiq zalzale ka markaz Afghanistan ka Hindu Kush ilaqa tha aur us ki gehrai 225 km thi. Ab tak kisi jaani ya maali nuqsan ki koi report nahi hai.\nKya aap ne bhi jhatke mehsoos kiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Earthquake #KhyberPakhtunkhwa #PakistanNews #Pakistan",
+ "tiktok_title": "KP mein 5.6 shiddat ka zalzala, koi nuqsan report nahi hua",
+ "publish": {
+  "slot": "2026-12-28T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
