@@ -1,1 +1,73 @@
-{"slot": "2026-12-28T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T22:52:47+05:00"}
+{
+ "slot": "2026-12-28T23:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T22:52:47+05:00",
+ "run_finished_pkt": "2026-12-28T23:00:39+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Business Recorder: OGRA announced in a press release on Monday that petrol and high-speed diesel prices stay unchanged at Rs305 and Rs314 per litre for Tuesday, December 29, 2026.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455674/petrol-diesel-prices-remain-unchanged",
+    "published_at": "2026-12-28T22:08:59+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-petrol-diesel-prices-unchanged-dec29",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-petrol-diesel-prices-unchanged-dec29.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "7e87c280-d724-471f-9a1c-f76b97b7155f"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 490510479,
+   "publicationDate": "2026-12-28T23:05:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5038125200912501901",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 490510517,
+   "publicationDate": "2026-12-28T23:10:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5388666079078694313",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: slot window 22:00-00:00 + 6h windows 26 Dec 22:00 .. 29 Dec 11:00 all succeeded; no non-Story post at 23:00; 10th news post of RiseUp day (cap 10)",
+  "previous_slot_check": "22:00 feed 490381256 FB+IG PUBLISHED; story 490381297 FB+IG PUBLISHED",
+  "news_search": "web search on approved outlets; fuel price decision published 22:08 PKT (2h window); no petrol/diesel post in last 48h",
+  "verification": "Business Recorder article read: OGRA press release, petrol Rs305/l, HSD Rs314/l unchanged for 29 Dec; previous review Thursday raised petrol Rs2",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/logos/public figures",
+  "publish": "GitHub render awaiting_publish; card compared with posts/2026-12-28-ecc-250000-chromebooks-students.jpg: same approved layout; feed + story scheduled exactly as payloads (TikTok skipped by pipeline: 7 TikTok for RiseUp day)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Dawn: 3 killed, over 290 rescued amid AJK snowfall",
+   "reason": "published 04:42 PKT, older than 8h; Neelum bridge already posted 27 Dec"
+  },
+  {
+   "headline": "Dawn: Govt eyes vaccine self-reliance",
+   "reason": "published 04:41 PKT, older than 8h"
+  },
+  {
+   "headline": "Tribune: Kohat checkpost attack",
+   "reason": "published 13:55 PKT, older than 8h window preference / violence"
+  }
+ ],
+ "errors": []
+}
