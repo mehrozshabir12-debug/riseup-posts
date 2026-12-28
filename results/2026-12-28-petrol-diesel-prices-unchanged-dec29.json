@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-28-petrol-diesel-prices-unchanged-dec29",
+ "revision": 1,
+ "request": "requests/2026-12-28-petrol-diesel-prices-unchanged-dec29.json",
+ "type": "news",
+ "headline": "Business Recorder reports that OGRA announced in a press release on Monday that petrol and high-speed diesel prices remain unchanged at Rs305 and Rs314 per litre for Tuesday, December 29, 2026.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-28; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-28T23:05:00+05:00",
+ "target_slot": "2026-12-28T23:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-petrol-diesel-prices-unchanged-dec29.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-petrol-diesel-prices-unchanged-dec29-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-28-petrol-diesel-prices-unchanged-dec29.jpg",
+  "story": "posts/2026-12-28-petrol-diesel-prices-unchanged-dec29-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 287078301,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Petrol aur diesel ki qeemat mein koi tabdeeli nahi! ⛽\nBusiness Recorder ke mutabiq OGRA ne Monday ko press release mein bataya ke Tuesday, 29 December ko petrol Rs305 aur high-speed diesel Rs314 fi litre par hi milega. Pichli dafa Thursday ko petrol Rs2 mehnga hua tha, jab ke diesel ki qeemat wohi rahi thi.\nAap ke khayal mein petrol ki qeemat kam honi chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #FuelPrice",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-petrol-diesel-prices-unchanged-dec29.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T23:10:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-petrol-diesel-prices-unchanged-dec29-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-28T22:59:33+05:00"
+}

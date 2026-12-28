@@ -28685,5 +28685,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T23:00:00+05:00",
+  "request_id": "2026-12-28-petrol-diesel-prices-unchanged-dec29",
+  "layout": "bold",
+  "headline": "Business Recorder reports that OGRA announced in a press release on Monday that petrol and high-speed diesel prices remain unchanged at Rs305 and Rs314 per litre for Tuesday, December 29, 2026.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455674/petrol-diesel-prices-remain-unchanged",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455674/petrol-diesel-prices-remain-unchanged",
+    "published_at": "2026-12-28T22:08:59+05:00"
+   }
+  ],
+  "published": "2026-12-28T22:08:59+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 287078301,
+  "image": "posts/2026-12-28-petrol-diesel-prices-unchanged-dec29.jpg",
+  "story": "posts/2026-12-28-petrol-diesel-prices-unchanged-dec29-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 23:05 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
