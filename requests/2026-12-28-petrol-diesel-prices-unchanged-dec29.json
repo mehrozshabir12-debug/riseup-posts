@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-28-petrol-diesel-prices-unchanged-dec29",
+ "type": "news",
+ "headline": "Business Recorder reports that OGRA announced in a press release on Monday that petrol and high-speed diesel prices remain unchanged at Rs305 and Rs314 per litre for Tuesday, December 29, 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455674/petrol-diesel-prices-remain-unchanged",
+   "published_at": "2026-12-28T22:08:59+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/7e87c280-d724-471f-9a1c-f76b97b7155f/b550e7c8-0e92-4b98-aa43-429c8cd02a2f/Realistic_photo_of_a_fuel_station_forecourt_in_a_Pakistani_c.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMDkzNjQwNTVhMTNlMDY1MSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODU2OTU1N30.fHZNTR4pGW8-dF-C2THJ9q-Ee3F_Y6A22CVTB25zv4Q",
+  "head1": "Petrol Aur Diesel",
+  "head2_hl": "Qeemat",
+  "head2": "Barqarar",
+  "kicker": "OGRA Ka Naya Elaan",
+  "desc": "Petrol Rs305 aur diesel Rs314 fi litre par barqarar",
+  "source": "Business Recorder",
+  "date": "28 DEC 2026"
+ },
+ "caption": "Petrol aur diesel ki qeemat mein koi tabdeeli nahi! ⛽\nBusiness Recorder ke mutabiq OGRA ne Monday ko press release mein bataya ke Tuesday, 29 December ko petrol Rs305 aur high-speed diesel Rs314 fi litre par hi milega. Pichli dafa Thursday ko petrol Rs2 mehnga hua tha, jab ke diesel ki qeemat wohi rahi thi.\nAap ke khayal mein petrol ki qeemat kam honi chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #FuelPrice",
+ "tiktok_title": "Petrol Rs305 aur diesel Rs314 fi litre, qeemat mein koi tabdeeli nahi",
+ "publish": {
+  "slot": "2026-12-28T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
