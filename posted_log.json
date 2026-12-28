@@ -28251,5 +28251,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T12:00:00+05:00",
+  "request_id": "2026-12-28-pakistan-refinery-restarts-after-fire",
+  "layout": "bold",
+  "headline": "Business Recorder reports that Pakistan Refinery Limited told the Pakistan Stock Exchange it restarted refinery operations on December 27, nine days after a December 18 fire in the furnace area of its crude distillation unit forced a shutdown.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown",
+    "published_at": "2026-12-28T10:27:13+05:00"
+   }
+  ],
+  "published": "2026-12-28T10:27:13+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 571461224,
+  "image": "posts/2026-12-28-pakistan-refinery-restarts-after-fire.jpg",
+  "story": "posts/2026-12-28-pakistan-refinery-restarts-after-fire-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
