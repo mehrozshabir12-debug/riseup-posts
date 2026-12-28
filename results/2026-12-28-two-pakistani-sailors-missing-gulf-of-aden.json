@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-28-two-pakistani-sailors-missing-gulf-of-aden",
+ "revision": 1,
+ "request": "requests/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.json",
+ "type": "news",
+ "headline": "Arab News reports that Ansar Burney Trust International on Dec 28 took up the case of two Pakistani seafarers still missing after the oil tanker Lilac was struck by an unidentified projectile in the Gulf of Aden on Dec 16; 19 of 23 crew were rescued and eight Pakistani survivors returned home on Dec 23.",
+ "warnings": [
+  "TikTok skipped: 7 TikTok posts on RiseUp day 2026-12-28; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-28T21:02:00+05:00",
+ "target_slot": "2026-12-28T21:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.jpg",
+  "story": "posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 38195877,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T21:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "2 Pakistani sailors ab tak lapata, ghar walay jawab ke muntazir! 🚢\nArab News ke mutabiq 16 December ko Gulf of Aden mein oil tanker Lilac par ek na-maloom projectile laga. Jahaz ke 23 crew members mein se 19 ko bacha liya gaya, aur 8 Pakistani 23 December ko ghar wapas aa gaye. Lekin 2 Pakistani ab bhi lapata hain. Monday ko Ansar Burney Trust International ne families ki ijazat se un ka case utha liya.\nLapata sailors ki salamati ke liye dua mein \"Ameen\" likhein 🤲\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #OverseasPakistanis #BreakingNews",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T21:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-28T20:56:14+05:00"
+}

@@ -28601,5 +28601,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T21:00:00+05:00",
+  "request_id": "2026-12-28-two-pakistani-sailors-missing-gulf-of-aden",
+  "layout": "bold",
+  "headline": "Arab News reports that Ansar Burney Trust International on Dec 28 took up the case of two Pakistani seafarers still missing after the oil tanker Lilac was struck by an unidentified projectile in the Gulf of Aden on Dec 16; 19 of 23 crew were rescued and eight Pakistani survivors returned home on Dec 23.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-rights-group-takes-up-case-of-2-missing-seafarers-after-attack-on-vessel-off-djibouti-3011300",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-rights-group-takes-up-case-of-2-missing-seafarers-after-attack-on-vessel-off-djibouti-3011300",
+    "published_at": "2026-12-28T20:36:08+05:00"
+   }
+  ],
+  "published": "2026-12-28T20:36:08+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 38195877,
+  "image": "posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.jpg",
+  "story": "posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 21:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
