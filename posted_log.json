@@ -28208,5 +28208,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T10:00:00+05:00",
+  "request_id": "2026-12-28-kp-earthquake-5-6-lower-dir-malakand",
+  "layout": "bold",
+  "headline": "A 5.6-magnitude earthquake, centred in Afghanistan's Hindu Kush region at a depth of 225 km, jolted Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat early Monday; no casualties or damage were reported (Geo News, citing PMD's National Seismic Monitoring Centre).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
+    "published_at": "2026-12-28T04:01:57+05:00"
+   }
+  ],
+  "published": "2026-12-28T04:01:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 786285923,
+  "image": "posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.jpg",
+  "story": "posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 10:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

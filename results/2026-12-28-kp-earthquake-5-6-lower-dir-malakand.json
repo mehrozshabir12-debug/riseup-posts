@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-28-kp-earthquake-5-6-lower-dir-malakand",
+ "revision": 1,
+ "request": "requests/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.json",
+ "type": "news",
+ "headline": "A 5.6-magnitude earthquake, centred in Afghanistan's Hindu Kush region at a depth of 225 km, jolted Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat early Monday; no casualties or damage were reported (Geo News, citing PMD's National Seismic Monitoring Centre).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-28T10:00:00+05:00",
+ "target_slot": "2026-12-28T10:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.jpg",
+  "story": "posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 786285923,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T10:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "KP mein 5.6 shiddat ka zalzala, log gharon se bahar nikal aaye! 🌍\nGeo News ke mutabiq Monday subah Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral aur Swat mein zalzale ke jhatke mehsoos kiye gaye. PMD ke National Seismic Monitoring Centre ke mutabiq zalzale ka markaz Afghanistan ka Hindu Kush ilaqa tha aur us ki gehrai 225 km thi. Ab tak kisi jaani ya maali nuqsan ki koi report nahi hai.\nKya aap ne bhi jhatke mehsoos kiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Earthquake #KhyberPakhtunkhwa #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "KP mein 5.6 shiddat ka zalzala, koi nuqsan report nahi hua",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T10:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-28T09:54:58+05:00"
+}
