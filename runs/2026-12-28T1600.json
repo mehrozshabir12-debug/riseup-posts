@@ -1,1 +1,70 @@
-{"slot": "2026-12-28T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T15:46:33+05:00"}
+{
+ "slot": "2026-12-28T16:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T15:46:33+05:00",
+ "run_finished_pkt": "2026-12-28T15:56:32+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Arab News: Saudi Ambassador Dr. Rajeh Al-Baqami and SIFC leadership discussed jobs for skilled Pakistani workers under Vision 2030 and the Pakistan-GCC free trade deal; Pakistan plans to send 1 million workers to Saudi Arabia by 2030.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-discuss-gulf-trade-deal-jobs-for-skilled-workers-3011270",
+    "published_at": "2026-12-28T14:42:17+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-saudi-jobs-skilled-pakistani-workers",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-saudi-jobs-skilled-pakistani-workers.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 489734590,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1470486556627389208",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 489734626,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6384871826970659397",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 15:00-17:00 28 Dec and 26 Dec 12:00 to 29 Dec 06:00 (6h windows) all read; no non-Story post at 16:00 (owner's Mahnoor reel at 16:20 FB untouched); 4th news post of RiseUp day 28 Dec (cap 10).",
+  "previous_slot_check": "14:02 feed 489558028 FB/IG/TikTok PUBLISHED; 14:07 story 489558049 FB/IG PUBLISHED.",
+  "news_search": "Arab News Saudi/SIFC jobs + GCC FTA article, 14:42 PKT (2h window), not covered in last 48h. Other candidates listed below.",
+  "verification": "Single approved outlet Arab News, published 2026-12-28T09:42:17Z = 14:42 PKT; names (Dr. Rajeh Al-Baqami, SIFC), 1 million workers by 2030, $942.9 million November remittances, GCC FTA status checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 8e0055b2-0d6b-4365-9eaf-4ea8ef9dd6de, anonymous construction workers at Gulf city site, no text/logos.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Pipeline skipped TikTok (warning: 7 TikTok posts today, allowed by 16:00 = 4). Results ready 15:55 PKT (after T-5), so feed scheduled 16:02 and story 16:07; payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Heavy snowfall in AJK/GB/KP: 3 killed, 290 tourists rescued (Brecorder 13:56)",
+   "reason": "older (3h window) than chosen story; Sharda bridge part already posted 27 Dec"
+  },
+  {
+   "headline": "MQM-P / Zardari / Bilawal province remarks",
+   "reason": "political statements"
+  },
+  {
+   "headline": "Kohat checkpost attack",
+   "reason": "violence, casualty figures unclear"
+  }
+ ],
+ "errors": []
+}
