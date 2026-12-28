@@ -1,1 +1,77 @@
-{"slot": "2026-12-28T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T21:45:50+05:00"}
+{
+ "slot": "2026-12-28T22:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T21:45:50+05:00",
+ "run_finished_pkt": "2026-12-28T21:55:50+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Arab News: ECC on Monday approved Rs1.5 billion to distribute 250,000 of 500,000 Chromebooks donated by TT Care Foundation to high-achieving students at public schools, educational foundations and madrasas (internet charges included); ECC also approved Rs129 billion for power-sector circular debt.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-approves-467-million-to-clear-power-sectors-circular-debt-3011303",
+    "published_at": "2026-12-28T21:19:15+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-ecc-250000-chromebooks-students",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-ecc-250000-chromebooks-students.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "a21985c1-daf8-4567-a56c-2050435a8280"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 490381256,
+   "publicationDate": "2026-12-28T22:01:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2155854981468369353",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 490381297,
+   "publicationDate": "2026-12-28T22:06:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2943561730955001776",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "complete: brand settings OK (FB, IG, TikTok connected, Asia/Karachi); slot window 21:00-23:00 + 11 six-hour windows 2026-12-26T18:00..2026-12-29T12:00 PKT all succeeded; no non-Story post at 22:00; news posts this RiseUp day before this run = 8 (10,12,14,16,18,19,20,21); TikTok = 7; owner's draft Dulhan posts left untouched",
+  "previous_slot_check": "21:02 feed 490265766 FB+IG PUBLISHED (https://www.instagram.com/p/Dhf4tTunp5h/); 21:07 story 490265817 FB+IG PUBLISHED",
+  "news_search": "2h window: Arab News 21:19 PKT ECC decisions article (circular debt Rs129bn + Chromebooks Rs1.5bn); Chromebook distribution angle chosen for ordinary readers; no ECC/Chromebook/circular-debt post in last 48h (last Chromebook post 15 Dec, different event).",
+  "verification": "single approved outlet (Arab News), meta published 2026-12-28T16:19:15Z = 21:19 PKT; checked: ECC Monday; Rs1.5 billion; 250,000 of 500,000 Chromebooks; donated by TT Care Foundation; high-achieving students at public schools, educational foundations and madrasas; internet charges included; Rs129 billion circular debt.",
+  "image": "1 Runway image (nano-banana-2-lite): classroom with anonymous students and unbranded laptops; no text, logos or public figures",
+  "publish": "pipeline awaiting_publish; card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; TikTok skipped by pipeline (7 on day, allowed by 22:00 = 7); run was at 21:55 so feed moved to 22:01 and story 22:06 (NOW+5 rule), payload content otherwise exact"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "AJK snowfall deaths / PM support (Dawn, Arab News)",
+   "reason": "overlaps Sharda/Neelum snow coverage 27 Dec; Kashmir-sensitive reach issues"
+  },
+  {
+   "headline": "Govt eyes vaccine self-reliance (Dawn)",
+   "reason": "ECC story newer and more concrete"
+  },
+  {
+   "headline": "FO on Afghan FM remarks; Kohat checkpost attack; cops killed in western provinces",
+   "reason": "security/violence, political"
+  },
+  {
+   "headline": "Pakistan hopes for Gulf ceasefire news in new year (Geo)",
+   "reason": "vague statement"
+  }
+ ],
+ "errors": []
+}
