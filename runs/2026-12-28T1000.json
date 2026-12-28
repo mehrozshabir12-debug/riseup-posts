@@ -1,1 +1,71 @@
-{"slot": "2026-12-28T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T09:45:56+05:00"}
+{
+ "slot": "2026-12-28T10:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T09:45:56+05:00",
+ "run_finished_pkt": "2026-12-28T09:55:51+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Geo News: A 5.6-magnitude earthquake (Hindu Kush epicentre, 225 km deep, per PMD's NSMC) jolted Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat early Monday; no casualties or damage reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
+    "published_at": "2026-12-28T04:01:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-kp-earthquake-5-6-lower-dir-malakand",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-kp-earthquake-5-6-lower-dir-malakand.jpg",
+ "freshness_window": "6h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 489318889,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1492811257722652431",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 489318905,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6358035998821367445",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; windows 26 Dec 09:00 to 28 Dec 22:00 all read in 6h windows; slot 10:00 free; 1st news post of RiseUp day 28 Dec (cap 10), TikTok 1/8.",
+  "previous_slot_check": "23:00 feed 488542521 FB/IG PUBLISHED; 23:05 story 488542589 FB/IG PUBLISHED.",
+  "news_search": "Geo News earthquake report 04:01 PKT (modified 05:59), within 6h window; nothing suitable and fresher found in 2-4h windows. No earthquake post in last 48h.",
+  "verification": "Single approved outlet (Geo News), article:published_time 2026-12-28T04:01:57+05:00; magnitude 5.6, depth 225 km, Hindu Kush epicentre, seven KP districts, no casualties checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 6f7105fc-d6eb-476b-a39c-6d16263e1ca6, mountain town street at dawn, anonymous people, no text/logos.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Results ready at 09:55:17 PKT (<5 min before T), so per section 0 feed scheduled at 10:01 and story at 10:06; payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "3 killed, over 290 rescued amid AJK snowfall (Dawn 04:42)",
+   "reason": "duplicate: Sharda/Neelum bridge collapse already posted"
+  },
+  {
+   "headline": "Govt eyes vaccine self-reliance (Dawn 04:41)",
+   "reason": "less important than earthquake, same window"
+  },
+  {
+   "headline": "Zardari: Karachi can't be separated from Sindh",
+   "reason": "political"
+  }
+ ],
+ "errors": []
+}
