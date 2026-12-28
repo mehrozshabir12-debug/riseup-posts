@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-28-psx-kse100-closes-487-points-lower",
+ "type": "news",
+ "headline": "Business Recorder reports that the PSX benchmark KSE-100 index closed 487.37 points (0.29%) lower at 166,739.28 on Monday after opening higher and selling off in the second half of the session.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455607/psx-equities-settles-nearly-500-points-lower",
+   "published_at": "2026-12-28T16:07:47+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/e203aeef-20f9-41de-98f2-2903c6850dcf/d8d4cca0-5b47-421a-9868-67a67394fd2f/Realistic_documentary_photo_of_a_stock_brokerage_trading_roo.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODk1YmQ0ODFiZGQ2MTc1YyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODYyNDc2OX0.urSHxBYF6mAFLT6-Qy6Eml44I5A1yhZPQqyiIzvjOUw",
+  "head1": "KSE-100 Index",
+  "head2_hl": "Down 487",
+  "head2": "Points",
+  "kicker": "Closes At 166,739.28",
+  "desc": "Stocks opened higher but sold off in the second half",
+  "source": "Business Recorder",
+  "date": "28 DEC 2026"
+ },
+ "caption": "Pakistan Stock Exchange ends Monday in the red 📉\nAccording to Business Recorder, the benchmark KSE-100 index closed at 166,739.28 points, down 487.37 points or 0.29%. The market opened higher but selling came in the second half of the session. Year-end caution and rollover adjustments kept trading activity low.\nWhere do you think the market goes next week? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PSX #StockMarket",
+ "tiktok_title": "KSE-100 closes 487.37 points lower at 166,739.28",
+ "publish": {
+  "slot": "2026-12-28T20:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
