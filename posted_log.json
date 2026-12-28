@@ -28294,5 +28294,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T14:00:00+05:00",
+  "request_id": "2026-12-28-gold-price-falls-rs3600-tola",
+  "layout": "bold",
+  "headline": "Business Recorder reports that, according to the All-Pakistan Gems and Jewellers Sarafa Association, the price of gold in Pakistan fell by Rs3,600 per tola on Monday to Rs382,536, while 10 grams fell by Rs3,087 to Rs327,962.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455624/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455624/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+    "published_at": "2026-12-28T12:43:00+05:00"
+   }
+  ],
+  "published": "2026-12-28T12:43:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 809618966,
+  "image": "posts/2026-12-28-gold-price-falls-rs3600-tola.jpg",
+  "story": "posts/2026-12-28-gold-price-falls-rs3600-tola-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

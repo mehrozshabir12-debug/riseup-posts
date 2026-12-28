@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-28-gold-price-falls-rs3600-tola",
+ "revision": 1,
+ "request": "requests/2026-12-28-gold-price-falls-rs3600-tola.json",
+ "type": "news",
+ "headline": "Business Recorder reports that, according to the All-Pakistan Gems and Jewellers Sarafa Association, the price of gold in Pakistan fell by Rs3,600 per tola on Monday to Rs382,536, while 10 grams fell by Rs3,087 to Rs327,962.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-28T14:00:00+05:00",
+ "target_slot": "2026-12-28T14:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-gold-price-falls-rs3600-tola.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-gold-price-falls-rs3600-tola-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-28-gold-price-falls-rs3600-tola.jpg",
+  "story": "posts/2026-12-28-gold-price-falls-rs3600-tola-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 809618966,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T14:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Sone ki qeemat mein Rs3,600 fi tola ki kami! 🪙\nBusiness Recorder ke mutabiq All-Pakistan Gems and Jewellers Sarafa Association ke rates ke hisaab se Monday ko sone ki qeemat Rs3,600 kam ho kar Rs382,536 fi tola ho gayi. 10 gram sona Rs3,087 sasta ho kar Rs327,962 ka ho gaya. International market mein sona $36 kam ho kar $3,600 fi ounce par aa gaya, jabke chandi Rs100 sasti ho kar Rs4,652 fi tola ho gayi.\nKya aap is waqt sona khareedenge ya mazeed kami ka intezar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #PakistanNews #Pakistan #GoldRate",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-gold-price-falls-rs3600-tola.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Sona Rs3,600 fi tola sasta, ab Rs382,536 fi tola",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-28T14:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-gold-price-falls-rs3600-tola-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-28T13:55:06+05:00"
+}
