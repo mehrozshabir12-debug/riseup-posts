@@ -1,1 +1,71 @@
-{"slot": "2026-12-28T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T11:46:19+05:00"}
+{
+ "slot": "2026-12-28T12:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T11:46:19+05:00",
+ "run_finished_pkt": "2026-12-28T11:55:54+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Business Recorder: Pakistan Refinery Limited told PSX it restarted refinery operations on December 27, nine days after a December 18 fire in the furnace area of its crude distillation unit.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown",
+    "published_at": "2026-12-28T10:27:13+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-pakistan-refinery-restarts-after-fire",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-pakistan-refinery-restarts-after-fire.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 489422928,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1695449426814452946",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 489422949,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9179569146023921079",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "OK: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 6h windows 26 Dec 06:00 to 29 Dec 00:00 all read; slot 12:00 free; 2nd news post of RiseUp day 28 Dec (cap 10), TikTok 2/8.",
+  "previous_slot_check": "10:01 feed 489318889 FB/IG/TikTok PUBLISHED; 10:06 story 489318905 FB/IG PUBLISHED.",
+  "news_search": "Brecorder PRL restart article published 10:27 PKT (2h window). Other fresh items were print re-runs, political statements or violence. No refinery post in last 48h.",
+  "verification": "Single approved outlet (Business Recorder), published_time 2026-12-28T10:27:13+05:00; restart 27 Dec, fire 18 Dec in CDU furnace area, 50,000 bpd capacity, expansion to 100,000 bpd, PSX notice all checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3, task 1d449eaa-2cc8-4292-9bd6-8312e619c893, refinery with two anonymous workers from behind, no text/logos.",
+  "publish": "GitHub workflow rendered card+story (approved template); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same layout. Results ready at 11:55 PKT (<5 min before T), so per section 0 feed scheduled at 12:01 and story at 12:06; payloads otherwise exactly as returned."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Three cops killed in separate attacks (Arab News)",
+   "reason": "violence"
+  },
+  {
+   "headline": "Zardari/Bilawal/Asif statements on Karachi and provinces",
+   "reason": "political statements, one-sided"
+  },
+  {
+   "headline": "Prices of flour, chicken continue to rise (Brecorder print 05:03)",
+   "reason": "print re-run, first report earlier"
+  }
+ ],
+ "errors": []
+}
