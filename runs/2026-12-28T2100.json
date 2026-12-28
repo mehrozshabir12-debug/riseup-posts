@@ -1,1 +1,81 @@
-{"slot": "2026-12-28T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-28T20:46:51+05:00"}
+{
+ "slot": "2026-12-28T21:00:00+05:00",
+ "riseup_day": "2026-12-28",
+ "run_started_pkt": "2026-12-28T20:46:51+05:00",
+ "run_finished_pkt": "2026-12-28T20:57:46+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Arab News: Ansar Burney Trust International took up the case of two Pakistani seafarers still missing after oil tanker Lilac was struck by an unidentified projectile in the Gulf of Aden on Dec 16; 19 of 23 crew rescued, eight Pakistani survivors returned home Dec 23.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-rights-group-takes-up-case-of-2-missing-seafarers-after-attack-on-vessel-off-djibouti-3011300",
+    "published_at": "2026-12-28T20:36:08+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-28-two-pakistani-sailors-missing-gulf-of-aden",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-28-two-pakistani-sailors-missing-gulf-of-aden.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "286cc522-9268-4e5f-bdcb-06a764df48c6"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 490265766,
+   "publicationDate": "2026-12-28T21:02:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5520792749592592366",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 490265817,
+   "publicationDate": "2026-12-28T21:07:00+05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2333688331566036386",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "complete: brand settings OK (FB, IG, TikTok connected, Asia/Karachi); slot window 20:00-22:00 + 11 six-hour windows 2026-12-26T18:00..2026-12-29T12:00 PKT all succeeded; no non-Story post at 21:00; news posts this RiseUp day before this run = 7 (10,12,14,16,18,19,20); TikTok = 7; owner's draft Dulhan posts left untouched",
+  "previous_slot_check": "20:05 feed 490151625 FB+IG PUBLISHED; 20:10 story 490151668 FB+IG PUBLISHED",
+  "news_search": "2h window: Arab News 20:36 PKT seafarers story (new to page; no sailor/seafarer post in last 48h or logs). Dawn/Geo listing pages were stale cached copies; checked individual articles.",
+  "verification": "single approved outlet (Arab News), meta published 2026-12-28T15:36:08Z = 20:36 PKT, modified 20:38 PKT; checked: tanker Lilac hit by unidentified projectile in Gulf of Aden Dec 16; 19 of 23 crew rescued; 8 Pakistani survivors home Dec 23; 2 Pakistanis missing; Ansar Burney Trust International took up case Dec 28 with families' authorization. Missing men not named on card/caption (private individuals).",
+  "image": "1 Runway image (nano-banana-2-lite): plain tanker at sea with orange lifeboat, overcast; no text, logos or people",
+  "publish": "pipeline awaiting_publish; card + story compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: same approved layout; TikTok skipped by pipeline (7 on day, allowed by 21:00 = 6); feed 21:02 + story 21:07 scheduled with payload content exactly"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "AJK snowfall deaths, PM Shehbaz offers federal support (Arab News 20:09, Tribune)",
+   "reason": "overlaps Sharda/Neelum bridge collapse already posted 27 Dec; Kashmir-sensitive reach issues"
+  },
+  {
+   "headline": "Rupee gains Re0.01 vs dollar (Business Recorder 18:45)",
+   "reason": "trivial change; PSX market post just went at 20:00"
+  },
+  {
+   "headline": "MQM-P / PPP rows over new provinces; Bilawal petroleum levy demand",
+   "reason": "one-sided political attacks / political row"
+  },
+  {
+   "headline": "FO response to Afghan FM; Kohat checkpost attack; Hangu operation",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "NCCIA summons Shehzad Ghias",
+   "reason": "controversy"
+  }
+ ],
+ "errors": []
+}
