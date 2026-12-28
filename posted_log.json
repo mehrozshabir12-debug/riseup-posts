@@ -28385,5 +28385,29 @@
    "tiktok": 489648385,
    "instagram": 489648406
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T15:22:00+05:00",
+  "slug": "2026-12-28-bilawal-dua-reel",
+  "headline": "Owner reel: Dua Ke Dauran Bilawal Bhutto Muskura Diye, Video Viral",
+  "topic": "Bilawal Bhutto smiling during dua, viral clip",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-28T15:22:00+05:00",
+   "instagram": "REEL 2026-12-28T15:22:00+05:00",
+   "tiktok": "VIDEO 2026-12-28T15:22:00+05:00"
+  },
+  "video": "posts/2026-12-28-bilawal-dua-reel.mp4",
+  "cover": "posts/2026-12-28-bilawal-dua-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-28T15:22:00+05:00",
+  "metricool_ids": {
+   "tiktok": 489672087,
+   "facebook": 489672113,
+   "instagram": 489672150
+  }
  }
 ]
