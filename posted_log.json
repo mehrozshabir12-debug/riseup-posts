@@ -28433,5 +28433,34 @@
    "tiktok": 489709069,
    "instagram": 489709096
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28T16:00:00+05:00",
+  "request_id": "2026-12-28-saudi-jobs-skilled-pakistani-workers",
+  "layout": "bold",
+  "headline": "Arab News reports that Saudi Ambassador Dr. Rajeh Al-Baqami and SIFC leadership discussed opportunities for skilled Pakistani workers under Saudi Vision 2030 and the Pakistan-GCC free trade agreement; Pakistan plans to send 1 million workers to Saudi Arabia by 2030.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-discuss-gulf-trade-deal-jobs-for-skilled-workers-3011270",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-discuss-gulf-trade-deal-jobs-for-skilled-workers-3011270",
+    "published_at": "2026-12-28T14:42:17+05:00"
+   }
+  ],
+  "published": "2026-12-28T14:42:17+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 627169230,
+  "image": "posts/2026-12-28-saudi-jobs-skilled-pakistani-workers.jpg",
+  "story": "posts/2026-12-28-saudi-jobs-skilled-pakistani-workers-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-28 16:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
