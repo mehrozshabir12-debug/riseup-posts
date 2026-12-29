@@ -29323,5 +29323,29 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T10:10:00+05:00",
+  "slug": "2026-12-30-shaukat-khanum-zameen-reel",
+  "headline": "Owner reel: Dadu Larkana Se Aye Baba Ne Apni Zameen Shaukat Khanum Ko Atiya Kar Di",
+  "topic": "man offers his plot to Shaukat Khanum Karachi",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-30T10:30:00+05:00",
+   "instagram": "REEL 2026-12-30T11:10:00+05:00",
+   "tiktok": "VIDEO 2026-12-30T10:10:00+05:00"
+  },
+  "video": "posts/2026-12-30-shaukat-khanum-zameen-reel.mp4",
+  "cover": "posts/2026-12-30-shaukat-khanum-zameen-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-30T10:10:00+05:00",
+  "metricool_ids": {
+   "facebook": 492851436,
+   "instagram": 492851470,
+   "tiktok": 492851391
+  }
  }
 ]
