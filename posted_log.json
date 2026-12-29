@@ -29281,5 +29281,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T23:00:00+05:00",
+  "request_id": "2026-12-29-petrol-up-re1-diesel-down-re1-dec30",
+  "layout": "bold",
+  "headline": "Business Recorder reports that OGRA announced on Tuesday that from Wednesday, December 30, petrol will cost Rs306 per litre (up Re1) and high-speed diesel Rs313 per litre (down Re1).",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455869/govt-hikes-petrol-price-by-re1-cuts-diesel-rate-by-re1-per-litre",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455869/govt-hikes-petrol-price-by-re1-cuts-diesel-rate-by-re1-per-litre",
+    "published_at": "2026-12-29T21:48:53+05:00"
+   }
+  ],
+  "published": "2026-12-29T21:48:53+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 841613444,
+  "image": "posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30.jpg",
+  "story": "posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

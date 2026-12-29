@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-petrol-up-re1-diesel-down-re1-dec30",
+ "revision": 1,
+ "request": "requests/2026-12-29-petrol-up-re1-diesel-down-re1-dec30.json",
+ "type": "news",
+ "headline": "Business Recorder reports that OGRA announced on Tuesday that from Wednesday, December 30, petrol will cost Rs306 per litre (up Re1) and high-speed diesel Rs313 per litre (down Re1).",
+ "warnings": [
+  "TikTok skipped: 8 TikTok posts on RiseUp day 2026-12-29; allowed by 23:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-29T23:00:00+05:00",
+ "target_slot": "2026-12-29T23:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30.jpg",
+  "story": "posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 841613444,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T23:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Petrol Re1 mehnga, diesel Re1 sasta! ⛽\nBusiness Recorder ke mutabiq OGRA ne Tuesday ko press release mein bataya ke Wednesday, 30 December se petrol Re1 mehnga ho kar Rs306 fi litre ho jayega. High-speed diesel Re1 sasta ho kar Rs313 fi litre milega. Pehle petrol Rs305 aur diesel Rs314 fi litre tha.\nIs tabdeeli ka aap ke kharche par kya asar hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PetrolPrice #Diesel #PakistanNews #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T23:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-petrol-up-re1-diesel-down-re1-dec30-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T22:53:22+05:00"
+}
