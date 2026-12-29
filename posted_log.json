@@ -28919,5 +28919,29 @@
    "instagram": 491679881,
    "tiktok": 491679809
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-29T16:20:00+05:00",
+  "slug": "2026-12-29-juggun-kazim-reel",
+  "headline": "Owner reel: Juggun Kazim Bol Pari, Paise Dein Ge Toh Dance Karogi",
+  "topic": "Juggun Kazim on a hurtful wedding joke",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-29T16:20:00+05:00",
+   "instagram": "REEL 2026-12-29T18:50:00+05:00",
+   "tiktok": "VIDEO 2026-12-29T18:20:00+05:00"
+  },
+  "video": "posts/2026-12-29-juggun-kazim-reel.mp4",
+  "cover": "posts/2026-12-29-juggun-kazim-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-29T18:20:00+05:00",
+  "metricool_ids": {
+   "facebook": 491710344,
+   "instagram": 491710393,
+   "tiktok": 491710365
+  }
  }
 ]
