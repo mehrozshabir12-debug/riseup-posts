@@ -28991,5 +28991,29 @@
    "instagram": 491758037,
    "tiktok": 491758018
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T19:45:00+05:00",
+  "slug": "2026-12-29-namaz-dil-reel",
+  "headline": "Owner reel: Namaz Mein Dil Kyun Nahi Lagta, Dr Israr Ahmed Ka Jawab",
+  "topic": "Dr Israr Ahmed lecture clip on prayer",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-29T19:45:00+05:00",
+   "instagram": "REEL 2026-12-29T20:20:00+05:00",
+   "tiktok": "VIDEO 2026-12-29T20:20:00+05:00"
+  },
+  "video": "posts/2026-12-29-namaz-dil-reel.mp4",
+  "cover": "posts/2026-12-29-namaz-dil-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-29T20:20:00+05:00",
+  "metricool_ids": {
+   "facebook": 491811814,
+   "instagram": 491811840,
+   "tiktok": 491811840
+  }
  }
 ]
