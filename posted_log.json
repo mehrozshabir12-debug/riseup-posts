@@ -29113,5 +29113,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T19:00:00+05:00",
+  "request_id": "2026-12-29-rightsizing-committee-results-oriented",
+  "layout": "bold",
+  "headline": "Arab News reports that Finance Minister Muhammad Aurangzeb on Tuesday called for a results-oriented approach to the government's rightsizing initiative as the cabinet committee on rightsizing reviewed the Ministry of Industries and Production and its attached entities.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-finance-minister-stresses-results-oriented-approach-to-government-rightsizing-3011365",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-finance-minister-stresses-results-oriented-approach-to-government-rightsizing-3011365",
+    "published_at": "2026-12-29T17:44:34+05:00"
+   }
+  ],
+  "published": "2026-12-29T17:44:34+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 280897426,
+  "image": "posts/2026-12-29-rightsizing-committee-results-oriented.jpg",
+  "story": "posts/2026-12-29-rightsizing-committee-results-oriented-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

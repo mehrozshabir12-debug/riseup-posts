@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-rightsizing-committee-results-oriented",
+ "revision": 1,
+ "request": "requests/2026-12-29-rightsizing-committee-results-oriented.json",
+ "type": "news",
+ "headline": "Arab News reports that Finance Minister Muhammad Aurangzeb on Tuesday called for a results-oriented approach to the government's rightsizing initiative as the cabinet committee on rightsizing reviewed the Ministry of Industries and Production and its attached entities.",
+ "warnings": [
+  "TikTok skipped: 8 TikTok posts on RiseUp day 2026-12-29; allowed by 19:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-29T19:00:00+05:00",
+ "target_slot": "2026-12-29T19:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-rightsizing-committee-results-oriented.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-rightsizing-committee-results-oriented-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-rightsizing-committee-results-oriented.jpg",
+  "story": "posts/2026-12-29-rightsizing-committee-results-oriented-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 280897426,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T19:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Government rightsizing: results must now be measured 📌\nAccording to Arab News, the cabinet committee on rightsizing met on Tuesday under Finance Minister Muhammad Aurangzeb, who called for a results-oriented approach and timely implementation of cabinet decisions. The committee reviewed the Ministry of Industries and Production and its attached entities, and discussed options to consolidate non-operational entities, dispose of their assets and settle liabilities.\nShould the government get smaller? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Economy #Government",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-rightsizing-committee-results-oriented.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T19:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-rightsizing-committee-results-oriented-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T18:54:48+05:00"
+}
