@@ -1,1 +1,67 @@
-{"slot": "2026-12-29T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T11:46:17+05:00"}
+{
+ "slot": "2026-12-29T12:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T11:46:17+05:00",
+ "run_finished_pkt": "2026-12-29T11:54:20+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "A boat capsized on Monday in the Chenab River in Chiniot district, Punjab; Punjab PDMA said on Tuesday nine people are missing and the search and rescue operation continues.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/nine-missing-after-boat-capsizes-in-pakistans-chenab-river-3011339",
+    "published_at": "2026-12-29T10:35:29+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2026-12-29-chenab-boat-capsize-nine-missing",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-chenab-boat-capsize-nine-missing.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "bbfc0de8-4045-43a1-bddb-e9c3a80ac4a7"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 491536114,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2519257626416333087",
+   "publication": "2026-12-29T12:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 491536128,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-922015469353152914",
+   "publication": "2026-12-29T12:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "reel": "none (owner rule 14 Nov 2026)",
+ "stages": {
+  "metricool_read": "All windows 2026-12-27T11:00..2026-12-30T00:00 read OK; slot 12:00 free; RiseUp day 2026-12-29 counts before this post: news 1, TikTok 1.",
+  "previous_slot_check": "10:00 slot (SC video evidence): feed 491436375 FB/IG/TikTok PUBLISHED (FB https://facebook.com/122185478282855502/posts/122195371886855502, IG https://www.instagram.com/p/DhhSgsGHln4/), Story 491436393 FB/IG PUBLISHED.",
+  "news_search": "Chenab boat capsize (Arab News 10:35 PKT) is the freshest suitable story; Chenab low flood post of 27 Dec was a different event (flood levels), this is a new development (boat capsize, 9 missing).",
+  "verification": "Arab News article read: Monday capsize in Chenab, Chiniot district; Punjab PDMA on Tuesday: 9 missing; DG Khizar Afzal Chaudhry quote; water levels falling.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos/real people, faces not identifiable.",
+  "publish": "GitHub workflow rendered card+story (awaiting_publish); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg, same approved layout; feed 12:00 and story 12:05 scheduled exactly as payloads."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "3 killed as Gilgit-Baltistan paralysed by heavy snowfall (Dawn, published 06:35, updated 10:41)",
+   "reason": "valid but older first report; Chenab story fresher (2h window)"
+  }
+ ],
+ "errors": []
+}
