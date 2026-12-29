@@ -28895,5 +28895,29 @@
   "music": null,
   "publish_status": "awaiting_publish",
   "metricool_ids": {}
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-29T15:10:00+05:00",
+  "slug": "2026-12-29-bank-zimmedar-reel",
+  "headline": "Owner reel: Bank Se Paisa Chori? NCCIA Afsar Bole: Bank Zimmedar Hai",
+  "topic": "bank fraud, NCCIA officer on a show",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-29T15:10:00+05:00",
+   "instagram": "REEL 2026-12-29T18:10:00+05:00",
+   "tiktok": "VIDEO 2026-12-29T17:10:00+05:00"
+  },
+  "video": "posts/2026-12-29-bank-zimmedar-reel.mp4",
+  "cover": "posts/2026-12-29-bank-zimmedar-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-29T17:10:00+05:00",
+  "metricool_ids": {
+   "facebook": 491679725,
+   "instagram": 491679881,
+   "tiktok": 491679809
+  }
  }
 ]
