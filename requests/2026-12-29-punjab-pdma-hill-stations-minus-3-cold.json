@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-29-punjab-pdma-hill-stations-minus-3-cold",
+ "type": "news",
+ "headline": "Arab News reports that Punjab PDMA on Tuesday urged residents and tourists to take care at hill stations, as temperatures in Murree, Galliyat and nearby areas dropped to -3°C with frost, dense fog and icy roads expected.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/punjab-urges-residents-travelers-to-exercise-caution-as-severe-cold-persists-at-hill-stations-3011401",
+   "published_at": "2026-12-29T21:19:31+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/741f5250-fa28-4c45-8e0b-0129343cdb9f/73d45107-8d1f-46df-bec1-acfd77414494/Realistic_news_photograph_of_a_narrow_winding_mountain_road_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiM2U1NTc3Y2VlMzA3ZGU0YiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODY3ODIyMn0.HTJEAP8psBpPSMscGIonZdt1FLUCViToqDlrIGYjWAM",
+  "head1": "Murree Mein Darja Hararat",
+  "head2_hl": "Minus 3",
+  "head2": "Tak",
+  "kicker": "PDMA Punjab Ki Warning",
+  "desc": "Galliyat mein bhi shadeed sardi, safar mein ehtiyat karein",
+  "source": "Arab News",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Murree aur Galliyat mein darja hararat minus 3°C tak gir gaya! ❄️\nArab News ke mutabiq PDMA Punjab ne Tuesday ko logon aur tourists se kaha hai ke pahari ilaqon ka safar ehtiyat se karein. Sardi mein mazeed izafa aur subah paala parne ka imkaan hai. Subah aur raat ko barf aur paale ki wajah se sarkein phislan wali ho sakti hain. Gaari aahista chalayein, garam kapre saath rakhein aur ghair zaroori safar se bachein. PDMA ke DG Khizar Afzaal Chaudhry ne bachon, buzurgon aur beemar logon ko ghar par rehne ka mashwara diya hai, aur kisanon se kaha hai ke faslon aur maweshiyon ko paale se bachayein.\nKya aap is sardi Murree jane ka soch rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Murree #Weather #PakistanNews #Sardi",
+ "tiktok_title": "Murree aur Galliyat mein darja hararat minus 3°C, PDMA ki warning",
+ "publish": {
+  "slot": "2026-12-29T22:00:00+05:00",
+  "networks": ["facebook", "instagram"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
