@@ -1,1 +1,63 @@
-{"slot": "2026-12-29T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T15:46:30+05:00"}
+{
+ "slot": "2026-12-29T16:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T15:45:47+05:00",
+ "run_finished_pkt": "2026-12-29T15:55:21+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Shaukat Khanum Memorial Cancer Hospital inaugurated at DHA City Karachi on Tuesday; diagnosis and treatment begin December 30; about 450 beds; over 75% of patients likely to get free treatment.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455830/shaukat-khanum-cancer-hospital-inaugurated-in-karachi-treatment-to-begin-tomorrow",
+    "published_at": "2026-12-29T15:35:50+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-shaukat-khanum-karachi-hospital-opens",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-shaukat-khanum-karachi-hospital-opens.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "252f3c12-99ff-482a-947b-be462e4a8b12"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 491835438,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9167640851109989572",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 491835466,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3156212635079850265",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; all 6h windows 27 Dec 15:00 - 30 Dec 04:00 read OK; no non-Story post at 16:00 (owner video posts at 16:15 TikTok and 16:20 FB are not at the slot); news today before this: 3 (10:00, 12:00, 14:00)",
+  "previous_slot_check": "14:00 feed 491673921 FB/IG/TikTok PUBLISHED; story 491673946 FB/IG PUBLISHED",
+  "news_search": "Business Recorder 15:35 PKT Shaukat Khanum Karachi opening chosen (2h window, not posted in last 48h); gold +Rs1,900 (14:24) was second choice",
+  "verification": "1 approved outlet (Business Recorder), timestamp from article meta 2026-12-29T15:35:50+05:00; all numbers checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/logos/public figures",
+  "publish": "card checked vs approved 2026-12-29 SECP card: identical layout; TikTok skipped by pipeline (8 TikTok already on RiseUp day incl. owner videos); feed + story scheduled"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold rises Rs1,900 per tola (BR 14:24)",
+   "reason": "less fresh; hospital story newer and more important"
+  }
+ ],
+ "errors": []
+}
