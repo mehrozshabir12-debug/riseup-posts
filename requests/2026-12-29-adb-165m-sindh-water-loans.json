@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-29-adb-165m-sindh-water-loans",
+ "type": "news",
+ "headline": "Geo News (APP) reports that Pakistan and the Asian Development Bank signed two loan agreements worth $165 million on Tuesday: a $150 million concessional loan for Phase-I of the Sindh rural water, sanitation and hygiene project (STARWASH), covering 10 underserved districts and expected to benefit about 1.5 million people, and a $15 million project readiness loan for urban and water projects in Sindh.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696919-pakistan-adb-ink-165m-loan-agreements-for-sindh-infrastructure-projects",
+   "published_at": "2026-12-29T19:43:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/5b2469cb-9351-425c-b5f6-86d8162881a6/c286353a-8c2d-444d-901f-697fb2f9d1f6/Realistic_documentary_news_photograph_of_a_rural_village_in_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiN2YyMDY2MWEyZmFhMzdjOSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODcyMDkyMn0.gxjuOQeqUppDFDyHNnyy0b3klKsWes6FJaaUl5kocio",
+  "head1": "Sindh Water Projects",
+  "head2_hl": "$165m",
+  "head2": "ADB Loans",
+  "kicker": "Pakistan, ADB Sign Deals",
+  "desc": "Rural water project to benefit about 1.5 million people",
+  "source": "Geo News",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Pakistan signs $165 million ADB loans for Sindh water projects 💧\nAccording to Geo News, Pakistan and the Asian Development Bank signed two loan agreements on Tuesday: a $150 million concessional loan for Phase-I of the Sindh rural water, sanitation and hygiene project (STARWASH), and a $15 million loan to prepare urban and water projects in Sindh. Phase-I covers 10 underserved districts and is expected to benefit about 1.5 million people.\nWill this bring clean water to your area? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #ADB #CleanWater",
+ "tiktok_title": "Pakistan, ADB sign $165m loans for Sindh water and sanitation projects",
+ "publish": {
+  "slot": "2026-12-29T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
