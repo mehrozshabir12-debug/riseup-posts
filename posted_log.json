@@ -28823,5 +28823,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T12:00:00+05:00",
+  "request_id": "2026-12-29-chenab-boat-capsize-nine-missing",
+  "layout": "bold",
+  "headline": "Arab News reports that a boat capsized on Monday in the Chenab River in Chiniot district, Punjab, and the Punjab PDMA said on Tuesday that nine people are missing as a search and rescue operation continues.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/nine-missing-after-boat-capsizes-in-pakistans-chenab-river-3011339",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/nine-missing-after-boat-capsizes-in-pakistans-chenab-river-3011339",
+    "published_at": "2026-12-29T10:35:29+05:00"
+   }
+  ],
+  "published": "2026-12-29T10:35:29+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 777543980,
+  "image": "posts/2026-12-29-chenab-boat-capsize-nine-missing.jpg",
+  "story": "posts/2026-12-29-chenab-boat-capsize-nine-missing-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
