@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-punjab-pdma-hill-stations-minus-3-cold",
+ "revision": 1,
+ "request": "requests/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.json",
+ "type": "news",
+ "headline": "Arab News reports that Punjab PDMA on Tuesday urged residents and tourists to take care at hill stations, as temperatures in Murree, Galliyat and nearby areas dropped to -3°C with frost, dense fog and icy roads expected.",
+ "warnings": [
+  "TikTok skipped: 8 TikTok posts on RiseUp day 2026-12-29; allowed by 22:00 = 7 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-29T22:00:00+05:00",
+ "target_slot": "2026-12-29T22:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.jpg",
+  "story": "posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 96118696,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Murree aur Galliyat mein darja hararat minus 3°C tak gir gaya! ❄️\nArab News ke mutabiq PDMA Punjab ne Tuesday ko logon aur tourists se kaha hai ke pahari ilaqon ka safar ehtiyat se karein. Sardi mein mazeed izafa aur subah paala parne ka imkaan hai. Subah aur raat ko barf aur paale ki wajah se sarkein phislan wali ho sakti hain. Gaari aahista chalayein, garam kapre saath rakhein aur ghair zaroori safar se bachein. PDMA ke DG Khizar Afzaal Chaudhry ne bachon, buzurgon aur beemar logon ko ghar par rehne ka mashwara diya hai, aur kisanon se kaha hai ke faslon aur maweshiyon ko paale se bachayein.\nKya aap is sardi Murree jane ka soch rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Murree #Weather #PakistanNews #Sardi",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T21:53:40+05:00"
+}

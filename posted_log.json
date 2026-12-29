@@ -29239,5 +29239,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T22:00:00+05:00",
+  "request_id": "2026-12-29-punjab-pdma-hill-stations-minus-3-cold",
+  "layout": "bold",
+  "headline": "Arab News reports that Punjab PDMA on Tuesday urged residents and tourists to take care at hill stations, as temperatures in Murree, Galliyat and nearby areas dropped to -3°C with frost, dense fog and icy roads expected.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/punjab-urges-residents-travelers-to-exercise-caution-as-severe-cold-persists-at-hill-stations-3011401",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/punjab-urges-residents-travelers-to-exercise-caution-as-severe-cold-persists-at-hill-stations-3011401",
+    "published_at": "2026-12-29T21:19:31+05:00"
+   }
+  ],
+  "published": "2026-12-29T21:19:31+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 96118696,
+  "image": "posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.jpg",
+  "story": "posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
