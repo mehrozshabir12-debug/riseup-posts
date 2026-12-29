@@ -29197,5 +29197,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T21:00:00+05:00",
+  "request_id": "2026-12-29-adb-165m-sindh-water-loans",
+  "layout": "bold",
+  "headline": "Geo News (APP) reports that Pakistan and the Asian Development Bank signed two loan agreements worth $165 million on Tuesday: a $150 million concessional loan for Phase-I of the Sindh rural water, sanitation and hygiene project (STARWASH), covering 10 underserved districts and expected to benefit about 1.5 million people, and a $15 million project readiness loan for urban and water projects in Sindh.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696919-pakistan-adb-ink-165m-loan-agreements-for-sindh-infrastructure-projects",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696919-pakistan-adb-ink-165m-loan-agreements-for-sindh-infrastructure-projects",
+    "published_at": "2026-12-29T19:43:00+05:00"
+   }
+  ],
+  "published": "2026-12-29T19:43:00+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 713691742,
+  "image": "posts/2026-12-29-adb-165m-sindh-water-loans.jpg",
+  "story": "posts/2026-12-29-adb-165m-sindh-water-loans-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 21:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
