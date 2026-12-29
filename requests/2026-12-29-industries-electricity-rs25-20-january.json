@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-29-industries-electricity-rs25-20-january",
+ "type": "news",
+ "headline": "Express Tribune reports that Prime Minister Shehbaz Sharif announced on Tuesday that from January all industries, large or small, will get electricity at Rs25.20 per unit, down from Rs49.19 per unit in 2024 and a later Rs36.82 per unit.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
+   "published_at": "2026-12-29T17:34:13+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/a28e43aa-1389-4f1b-92b3-e6b93602153e/908b1eef-7621-4c75-a6a4-1f796d16975b/Realistic_news_photograph_inside_a_large_Pakistani_textile_f.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODQzNzRkMThjYjUxZTA1MiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODY1ODMyOH0.2_SLM7SOc8SIqSC02imlOYZzvfBCKKwp6m8eK0Mznfk",
+  "head1": "Industries Ke Liye Bijli",
+  "head2_hl": "Rs25.20",
+  "head2": "Fi Unit",
+  "kicker": "January Se Naya Rate",
+  "desc": "PM Shehbaz ka tamam chhoti bari industries ke liye elaan",
+  "source": "Express Tribune",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Industries ke liye bijli ab Rs25.20 fi unit! ⚡\nExpress Tribune ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Tuesday ko elaan kiya ke January se tamam industries, chhoti hon ya bari, ko bijli Rs25.20 fi unit milegi. 2024 mein yeh rate Rs49.19 fi unit tha, jo baad mein Rs36.82 fi unit kiya gaya tha.\nKya sasti bijli se karobar aur rozgar barhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Bijli #Industry #Pakistan",
+ "tiktok_title": "Industries ke liye bijli January se Rs25.20 fi unit",
+ "publish": {
+  "slot": "2026-12-29T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
