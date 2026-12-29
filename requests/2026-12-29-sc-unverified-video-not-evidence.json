@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-29-sc-unverified-video-not-evidence",
+ "type": "news",
+ "headline": "Arab News reports that the Supreme Court, in an 11-page judgment authored by Justice Muhammad Ali Mazhar, ruled that video recordings must be forensically authenticated before being relied on as evidence, and reinstated a Punjab irrigation employee with a fresh inquiry ordered within 45 days.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistans-top-court-outlines-safeguards-against-ai-manipulated-evidence-in-legal-proceedings-3011336",
+   "published_at": "2026-12-29T09:23:47+05:00"
+  },
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2647888/sc-bars-unverified-videos-as-evidence",
+   "published_at": "2026-12-29T04:02:15+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/75987592-f13d-4bf7-a88b-f049e66e9652/fdc223ee-2af2-4e01-a43a-96225f4a255c/Realistic_photo_inside_a_Pakistani_courtroom_style_forensic_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMjM3ZmNiMDFjMzUwMmNjZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODYxMTIwMX0.VYE0JD6h92Pe-pJCoxh9CX3LAU-t56uJ5SiwgcGLrAs",
+  "head1": "Bina Jaanch Video",
+  "head2_hl": "Saboot Nahi",
+  "head2": "",
+  "kicker": "Supreme Court Ka Faisla",
+  "desc": "Video ki forensic jaanch zaroori, warna saboot nahi",
+  "source": "Arab News",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Bina forensic jaanch ke video ab saboot nahi! ⚖️\nArab News ke mutabiq Supreme Court ne 11 page ke faisle mein kaha hai ke kisi video ko saboot maanne se pehle us ki forensic jaanch zaroori hai. Video pesh karne wale ko batana hoga ke video kis device se, kahan aur kab record hui. Justice Muhammad Ali Mazhar ke likhe is faisle mein AI se badli gayi videos ke khatre ka bhi zikr hai. Court ne Punjab ke irrigation department ke ek mulazim ko bahal kar ke 45 din mein nayi inquiry ka hukm diya.\nKya aap is faisle se mutafiq hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #SupremeCourt #Law",
+ "tiktok_title": "Supreme Court: forensic jaanch ke baghair video saboot nahi",
+ "publish": {
+  "slot": "2026-12-29T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
