@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-29-sbp-bank-holiday-january-1",
+ "scheduled": true,
+ "posts": {
+  "feed": {
+   "metricool_id": 492235808,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "metricool_id": 492235863,
+   "status": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ }
+}

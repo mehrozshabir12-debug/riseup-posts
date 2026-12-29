@@ -1,1 +1,69 @@
-{"slot": "2026-12-29T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T19:46:25+05:00"}
+{
+ "slot": "2026-12-29T20:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T19:46:25+05:00",
+ "run_finished_pkt": "2026-12-29T19:56:24+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "SBP announced all banks and financial institutions (incl. DFIs and microfinance banks) will be closed for public dealings on Friday, 1 January 2027 (bank holiday); staff will report to work as usual.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696916-sbp-announces-bank-holiday-on-january-1",
+    "published_at": "2026-12-29T19:31:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-sbp-bank-holiday-january-1",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-sbp-bank-holiday-january-1.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "4f290e51-01e8-4815-abf9-8106dd36a112"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 492235808,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=761337538276248693",
+   "publication": "2026-12-29T20:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 492235863,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3829584799341496988",
+   "publication": "2026-12-29T20:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 6h windows 27 Dec 19:45 - 30 Dec 07:45 plus 19:00-21:00 all read OK; no non-Story post at 20:00 (owner IG/TikTok reel at 20:20 not at slot); news today before this: 6 (10,12,14,16,18,19) of 10",
+  "previous_slot_check": "19:00 feed 492128303 FB/IG PUBLISHED; story 492128334 FB/IG PUBLISHED",
+  "news_search": "Geo News 19:31 PKT SBP bank holiday 1 Jan chosen (2h window). Not posted in last 48h. Other candidates seen: industrial power tariff (already posted 18:00), rightsizing (19:00), Arab News militant attacks report (violence).",
+  "verification": "1 approved outlet (Geo News), meta published 2026-12-29T19:31:00+05:00; institutions, date (Fri 1 Jan 2027) and staff detail checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, closed bank branch with guard and anonymous passers-by, no readable text/logos",
+  "publish": "card checked vs approved 2026-12-29 rightsizing card: identical layout; feed 20:01 (pipeline NOW+5), story 20:06; TikTok skipped by pipeline (8 TikTok already on RiseUp day)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Militant attacks surged in Pakistan in 2026 as drone use rose (Arab News)",
+   "reason": "violence report"
+  },
+  {
+   "headline": "Bilawal rules out plot against PM amid provinces row",
+   "reason": "party-political dispute"
+  }
+ ],
+ "errors": []
+}
