@@ -29155,5 +29155,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T20:00:00+05:00",
+  "request_id": "2026-12-29-sbp-bank-holiday-january-1",
+  "layout": "bold",
+  "headline": "Geo News reports that the State Bank of Pakistan announced all banks and financial institutions, including DFIs and microfinance banks, will remain closed for public dealings on Friday, January 1, 2027 (bank holiday), while staff will report to work as usual.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/696916-sbp-announces-bank-holiday-on-january-1",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696916-sbp-announces-bank-holiday-on-january-1",
+    "published_at": "2026-12-29T19:31:00+05:00"
+   }
+  ],
+  "published": "2026-12-29T19:31:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 46052470,
+  "image": "posts/2026-12-29-sbp-bank-holiday-january-1.jpg",
+  "story": "posts/2026-12-29-sbp-bank-holiday-january-1-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 20:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
