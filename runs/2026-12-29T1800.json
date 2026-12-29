@@ -1,1 +1,58 @@
-{"slot": "2026-12-29T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T17:45:58+05:00"}
+{
+ "slot": "2026-12-29T18:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T17:45:58+05:00",
+ "run_finished_pkt": "2026-12-29T17:53:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PM Shehbaz Sharif announced on Tuesday that from January all industries, large or small, will get electricity at Rs25.20 per unit (Rs49.19 in 2024, later Rs36.82).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
+    "published_at": "2026-12-29T17:34:13+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-industries-electricity-rs25-20-january",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-industries-electricity-rs25-20-january.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "a28e43aa-1389-4f1b-92b3-e6b93602153e"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 492027000,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2504503928708513130",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 492027035,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4098668998880575292",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi; all 6h windows 27 Dec 17:45 - 30 Dec 05:45 plus 17:00-19:00 read OK; no non-Story post at 18:00 (owner reels at 18:10 IG, 18:20 TikTok, 18:40 FB are not at the slot); news today before this: 4 (10:00, 12:00, 14:00, 16:00)",
+  "previous_slot_check": "16:00 feed 491835438 FB/IG PUBLISHED; story 491835466 FB/IG PUBLISHED",
+  "news_search": "Express Tribune 17:34 PKT industrial electricity Rs25.20/unit chosen (2h window; same story on Geo, BR, Dawn); not posted in last 48h",
+  "verification": "1 approved outlet (Express Tribune), timestamp from article meta 2026-12-29T12:34:13Z = 17:34:13 PKT; all figures checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, textile factory, no readable text/logos/public figures",
+  "publish": "card checked vs approved 2026-12-29 Shaukat Khanum card: identical layout; TikTok skipped by pipeline (8 TikTok already on RiseUp day); feed + story scheduled"
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
