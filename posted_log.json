@@ -28775,5 +28775,39 @@
    "instagram": 490549368,
    "tiktok": 490549368
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T10:00:00+05:00",
+  "request_id": "2026-12-29-sc-unverified-video-not-evidence",
+  "layout": "bold",
+  "headline": "Arab News reports that the Supreme Court, in an 11-page judgment authored by Justice Muhammad Ali Mazhar, ruled that video recordings must be forensically authenticated before being relied on as evidence, and reinstated a Punjab irrigation employee with a fresh inquiry ordered within 45 days.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistans-top-court-outlines-safeguards-against-ai-manipulated-evidence-in-legal-proceedings-3011336",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-top-court-outlines-safeguards-against-ai-manipulated-evidence-in-legal-proceedings-3011336",
+    "published_at": "2026-12-29T09:23:47+05:00"
+   },
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647888/sc-bars-unverified-videos-as-evidence",
+    "published_at": "2026-12-29T04:02:15+05:00"
+   }
+  ],
+  "published": "2026-12-29T09:23:47+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 991561917,
+  "image": "posts/2026-12-29-sc-unverified-video-not-evidence.jpg",
+  "story": "posts/2026-12-29-sc-unverified-video-not-evidence-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 10:07 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
