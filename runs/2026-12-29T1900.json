@@ -1,1 +1,69 @@
-{"slot": "2026-12-29T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T18:46:24+05:00"}
+{
+ "slot": "2026-12-29T19:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T18:46:24+05:00",
+ "run_finished_pkt": "2026-12-29T18:56:06+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Finance Minister Muhammad Aurangzeb called on Tuesday for a results-oriented approach to government rightsizing as the cabinet committee reviewed the Ministry of Industries and Production and its attached entities.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-finance-minister-stresses-results-oriented-approach-to-government-rightsizing-3011365",
+    "published_at": "2026-12-29T17:44:34+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-rightsizing-committee-results-oriented",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-rightsizing-committee-results-oriented.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "cbad88e9-511c-4209-8d1d-8233414f67d1"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 492128303,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7132622043839446064",
+   "publication": "2026-12-29T19:01:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 492128334,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=302876682373581286",
+   "publication": "2026-12-29T19:06:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi; 6h windows 27 Dec 18:45 - 30 Dec 06:45 plus 18:00-20:00 all read OK; no non-Story post at 19:00 (owner posts at 18:50 IG reel, 19:20 TikTok, 19:30 IG reel, 19:45 FB are not at the slot); news today before this: 5 (10,12,14,16,18) of 10",
+  "previous_slot_check": "18:00 feed 492027000 FB/IG PUBLISHED; story 492027035 FB/IG PUBLISHED",
+  "news_search": "Arab News 17:44 PKT rightsizing committee chosen (2h window). Older candidates: PSX close +312 (BR, updated 16:11), gold +Rs1,900 (BR 14:24), GB snowfall rescue (Arab News 14:43), motorway fog timings (BR 15:01). Not posted in last 48h.",
+  "verification": "1 approved outlet (Arab News), meta published_time 2026-12-29T12:44:34Z = 17:44:34 PKT; all facts checked against article; 150,000 posts figure left out (article year ambiguous)",
+  "image": "Runway nano-banana-2-lite, 1 image, generic committee meeting room, anonymous officials, no readable text/logos",
+  "publish": "card checked vs approved 2026-12-29 industries-electricity card: identical layout; scheduled at NOW+5 (19:01) because run reached publish after 18:55; story 19:06; TikTok skipped by pipeline (8 TikTok already on RiseUp day)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Militants kill five security personnel in northwest (Arab News)",
+   "reason": "violence/casualty news"
+  },
+  {
+   "headline": "Bilawal rules out bid to oust PM amid new provinces row",
+   "reason": "party-political dispute"
+  }
+ ],
+ "errors": []
+}
