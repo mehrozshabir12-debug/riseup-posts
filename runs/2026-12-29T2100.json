@@ -1,1 +1,73 @@
-{"slot": "2026-12-29T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T20:45:51+05:00"}
+{
+ "slot": "2026-12-29T21:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T20:45:51+05:00",
+ "run_finished_pkt": "2026-12-29T20:57:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan and ADB signed two loan agreements worth $165m on Tuesday: $150m concessional loan for Phase-I of Sindh STARWASH (10 underserved districts, ~1.5 million people) and $15m project readiness financing for Sindh urban/water projects.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/696919-pakistan-adb-ink-165m-loan-agreements-for-sindh-infrastructure-projects",
+    "published_at": "2026-12-29T19:43:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-adb-165m-sindh-water-loans",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-adb-165m-sindh-water-loans.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "5b2469cb-9351-425c-b5f6-86d8162881a6"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 492353532,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6908093369476495403",
+   "publication": "2026-12-29T21:03:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 492353579,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2533082355715491137",
+   "publication": "2026-12-29T21:08:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 6h windows 27 Dec 20:45 - 30 Dec 08:45 plus 20:00-22:00 all read OK; no non-Story post at 21:00; news today before this: 7 (10,12,14,16,18,19,20) of 10",
+  "previous_slot_check": "20:00 feed 492235808 FB/IG PUBLISHED; story 492235863 FB/IG PUBLISHED (owner reel 491814283 at 20:20 IG PUBLISHED, TikTok AWAITING_CONFIRMATION - not ours)",
+  "news_search": "Geo News 19:43 PKT ADB $165m Sindh water loans chosen (2h window). Not posted in last 48h.",
+  "verification": "1 approved outlet (Geo News, APP copy of EAD press release), meta published 2026-12-29T19:43:00+05:00; amounts, project name, 10 districts, 1.5 million people checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image, rural Sindh village water tap and tank with anonymous villagers, no text/logos",
+  "publish": "card checked vs approved 2026-12-29 rightsizing card: identical layout, text correct; English caption (language mix); pipeline slot 21:01 was <5 min from NOW (20:56), so feed 21:03 and story 21:08; TikTok skipped by pipeline (8 TikTok already on RiseUp day)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "GB snowfall rescue efforts (Arab News 14:43)",
+   "reason": "older (8h window) than chosen story"
+  },
+  {
+   "headline": "Gold rises Rs1,900 per tola (Business Recorder 14:24)",
+   "reason": "older (8h window) than chosen story"
+  },
+  {
+   "headline": "Bilawal/PML-N new provinces row",
+   "reason": "party-political dispute"
+  }
+ ],
+ "errors": []
+}
