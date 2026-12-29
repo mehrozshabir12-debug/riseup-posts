@@ -1,1 +1,67 @@
-{"slot": "2026-12-29T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T09:51:58+05:00"}
+{
+ "slot": "2026-12-29T10:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T09:51:58+05:00",
+ "run_finished_pkt": "2026-12-29T10:02:14+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Supreme Court rules video recordings must be forensically authenticated before being relied on as evidence; Punjab irrigation employee reinstated, fresh inquiry within 45 days.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-top-court-outlines-safeguards-against-ai-manipulated-evidence-in-legal-proceedings-3011336",
+    "published_at": "2026-12-29T09:23:47+05:00"
+   },
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2647888/sc-bars-unverified-videos-as-evidence",
+    "published_at": "2026-12-29T04:02:15+05:00"
+   }
+  ]
+ },
+ "freshness_window": "6h",
+ "request_id": "2026-12-29-sc-unverified-video-not-evidence",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-sc-unverified-video-not-evidence.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "75987592-f13d-4bf7-a88b-f049e66e9652"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 491436375,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2288359542945791562",
+   "publication": "2026-12-29T10:07:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 491436393,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8695567485859940384",
+   "publication": "2026-12-29T10:12:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "reel": "none (owner rule 14 Nov 2026)",
+ "stages": {
+  "metricool_read": "All windows 2026-12-27T09:00..2026-12-29T22:00 read OK; slot 10:00 free; RiseUp day 2026-12-29 counts before this post: news 0, TikTok 0.",
+  "previous_slot_check": "23:00 slot 2026-12-28: petrol/diesel feed post (FB+IG) PUBLISHED, its Story PUBLISHED; owner reels at 23:04 and 23:27 PUBLISHED.",
+  "news_search": "Fresh SC judgment on video evidence (first report Express Tribune 04:02 PKT, Arab News 09:23 PKT); not covered in last 48h.",
+  "verification": "Facts checked in Arab News article (11-page judgment, Justice Muhammad Ali Mazhar, device/location/timeline, AI-manipulated evidence, reinstatement, 45-day fresh inquiry); confirmed by Express Tribune.",
+  "image": "Runway nano-banana-2-lite, 1 attempt, no text/logos/real people.",
+  "publish": "GitHub workflow rendered card+story (awaiting_publish); card compared with posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg, same approved layout; feed and story scheduled exactly as payloads (pipeline slot 10:07, story 10:12)."
+ },
+ "skipped_candidates": [],
+ "errors": []
+}
