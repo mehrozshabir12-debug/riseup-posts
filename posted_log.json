@@ -28866,5 +28866,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T14:00:00+05:00",
+  "request_id": "2026-12-29-secp-microfinance-women-borrowers-protection",
+  "layout": "bold",
+  "headline": "Business Recorder reports that the SECP on Tuesday made it mandatory for non-bank microfinance companies to protect borrowers from harassment, coercive loan recovery, gender discrimination and irresponsible lending, covering over 3.7 million borrowers, 82% of them women.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455802/secp-enhances-protection-for-3mn-women-microfinance-borrowers",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455802/secp-enhances-protection-for-3mn-women-microfinance-borrowers",
+    "published_at": "2026-12-29T12:44:43+05:00"
+   }
+  ],
+  "published": "2026-12-29T12:44:43+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 671994644,
+  "image": "posts/2026-12-29-secp-microfinance-women-borrowers-protection.jpg",
+  "story": "posts/2026-12-29-secp-microfinance-women-borrowers-protection-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 14:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

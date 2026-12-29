@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-29-secp-microfinance-women-borrowers-protection",
+ "revision": 1,
+ "request": "requests/2026-12-29-secp-microfinance-women-borrowers-protection.json",
+ "type": "news",
+ "headline": "Business Recorder reports that the SECP on Tuesday made it mandatory for non-bank microfinance companies to protect borrowers from harassment, coercive loan recovery, gender discrimination and irresponsible lending, covering over 3.7 million borrowers, 82% of them women.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-29T14:02:00+05:00",
+ "target_slot": "2026-12-29T14:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-secp-microfinance-women-borrowers-protection.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-secp-microfinance-women-borrowers-protection-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-secp-microfinance-women-borrowers-protection.jpg",
+  "story": "posts/2026-12-29-secp-microfinance-women-borrowers-protection-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 671994644,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T14:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Qarz wasooli mein dhamki aur zillat ab nahi chalegi! 📌\nBusiness Recorder ke mutabiq SECP ne Tuesday ko microfinance companies (NBMFCs) ke liye borrowers ka tahaffuz lazmi kar diya. Qarz wasooli mein gaali, zor zabardasti, harassment, dhamkiyan aur sab ke samne zaleel karna mana hoga. Is se 3.7 million se zyada borrowers ko faida hoga, jin mein 82% khawateen hain. Qawaid na maanne par jurmana ho sakta hai aur sangeen khilaf warzi par license bhi mansookh ho sakta hai.\nKya yeh qawaid qarz lene walon ki madad karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Microfinance #SECP",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-secp-microfinance-women-borrowers-protection.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Microfinance qarz wasooli mein harassment band, SECP ke naye qawaid",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T14:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-secp-microfinance-women-borrowers-protection-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T13:56:22+05:00"
+}
