@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-29-chenab-boat-capsize-nine-missing",
+ "type": "news",
+ "headline": "Arab News reports that a boat capsized on Monday in the Chenab River in Chiniot district, Punjab, and the Punjab PDMA said on Tuesday that nine people are missing as a search and rescue operation continues.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/nine-missing-after-boat-capsizes-in-pakistans-chenab-river-3011339",
+   "published_at": "2026-12-29T10:35:29+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/bbfc0de8-4045-43a1-bddb-e9c3a80ac4a7/4bfd815d-0dfc-4ab3-977a-fe00100bd579/Realistic_news_photograph_of_a_wide__swollen__muddy_brown_ri.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmMwODk0YTI1OTMwNWFlYSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODY3NzY2Nn0.ZHkGccvp1JPOEDWiuWrXUzdzEyEmIyr9jjsZMePLxtc",
+  "head1": "Chenab Mein Kashti",
+  "head2_hl": "Ulat Gayi",
+  "head2": "",
+  "kicker": "9 Afraad Ab Tak Lapata",
+  "desc": "Chiniot mein PDMA ka rescue operation jaari hai",
+  "source": "Arab News",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Darya-e-Chenab mein kashti ulat gayi, 9 afraad lapata! 💔\nArab News ke mutabiq Monday ko Punjab ke district Chiniot mein Darya-e-Chenab mein ek kashti ulat gayi. Punjab PDMA ne Tuesday ko bataya ke 9 afraad lapata hain aur search aur rescue operation jaari hai. PDMA ke DG Khizar Afzal Chaudhry ne kaha ke lapata afraad ke milne tak operation jaari rahega. PDMA ke mutabiq ab darya mein pani kam ho raha hai.\nKya darya ke kinare rehne walon ki hifazat ke intezamat kaafi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Chiniot #Punjab",
+ "tiktok_title": "Darya-e-Chenab mein kashti ulat gayi, 9 afraad lapata",
+ "publish": {
+  "slot": "2026-12-29T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
