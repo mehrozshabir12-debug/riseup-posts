@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-shaukat-khanum-karachi-hospital-opens",
+ "revision": 1,
+ "request": "requests/2026-12-29-shaukat-khanum-karachi-hospital-opens.json",
+ "type": "news",
+ "headline": "Business Recorder reports that the Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated at DHA City Karachi on Tuesday; diagnosis and treatment begin on December 30, with about 450 beds and over 75% of patients likely to get free treatment.",
+ "warnings": [
+  "TikTok skipped: 8 TikTok posts on RiseUp day 2026-12-29; allowed by 16:00 = 4 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-29T16:00:00+05:00",
+ "target_slot": "2026-12-29T16:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-shaukat-khanum-karachi-hospital-opens.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-shaukat-khanum-karachi-hospital-opens-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-shaukat-khanum-karachi-hospital-opens.jpg",
+  "story": "posts/2026-12-29-shaukat-khanum-karachi-hospital-opens-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 198780057,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Karachi mein Shaukat Khanum cancer hospital khul gaya! 🤍\nBusiness Recorder ke mutabiq Tuesday ko DHA City Karachi mein Shaukat Khanum Memorial Cancer Hospital ka iftitah hua. Mareezon ki tashkhees aur ilaj 30 December se shuru hoga. Hospital mein taqreeban 450 beds, 10 radiation machines aur 16 operation theatres hain. Mukammal chalne par har saal 10,000 se zyada naye mareez aa sakenge, aur 75% se zyada ko muft ilaj milne ki umeed hai. Ab Sindh aur southern Balochistan ke mareezon ko Lahore ya Peshawar nahi jana parega.\nKya yeh hospital Karachi ke mareezon ke liye bari sahulat hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Karachi #CancerCare #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-shaukat-khanum-karachi-hospital-opens.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-shaukat-khanum-karachi-hospital-opens-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T15:53:42+05:00"
+}

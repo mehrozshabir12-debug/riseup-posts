@@ -29029,5 +29029,34 @@
    "instagram": 491814283,
    "tiktok": 491814283
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T16:00:00+05:00",
+  "request_id": "2026-12-29-shaukat-khanum-karachi-hospital-opens",
+  "layout": "bold",
+  "headline": "Business Recorder reports that the Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated at DHA City Karachi on Tuesday; diagnosis and treatment begin on December 30, with about 450 beds and over 75% of patients likely to get free treatment.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40455830/shaukat-khanum-cancer-hospital-inaugurated-in-karachi-treatment-to-begin-tomorrow",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455830/shaukat-khanum-cancer-hospital-inaugurated-in-karachi-treatment-to-begin-tomorrow",
+    "published_at": "2026-12-29T15:35:50+05:00"
+   }
+  ],
+  "published": "2026-12-29T15:35:50+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 198780057,
+  "image": "posts/2026-12-29-shaukat-khanum-karachi-hospital-opens.jpg",
+  "story": "posts/2026-12-29-shaukat-khanum-karachi-hospital-opens-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
