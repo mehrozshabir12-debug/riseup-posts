@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-29-industries-electricity-rs25-20-january",
+ "revision": 1,
+ "request": "requests/2026-12-29-industries-electricity-rs25-20-january.json",
+ "type": "news",
+ "headline": "Express Tribune reports that Prime Minister Shehbaz Sharif announced on Tuesday that from January all industries, large or small, will get electricity at Rs25.20 per unit, down from Rs49.19 per unit in 2024 and a later Rs36.82 per unit.",
+ "warnings": [
+  "TikTok skipped: 8 TikTok posts on RiseUp day 2026-12-29; allowed by 18:00 = 5 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-29T18:00:00+05:00",
+ "target_slot": "2026-12-29T18:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-industries-electricity-rs25-20-january.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-industries-electricity-rs25-20-january-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-29-industries-electricity-rs25-20-january.jpg",
+  "story": "posts/2026-12-29-industries-electricity-rs25-20-january-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 717626087,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Industries ke liye bijli ab Rs25.20 fi unit! ⚡\nExpress Tribune ke mutabiq Wazir-e-Azam Shehbaz Sharif ne Tuesday ko elaan kiya ke January se tamam industries, chhoti hon ya bari, ko bijli Rs25.20 fi unit milegi. 2024 mein yeh rate Rs49.19 fi unit tha, jo baad mein Rs36.82 fi unit kiya gaya tha.\nKya sasti bijli se karobar aur rozgar barhega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Bijli #Industry #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-industries-electricity-rs25-20-january.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-29T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-industries-electricity-rs25-20-january-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-29T17:52:41+05:00"
+}

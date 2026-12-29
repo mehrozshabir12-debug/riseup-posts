@@ -29071,5 +29071,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T18:00:00+05:00",
+  "request_id": "2026-12-29-industries-electricity-rs25-20-january",
+  "layout": "bold",
+  "headline": "Express Tribune reports that Prime Minister Shehbaz Sharif announced on Tuesday that from January all industries, large or small, will get electricity at Rs25.20 per unit, down from Rs49.19 per unit in 2024 and a later Rs36.82 per unit.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
+    "published_at": "2026-12-29T17:34:13+05:00"
+   }
+  ],
+  "published": "2026-12-29T17:34:13+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 717626087,
+  "image": "posts/2026-12-29-industries-electricity-rs25-20-january.jpg",
+  "story": "posts/2026-12-29-industries-electricity-rs25-20-january-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-29 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
