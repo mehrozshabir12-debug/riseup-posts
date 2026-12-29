@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-29-shaukat-khanum-karachi-hospital-opens",
+ "type": "news",
+ "headline": "Business Recorder reports that the Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated at DHA City Karachi on Tuesday; diagnosis and treatment begin on December 30, with about 450 beds and over 75% of patients likely to get free treatment.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455830/shaukat-khanum-cancer-hospital-inaugurated-in-karachi-treatment-to-begin-tomorrow",
+   "published_at": "2026-12-29T15:35:50+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/252f3c12-99ff-482a-947b-be462e4a8b12/acb1bc4c-9284-46ae-bc51-319bcc3bc653/Realistic_news_photograph_of_a_large_new_modern_hospital_bui.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMmUwYWM5MjI3YTEzZGI1MCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODYzMTU4Nn0.NGfSi7112VBU9_dNLUPlbQK4LaZ8GOVtlFOQxWbBycE",
+  "head1": "Karachi Mein Shaukat Khanum",
+  "head2_hl": "Cancer Hospital",
+  "head2": "Khul Gaya",
+  "kicker": "Ilaj 30 December Se",
+  "desc": "450 beds, 75% se zyada mareezon ko muft ilaj ki umeed",
+  "source": "Business Recorder",
+  "date": "29 DEC 2026"
+ },
+ "caption": "Karachi mein Shaukat Khanum cancer hospital khul gaya! 🤍\nBusiness Recorder ke mutabiq Tuesday ko DHA City Karachi mein Shaukat Khanum Memorial Cancer Hospital ka iftitah hua. Mareezon ki tashkhees aur ilaj 30 December se shuru hoga. Hospital mein taqreeban 450 beds, 10 radiation machines aur 16 operation theatres hain. Mukammal chalne par har saal 10,000 se zyada naye mareez aa sakenge, aur 75% se zyada ko muft ilaj milne ki umeed hai. Ab Sindh aur southern Balochistan ke mareezon ko Lahore ya Peshawar nahi jana parega.\nKya yeh hospital Karachi ke mareezon ke liye bari sahulat hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Karachi #CancerCare #Pakistan",
+ "tiktok_title": "Karachi mein Shaukat Khanum cancer hospital khul gaya, ilaj 30 December se",
+ "publish": {
+  "slot": "2026-12-29T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
