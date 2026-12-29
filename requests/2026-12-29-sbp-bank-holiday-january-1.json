@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-29-sbp-bank-holiday-january-1",
+ "type": "news",
+ "headline": "Geo News reports that the State Bank of Pakistan announced all banks and financial institutions, including DFIs and microfinance banks, will remain closed for public dealings on Friday, January 1, 2027 (bank holiday), while staff will report to work as usual.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/696916-sbp-announces-bank-holiday-on-january-1",
+   "published_at": "2026-12-29T19:31:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/4f290e51-01e8-4815-abf9-8106dd36a112/926eb266-ada5-4cd1-9bf1-9c206ec95c91/Realistic_documentary_news_photograph_of_a_closed_bank_branc.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiN2NjZGZjMmY1NDMxMzlmOSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODY0NTQyM30.b0LR7J4ePgaBOg621y1EsmQJE7Hdg6NviIRBL4BT7TA",
+  "head1": "1 January Ko",
+  "head2_hl": "Bank Band",
+  "head2": "",
+  "kicker": "SBP Ka Elaan",
+  "desc": "Public dealing nahi hogi, staff kaam par aayega",
+  "source": "Geo News",
+  "date": "29 DEC 2026"
+ },
+ "caption": "1 January ko banks public ke liye band rahenge! 🏦\nGeo News ke mutabiq State Bank of Pakistan ne elaan kiya hai ke Friday, 1 January 2027 ko bank holiday hoga. Tamam banks, DFIs aur microfinance banks mein public dealing nahi hogi, lekin staff mamool ke mutabiq kaam par aayega taake saal ke aakhir ka hisaab kitaab mukammal ho sake.\nKya aap ka koi bank ka kaam baqi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #SBP #BankHoliday",
+ "tiktok_title": "1 January ko banks public dealing ke liye band rahenge: SBP",
+ "publish": {
+  "slot": "2026-12-29T20:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
