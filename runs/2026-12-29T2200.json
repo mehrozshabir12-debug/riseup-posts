@@ -1,1 +1,73 @@
-{"slot": "2026-12-29T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-29T21:46:22+05:00"}
+{
+ "slot": "2026-12-29T22:00:00+05:00",
+ "riseup_day": "2026-12-29",
+ "run_started_pkt": "2026-12-29T21:46:30+05:00",
+ "run_finished_pkt": "2026-12-29T21:54:27+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Punjab PDMA on Tuesday urged residents and tourists to take care at hill stations as temperatures in Murree, Galliyat and nearby areas dropped to -3°C, with frost, dense fog and icy roads expected.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/punjab-urges-residents-travelers-to-exercise-caution-as-severe-cold-persists-at-hill-stations-3011401",
+    "published_at": "2026-12-29T21:19:31+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-29-punjab-pdma-hill-stations-minus-3-cold",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-29-punjab-pdma-hill-stations-minus-3-cold.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "741f5250-fa28-4c45-8e0b-0129343cdb9f"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 492463117,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7978338514292132735",
+   "publication": "2026-12-29T22:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 492463141,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1721986906847034035",
+   "publication": "2026-12-29T22:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; 21:00-23:00 slot window plus 6h windows 27 Dec 21:45 - 30 Dec 09:45 all read OK; no non-Story post at 22:00; news today before this: 8 (10,12,14,16,18,19,20,21) of 10",
+  "previous_slot_check": "21:00 feed 492353532 FB/IG PUBLISHED; story 492353579 FB/IG PUBLISHED",
+  "news_search": "Arab News 21:19 PKT Punjab PDMA hill-station cold advisory chosen (2h window). Last Murree weather posts were 16 and 20 Dec (outside 48h); new advisory with new facts.",
+  "verification": "1 approved outlet (Arab News), meta published_time 2026-12-29T16:19:31Z = 21:19:31 PKT; -3°C, Murree/Galliyat, PDMA DG Khizar Afzaal Chaudhry, advice checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (4 credits, 1937 left before), snowy winding hill road, car, two anonymous people in shawls from behind, no text/logos",
+  "publish": "card + story compared with approved 2026-12-29 ADB card: identical layout, text correct; Roman Urdu caption (weather story); TikTok skipped by pipeline (8 TikTok on RiseUp day); feed 22:00, story 22:05"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Jordan-Pakistan energy/minerals talks (Arab News 20:22)",
+   "reason": "less important for ordinary people than cold advisory"
+  },
+  {
+   "headline": "Militant attacks surged in 2026, report (Arab News)",
+   "reason": "security/violence report; cold advisory more useful and newer"
+  },
+  {
+   "headline": "Industrial power tariff package (Dawn)",
+   "reason": "duplicate: already posted today (Express Tribune)"
+  }
+ ],
+ "errors": []
+}
