@@ -1,1 +1,71 @@
-{"slot": "2026-12-30T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T20:46:33+05:00"}
+{
+ "slot": "2026-12-30T21:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T20:46:33+05:00",
+ "run_finished_pkt": "2026-12-30T20:54:37+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Agritech Limited told PSX on Wednesday its Mianwali urea plant has been shut since December 25 due to SNGPL winter gas restrictions and uncertainty over Qatar RLNG cargoes amid the Gulf crisis (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistans-agritech-shuts-urea-plant-as-gulf-crisis-disrupts-gas-supplies-3011510",
+    "published_at": "2026-12-30T20:08:18+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-agritech-shuts-mianwali-urea-plant-gas",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-agritech-shuts-mianwali-urea-plant-gas.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "32b11923-ced8-4850-8ba4-f245c4617638"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 494390763,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5470573720249123929",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 494390789,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5682785783492621248",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 20:00-22:00: no non-Story post at 21:00 (owner IG reel 20:20 untouched); 6h windows 28 Dec 20:00 - 31 Dec 09:00 all read OK; news today before this: 6 of 10 (10,12,16,18,19,20); TikTok today 6",
+  "previous_slot_check": "20:00 feed 494279888 FB/IG PUBLISHED; story 494279929 FB/IG PUBLISHED",
+  "news_search": "2h window: Arab News 20:08 Agritech urea plant shutdown chosen (new, energy/economy, not covered in 48h). Other items: cybersecurity task force/SBP (duplicate of 12:00 post), militant/police casualties (security/violence), GB snowfall Dawn 04:30 (older than 8h), Gulf FTA / China-backed OS (older, lower priority)",
+  "verification": "1 approved outlet (Arab News, Ismail Dilawar), published/modified 2026-12-30T15:08:18Z = 20:08 PKT; PSX filing Wednesday by company secretary Tamour Daud Khan; plant at Mianwali shut Dec 25; SNGPL winter load management gas restrictions (letters Dec 23-25); RLNG Qatar uncertainty amid Gulf crisis - all checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1897): idle fertilizer plant at dusk, two anonymous workers from behind; no text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 21:00, story 21:05; TikTok skipped by pipeline: allowed by 21:00 = 6); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "SBP says deposits safe / cybersecurity task force meets",
+   "reason": "duplicate of 12:00 banking cybersecurity post"
+  },
+  {
+   "headline": "Five policemen, six militants killed in western provinces",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Heavy snowfall cripples GB connectivity (Dawn 04:30)",
+   "reason": "older than 8 hours before slot"
+  }
+ ],
+ "errors": []
+}
