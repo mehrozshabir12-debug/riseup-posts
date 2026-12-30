@@ -29565,5 +29565,29 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T19:20:00+05:00",
+  "slug": "2026-12-30-nccia-ai-reel",
+  "headline": "Owner reel: AI Se Khatarnak Sawal Poocha, NCCIA Ghar Pohanch Gayi",
+  "topic": "NCCIA officer on the Lahore student AI chat case",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-30T19:20:00+05:00",
+   "instagram": "REEL 2026-12-30T20:20:00+05:00",
+   "tiktok": "VIDEO 2026-12-30T19:20:00+05:00"
+  },
+  "video": "posts/2026-12-30-nccia-ai-reel.mp4",
+  "cover": "posts/2026-12-30-nccia-ai-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-30T19:20:00+05:00",
+  "metricool_ids": {
+   "facebook": 494148834,
+   "instagram": 494148872,
+   "tiktok": 494148834
+  }
  }
 ]
