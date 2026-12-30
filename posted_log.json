@@ -29778,7 +29778,7 @@
  },
  {
   "date": "2026-12-31",
-  "slot": "2026-12-31T10:10:00+05:00",
+  "slot": "2026-12-31T15:10:00+05:00",
   "slug": "2026-12-31-aman-gujjar-mooch-reel",
   "headline": "Owner reel: Aman Gujjar Ki Moochein Nakli Thin, Sheheryar Munawar Ne Raaz Khol Diya",
   "topic": "Sheheryar Munawar on Aman Gujjar's moustache, Dar-e-Nijaat",
@@ -29786,18 +29786,18 @@
   "reel": true,
   "tiktok": true,
   "networks": {
-   "facebook": "POST(video) 2026-12-31T10:30:00+05:00",
-   "instagram": "REEL 2026-12-31T11:10:00+05:00",
-   "tiktok": "VIDEO 2026-12-31T10:10:00+05:00"
+   "facebook": "POST(video) 2026-12-31T15:10:00+05:00",
+   "instagram": "REEL 2026-12-31T17:10:00+05:00",
+   "tiktok": "VIDEO 2026-12-31T16:20:00+05:00"
   },
   "video": "posts/2026-12-31-aman-gujjar-mooch-reel.mp4",
   "cover": "posts/2026-12-31-aman-gujjar-mooch-reel-cover.jpg",
   "source": "owner video",
-  "tiktok_slot": "2026-12-31T10:10:00+05:00",
+  "tiktok_slot": "2026-12-31T16:20:00+05:00",
   "metricool_ids": {
-   "facebook": 494549458,
-   "instagram": 494549526,
-   "tiktok": 494549414
+   "facebook": 494553073,
+   "instagram": 494553121,
+   "tiktok": 494553098
   }
  }
 ]
