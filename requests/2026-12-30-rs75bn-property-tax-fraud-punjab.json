@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-rs75bn-property-tax-fraud-punjab",
+ "type": "news",
+ "headline": "PM Shehbaz Sharif ordered the FBR to intensify its crackdown on tax evasion after a joint FBR and Intelligence Bureau investigation found Rs75 billion withholding tax fraud in property transactions in Punjab, Express Tribune reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Express Tribune",
+   "url": "https://tribune.com.pk/story/2648133/pm-shehbaz-orders-crackdown-on-tax-evasion-seeks-stronger-cybersecurity-for-fbr-systems",
+   "published_at": "2026-12-30T16:40:38+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9a7929de-4b1c-4dfd-9ebf-0539bd7faa6a/119ef967-91cf-4607-a5ab-64f726a79413/Realistic_documentary_news_photograph_of_a_busy_government_p.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOGUzYWQ3NWRjMzY3MTllMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODc4NzI5M30.-S5_AyTXs278bCmD30zMbDIWriEmY7lY-q2_BY_8IY0",
+  "head1": "Tax Fraud Worth",
+  "head2_hl": "Rs75 Billion",
+  "head2": "Found",
+  "kicker": "PM Orders Tax Evasion Crackdown",
+  "desc": "FBR and IB probe uncovers fraud in Punjab property deals",
+  "source": "Express Tribune",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Rs75 billion tax fraud found in Punjab property deals 📌\nAccording to Express Tribune, a joint FBR and Intelligence Bureau investigation found withholding tax fraud worth Rs75 billion in property transactions in Punjab. At a review meeting on Wednesday, PM Shehbaz Sharif directed the FBR to work with the Punjab government for the earliest possible recovery and to strengthen the cybersecurity of its digital systems.\nShould tax evaders face stricter action? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #FBR #TaxFraud",
+ "tiktok_title": "Rs75 billion tax fraud found in Punjab property deals, PM orders crackdown",
+ "publish": {
+  "slot": "2026-12-30T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
