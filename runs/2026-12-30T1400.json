@@ -1,1 +1,33 @@
-{"slot": "2026-12-30T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T13:46:30+05:00"}
+{
+ "slot": "2026-12-30T14:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T13:46:30+05:00",
+ "run_finished_pkt": "2026-12-30T13:56:38+05:00",
+ "test_mode": false,
+ "outcome": "error_rejected",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Gold in Pakistan fell Rs5,900 per tola on Wednesday to Rs378,536; 10 grams fell Rs5,058 to Rs324,533 (APGJSA rates).",
+  "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40456011/gold-price-drops-by-rs2700-per-tola-in-pakistan", "published_at": "2026-12-30T13:26:11+05:00"}]
+ },
+ "request_id": "2026-12-30-gold-falls-rs5900-tola",
+ "card_url": null,
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "task_id": "f1d52577-9159-43ef-a91a-217c03d78e91"}],
+ "metricool": {},
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 13:00-15:00 plus 6h windows 28 Dec 13:45 - 31 Dec 01:45 all read OK; no non-Story post at 14:00 (owner Shaukat Khanum FB video at 14:30, untouched); news today before this: 2 of 10",
+  "previous_slot_check": "12:00 feed 493586700 FB/IG PUBLISHED; story 493586749 FB/IG PUBLISHED",
+  "news_search": "Business Recorder 13:26 PKT gold -Rs5,900/tola chosen (2h window; last gold post was 28 Dec, new daily rate = new development)",
+  "verification": "1 approved outlet (Business Recorder), published 2026-12-30T13:26:11+05:00, modified 13:33:44; Rs378,536/tola (-5,900, prev Rs384,436), 10g Rs324,533 (-5,058), intl $3,560 (-$59), silver Rs4,604 (-151) all checked; arithmetic checked",
+  "image": "Runway nano-banana-2-lite, 1 image (4 credits; 1917 left): jeweller weighing gold bangle, no readable text, no public figures",
+  "publish": "pipeline REJECTED the request as duplicate of the 28 Dec gold post (posted_log similarity 0.60); slot 14:00 not posted, nothing scheduled"
+ },
+ "skipped_candidates": [
+  {"headline": "Sheikhupura workshop roof collapse, 5 killed 14 injured (Tribune 11:11)", "reason": "older (3h window) than gold story; could be used next slot if still fresh"},
+  {"headline": "SBP assures bank deposits safe as cyber task force meets", "reason": "follow-up of the 12:00 cybersecurity post (duplicate)"},
+  {"headline": "Plan for separate legislative assembly for Islamabad (Arab News)", "reason": "political / new provinces debate"},
+  {"headline": "Karachi cold single digits (Dawn 04:31)", "reason": "older than 8h relative to fresher options"}
+ ],
+ "errors": ["results/2026-12-30-gold-falls-rs5900-tola.json: status rejected: duplicate: same story as 'Business Recorder reports that, according to the All-Pakistan Gems and Jewellers' (posted_log.json, similarity 0.60)"]
+}
