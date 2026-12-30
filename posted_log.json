@@ -29715,5 +29715,29 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T21:30:00+05:00",
+  "slug": "2026-12-30-ebikes-reel",
+  "headline": "Owner reel: Students Ke Liye 1 Lakh E-Bikes, Maryam Nawaz Ka Bara Elaan",
+  "topic": "CM Punjab e-bike distribution for students",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2026-12-30T21:30:00+05:00",
+   "instagram": "REEL 2026-12-30T21:30:00+05:00",
+   "tiktok": "VIDEO 2026-12-30T21:30:00+05:00"
+  },
+  "video": "posts/2026-12-30-ebikes-reel.mp4",
+  "cover": "posts/2026-12-30-ebikes-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2026-12-30T21:30:00+05:00",
+  "metricool_ids": {
+   "facebook": 494448946,
+   "instagram": 494448946,
+   "tiktok": 494448946
+  }
  }
 ]
