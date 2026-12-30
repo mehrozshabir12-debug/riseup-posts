@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-karachi-cold-wave-january-pmd",
+ "type": "news",
+ "headline": "PMD Chief Meteorologist Ameer Haider Laghari said Karachi is expected to face another cold wave in January with minimum temperatures likely below 10°C, after a 9.5°C minimum on Tuesday, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/697048-karachi-set-for-another-cold-wave-as-mercury-may-drop-to-single-digits",
+   "published_at": "2026-12-30T17:15:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/cf44f02b-8d65-48e1-853a-f3dc14d0e989/910991df-ab00-489c-b457-71816f37585a/Realistic_documentary_news_photograph_of_a_chilly_winter_eve.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZjZhMGUyNmRhYWU3NDMxNCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODgwNDQ2MX0.F5irc8_i0qR211B5zPCRMz22G3bNSqRuoOBj0vNW_g4",
+  "head1": "Karachi Mein Phir",
+  "head2_hl": "Sardi Ki Lehar",
+  "head2": "Aayegi",
+  "kicker": "Met Office Ki Pesh Goi",
+  "desc": "January mein paara 10 darje se neeche jane ka imkaan",
+  "source": "Geo News",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Karachi mein sardi ki ek aur lehar aane wali hai! ❄️\nGeo News ke mutabiq Met Office ke Chief Meteorologist Ameer Haider Laghari ne kaha hai ke January mein Karachi mein sardi ki nayi lehar aayegi aur kam se kam darja hararat 10°C se neeche ja sakta hai. Tuesday ko Karachi ka kam se kam darja hararat 9.5°C record hua. PMD ke Deputy Director Anjum Nazir ke mutabiq 2 January se ek naya western system mulk ke upari ilaqon aur Balochistan mein barish aur barfbari layega, aur Karachi mein sardi January ke aakhir tak reh sakti hai.\nKya aap ke shehar mein bhi sardi barh gayi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #Karachi #Weather #PakistanNews #Sardi",
+ "tiktok_title": "Karachi mein January mein sardi ki nayi lehar, paara 10°C se neeche jane ka imkaan",
+ "publish": {
+  "slot": "2026-12-30T19:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
