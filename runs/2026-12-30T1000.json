@@ -1,1 +1,75 @@
-{"slot": "2026-12-30T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T09:45:50+05:00"}
+{
+ "slot": "2026-12-30T10:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T09:45:50+05:00",
+ "run_finished_pkt": "2026-12-30T09:59:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Official figures show the Iran war added over $3.8 billion to Pakistan's economic burden in 2026: extra $2.33 billion on oil imports (March-November) and more than $1.49 billion (over Rs410 billion) in fuel subsidies.",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/iran-war-adds-38-billion-to-pakistans-economic-burden-in-2026-official-figures-3011450",
+    "published_at": "2026-12-30T09:22:33+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-iran-war-3-8bn-pakistan-economic-burden",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (ship name 'SEA ENERGY' on hull)",
+   "model": "nano-banana-2-lite",
+   "task_id": "c4fc4803-cca4-462e-8cfc-c772ae2a0fb1"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "e769aa18-bdf4-475c-b3b4-5e7e49780f68"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 493476993,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3401280431760063584",
+   "publication": "2026-12-30T10:02:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 493477010,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5732173356457215954",
+   "publication": "2026-12-30T10:07:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 09:00-11:00 plus 6h windows 28 Dec 09:45 - 30 Dec 21:45 all read OK; no non-Story post at 10:00 (owner baba/Shaukat Khanum reel at 10:10 TikTok and 10:30 FB, untouched); news today before this: 0 of 10",
+  "previous_slot_check": "23:00 (29 Dec) feed 492574586 FB/IG PUBLISHED; story 492574630 FB/IG PUBLISHED",
+  "news_search": "Arab News 09:22 PKT Iran war $3.8bn economic burden chosen (2h window, newest important economy story, no duplicate in 48h). Other candidates older: Dawn Karachi cold 04:31, Business Recorder poverty 28.9% 02:16.",
+  "verification": "1 approved outlet (Arab News, Ismail Dilawar), published 2026-12-30T09:22:33+05:00; $3.8bn+, $2.33bn extra oil imports Mar-Nov, >$1.49bn (>Rs410bn) fuel subsidies, oil import bill +20% to ~$14bn - all checked against article",
+  "image": "Runway nano-banana-2-lite, 2 images (8 credits; 1925 left): attempt 1 had ship name text, retry ok - fuel depot with tanks, tanker trucks, anonymous worker, no text",
+  "publish": "pipeline awaiting_publish; TikTok skipped by pipeline quota (3 TikTok today, allowed by 10:00 = 1); card compared with approved 29 Dec ADB card - identical layout; feed 10:02 + story 10:07 scheduled from payloads exactly; language English (economy/international story)"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Karachi shivers as mercury stays in single digits (Dawn)",
+   "reason": "older (04:31) than chosen story; similar cold-weather post on 29 Dec"
+  },
+  {
+   "headline": "Poverty rate up to almost 29pc, says govt (Business Recorder)",
+   "reason": "older (02:16); chosen story fresher"
+  }
+ ],
+ "errors": []
+}
