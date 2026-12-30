@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-30-gold-falls-rs5900-tola",
+ "type": "news",
+ "headline": "Business Recorder reports that, according to the All-Pakistan Gems and Jewellers Sarafa Association, the price of gold in Pakistan fell by Rs5,900 per tola on Wednesday to Rs378,536, while 10 grams fell by Rs5,058 to Rs324,533.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456011/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+   "published_at": "2026-12-30T13:26:11+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/f1d52577-9159-43ef-a91a-217c03d78e91/ea3593fd-ffe1-4602-9a02-b574132fe50e/Realistic_documentary_photo_in_a_Pakistani_bazaar_gold_marke.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNWRlMzU2ODQyOTNkNDViOSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODc4MzEwOH0.zLpBqk8tkqZ0Alq1m5ylDgDlx6NLxjw8KdfF-J-X0NE",
+  "head1": "Sona Hua Sasta",
+  "head2_hl": "Rs5,900",
+  "head2": "Fi Tola",
+  "kicker": "Ab Rs378,536 Fi Tola",
+  "desc": "10 gram sona Rs5,058 sasta ho kar Rs324,533 ka",
+  "source": "Business Recorder",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Sone ki qeemat mein Rs5,900 fi tola ki bari kami! 🪙\nBusiness Recorder ke mutabiq All-Pakistan Gems and Jewellers Sarafa Association ke rates ke hisaab se Wednesday ko sone ki qeemat Rs5,900 kam ho kar Rs378,536 fi tola ho gayi. Tuesday ko yeh Rs384,436 fi tola thi. 10 gram sona Rs5,058 sasta ho kar Rs324,533 ka ho gaya. International market mein sona $59 kam ho kar $3,560 fi ounce par aa gaya, jabke chandi Rs151 sasti ho kar Rs4,604 fi tola ho gayi.\nKya aap abhi sona khareedenge ya mazeed kami ka intezar karenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #GoldPrice #PakistanNews #Pakistan #GoldRate",
+ "tiktok_title": "Sona Rs5,900 fi tola sasta, ab Rs378,536 fi tola",
+ "publish": {
+  "slot": "2026-12-30T14:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
