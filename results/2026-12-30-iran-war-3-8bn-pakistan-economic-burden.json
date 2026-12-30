@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-30-iran-war-3-8bn-pakistan-economic-burden",
+ "revision": 1,
+ "request": "requests/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.json",
+ "type": "news",
+ "headline": "Arab News reports official figures show the Iran war added over $3.8 billion to Pakistan's economic burden in 2026: an extra $2.33 billion on oil imports (March-November) and more than $1.49 billion in fuel subsidies.",
+ "warnings": [
+  "TikTok skipped: 3 TikTok posts on RiseUp day 2026-12-30; allowed by 10:00 = 1 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-30T10:02:00+05:00",
+ "target_slot": "2026-12-30T10:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.jpg",
+  "story": "posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 64548477,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-30T10:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Iran war added over $3.8 billion to Pakistan's economic burden in 2026 🛢️\nAccording to Arab News, official figures show Pakistan spent an extra $2.33 billion on oil imports between March and November, and federal and provincial governments gave more than $1.49 billion (over Rs410 billion) in fuel subsidies. The oil import bill rose 20 percent to about $14 billion in that period.\nHow have fuel prices affected your household budget? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PakistanEconomy #OilPrices",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-30T10:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-30T09:56:44+05:00"
+}

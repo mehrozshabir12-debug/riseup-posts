@@ -29395,5 +29395,34 @@
    "instagram": 492958459,
    "tiktok": 492958409
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T10:00:00+05:00",
+  "request_id": "2026-12-30-iran-war-3-8bn-pakistan-economic-burden",
+  "layout": "bold",
+  "headline": "Arab News reports official figures show the Iran war added over $3.8 billion to Pakistan's economic burden in 2026: an extra $2.33 billion on oil imports (March-November) and more than $1.49 billion in fuel subsidies.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/iran-war-adds-38-billion-to-pakistans-economic-burden-in-2026-official-figures-3011450",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/iran-war-adds-38-billion-to-pakistans-economic-burden-in-2026-official-figures-3011450",
+    "published_at": "2026-12-30T09:22:33+05:00"
+   }
+  ],
+  "published": "2026-12-30T09:22:33+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 64548477,
+  "image": "posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden.jpg",
+  "story": "posts/2026-12-30-iran-war-3-8bn-pakistan-economic-burden-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 10:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
