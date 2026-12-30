@@ -29631,5 +29631,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T20:00:00+05:00",
+  "request_id": "2026-12-30-sahibzada-farhan-joint-no1-t20i-batting",
+  "layout": "bold",
+  "headline": "Pakistan opener Sahibzada Farhan moved up one place to share the No. 1 spot in the ICC men's T20I batting rankings with India's Abhishek Sharma, both on 883 rating points, in rankings released on Wednesday, Business Recorder reported.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40456021/sahibzada-farhan-rises-to-no-1-in-t20i-rankings",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456021/sahibzada-farhan-rises-to-no-1-in-t20i-rankings",
+    "published_at": "2026-12-30T15:54:00+05:00"
+   }
+  ],
+  "published": "2026-12-30T15:54:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 895439863,
+  "image": "posts/2026-12-30-sahibzada-farhan-joint-no1-t20i-batting.jpg",
+  "story": "posts/2026-12-30-sahibzada-farhan-joint-no1-t20i-batting-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 20:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
