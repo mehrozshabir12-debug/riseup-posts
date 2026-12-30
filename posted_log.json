@@ -29589,5 +29589,34 @@
    "instagram": 494148872,
    "tiktok": 494148834
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T19:00:00+05:00",
+  "request_id": "2026-12-30-karachi-cold-wave-january-pmd",
+  "layout": "bold",
+  "headline": "PMD Chief Meteorologist Ameer Haider Laghari said Karachi is expected to face another cold wave in January with minimum temperatures likely below 10°C, after a 9.5°C minimum on Tuesday, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/697048-karachi-set-for-another-cold-wave-as-mercury-may-drop-to-single-digits",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697048-karachi-set-for-another-cold-wave-as-mercury-may-drop-to-single-digits",
+    "published_at": "2026-12-30T17:15:00+05:00"
+   }
+  ],
+  "published": "2026-12-30T17:15:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 703016893,
+  "image": "posts/2026-12-30-karachi-cold-wave-january-pmd.jpg",
+  "story": "posts/2026-12-30-karachi-cold-wave-january-pmd-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 19:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
