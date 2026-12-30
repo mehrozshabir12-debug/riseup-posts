@@ -1,1 +1,72 @@
-{"slot": "2026-12-30T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T15:45:44+05:00"}
+{
+ "slot": "2026-12-30T16:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T15:45:44+05:00",
+ "run_finished_pkt": "2026-12-30T15:53:17+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan posted provisional GDP growth of 3.84% in Q1 FY2027, compared with 3.86% in the same quarter of FY2026 (PBS estimates, Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456019/pakistans-gdp-grows-384-in-1qfy27",
+    "published_at": "2026-12-30T15:07:19+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-gdp-grows-3-84pc-q1-fy27",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-gdp-grows-3-84pc-q1-fy27.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "17f71366-7221-431f-807d-7cdd6f7b0d48"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 493878083,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7059906537616752241",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 493878113,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6007539893058094851",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 15:00-17:00 empty; 6h windows 28 Dec 15:45 - 31 Dec 03:45 all read OK; no non-Story post at 16:00; news today before this: 2 of 10 (10:00, 12:00); TikTok today 3 incl. pending 18:10",
+  "previous_slot_check": "14:00 slot had no post (request rejected as duplicate); last news slot 12:00 feed 493586700 FB/IG PUBLISHED, story 493586749 FB/IG PUBLISHED",
+  "news_search": "Business Recorder 15:07 PKT GDP 3.84% Q1 FY27 chosen (2h window, economy, no GDP post in last 48h; last GDP-related post 16 Nov)",
+  "verification": "1 approved outlet (Business Recorder), published 2026-12-30T15:07:19+05:00, modified 15:26:42; provisional 3.84% vs 3.86% Q1 FY2026; agriculture 5.07%, industry 3.08%, services 3.56%; NAC 119th meeting, PBS released Wednesday - all checked against the article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1913): rice harvest in Punjab, anonymous farmers, no text, no public figures",
+  "publish": "pipeline awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; feed 16:00 FB/IG/TikTok and story 16:05 FB/IG scheduled, PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM Shehbaz welcomes Saudi cabinet nod for Pakistan-GCC FTA (Geo 14:58)",
+   "reason": "GDP story fresher and more broadly relevant; FTA can be next slot"
+  },
+  {
+   "headline": "Security forces kill six militants in KP/Balochistan",
+   "reason": "security/violence story, skipped per content rules"
+  },
+  {
+   "headline": "SBP assures deposits safe / cyber task force",
+   "reason": "follow-up of the 12:00 post (duplicate)"
+  }
+ ],
+ "errors": []
+}
