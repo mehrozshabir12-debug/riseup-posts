@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-pm-cybersecurity-task-force-banking-disruptions",
+ "type": "news",
+ "headline": "Business Recorder reports that after customers of several Pakistani banks and digital payment services had trouble accessing accounts on Tuesday, the Prime Minister constituted a Cybersecurity Task Force chaired by the federal IT minister, with its first meeting set for December 30, 2026.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455987/after-banking-disruptions-pakistan-sets-up-task-force-to-fight-ai-attacks",
+   "published_at": "2026-12-30T10:11:42+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/83b543a2-f7ce-4424-955b-c11536f549e2/d6ac2a65-3571-485a-ad47-eeeb54711b00/Realistic_documentary_news_photograph_in_Pakistan__a_young_P.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNmVlZDBkMjQ5Y2Q0M2QwNiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODczNDc1Nn0.o_GFUG6pssvpHyqJzPLJtWdzmYbVReOL84EKaFzWdwk",
+  "head1": "Banking Masail Ke Baad",
+  "head2_hl": "Cyber Task Force",
+  "head2": "",
+  "kicker": "PM Ne Task Force Banayi",
+  "desc": "Wafaqi wazir-e-IT sarbarah, pehla ijlas aaj",
+  "source": "Business Recorder",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Banking apps mein masail ke baad hukumat ka bara qadam! 🏦\nBusiness Recorder ke mutabiq Tuesday ko kai banks aur digital payment services ke customers ko account kholne aur len-den mein mushkil pesh aayi. Is ke baad Wazir-e-Azam ne Cybersecurity Task Force bana di hai. Is ki sarbarahi wafaqi wazir-e-IT karenge, aur State Bank ke Governor aur PTA ke Chairman bhi is mein shamil hain. Task force ka pehla ijlas aaj, 30 December ko hoga.\nKya Tuesday ko aap ko bhi banking app mein masla hua? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #CyberSecurity #Banking",
+ "tiktok_title": "Banking masail ke baad PM ne Cybersecurity Task Force bana di",
+ "publish": {
+  "slot": "2026-12-30T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
