@@ -1,1 +1,75 @@
-{"slot": "2026-12-30T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T21:46:37+05:00"}
+{
+ "slot": "2026-12-30T22:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T21:46:37+05:00",
+ "run_finished_pkt": "2026-12-30T21:59:01+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PM Shehbaz Sharif chaired a polio eradication review meeting on Wednesday and ordered 100% polio vaccine coverage for children up to five nationwide; 13 cases in 2026 so far (11 K-P, 2 Sindh) vs 31 in 2025 (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648149/pm-shehbaz-expresses-concern-over-rising-polio-cases-vows-to-eradicate-disease",
+    "published_at": "2026-12-30T20:03:14+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-pm-polio-100pc-vaccine-coverage",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-polio-100pc-vaccine-coverage.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "7ab58ad9-8b06-48fb-8c8a-0aae2b988e9d"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 494516629,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7957524113355160477",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 494516675,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-3562937555554579517",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 21:00-23:00: no non-Story post at 22:00 (owner e-bikes reel 21:30 untouched); 6h windows 28 Dec 21:00 - 31 Dec 10:00 all read OK; news today before this: 7 of 10 (10,12,16,18,19,20,21)",
+  "previous_slot_check": "21:00 feed 494390763 FB/IG PUBLISHED; story 494390789 FB/IG PUBLISHED",
+  "news_search": "2h window: Express Tribune 20:03 PM polio review meeting chosen (health, new, no polio post in 48h). Others: Sheikhupura building collapse (Geo 17:29, older window), militant/police casualties (violence), military-Taliban talks (security/sensitive), Easypaisa/SBP cyber items (duplicate of 12:00 banking post)",
+  "verification": "1 approved outlet (Express Tribune, published_time 2026-12-30T15:03:14Z = 20:03 PKT); PM chaired meeting Wednesday in Islamabad; 100% coverage for children up to 5; 13 cases 2026 (11 K-P, 2 Sindh); 31 cases 2025; quote checked",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1893): health worker from behind with vaccine cool box in a brick lane; no text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 22:03, story 22:08; TikTok skipped by pipeline: allowed by 22:00 = 7); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Sheikhupura building collapse kills five",
+   "reason": "older (17:29) than the fresher polio story"
+  },
+  {
+   "headline": "Six militants, five policemen killed",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Military presses Afghan Taliban",
+   "reason": "military/sensitive"
+  },
+  {
+   "headline": "Easypaisa restores services / SBP cyber statements",
+   "reason": "duplicate of 12:00 banking cybersecurity post"
+  }
+ ],
+ "errors": []
+}
