@@ -1,1 +1,73 @@
-{"slot": "2026-12-30T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T11:45:57+05:00"}
+{
+ "slot": "2026-12-30T12:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T11:45:57+05:00",
+ "run_finished_pkt": "2026-12-30T11:55:08+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "After customers of several Pakistani banks and digital payment services had trouble accessing accounts on Tuesday, the PM constituted a Cybersecurity Task Force chaired by the federal IT minister; first meeting 30 Dec 2026.",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40455987/after-banking-disruptions-pakistan-sets-up-task-force-to-fight-ai-attacks",
+    "published_at": "2026-12-30T10:11:42+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-pm-cybersecurity-task-force-banking-disruptions",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "83b543a2-f7ce-4424-955b-c11536f549e2"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 493586700,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9006738769382162960",
+   "publication": "2026-12-30T12:00:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 493586749,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6207021740568821824",
+   "publication": "2026-12-30T12:05:00+05:00",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 11:00-13:00 plus 6h windows 28 Dec 11:45 - 30 Dec 23:45 all read OK; no non-Story post at 12:00 (owner Shaukat Khanum reels at 12:10 TikTok and 12:30 FB, untouched); news today before this: 1 of 10",
+  "previous_slot_check": "10:00 feed 493476993 FB/IG PUBLISHED; story 493477010 FB/IG PUBLISHED",
+  "news_search": "Business Recorder 10:11 PKT cybersecurity task force after banking disruptions chosen (2h window, announced today, affects ordinary bank users, no duplicate in 48h).",
+  "verification": "1 approved outlet (Business Recorder, BR Web Desk), published 2026-12-30T10:11:42+05:00, updated 10:19; Tuesday banking/digital payment access problems, PM-constituted task force chaired by federal IT minister, members incl. SBP Governor and PTA Chairman, first meeting 30 Dec - all checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (4 credits; 1921 left): man with phone outside bank, no readable text, no public figures",
+  "publish": "pipeline awaiting_publish; TikTok skipped by pipeline quota (3 TikTok today, allowed by 12:00 = 2); card compared with approved 30 Dec Iran war card - identical layout; feed 12:00 + story 12:05 scheduled from payloads exactly; language Roman Urdu"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "NADRA/Passports warn against AI-edited photos for ID cards (Dawn 11:04)",
+   "reason": "advisory first issued late Tuesday 29 Dec, outside 8h first-report window"
+  },
+  {
+   "headline": "Saudi cabinet authorizes Pakistan-GCC FTA signing (Arab News 10:08)",
+   "reason": "cabinet decision Tuesday 29 Dec, first report likely outside 8h; banking story fresher and closer to ordinary people"
+  },
+  {
+   "headline": "NAB deploys AI system NAB EYE (Arab News 10:36)",
+   "reason": "announced Tuesday; less relevant to ordinary people"
+  }
+ ],
+ "errors": []
+}
