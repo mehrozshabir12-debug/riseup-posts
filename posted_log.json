@@ -29522,5 +29522,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T18:00:00+05:00",
+  "request_id": "2026-12-30-rs75bn-property-tax-fraud-punjab",
+  "layout": "bold",
+  "headline": "PM Shehbaz Sharif ordered the FBR to intensify its crackdown on tax evasion after a joint FBR and Intelligence Bureau investigation found Rs75 billion withholding tax fraud in property transactions in Punjab, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2648133/pm-shehbaz-orders-crackdown-on-tax-evasion-seeks-stronger-cybersecurity-for-fbr-systems",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648133/pm-shehbaz-orders-crackdown-on-tax-evasion-seeks-stronger-cybersecurity-for-fbr-systems",
+    "published_at": "2026-12-30T16:40:38+05:00"
+   }
+  ],
+  "published": "2026-12-30T16:40:38+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 288057220,
+  "image": "posts/2026-12-30-rs75bn-property-tax-fraud-punjab.jpg",
+  "story": "posts/2026-12-30-rs75bn-property-tax-fraud-punjab-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
