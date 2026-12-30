@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-30-pm-cybersecurity-task-force-banking-disruptions",
+ "revision": 1,
+ "request": "requests/2026-12-30-pm-cybersecurity-task-force-banking-disruptions.json",
+ "type": "news",
+ "headline": "Business Recorder reports that after customers of several Pakistani banks and digital payment services had trouble accessing accounts on Tuesday, the Prime Minister constituted a Cybersecurity Task Force chaired by the federal IT minister, with its first meeting set for December 30, 2026.",
+ "warnings": [
+  "TikTok skipped: 3 TikTok posts on RiseUp day 2026-12-30; allowed by 12:00 = 2 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-30T12:00:00+05:00",
+ "target_slot": "2026-12-30T12:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions.jpg",
+  "story": "posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 237111035,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-30T12:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Banking apps mein masail ke baad hukumat ka bara qadam! 🏦\nBusiness Recorder ke mutabiq Tuesday ko kai banks aur digital payment services ke customers ko account kholne aur len-den mein mushkil pesh aayi. Is ke baad Wazir-e-Azam ne Cybersecurity Task Force bana di hai. Is ki sarbarahi wafaqi wazir-e-IT karenge, aur State Bank ke Governor aur PTA ke Chairman bhi is mein shamil hain. Task force ka pehla ijlas aaj, 30 December ko hoga.\nKya Tuesday ko aap ko bhi banking app mein masla hua? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #CyberSecurity #Banking",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-30T12:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-pm-cybersecurity-task-force-banking-disruptions-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-30T11:54:14+05:00"
+}
