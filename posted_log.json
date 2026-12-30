@@ -29739,5 +29739,34 @@
    "instagram": 494448946,
    "tiktok": 494448946
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T22:00:00+05:00",
+  "request_id": "2026-12-30-pm-polio-100pc-vaccine-coverage",
+  "layout": "bold",
+  "headline": "PM Shehbaz Sharif chaired a polio eradication review meeting in Islamabad on Wednesday and directed that polio vaccine coverage for children up to five years old reach 100 per cent nationwide; Pakistan has reported 13 polio cases in 2026 so far (11 in K-P, 2 in Sindh) against 31 in 2025, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2648149/pm-shehbaz-expresses-concern-over-rising-polio-cases-vows-to-eradicate-disease",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648149/pm-shehbaz-expresses-concern-over-rising-polio-cases-vows-to-eradicate-disease",
+    "published_at": "2026-12-30T20:03:14+05:00"
+   }
+  ],
+  "published": "2026-12-30T20:03:14+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 461651706,
+  "image": "posts/2026-12-30-pm-polio-100pc-vaccine-coverage.jpg",
+  "story": "posts/2026-12-30-pm-polio-100pc-vaccine-coverage-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 22:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
