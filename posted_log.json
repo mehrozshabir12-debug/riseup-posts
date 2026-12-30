@@ -29799,5 +29799,34 @@
    "instagram": 494553121,
    "tiktok": 494553098
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T23:00:00+05:00",
+  "request_id": "2026-12-30-hasan-nawaz-93-kingsmen-beat-sbp",
+  "layout": "bold",
+  "headline": "Kingsmen Academy beat State Bank of Pakistan by five wickets in the President's Cup One-Day tournament on Wednesday, their second successive win, chasing 254 in the 40th over with Hasan Nawaz scoring 93 not out off 53 balls (eight sixes, six fours) and Saud Shakeel 75 not out off 87 in an unbroken 143-run sixth-wicket stand, Express Tribune reported.",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2648153/kingsmen-secure-second-win-on-the-trot",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648153/kingsmen-secure-second-win-on-the-trot",
+    "published_at": "2026-12-30T20:38:06+05:00"
+   }
+  ],
+  "published": "2026-12-30T20:38:06+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 152619406,
+  "image": "posts/2026-12-30-hasan-nawaz-93-kingsmen-beat-sbp.jpg",
+  "story": "posts/2026-12-30-hasan-nawaz-93-kingsmen-beat-sbp-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-30 23:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
