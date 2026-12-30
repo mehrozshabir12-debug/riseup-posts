@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-gdp-grows-3-84pc-q1-fy27",
+ "type": "news",
+ "headline": "Pakistan posted provisional GDP growth of 3.84% in Q1 FY2027, compared with 3.86% in the same quarter of FY2026, according to Pakistan Bureau of Statistics estimates reported by Business Recorder.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456019/pakistans-gdp-grows-384-in-1qfy27",
+   "published_at": "2026-12-30T15:07:19+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/17f71366-7221-431f-807d-7cdd6f7b0d48/5737a7ce-7acb-495d-8805-d1590f94d05f/Realistic_documentary_news_photograph_of_a_wide_green_rice_f.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmRkYjhmYjY5Y2IxMDY5NyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODczNTc5OH0.51tfjiBJEgzGKjIR9GJKNTXSwuRw1brBnE-EP_9l-cM",
+  "head1": "Pakistan's GDP Grows",
+  "head2_hl": "3.84%",
+  "head2": "In Q1 FY27",
+  "kicker": "Agriculture Leads With 5.07%",
+  "desc": "Provisional PBS estimate; 3.86% in same quarter last year",
+  "source": "Business Recorder",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Pakistan's economy grew 3.84% in the first quarter of FY2026-27 📈\nAccording to Business Recorder, the Pakistan Bureau of Statistics released the provisional estimate on Wednesday after the National Accounts Committee approved it. Growth was 3.86% in the same quarter last year. Agriculture grew 5.07%, industry 3.08% and services 3.56%.\nDo you feel this growth in your daily life? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PakistanEconomy #GDP",
+ "tiktok_title": "Pakistan's GDP grows 3.84% in first quarter of FY2026-27",
+ "publish": {
+  "slot": "2026-12-30T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
