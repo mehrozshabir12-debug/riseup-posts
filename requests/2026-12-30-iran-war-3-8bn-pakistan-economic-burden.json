@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-iran-war-3-8bn-pakistan-economic-burden",
+ "type": "news",
+ "headline": "Arab News reports official figures show the Iran war added over $3.8 billion to Pakistan's economic burden in 2026: an extra $2.33 billion on oil imports (March-November) and more than $1.49 billion in fuel subsidies.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/iran-war-adds-38-billion-to-pakistans-economic-burden-in-2026-official-figures-3011450",
+   "published_at": "2026-12-30T09:22:33+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/e769aa18-bdf4-475c-b3b4-5e7e49780f68/44963e9d-7d75-4aa2-9171-43216a2aa1c5/Realistic_documentary_news_photograph_of_a_fuel_storage_depo.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMTU3NDQyZWJkYmJjNjMyZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODc2MDA0M30.uOmZYW-T6NxpSvrjLQVKUeLacLExnkGcvBAJiXisGfI",
+  "head1": "Iran War Cost",
+  "head2_hl": "$3.8 Billion",
+  "head2": "To Pakistan",
+  "kicker": "Oil Imports And Fuel Subsidies",
+  "desc": "Extra $2.33bn on oil imports, over $1.49bn on fuel subsidies",
+  "source": "Arab News",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Iran war added over $3.8 billion to Pakistan's economic burden in 2026 🛢️\nAccording to Arab News, official figures show Pakistan spent an extra $2.33 billion on oil imports between March and November, and federal and provincial governments gave more than $1.49 billion (over Rs410 billion) in fuel subsidies. The oil import bill rose 20 percent to about $14 billion in that period.\nHow have fuel prices affected your household budget? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PakistanEconomy #OilPrices",
+ "tiktok_title": "Iran war added over $3.8 billion to Pakistan's economic burden in 2026",
+ "publish": {
+  "slot": "2026-12-30T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
