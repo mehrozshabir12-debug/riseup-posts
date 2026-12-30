@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-30-gold-falls-rs5900-tola",
+ "revision": 1,
+ "request": "requests/2026-12-30-gold-falls-rs5900-tola.json",
+ "status": "rejected",
+ "errors": [
+  "duplicate: same story as 'Business Recorder reports that, according to the All-Pakistan Gems and Jewellers' (posted_log.json, similarity 0.60)"
+ ],
+ "warnings": [],
+ "published": false,
+ "updated_at": "2026-12-30T13:55:48+05:00"
+}
