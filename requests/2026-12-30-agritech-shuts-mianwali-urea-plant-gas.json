@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-30-agritech-shuts-mianwali-urea-plant-gas",
+ "type": "news",
+ "headline": "Agritech Limited told the Pakistan Stock Exchange on Wednesday that its urea plant in Mianwali has been shut since December 25 due to SNGPL gas restrictions under the winter load management plan and uncertainty over RLNG cargoes from Qatar amid the Gulf crisis, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistans-agritech-shuts-urea-plant-as-gulf-crisis-disrupts-gas-supplies-3011510",
+   "published_at": "2026-12-30T20:08:18+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/32b11923-ced8-4850-8ba4-f245c4617638/a368beee-d670-4ba0-8e30-7e3090468007/Realistic_documentary_news_photograph_of_a_large_urea_fertil.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZGYwNjFjNGRlZjRlZWE3MSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODc1NjQyOX0.ESJfQbbJy8T0vZa34p18R49DS5w1_fxf_yju_BPC1Gw",
+  "head1": "Agritech Shuts",
+  "head2_hl": "Urea Plant",
+  "head2": "",
+  "kicker": "Gas Supply Cut In Winter",
+  "desc": "Mianwali plant closed since Dec 25 amid gas, RLNG uncertainty",
+  "source": "Arab News",
+  "date": "30 DEC 2026"
+ },
+ "caption": "Agritech shuts its Mianwali urea plant amid gas restrictions 🏭\nAccording to Arab News, Agritech Limited told the Pakistan Stock Exchange on Wednesday that its urea plant in Mianwali has been shut since December 25. The company cited gas restrictions by SNGPL under its winter load management plan and uncertainty over RLNG cargoes from Qatar amid the Gulf crisis.\nCould this affect fertilizer supply for farmers? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #Fertilizer #Agriculture",
+ "tiktok_title": "Agritech shuts Mianwali urea plant amid gas restrictions and RLNG uncertainty",
+ "publish": {
+  "slot": "2026-12-30T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
