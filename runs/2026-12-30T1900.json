@@ -1,1 +1,83 @@
-{"slot": "2026-12-30T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T18:45:48+05:00"}
+{
+ "slot": "2026-12-30T19:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T18:45:48+05:00",
+ "run_finished_pkt": "2026-12-30T18:59:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PMD Chief Meteorologist Ameer Haider Laghari said Karachi is expected to face another cold wave in January with minimum temperatures likely below 10°C, after a 9.5°C minimum on Tuesday (Geo News).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697048-karachi-set-for-another-cold-wave-as-mercury-may-drop-to-single-digits",
+    "published_at": "2026-12-30T17:15:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-karachi-cold-wave-january-pmd",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-karachi-cold-wave-january-pmd.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "cf44f02b-8d65-48e1-853a-f3dc14d0e989"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 494171326,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7116419691101467413",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 494171363,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6350703699823214266",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 18:00-20:00: no post at 19:00 (owner IG reel 19:10, owner FB+TikTok 19:20, owner IG reel 20:20 left untouched); 6h windows 28 Dec 18:00 - 31 Dec 07:00 all read OK; news today before this: 4 of 10 (10:00, 12:00, 16:00, 18:00); TikTok today 6 incl. pending 19:20",
+  "previous_slot_check": "18:00 feed 494066780 FB/IG/TikTok PUBLISHED; story 494066819 FB/IG PUBLISHED",
+  "news_search": "2h window: Geo News 17:15 PKT Karachi cold wave PMD forecast chosen (weather, no Karachi weather post in last 48h; 29 Dec Murree PDMA post is a different event)",
+  "verification": "1 approved outlet (Geo News), meta published 2026-12-30T17:15:00+05:00 (modified 17:16:12); Laghari: another cold wave in January, minimum likely below 10C, Karachi minimum 9.5C on Tuesday, current spell ends within two days; Anjum Nazir: western system from 2 January, rain/snow in upper parts and Balochistan, cold in Karachi likely until end of January - checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1905): Karachi seaside promenade in winter, anonymous people in shawls, tea stall; no readable text, no public figures",
+  "publish": "pipeline awaiting_publish (slot 19:02; TikTok skipped by pipeline: 6 TikTok posts, allowed by 19:00 = 5); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; NOW was 18:57 so feed moved to 19:04 and story 19:09 (5-min rule); both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Sahibzada Farhan shares No.1 in ICC T20I batting rankings (Business Recorder 15:54)",
+   "reason": "first report 3h+ before T; fresher 2h story available"
+  },
+  {
+   "headline": "Saudi cabinet authorises signing of Pakistan-GCC FTA (Dawn 14:25)",
+   "reason": "6h window; fresher story available"
+  },
+  {
+   "headline": "Pakistan could be 20th-largest economy by 2050 - BRICS+ Thinking report (Express Tribune 16:25)",
+   "reason": "long-range projection; economy already covered 3 times today"
+  },
+  {
+   "headline": "HEC launches HECOS operating system with China's openEuler (Arab News 16:20)",
+   "reason": "OS released 13 Nov; not a new event"
+  },
+  {
+   "headline": "Sheikhupura roof collapse",
+   "reason": "death toll differs between outlets (5 vs 6), still changing"
+  },
+  {
+   "headline": "Five policemen martyred in DI Khan / militants killed",
+   "reason": "security/violence story"
+  }
+ ],
+ "errors": []
+}
