@@ -1,1 +1,76 @@
-{"slot": "2026-12-30T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T17:46:38+05:00"}
+{
+ "slot": "2026-12-30T18:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T17:46:38+05:00",
+ "run_finished_pkt": "2026-12-30T17:55:25+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PM ordered FBR crackdown on tax evasion after joint FBR-IB probe found Rs75 billion withholding tax fraud in Punjab property transactions (Express Tribune).",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648133/pm-shehbaz-orders-crackdown-on-tax-evasion-seeks-stronger-cybersecurity-for-fbr-systems",
+    "published_at": "2026-12-30T16:40:38+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-rs75bn-property-tax-fraud-punjab",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-rs75bn-property-tax-fraud-punjab.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "9a7929de-4b1c-4dfd-9ebf-0539bd7faa6a"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 494066780,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=585851294890804619",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 494066819,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2324544680428548868",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 17:00-19:00: only owner TikTok video 18:10 and IG reel 17:10 (no post at 18:00); 6h windows 28 Dec 17:45 - 31 Dec 05:45 all read OK; news today before this: 3 of 10 (10:00, 12:00, 16:00); TikTok today 4 incl. pending 18:10 -> this is 5th",
+  "previous_slot_check": "16:00 feed 493878083 FB/IG/TikTok PUBLISHED; story 493878113 FB/IG PUBLISHED",
+  "news_search": "2h window: Express Tribune 16:40 PKT FBR review meeting / Rs75bn property withholding tax fraud chosen (tax/economy, no tax-fraud post in last 48h)",
+  "verification": "1 approved outlet (Express Tribune), published 2026-12-30T11:40:38Z = 16:40:38 PKT; Rs75bn withholding tax fraud in Punjab property transactions found by joint FBR-IB probe; PM directed FBR to work with Punjab govt for earliest recovery and strengthen cybersecurity of FBR systems; meeting Wednesday 30 Dec - checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1909): property registration office, anonymous clerk and citizens, no readable text, no public figures",
+  "publish": "pipeline awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; feed 18:00 FB/IG/TikTok and story 18:05 FB/IG scheduled, PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Building roof collapse in Sheikhupura kills workers (Geo 17:29)",
+   "reason": "death toll still changing/conflicting (Geo at least 5, Arab News 6), search for trapped worker ongoing - unconfirmed casualty figures"
+  },
+  {
+   "headline": "Sahibzada Farhan shares No.1 in ICC T20I batting rankings (Business Recorder 15:54)",
+   "reason": "just outside the 2h window; fresher qualifying story available - good candidate for next slot"
+  },
+  {
+   "headline": "Five policemen martyred in DI Khan / six militants killed",
+   "reason": "security/violence story, skipped per content rules"
+  },
+  {
+   "headline": "Islamabad separate legislative assembly plan (Arab News 13:38)",
+   "reason": "older (4h+), political debate"
+  }
+ ],
+ "errors": []
+}
