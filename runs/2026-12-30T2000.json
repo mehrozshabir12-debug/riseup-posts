@@ -1,1 +1,87 @@
-{"slot": "2026-12-30T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-30T19:46:04+05:00"}
+{
+ "slot": "2026-12-30T20:00:00+05:00",
+ "riseup_day": "2026-12-30",
+ "run_started_pkt": "2026-12-30T19:46:04+05:00",
+ "run_finished_pkt": "2026-12-30T19:58:29+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "6h",
+ "story": {
+  "headline": "Pakistan opener Sahibzada Farhan moved up one place to share the No. 1 spot in the ICC men's T20I batting rankings with India's Abhishek Sharma, both on 883 rating points (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456021/sahibzada-farhan-rises-to-no-1-in-t20i-rankings",
+    "published_at": "2026-12-30T15:54:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-30-sahibzada-farhan-joint-no1-t20i-batting",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-30-sahibzada-farhan-joint-no1-t20i-batting.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "4b4584ea-e8c9-484b-a38e-d7a622c0ea57"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 494279888,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4180159076106419144",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 494279929,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=7020990952714555359",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 19:00-21:00: no non-Story post at 20:00 (owner IG reel 20:20 untouched); 6h windows 28 Dec 19:00 - 31 Dec 08:00 all read OK; news today before this: 5 of 10 (10,12,16,18,19; 14:00 rejected); TikTok today 6",
+  "previous_slot_check": "19:00 feed 494171326 FB/IG PUBLISHED; story 494171363 FB/IG PUBLISHED",
+  "news_search": "2h/3h/4h windows: only duplicates (PM Rs75bn tax fraud 18:00 post, SBP/bank cyber, Karachi cold wave), security/violence or political items; 6h window: Business Recorder 15:54 Sahibzada Farhan joint No.1 T20I chosen (cricket, not covered in 48h)",
+  "verification": "1 approved outlet (Business Recorder), published/modified 2026-12-30T15:54:00+05:00; rankings released Wednesday; Farhan up one place, shares No.1 with Abhishek Sharma, both 883; Farhan was 2nd, 6 points behind; Sharma down from 889 - all checked against article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1901): anonymous batter in green from behind, floodlit stadium; no readable text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 20:03, story 20:08; TikTok skipped by pipeline: allowed by 20:00 = 6); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold falls Rs5,900/tola (Business Recorder 13:26)",
+   "reason": "pipeline rejected same story at 14:00 as duplicate"
+  },
+  {
+   "headline": "PM vows to recover looted money / Rs75bn property tax fraud (Geo 18:29)",
+   "reason": "duplicate of 18:00 post"
+  },
+  {
+   "headline": "SBP/PBA: bank deposits safe amid cyberattacks",
+   "reason": "same event as 12:00 cyber task force post"
+  },
+  {
+   "headline": "Tri-services chiefs press Afghan Taliban; DI Khan attack; six militants killed",
+   "reason": "security/violence"
+  },
+  {
+   "headline": "Islamabad separate legislative assembly plan (Arab News 13:38)",
+   "reason": "political/no timeline; cricket story more relevant"
+  },
+  {
+   "headline": "Sheikhupura building collapse",
+   "reason": "death toll differs between outlets"
+  },
+  {
+   "headline": "Dadu dog bite victim dies",
+   "reason": "story about a minor"
+  }
+ ],
+ "errors": []
+}
