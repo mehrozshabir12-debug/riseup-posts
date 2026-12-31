@@ -97,9 +97,23 @@
     }
    }
   },
-  "posts": {}
+  "posts": {
+   "feed": {
+    "attempts": 1,
+    "metricool_id": 496172185,
+    "status": {},
+    "public_urls": {}
+   },
+   "story": {
+    "attempts": 1,
+    "metricool_id": 496172219,
+    "status": {},
+    "public_urls": {}
+   }
+  }
  },
  "status": "awaiting_publish",
  "log": "posted_log.json",
- "updated_at": "2026-12-31T18:50:43+05:00"
+ "updated_at": "2026-12-31T18:57:32+05:00",
+ "receipt_sha": "cdbb8ffac1271050c2def562f622b82d9aa3ee8ff2b1b71c7410262364da42d5"
 }
