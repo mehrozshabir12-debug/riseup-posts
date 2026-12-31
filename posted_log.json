@@ -30049,5 +30049,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T19:00:00+05:00",
+  "request_id": "2026-12-31-pm-rs50bn-scholarship-fund-next-budget",
+  "layout": "bold",
+  "headline": "Prime Minister Shehbaz Sharif on Thursday announced Rs50 billion in the next fiscal year's budget for a fund providing merit-based scholarships to talented and underprivileged students for higher education at leading universities in Pakistan and abroad, at the launch of the Bano Shaheen Programme (Geo News / APP).",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/697193-pm-announces-rs50bn-fund-for-education-scholarships-in-next-budget",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697193-pm-announces-rs50bn-fund-for-education-scholarships-in-next-budget",
+    "published_at": "2026-12-31T18:00:00+05:00"
+   }
+  ],
+  "published": "2026-12-31T18:00:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 110683643,
+  "image": "posts/2026-12-31-pm-rs50bn-scholarship-fund-next-budget.jpg",
+  "story": "posts/2026-12-31-pm-rs50bn-scholarship-fund-next-budget-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 19:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
