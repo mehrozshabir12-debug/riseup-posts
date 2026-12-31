@@ -1,1 +1,88 @@
-{"slot": "2026-12-31T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T11:45:44+05:00"}
+{
+ "slot": "2026-12-31T12:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T11:45:44+05:00",
+ "run_finished_pkt": "2026-12-31T11:58:04+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "6h",
+ "story": {
+  "headline": "Lahore administration finalised New Year's Eve security, traffic and logistics plans at Liberty Chowk, Gulberg: venue sealed 6pm Dec 31, roads closed from 8pm, celebrations 10pm-12:07am with fireworks, music, countdown, laser show; 8 parking zones; separate arrangements for women and families (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054863/arrangements-for-new-years-eve-finalised-in-lahore",
+    "published_at": "2026-12-31T07:03:34+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "e0d7c312-1af5-4163-885c-4388709a07d4"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 495642871,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8812708464374793507",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 495642899,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6578636853649686933",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 11:00-13:00 empty (no non-Story post at 12:00); six-hour windows 29 Dec 11:00 - 1 Jan 00:00 all read OK; news today before this: 1 of 10; owner reel 31 Dec 15:10/16:20/17:10 (Sheheryar Munawar) noted, not touched",
+  "previous_slot_check": "10:00 slot: feed 495539412 FB/IG PUBLISHED; story 495539426 FB/IG PUBLISHED",
+  "news_search": "2h window: only Arab News 10:38 Pak-Saudi IT meeting (first-report time of Wed meeting unverifiable, courtesy call) and BR intraday PSX (routine). 3h/4h: nothing suitable. 6h window: Dawn 07:03 (modified 10:05) Lahore New Year's Eve arrangements chosen - same-day, useful for ordinary people.",
+  "verification": "1 approved outlet (Dawn, article:published_time 2026-12-31T07:03:34+05:00, modified 10:05:18); Liberty Chowk Gulberg, sealed 6pm, roads closed 8pm, 10pm-12:07am Jan 1, 8 parking zones, DIG (Operations) Faisal Kamran warning on aerial firing/hooliganism - all from article. Not a duplicate: 24 Dec post was Punjab-wide security guidelines, different event.",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left ~1877): night square, fireworks, stage with lasers, anonymous crowd, police near barriers; no readable text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 12:02 FB+IG+TikTok, story 12:07); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan, Saudi Arabia discuss IT/telecom cooperation (Arab News 10:38)",
+   "reason": "meeting Wednesday, first report time (Saudi embassy on X) unverifiable; low public interest"
+  },
+  {
+   "headline": "Islamabad to become admin unit soon: Tariq (BR 04:10)",
+   "reason": "said Wednesday; first report older than 8h; political"
+  },
+  {
+   "headline": "Sindh cabinet okays demolition of 31 dangerous Karachi heritage buildings (Dawn 07:02)",
+   "reason": "cabinet met Wednesday; first report likely older than 8h"
+  },
+  {
+   "headline": "Zaffar Abbas retires as Dawn editor (Dawn 06:59)",
+   "reason": "media-industry story, low relevance; Lahore NYE more useful"
+  },
+  {
+   "headline": "December inflation seen easing toward 9.5% (Arab News 30 Dec 23:43)",
+   "reason": "older than 8h before slot"
+  },
+  {
+   "headline": "4,813 terrorists killed in 2026 / Khuzdar IBO / DI Khan attack",
+   "reason": "violence/security-sensitive"
+  },
+  {
+   "headline": "Sheikhupura workshop collapse kills six",
+   "reason": "event Wednesday, older than 8h; casualty story"
+  }
+ ],
+ "errors": []
+}
