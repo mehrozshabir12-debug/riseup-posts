@@ -30213,5 +30213,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T23:00:00+05:00",
+  "request_id": "2026-12-31-no-customer-lost-money-bank-cyberattacks",
+  "layout": "bold",
+  "headline": "Minister of State for Interior Talal Chaudhry said on Thursday that recent cyberattacks on banks affected one relatively small lender but no customers lost money and there were no major data breaches at key national institutions (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-says-no-data-breaches-at-key-national-institutions-despite-recent-cyberattacks-3011613",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-no-data-breaches-at-key-national-institutions-despite-recent-cyberattacks-3011613",
+    "published_at": "2026-12-31T22:42:20+05:00"
+   }
+  ],
+  "published": "2026-12-31T22:42:20+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 625318831,
+  "image": "posts/2026-12-31-no-customer-lost-money-bank-cyberattacks.jpg",
+  "story": "posts/2026-12-31-no-customer-lost-money-bank-cyberattacks-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 23:05 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
