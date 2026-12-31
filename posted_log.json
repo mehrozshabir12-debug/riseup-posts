@@ -29877,5 +29877,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T12:00:00+05:00",
+  "request_id": "2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements",
+  "layout": "bold",
+  "headline": "Lahore's administration has finalised security, traffic and logistics plans for New Year's Eve at Liberty Chowk, Gulberg: the venue will be sealed at 6pm on Dec 31, adjoining roads close from 8pm, and celebrations with fireworks, music, a countdown and a laser show run from 10pm to 12:07am on Jan 1, with eight parking zones and separate arrangements for women and families (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054863/arrangements-for-new-years-eve-finalised-in-lahore",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054863/arrangements-for-new-years-eve-finalised-in-lahore",
+    "published_at": "2026-12-31T07:03:34+05:00"
+   }
+  ],
+  "published": "2026-12-31T07:03:34+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 697208777,
+  "image": "posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.jpg",
+  "story": "posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 12:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements",
+ "revision": 1,
+ "request": "requests/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.json",
+ "type": "news",
+ "headline": "Lahore's administration has finalised security, traffic and logistics plans for New Year's Eve at Liberty Chowk, Gulberg: the venue will be sealed at 6pm on Dec 31, adjoining roads close from 8pm, and celebrations with fireworks, music, a countdown and a laser show run from 10pm to 12:07am on Jan 1, with eight parking zones and separate arrangements for women and families (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-31T12:02:00+05:00",
+ "target_slot": "2026-12-31T12:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.jpg",
+  "story": "posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 697208777,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T12:02:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Lahore mein New Year ka jashn: Liberty Chowk par intezamat mukammal! 🎆\nDawn ke mutabiq Liberty Chowk, Gulberg ko aaj shaam 6 baje seal kar diya jayega aur aas paas ki sarkein raat 8 baje se traffic ke liye band hongi. Jashn raat 10 baje shuru ho kar 1 January ko raat 12:07 baje tak chalega, jis mein fireworks, musical programme, countdown aur laser show hoga. Gaariyon ke liye 8 parking zones banaye gaye hain aur khawateen aur families ke liye alag intezamat honge. DIG Operations Faisal Kamran ne khabardar kiya hai ke hawai firing aur hullar baazi karne walon ke khilaf foran karrawai hogi.\nKya aap is saal New Year ka jashn dekhne jayenge? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Lahore #NewYear2027 #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Lahore New Year: Liberty Chowk 6 baje seal, jashn raat 10 baje se",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T12:07:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-lahore-new-year-eve-liberty-chowk-arrangements-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-31T11:56:34+05:00"
+}
