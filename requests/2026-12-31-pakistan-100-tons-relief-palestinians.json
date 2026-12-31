@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-31-pakistan-100-tons-relief-palestinians",
+ "type": "news",
+ "headline": "Pakistan dispatched a special aircraft on Thursday carrying 100 tons of relief supplies, including tents, blankets, tarpaulins, hygiene kits, warm clothing and ready-to-eat food, for Palestinians in Gaza, its second such flight this month (Arab News, citing Radio Pakistan).",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-dispatches-plane-carrying-100-tons-of-relief-supplies-for-palestinians-3011581",
+   "published_at": "2026-12-31T16:07:39+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9694c7e3-ad05-4aa8-9bd2-ff1438fbdbdd/dd470b6a-db09-4cee-a3d6-b123f11fe6aa/Realistic_documentary_news_photograph_at_an_airport_cargo_ap.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZWQ1NmUwNjgyY2IyNTRlZiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODgyNDkzNn0.ADBYYWPpC6wpjSwri_JfvTepB6RMoyqSmI8XhcSweU0",
+  "head1": "Pakistan Sends",
+  "head2_hl": "100 Tons",
+  "head2": "Of Aid",
+  "kicker": "Relief Flight For Palestinians",
+  "desc": "Tents, blankets, warm clothes and food for Gaza",
+  "source": "Arab News",
+  "date": "31 DEC 2026"
+ },
+ "caption": "Pakistan sends 100 tons of relief supplies for Palestinians ✈️\nAccording to Arab News, citing Radio Pakistan, Pakistan dispatched a special aircraft on Thursday carrying 100 tons of relief goods for the Palestinian people: tents, blankets, tarpaulins, hygiene kits, warm clothing and ready-to-eat food. Representatives of NDMA, the foreign ministry and Alkhidmat Foundation attended the send-off. It is Pakistan's second relief flight for Gaza this month, after the first on December 15.\nWhat do you think of this effort? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #HumanitarianAid #ReliefEffort",
+ "tiktok_title": "Pakistan sends 100 tons of relief supplies for Palestinians in Gaza",
+ "publish": {
+  "slot": "2026-12-31T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
