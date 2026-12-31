@@ -29963,5 +29963,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T16:00:00+05:00",
+  "request_id": "2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3",
+  "layout": "bold",
+  "headline": "The Pakistan Meteorological Department said on Thursday a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3, with light snow expected in Murree and light rain in Islamabad and Rawalpindi (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+    "published_at": "2026-12-31T15:07:09+05:00"
+   }
+  ],
+  "published": "2026-12-31T15:07:09+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 787934015,
+  "image": "posts/2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3.jpg",
+  "story": "posts/2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
