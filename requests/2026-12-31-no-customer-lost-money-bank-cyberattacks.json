@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-31-no-customer-lost-money-bank-cyberattacks",
+ "type": "news",
+ "headline": "Minister of State for Interior Talal Chaudhry said on Thursday that recent cyberattacks on banks affected one relatively small lender but no customers lost money and there were no major data breaches at key national institutions (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-says-no-data-breaches-at-key-national-institutions-despite-recent-cyberattacks-3011613",
+   "published_at": "2026-12-31T22:42:20+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/80acd2a5-d103-4c24-b493-4b9d1709fb73/9df988e7-4cb4-4bec-814c-f9b5f2d30071/Realistic_photo_inside_a_modern_bank_branch_in_Islamabad__Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTNkMjJjOTBiNTZmN2QzMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODg0NzEyMH0.1gMGj52vlRZJdXeDriJtWTpyp0vWqZL0kAwO0-XUsu0",
+  "head1": "Bank Customers Ka",
+  "head2_hl": "Paisa",
+  "head2": "Mehfooz",
+  "kicker": "Koi Bara Data Breach Nahi",
+  "desc": "Talal Chaudhry: cyber hamlon mein kisi customer ka paisa nahi gaya",
+  "source": "Arab News",
+  "date": "31 DEC 2026"
+ },
+ "caption": "Cyber hamlon ke baad bank customers ke liye tasalli ki khabar! 🏦\nArab News ke mutabiq Wazir-e-Mumlikat baraye Dakhla Talal Chaudhry ne Thursday ko kaha ke banks par cyber hamlon se sirf ek chhota bank mutasir hua, lekin kisi customer ka paisa nahi gaya. Un ke mutabiq ahem qaumi idaron mein koi bara data breach nahi hua. Easypaisa Digital Bank ne bhi kaha hai ke band hone wala notice fake hai aur customers ka paisa mehfooz hai.\nKya aap ko is hafte banking app chalane mein mushkil hui? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #CyberSecurity #Banking #Pakistan",
+ "tiktok_title": "Cyber hamlon mein kisi bank customer ka paisa nahi gaya: Talal Chaudhry",
+ "publish": {
+  "slot": "2026-12-31T23:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
