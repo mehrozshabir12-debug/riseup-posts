@@ -1,1 +1,79 @@
-{"slot": "2026-12-31T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T20:46:00+05:00"}
+{
+ "slot": "2026-12-31T21:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T20:46:00+05:00",
+ "run_finished_pkt": "2026-12-31T20:54:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "3h",
+ "story": {
+  "headline": "The ICC announced on Thursday that Pakistan will play an eight-team men's cricket qualifier in Bangladesh from February 5 to 13, 2028; only the final winner earns the last LA28 Olympic spot (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+    "published_at": "2026-12-31T18:53:57+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-pakistan-la28-olympic-cricket-qualifier",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-pakistan-la28-olympic-cricket-qualifier.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "c5287554-c3cb-455f-b669-3b26a89a06a8"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 496377268,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4390401977440552368",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 496377312,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4800481984976733716",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows 2026-12-29T20:00..2027-01-01T09:00 read OK; slot 21:00 free; RiseUp day 31 Dec: 7 news posts before this one (cap 10); TikTok 6 (5 news + owner Aman Gujjar reel)",
+  "previous_slot_check": "20:03 feed: facebook PUBLISHED, instagram PUBLISHED, tiktok AWAITING_CONFIRMATION (detailedStatus Published 7725486402619607041); 20:08 story FB+IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Tribune, Geo, Arab News, APP, BR. Picked newest suitable story (Dawn 18:53 PKT).",
+  "verification": "Dawn article read; published 2026-12-31T18:53:57+05:00, updated 20:29:20; teams, dates (5-13 Feb 2028), venue Bangladesh, 1 Olympic spot checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image, no text/logos/identifiable faces; credits remaining ~1853",
+  "publish": "Card checked vs approved 2026-12-31 CPEC card: identical layout. Pipeline skipped TikTok (pacing: allowed by 21:00 = 6). Feed FB+IG 21:00, Story FB+IG 21:05, all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PakID: passport/visa/NADRA services online from Jan 1 (Geo/APP 15:49)",
+   "reason": "same announcement already posted 12 Dec and 17 Dec; older than chosen story"
+  },
+  {
+   "headline": "Pre-departure immigration checks from Jan 1 (Arab News)",
+   "reason": "published 28 Dec, older than 8h"
+  },
+  {
+   "headline": "Trade deficit $15.5bn Jul-Nov (Geo)",
+   "reason": "published 31 Dec 00:20, older than 8h"
+  },
+  {
+   "headline": "Noshki operations ISPR (Tribune)",
+   "reason": "security/violence casualty story, skipped by content rules"
+  },
+  {
+   "headline": "Tarar on K-P political government (Tribune)",
+   "reason": "political, one-sided"
+  }
+ ],
+ "errors": []
+}
