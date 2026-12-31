@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-31-pakistan-la28-olympic-cricket-qualifier",
+ "type": "news",
+ "headline": "The ICC announced on Thursday that Pakistan will play an eight-team men's cricket qualifier in Bangladesh from February 5 to 13, 2028, where only the final winner earns the last spot at the LA28 Olympics; the US, India, England, Australia and South Africa qualified directly (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+   "published_at": "2026-12-31T18:53:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/c5287554-c3cb-455f-b669-3b26a89a06a8/1603d34e-67af-49ed-9ee4-d5044347d65b/Realistic_photo_of_a_large_floodlit_cricket_stadium_at_dusk_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNTQ3MDhmN2E0MWU4NmY2ZSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODg5NjUwNn0._9C2OJfl1WS4WgxRblONrXEaPrsPy5VIju_onrR_w4c",
+  "head1": "Pakistan Ko Olympics",
+  "head2_hl": "Qualifier",
+  "head2": "Khelna Hoga",
+  "kicker": "Bangladesh, 5-13 Feb 2028",
+  "desc": "8 teams, sirf winner ko LA28 mein jagah milegi",
+  "source": "Dawn",
+  "date": "31 DEC 2026"
+ },
+ "caption": "Olympics mein cricket khelne ke liye Pakistan ko qualifier khelna hoga! 🏏🇵🇰\nDawn ke mutabiq ICC ne Thursday ko elaan kiya ke LA28 Olympics ke liye America, India, England, Australia aur South Africa ko seedha jagah mil gayi hai. Pakistan, New Zealand, Bangladesh, Sri Lanka, Afghanistan, Ireland, Zimbabwe aur Caribbean qualifier ki winner team 5 se 13 February 2028 tak Bangladesh mein qualifier khelengi. Sirf final jeetne wali team Olympics mein jayegi.\nKya Pakistan yeh qualifier jeet payega? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanCricket #Cricket #LA28 #PakistanNews",
+ "tiktok_title": "Olympics cricket: Pakistan ko Feb 2028 mein qualifier khelna hoga",
+ "publish": {
+  "slot": "2026-12-31T21:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
