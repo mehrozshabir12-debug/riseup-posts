@@ -1,1 +1,67 @@
-{"slot": "2026-12-31T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T18:46:07+05:00"}
+{
+ "slot": "2026-12-31T19:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T18:46:07+05:00",
+ "run_finished_pkt": "2026-12-31T18:51:35+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PM Shehbaz Sharif on Thursday announced Rs50 billion in the next fiscal year's budget for a merit-based scholarship fund for talented, underprivileged students at leading universities in Pakistan and abroad, at the launch of the Bano Shaheen Programme (Geo News / APP).",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697193-pm-announces-rs50bn-fund-for-education-scholarships-in-next-budget",
+    "published_at": "2026-12-31T18:00:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-pm-rs50bn-scholarship-fund-next-budget",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-pm-rs50bn-scholarship-fund-next-budget.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "b7c9800a-b3a9-44c0-b5d2-b1b7de5f69a2"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 496172185,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-73668972243303095",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 496172219,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4904692204669062750",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 18:00-20:00: only own 18:05 feed + 18:10 story, nothing at 19:00; six-hour windows 29 Dec 18:00 - 1 Jan 07:00 all read OK; news today before this: 5 of 10; TikTok today 4 news + owner reel 16:20 = 5 of 8",
+  "previous_slot_check": "18:00 slot: feed 496090266 FB/IG PUBLISHED, TikTok AWAITING_CONFIRMATION (detailedStatus Published:7725454182827788308); story 496090302 FB/IG PUBLISHED",
+  "news_search": "2h window: Geo News (APP) 18:00 PKT PM Rs50bn scholarship fund chosen. Rejected: PMD rain/snow on new year (already posted 16:00), Karachi AIG aerial-firing warning (12:57, older, lower priority), ISPR/MOIB security tallies (security topic), ADB loans (ADB Sindh water already posted 30 Dec).",
+  "verification": "1 approved outlet: Geo News, published 2026-12-31T18:00:00+05:00, modified 18:02:23; Rs50 billion, next fiscal year's budget, scholarships for talented and underprivileged students, universities in Pakistan and abroad, purely on merit, Bano Shaheen Programme launch, Thursday - all quoted from the article. Not a duplicate: no scholarship-fund post in last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 attempt (credits 1865 -> 1861): students walking on a red-brick university campus, faces not identifiable, no readable text/logos",
+  "publish": "pipeline awaiting_publish at 18:50; TikTok skipped by pipeline pacing (5 by 19:00); feed card compared with approved 2026-11-13 Ivanhoe card - identical layout; story is the approved story template; feed 19:00, story 19:05, both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Rain and snow predicted across country on new year (Geo)",
+   "reason": "duplicate of 16:00 PMD westerly wave post"
+  },
+  {
+   "headline": "Karachi AIG warns of attempted murder charges over aerial firing (Geo, 12:57)",
+   "reason": "older than the chosen 2h story"
+  }
+ ],
+ "errors": []
+}
