@@ -30085,5 +30085,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T20:00:00+05:00",
+  "request_id": "2026-12-31-china-backs-pakistan-cpec-2-new-year-message",
+  "layout": "bold",
+  "headline": "In a New Year message for 2027, Chinese Ambassador Jiang Zaidong pledged support for Pakistan's counterterrorism efforts and deeper cooperation under the CPEC 2.0 framework, saying Chinese direct investment made up 71.3% of Pakistan's total FDI in fiscal year 2026 (Express Tribune).",
+  "source_outlet": "Express Tribune",
+  "source": "https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation",
+  "sources": [
+   {
+    "outlet": "Express Tribune",
+    "url": "https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation",
+    "published_at": "2026-12-31T17:27:43+05:00"
+   }
+  ],
+  "published": "2026-12-31T17:27:43+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 959046894,
+  "image": "posts/2026-12-31-china-backs-pakistan-cpec-2-new-year-message.jpg",
+  "story": "posts/2026-12-31-china-backs-pakistan-cpec-2-new-year-message-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 20:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
