@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3",
+ "type": "news",
+ "headline": "The Pakistan Meteorological Department said on Thursday a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3, with light snow expected in Murree and light rain in Islamabad and Rawalpindi (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+   "published_at": "2026-12-31T15:07:09+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2f1483f2-0027-46f4-adb0-7a108a8311fe/eb0935a8-8247-4ea4-aa7c-04b86c52a228/Realistic_photo_of_a_winding_mountain_road_in_northern_Pakis.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODczNmJhZWY0ZGY2Y2E0ZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODg0MDU1OX0.R1afGU6uklGFnnOgRaslL9ccS4ejAdtvg-V5NDNpZWc",
+  "head1": "Barish Aur Barfbari",
+  "head2_hl": "2-3 January",
+  "head2": "",
+  "kicker": "Mehkama Mausmiyat Ka Alert",
+  "desc": "Pahari ilaqon mein barfbari, Islamabad mein halki barish ka imkaan",
+  "source": "Dawn",
+  "date": "31 DEC 2026"
+ },
+ "caption": "Naye saal ke pehle weekend par barish aur barfbari ka imkaan! ❄️🌧️\nDawn ke mutabiq Mehkama Mausmiyat (PMD) ne Thursday ko bataya ke ek westerly wave 2 aur 3 January ko mulk ke maghribi aur upper hisson mein barish aur barfbari la sakti hai. Yeh Friday raat maghribi hisson mein dakhil hogi aur Monday subah tak rahegi. Murree mein halki barfbari, aur Islamabad aur Rawalpindi mein Saturday raat aur Sunday ko halki barish ka imkaan hai. Swat, Chitral, Dir, Quetta aur Gilgit-Baltistan mein bhi barish aur barfbari ho sakti hai, jabke Sindh mein mausam sard aur khushk rahega. Sarkein phislan wali ho sakti hain, is liye tourists ko ehtiyat ki hidayat di gayi hai.\nKya aap barfbari dekhne ja rahe hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Weather #Snowfall #Pakistan",
+ "tiktok_title": "2-3 January ko barish aur barfbari ka imkaan, Murree mein halki barf",
+ "publish": {
+  "slot": "2026-12-31T16:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
