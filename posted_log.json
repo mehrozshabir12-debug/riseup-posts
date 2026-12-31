@@ -30006,5 +30006,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T18:00:00+05:00",
+  "request_id": "2026-12-31-pakistan-100-tons-relief-palestinians",
+  "layout": "bold",
+  "headline": "Pakistan dispatched a special aircraft on Thursday carrying 100 tons of relief supplies, including tents, blankets, tarpaulins, hygiene kits, warm clothing and ready-to-eat food, for Palestinians in Gaza, its second such flight this month (Arab News, citing Radio Pakistan).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-dispatches-plane-carrying-100-tons-of-relief-supplies-for-palestinians-3011581",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-dispatches-plane-carrying-100-tons-of-relief-supplies-for-palestinians-3011581",
+    "published_at": "2026-12-31T16:07:39+05:00"
+   }
+  ],
+  "published": "2026-12-31T16:07:39+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 173246184,
+  "image": "posts/2026-12-31-pakistan-100-tons-relief-palestinians.jpg",
+  "story": "posts/2026-12-31-pakistan-100-tons-relief-palestinians-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 18:03 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
