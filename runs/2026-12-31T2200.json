@@ -1,1 +1,76 @@
-{"slot": "2026-12-31T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T21:46:00+05:00"}
+{
+ "slot": "2026-12-31T22:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T21:46:00+05:00",
+ "run_finished_pkt": "2026-12-31T21:53:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Drap cancelled registrations of all 109 conventional disposable syringes (10cc and below, excluding insulin syringes); from 1 Jan 2027 only auto-lock (RUP) syringes allowed (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055009/drap-cancels-registrations-of-all-109-conventional-disposable-syringes-to-prevent-reuse",
+    "published_at": "2026-12-31T21:07:49+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-drap-cancels-109-conventional-syringes",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-drap-cancels-109-conventional-syringes.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "b82f621f-0cb8-47a4-8597-d8324e0e7130"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 496478045,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-1006552833308668856",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 496478118,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8033620701804973175",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "All windows 2026-12-29T19:00..2027-01-01T10:00 read OK; slot 22:00 free; RiseUp day 31 Dec: 8 news posts before this one (cap 10); TikTok 6 before (5 news + owner Aman Gujjar reel), this is 7th",
+  "previous_slot_check": "21:00 feed FB+IG PUBLISHED; 21:05 story FB+IG PUBLISHED. No errors.",
+  "news_search": "Searched Dawn, Geo, Tribune, Arab News. Newest suitable story: Dawn 21:07 PKT (Drap syringes). Not posted before (9 Dec run only skipped the earlier phase-out announcement); today's cancellation is a new development.",
+  "verification": "Dawn article read; published 2026-12-31T21:07:49+05:00, updated 21:09:25; 109 syringes, 10cc and below, insulin excluded, 1 Jan 2027, CEO Dr Obaidullah Malik, stock withdrawal checked against article.",
+  "image": "Runway nano-banana-2-lite, 1 image, no readable text/logos, no identifiable public figure; credits remaining ~1849",
+  "publish": "Card and story checked vs approved posts/2026-11-13-ivanhoe-atlantic-mari-energies-mou.jpg: identical layout, text correct. Feed FB+IG POST+TikTok photo 22:00, Story FB+IG 22:05, exactly as payloads returned. No reel, no music. Caption Roman Urdu."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Noshki attack / KP operations ISPR (Dawn/Geo/Tribune)",
+   "reason": "security/violence casualty story, content rules"
+  },
+  {
+   "headline": "PSX ends 2026 down 3.3% (Tribune)",
+   "reason": "older than chosen Drap story; newest suitable story wins"
+  },
+  {
+   "headline": "Police warn against aerial firing on New Year's Eve (Arab News)",
+   "reason": "older than chosen Drap story"
+  },
+  {
+   "headline": "Tarar on K-P political government (Tribune)",
+   "reason": "political, one-sided"
+  }
+ ],
+ "errors": []
+}
