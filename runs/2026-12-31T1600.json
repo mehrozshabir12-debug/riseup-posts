@@ -1,1 +1,68 @@
-{"slot": "2026-12-31T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T15:45:45+05:00"}
+{
+ "slot": "2026-12-31T16:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T15:45:45+05:00",
+ "run_finished_pkt": "2026-12-31T15:56:10+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "PMD: westerly wave likely to bring rain and snowfall to western and upper parts of Pakistan on Jan 2-3; light snow in Murree, light rain in Islamabad/Rawalpindi Saturday night and Sunday (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
+    "published_at": "2026-12-31T15:07:09+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-pmd-westerly-wave-rain-snow-jan-2-3.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "2f1483f2-0027-46f4-adb0-7a108a8311fe"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 495921693,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5056017248473073220",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 495921718,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4104782039399090371",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 15:00-17:00: only owner's Sheheryar Munawar reel posts at 15:10 (FB published) and 16:20 (TikTok) - nothing at 16:00, not touched; six-hour windows 29 Dec 15:00 - 1 Jan 04:00 all read OK; news today before this: 3 of 10; TikTok today 2 news + owner reel 16:20 = 3 of 8",
+  "previous_slot_check": "14:00 slot: feed 495768070 FB/IG/TikTok PUBLISHED; story 495768080 FB/IG PUBLISHED",
+  "news_search": "2h window: Dawn 15:07 PMD westerly wave rain/snow forecast (weather, ordinary people, travel) chosen. Other candidates rejected: militants-killed ISPR items (security), ADB $468m (older, ADB posted 29 Dec), Gulf-Pakistan partnership (low public interest).",
+  "verification": "1 approved outlet (Dawn, published 2026-12-31T15:07:09+05:00, modified 15:13:45, News Desk); PMD statement on Thursday (today); Jan 2-3, enters west Friday night, until Monday morning, Murree light snow, Islamabad/Rawalpindi light rain Sat night & Sun, Swat/Chitral/Dir/Quetta/GB snow, Sindh cold and dry, slippery roads advisory - all from the article. Not a duplicate: earlier posts were Murree -3C (29 Dec) and Karachi January cold wave (30 Dec), different events.",
+  "image": "Runway nano-banana-2-lite, 1 image (credits ~1873 before): snowy mountain road, anonymous men in shawls from behind, 2 cars; no text, no identifiable people",
+  "publish": "pipeline awaiting_publish; payload times moved to NOW+5 (feed 16:01, story 16:06) since run reached publish at 15:55; feed card compared with approved 2026-11-13 Ivanhoe card - identical layout; story same approved story template; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan says 5 soldiers, 22 militants killed in counterterror operations (Arab News)",
+   "reason": "security/casualty topic, avoided"
+  },
+  {
+   "headline": "Gulf countries, Pakistan eye new phase of economic partnership (Arab News)",
+   "reason": "low everyday relevance"
+  }
+ ],
+ "errors": []
+}
