@@ -1,1 +1,68 @@
-{"slot": "2026-12-31T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T13:45:52+05:00"}
+{
+ "slot": "2026-12-31T14:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T13:45:52+05:00",
+ "run_finished_pkt": "2026-12-31T13:56:37+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Sindh cabinet (CM Murad Ali Shah) approved procuring 100,000 metric tons of imported wheat ahead of Ramadan to keep prices stable; proposed import price $325.77/ton; Sindh stocks projected at 518,149 tons on 1 Jan 2027 (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/sindh-approves-import-of-100000-tons-of-wheat-to-stabilize-prices-ahead-of-ramadan-3011567",
+    "published_at": "2026-12-31T12:53:51+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-sindh-wheat-import-100000-tons-ramadan",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "82ba2be4-3c5a-4082-b95c-296bcb349d93"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 495768070,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6183349601044024975",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 495768080,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-8816946448049094517",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 13:00-15:00 empty; six-hour windows 29 Dec 12:00 - 1 Jan 02:00 all read OK; news today before this: 2 of 10; TikTok today 1 news + owner reel 16:20 = 2 of 8; owner Sheheryar Munawar posts 15:10/16:20/17:10 not touched",
+  "previous_slot_check": "12:00 slot: feed 495642871 FB/IG/TikTok PUBLISHED; story 495642899 FB/IG PUBLISHED",
+  "news_search": "2h window: Arab News 12:53 Sindh wheat import (prices/Ramadan, ordinary people) chosen. Other candidates: ADB $468m loans (Arab News 10:01, older, ADB loan posted 29 Dec), ISPR terrorists-killed figures (security, avoided), digital assets regulation (low public interest).",
+  "verification": "1 approved outlet (Arab News, published_time 2026-12-31T07:53:51Z = 12:53 PKT, byline Shahjahan Khurram); announcement by Sindh CM House on Thursday (today); 100,000 MT, $325.77/MT, 518,149 MT stock as of 1 Jan 2027, CM Murad Ali Shah - all from the article. Not a duplicate of last 48h.",
+  "image": "Runway nano-banana-2-lite, 1 image (credits ~1873 left): grain warehouse, wheat sacks, anonymous labourers, truck; no text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 14:01 FB+IG+TikTok, story 14:06); feed card compared with approved 2026-11-13 Ivanhoe card - identical layout; story same approved story template; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan, ADB sign $468m loans for flood protection and irrigation (Arab News 10:01)",
+   "reason": "older than wheat story; ADB loan story already posted 29 Dec"
+  },
+  {
+   "headline": "Record number of terrorists killed in 2026: ISPR (Dawn)",
+   "reason": "security/military topic, lower everyday relevance"
+  }
+ ],
+ "errors": []
+}
