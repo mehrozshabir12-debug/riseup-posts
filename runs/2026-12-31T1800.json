@@ -1,1 +1,76 @@
-{"slot": "2026-12-31T18:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T17:47:00+05:00"}
+{
+ "slot": "2026-12-31T18:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T17:47:00+05:00",
+ "run_finished_pkt": "2026-12-31T17:58:40+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "2h",
+ "story": {
+  "headline": "Pakistan dispatched a special aircraft on Thursday carrying 100 tons of relief supplies (tents, blankets, tarpaulins, hygiene kits, warm clothing, ready-to-eat food) for Palestinians in Gaza, its second such flight this month (Arab News, citing Radio Pakistan).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-dispatches-plane-carrying-100-tons-of-relief-supplies-for-palestinians-3011581",
+    "published_at": "2026-12-31T16:07:39+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-pakistan-100-tons-relief-palestinians",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-pakistan-100-tons-relief-palestinians.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "text in photo (readable brand name on forklift)",
+   "model": "nano-banana-2-lite",
+   "task_id": "f7406ecd-7802-4e8a-b10e-00747ce61f2e"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "9694c7e3-ad05-4aa8-9bd2-ff1438fbdbdd"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 496090266,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9203901231417176169",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 496090302,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6717491794264506052",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 17:00-19:00: only owner's Sheheryar Munawar IG reel at 17:10 (published, not touched), nothing at 18:00; six-hour windows 29 Dec 17:00 - 1 Jan 06:00 all read OK; news today before this: 4 of 10; TikTok today 3 news + owner reel 16:20 = 4 of 8",
+  "previous_slot_check": "16:00 slot: feed 495921693 FB/IG/TikTok PUBLISHED; story 495921718 FB/IG PUBLISHED",
+  "news_search": "2h window: Arab News 16:07 PKT relief flight for Palestinians chosen. Rejected: APP Rs50bn scholarship fund (APP page could not be fetched - client_error; no other approved outlet found), ISPR militants-killed items (security), PVARA/FIA digital assets (13:24, low interest), Saudi okays GCC FTA (08:05, older than 8h window start? 9h55m before T - too old), PM polio concern (same 30 Dec meeting already posted), Geo oil prices (world markets).",
+  "verification": "1 approved outlet: Arab News, published 2026-12-31T11:07:39Z = 16:07:39 PKT, modified 16:11:36; 100 tons, special aircraft, Thursday, tents/blankets/tarpaulins/hygiene kits/warm clothing/ready-to-eat food, NDMA/foreign ministry/Alkhidmat at send-off, second Gaza flight this month after Dec 15 - all from the article. City left out (article says Lahore airport, photo caption says Islamabad). Not a duplicate: no Gaza/Palestine post in last 48h.",
+  "image": "Runway nano-banana-2-lite, 2 attempts (credits 1873 -> 1865): attempt 1 had readable TOYOTA on a forklift, retried once; attempt 2 cargo plane loading plain boxes/blankets, workers from behind, no text/logos/identifiable people",
+  "publish": "pipeline awaiting_publish at 17:57; payload times moved to 18:05 feed / 18:10 story (18:03 was under NOW+5); feed card compared with approved 2026-11-13 Ivanhoe card - identical layout; story is the approved story template; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "PM announces Rs50 billion fund for education scholarships in next budget (APP)",
+   "reason": "APP page could not be fetched (client_error), timestamp/facts unverifiable; no approved outlet copy found"
+  },
+  {
+   "headline": "5 soldiers, 22 militants killed in KP operations (ISPR)",
+   "reason": "security/casualty topic, avoided"
+  }
+ ],
+ "errors": [
+  "WebFetch app.com.pk scholarship article: client_error"
+ ]
+}
