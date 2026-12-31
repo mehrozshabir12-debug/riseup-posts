@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-31-sindh-wheat-import-100000-tons-ramadan",
+ "revision": 1,
+ "request": "requests/2026-12-31-sindh-wheat-import-100000-tons-ramadan.json",
+ "type": "news",
+ "headline": "Sindh's cabinet, chaired by Chief Minister Murad Ali Shah, approved the procurement of 100,000 metric tons of imported wheat to ensure food security and protect against price swings during Ramadan, with a proposed import price of $325.77 per metric ton (Arab News).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-31T14:01:00+05:00",
+ "target_slot": "2026-12-31T14:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan.jpg",
+  "story": "posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 422237294,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T14:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Ramzan se pehle Sindh mein 1 lakh ton gandum import hogi! 🌾\nArab News ke mutabiq Wazir-e-Aala Murad Ali Shah ki sadarat mein Sindh cabinet ne 1 lakh (100,000) metric ton imported gandum khareedne ki manzoori de di hai, taake Ramzan mein aata aur gandum ki qeematein qabu mein rahein. Import ki tajweez shuda qeemat $325.77 fi metric ton rakhi gayi hai. 1 January 2027 tak Sindh ke paas 518,149 metric ton gandum ka stock hone ka andaza hai.\nKya is se aate ki qeemat kam hogi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Sindh #Ramzan #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "Ramzan se pehle Sindh mein 1 lakh ton gandum import hogi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T14:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-31T13:55:34+05:00"
+}

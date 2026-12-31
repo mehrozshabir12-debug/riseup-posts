@@ -29920,5 +29920,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T14:00:00+05:00",
+  "request_id": "2026-12-31-sindh-wheat-import-100000-tons-ramadan",
+  "layout": "bold",
+  "headline": "Sindh's cabinet, chaired by Chief Minister Murad Ali Shah, approved the procurement of 100,000 metric tons of imported wheat to ensure food security and protect against price swings during Ramadan, with a proposed import price of $325.77 per metric ton (Arab News).",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/sindh-approves-import-of-100000-tons-of-wheat-to-stabilize-prices-ahead-of-ramadan-3011567",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/sindh-approves-import-of-100000-tons-of-wheat-to-stabilize-prices-ahead-of-ramadan-3011567",
+    "published_at": "2026-12-31T12:53:51+05:00"
+   }
+  ],
+  "published": "2026-12-31T12:53:51+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 422237294,
+  "image": "posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan.jpg",
+  "story": "posts/2026-12-31-sindh-wheat-import-100000-tons-ramadan-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 14:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
