@@ -1,1 +1,87 @@
-{"slot": "2026-12-31T10:00:00+05:00", "outcome": "started", "run_started_pkt": "2026-12-31T09:52:09+05:00"}
+{
+ "slot": "2026-12-31T10:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "run_started_pkt": "2026-12-31T09:52:09+05:00",
+ "run_finished_pkt": "2026-12-31T10:06:39+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "freshness_window": "4h",
+ "story": {
+  "headline": "Govt challenged in the Supreme Court the FST order reinstating Motorway Police officials dismissed over the M-5 fake e-ticket scam (566 of 1,457 tickets fake, 132 held responsible); two-judge bench headed by CJ Yahya Afridi issued notices to 20 respondents on Wednesday (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
+    "published_at": "2026-12-31T06:59:53+05:00"
+   }
+  ]
+ },
+ "request_id": "2026-12-31-motorway-police-fake-tickets-supreme-court",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-motorway-police-fake-tickets-supreme-court.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "task_id": "a6945d5d-9f13-4bb1-94dc-43dc4f21f303"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 495539412,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-9015543256376979935",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 495539426,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-7774463360184990436",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "slot window 09:00-11:00 empty (no non-Story post at 10:00); windows 29 Dec 09:00 - 31 Dec 22:00 all read OK; news today before this: 0 of 10; owner reel scheduled 31 Dec 15:10 (Sheheryar Munawar) noted",
+  "previous_slot_check": "23:00 feed 494630436 FB/IG PUBLISHED; story 494630470 FB/IG PUBLISHED (22:00 also all PUBLISHED)",
+  "news_search": "No suitable story in 2h/3h windows; 4h window: Dawn 06:59 motorway police fake-ticket scam SC petition chosen. Rejected candidates in skipped_candidates.",
+  "verification": "1 approved outlet (Dawn, article:published_time 2026-12-31T06:59:53+05:00, modified 08:09); 20 respondents, 1,457 reviewed / 566 fake, 132 officials, M-5 transporters, two-judge bench CJ Yahya Afridi + Justice Malik Shahzad Ahmad Khan, Wednesday - all from article",
+  "image": "Runway nano-banana-2-lite, 1 image (credits left 1885): hazy motorway, anonymous officer from behind with handheld device, decorated truck and bus; no readable text, no identifiable people",
+  "publish": "pipeline awaiting_publish (feed 10:11, story 10:16; TikTok skipped by pipeline pacing: allowed by 10:00 = 1, already 1 counted); feed card and story compared with approved 2026-11-13 Ivanhoe card - same layout; both PENDING"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Diesel cut by Rs2 to Rs311 from 31 Dec (Brecorder 30 Dec 21:53)",
+   "reason": "older than 8h before slot"
+  },
+  {
+   "headline": "Banks open till 10pm on 31 Dec for tax collection (Dawn 07:00)",
+   "reason": "SBP announced Wednesday; first report older than 8h; overlaps 1 Jan bank holiday post"
+  },
+  {
+   "headline": "FBR eyes 50,000 retailer notices over power use (Express Tribune 03:04)",
+   "reason": "within 8h but a fresher (4h) story was available; plan not yet approved"
+  },
+  {
+   "headline": "Trade deficit widens to $15.5bn July-Nov (Geo 00:20)",
+   "reason": "older than 8h before slot"
+  },
+  {
+   "headline": "Pakistan to be 20th-largest economy by 2050 (Express Tribune 30 Dec 16:25)",
+   "reason": "older than 8h"
+  },
+  {
+   "headline": "DI Khan attack / 4,813 terrorists killed in 2026",
+   "reason": "violence/security-sensitive"
+  },
+  {
+   "headline": "Textile exporters target $25bn after power tariff cut (Arab News)",
+   "reason": "same event as 29 Dec industrial tariff post"
+  }
+ ],
+ "errors": []
+}
