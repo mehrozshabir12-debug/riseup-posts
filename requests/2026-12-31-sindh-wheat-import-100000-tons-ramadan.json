@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-31-sindh-wheat-import-100000-tons-ramadan",
+ "type": "news",
+ "headline": "Sindh's cabinet, chaired by Chief Minister Murad Ali Shah, approved the procurement of 100,000 metric tons of imported wheat to ensure food security and protect against price swings during Ramadan, with a proposed import price of $325.77 per metric ton (Arab News).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/sindh-approves-import-of-100000-tons-of-wheat-to-stabilize-prices-ahead-of-ramadan-3011567",
+   "published_at": "2026-12-31T12:53:51+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/82ba2be4-3c5a-4082-b95c-296bcb349d93/92619466-71e9-42ca-9b60-efc0bfb35e39/Realistic_photo_of_a_large_government_grain_warehouse_in_Kar.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODE3MTFlYjMwYzQzMWMxYiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODg1ODI5MX0.miL28FiwzOV24GAOM_KbRmqZ7rNyj4fozMafUWuf4_4",
+  "head1": "Sindh Mein Gandum",
+  "head2_hl": "1 Lakh Ton",
+  "head2": "Import",
+  "kicker": "Ramzan Se Pehle Bara Faisla",
+  "desc": "Qeematein qabu mein rakhne ke liye Sindh cabinet ki manzoori",
+  "source": "Arab News",
+  "date": "31 DEC 2026"
+ },
+ "caption": "Ramzan se pehle Sindh mein 1 lakh ton gandum import hogi! 🌾\nArab News ke mutabiq Wazir-e-Aala Murad Ali Shah ki sadarat mein Sindh cabinet ne 1 lakh (100,000) metric ton imported gandum khareedne ki manzoori de di hai, taake Ramzan mein aata aur gandum ki qeematein qabu mein rahein. Import ki tajweez shuda qeemat $325.77 fi metric ton rakhi gayi hai. 1 January 2027 tak Sindh ke paas 518,149 metric ton gandum ka stock hone ka andaza hai.\nKya is se aate ki qeemat kam hogi? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Sindh #Ramzan #Pakistan",
+ "tiktok_title": "Ramzan se pehle Sindh mein 1 lakh ton gandum import hogi",
+ "publish": {
+  "slot": "2026-12-31T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
