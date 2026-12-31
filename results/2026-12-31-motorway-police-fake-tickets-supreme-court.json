@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-31-motorway-police-fake-tickets-supreme-court",
+ "revision": 1,
+ "request": "requests/2026-12-31-motorway-police-fake-tickets-supreme-court.json",
+ "type": "news",
+ "headline": "The federal government has challenged in the Supreme Court a Federal Service Tribunal order that reinstated Motorway Police officials dismissed over a fake e-ticketing scam on M-5, in which a committee found 566 of 1,457 reviewed tickets fake; on Wednesday a two-judge bench headed by Chief Justice Yahya Afridi issued notices to 20 respondents (Dawn).",
+ "warnings": [
+  "TikTok skipped: 1 TikTok posts on RiseUp day 2026-12-31; allowed by 10:00 = 1 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2026-12-31T10:11:00+05:00",
+ "target_slot": "2026-12-31T10:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-motorway-police-fake-tickets-supreme-court.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-motorway-police-fake-tickets-supreme-court-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-31-motorway-police-fake-tickets-supreme-court.jpg",
+  "story": "posts/2026-12-31-motorway-police-fake-tickets-supreme-court-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 185270044,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T10:11:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Motorway Police ke 566 jaali challan, ab mamla Supreme Court mein! 📌\nDawn ke mutabiq hukumat ne Federal Service Tribunal ke us faisle ko Supreme Court mein challenge kar diya hai jis ne jaali challan ke mamle mein naukri se nikale gaye Motorway Police ke ahalkaron ko bahaal kar diya tha. Ek committee ne 1,457 challan check kiye aur un mein se 566 jaali nikle. Mehkame ne M-5 par transporters ko jaali challan dene par 132 ahalkaron ko zimmedar thehraya tha. Wednesday ko Chief Justice Yahya Afridi ki sarbarahi mein do rukni bench ne 20 farigeen ko notice jaari kar diye.\nAap ke khayal mein aise mamlon mein kya saza honi chahiye? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Motorway #SupremeCourt #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-motorway-police-fake-tickets-supreme-court.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T10:16:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-motorway-police-fake-tickets-supreme-court-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-31T10:05:42+05:00"
+}

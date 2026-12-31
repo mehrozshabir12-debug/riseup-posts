@@ -29835,5 +29835,34 @@
    "feed": {},
    "story": {}
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T10:00:00+05:00",
+  "request_id": "2026-12-31-motorway-police-fake-tickets-supreme-court",
+  "layout": "bold",
+  "headline": "The federal government has challenged in the Supreme Court a Federal Service Tribunal order that reinstated Motorway Police officials dismissed over a fake e-ticketing scam on M-5, in which a committee found 566 of 1,457 reviewed tickets fake; on Wednesday a two-judge bench headed by Chief Justice Yahya Afridi issued notices to 20 respondents (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
+    "published_at": "2026-12-31T06:59:53+05:00"
+   }
+  ],
+  "published": "2026-12-31T06:59:53+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 185270044,
+  "image": "posts/2026-12-31-motorway-police-fake-tickets-supreme-court.jpg",
+  "story": "posts/2026-12-31-motorway-police-fake-tickets-supreme-court-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 10:11 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
