@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-31-drap-cancels-109-conventional-syringes",
+ "revision": 1,
+ "request": "requests/2026-12-31-drap-cancels-109-conventional-syringes.json",
+ "type": "news",
+ "headline": "The Drugs Regulatory Authority of Pakistan (Drap) said on Thursday it has cancelled the registrations of all 109 conventional disposable syringes of 10cc and below (excluding insulin syringes); from January 1, 2027 only reuse-prevention (auto-lock) safety syringes may be manufactured, imported, sold or used, to curb reuse and lower HIV risk (Dawn).",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2026-12-31T22:00:00+05:00",
+ "target_slot": "2026-12-31T22:00:00+05:00",
+ "riseup_day": "2026-12-31",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-drap-cancels-109-conventional-syringes.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-drap-cancels-109-conventional-syringes-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2026-12-31-drap-cancels-109-conventional-syringes.jpg",
+  "story": "posts/2026-12-31-drap-cancels-109-conventional-syringes-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 12397536,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T22:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "1 January se aam disposable syringes par pabandi! 💉\nDawn ke mutabiq Drugs Regulatory Authority of Pakistan (Drap) ne Thursday ko 10cc tak ki tamam 109 conventional disposable syringes ki registration cancel kar di hai. Insulin syringes is mein shamil nahi. 1 January 2027 se mulk bhar mein sirf auto-lock (reuse-prevention) syringes hi banengi, import hongi, bikengi aur istemal hongi. Is ka maqsad syringe ka dobara istemal rokna aur HIV ka khatra kam karna hai. Drap ke CEO Dr Obaidullah Malik ke mutabiq companies market se purana stock wapas lengi.\nKya aap ke ilaqe ke clinic mein auto-lock syringe istemal hoti hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Health #Drap #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-drap-cancels-109-conventional-syringes.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "1 January se aam syringes par pabandi, sirf auto-lock syringes chalengi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2026-12-31T22:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2026-12-31-drap-cancels-109-conventional-syringes-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2026-12-31T21:50:33+05:00"
+}

@@ -30170,5 +30170,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T22:00:00+05:00",
+  "request_id": "2026-12-31-drap-cancels-109-conventional-syringes",
+  "layout": "bold",
+  "headline": "The Drugs Regulatory Authority of Pakistan (Drap) said on Thursday it has cancelled the registrations of all 109 conventional disposable syringes of 10cc and below (excluding insulin syringes); from January 1, 2027 only reuse-prevention (auto-lock) safety syringes may be manufactured, imported, sold or used, to curb reuse and lower HIV risk (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2055009/drap-cancels-registrations-of-all-109-conventional-disposable-syringes-to-prevent-reuse",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055009/drap-cancels-registrations-of-all-109-conventional-disposable-syringes-to-prevent-reuse",
+    "published_at": "2026-12-31T21:07:49+05:00"
+   }
+  ],
+  "published": "2026-12-31T21:07:49+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 12397536,
+  "image": "posts/2026-12-31-drap-cancels-109-conventional-syringes.jpg",
+  "story": "posts/2026-12-31-drap-cancels-109-conventional-syringes-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
