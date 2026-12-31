@@ -30128,5 +30128,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T21:00:00+05:00",
+  "request_id": "2026-12-31-pakistan-la28-olympic-cricket-qualifier",
+  "layout": "bold",
+  "headline": "The ICC announced on Thursday that Pakistan will play an eight-team men's cricket qualifier in Bangladesh from February 5 to 13, 2028, where only the final winner earns the last spot at the LA28 Olympics; the US, India, England, Australia and South Africa qualified directly (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+    "published_at": "2026-12-31T18:53:57+05:00"
+   }
+  ],
+  "published": "2026-12-31T18:53:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 533296603,
+  "image": "posts/2026-12-31-pakistan-la28-olympic-cricket-qualifier.jpg",
+  "story": "posts/2026-12-31-pakistan-la28-olympic-cricket-qualifier-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2026-12-31 21:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
