@@ -1,1 +1,74 @@
-{"slot": "2027-01-01T22:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T21:46:30+05:00"}
+{
+ "slot": "2027-01-01T22:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "run_started_pkt": "2027-01-01T21:46:30+05:00",
+ "run_finished_pkt": "2027-01-01T21:55:15+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Gilgit-Baltistan Chief Minister Amjad Hussain Azar made an aerial visit to disaster-hit Astore on a helicopter provided by the Aga Khan Foundation, which is flying food to communities cut off by the still-blocked Astore Valley road, Geo News reported.",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697333-gb-govt-akf-join-hands-to-support-disaster-hit-communities-in-astore",
+    "published_at": "2027-01-01T21:13:00+05:00"
+   }
+  ]
+ },
+ "request_id": "2027-01-01-astore-road-blocked-akf-helicopter-relief",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-astore-road-blocked-akf-helicopter-relief.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "2027df32-ac6e-485c-a55d-a4c2b864d244",
+   "credits_remaining_after": 1799
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 497996582,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-2810103754154752831",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 497996614,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5372225082989066689",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "all 6h windows 2026-12-30T21:00..2027-01-02T10:00 read OK (plus 21:00-23:00 slot window); no non-Story post at 22:00; news feed posts this RiseUp day before this slot = 7 (cap 10); no Astore relief post in last 48h (Astore snowfall post was 25 Dec, outside 48h; this is a new development)",
+  "previous_slot_check": "21:01 feed 497909482: FB PUBLISHED, IG PUBLISHED; 21:06 story 497909508: FB+IG PUBLISHED. No errors, no retries.",
+  "news_search": "Chose Geo News Astore relief story published 21:13 PKT (2h window). Searched Dawn, Tribune, Geo, Arab News, Brecorder.",
+  "verification": "Single approved outlet (Geo News), page meta published 2027-01-01T21:13:00+05:00, modified 21:15:23; CM name, AKF helicopter, blocked Astore Valley road, GBDMA medical supplies, FOCUS health/hygiene kits checked against article. No casualty figures used.",
+  "image": "Runway nano-banana-2-lite 4:3 snowy valley relief helicopter scene, 1 attempt, no readable text/logos/public figures.",
+  "publish": "Workflow result awaiting_publish; feed card compared with 2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg: identical approved layout; story card also checked. Scheduled payloads.feed (FB+IG POST+TikTok 22:00) and payloads.story (FB+IG STORY 22:05) exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan, India seek release of 281 prisoners (Arab News, 18:58 PKT)",
+   "reason": "older (4h window) than chosen 2h-window story; India-related"
+  },
+  {
+   "headline": "Pakistan rejects Indian criticism of PSL spending (Dawn)",
+   "reason": "India-Pakistan rivalry, avoid"
+  },
+  {
+   "headline": "PM orders cybersecurity audits (Tribune/Geo)",
+   "reason": "duplicate of 20:00 post"
+  }
+ ],
+ "errors": []
+}
