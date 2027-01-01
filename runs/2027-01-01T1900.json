@@ -1,1 +1,74 @@
-{"slot": "2027-01-01T19:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T18:46:00+05:00"}
+{
+ "slot": "2027-01-01T19:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "run_started_pkt": "2027-01-01T18:46:00+05:00",
+ "run_finished_pkt": "2027-01-01T18:53:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "FIA 2026 review: deportations of Pakistanis for begging fell 75%, Taftan border deportations 67%, fake-document deportations 31%, overall deportations 17% (Arab News)",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-number-of-citizens-deported-for-begging-declined-by-75-in-2026-3011653",
+    "published_at": "2027-01-01T15:00:59+05:00"
+   }
+  ]
+ },
+ "freshness_window": "4h",
+ "request_id": "2027-01-01-fia-begging-deportations-down-75-percent",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-fia-begging-deportations-down-75-percent.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "12d54f6a-5c6b-44d1-be46-224bf24e99df",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 497743088,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-4284474931847935254",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 497743113,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6993478754173959157",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 18:00-20:00 had only our 18:00 feed + 18:05 story; six-hour windows 30 Dec 18:00 .. 2 Jan 07:00 all succeeded; 4 news posts so far this RiseUp day (cap 10)",
+  "previous_slot_check": "18:00 HEC feed PUBLISHED FB+IG, TikTok AWAITING_CONFIRMATION (detailedStatus Published:7725824059067205638); 18:05 story PUBLISHED FB+IG; no ERROR statuses",
+  "news_search": "outlet-restricted searches (Dawn, Tribune, Geo, Arab News/Brecorder/The News, APP); nothing new of public interest in 2h/3h windows; FIA deportations story (15:00 PKT) newest suitable, not covered in last 48h",
+  "verification": "Arab News article read: meta published 2027-01-01T10:00:59Z (15:00 PKT), modified 10:52Z; FIA 2026 performance press release: begging deportations -75%, Taftan -67%, fake documents -31%, overall -17%",
+  "image": "Runway nano-banana-2-lite, 1 image, airport immigration hall with anonymous travellers, no readable text or real people",
+  "publish": "workflow awaiting_publish; TikTok skipped by pipeline pacing (5 TikTok allowed by 19:00); feed card and story compared with approved 2026-11-13 Ivanhoe card: identical layout; feed 19:00 FB+IG, story 19:05 FB+IG scheduled PENDING; slot re-checked: only our posts"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Pakistan rejects India's criticism of Afghanistan strikes (Tribune)",
+   "reason": "India-Pakistan/military sensitivity"
+  },
+  {
+   "headline": "Pakistan, India exchange prisoner lists (Brecorder)",
+   "reason": "routine annual exchange; India-Pakistan sensitivity"
+  },
+  {
+   "headline": "Farhan credits domestic cricket for T20I top spot (Tribune)",
+   "reason": "follow-up to Farhan ranking already posted 30 Dec"
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  "TikTok skipped: 5 TikTok posts on RiseUp day 2027-01-01; allowed by 19:00 = 5 (max 8/day)"
+ ]
+}
