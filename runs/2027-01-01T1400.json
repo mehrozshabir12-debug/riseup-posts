@@ -1,1 +1,22 @@
-{"slot": "2027-01-01T14:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T13:46:00+05:00"}
+{"slot": "2027-01-01T14:00:00+05:00", "riseup_day": "2027-01-01", "run_started_pkt": "2027-01-01T13:46:00+05:00", "run_finished_pkt": "2027-01-01T13:52:00+05:00",
+ "test_mode": false, "outcome": "skipped_no_fresh_verified_news",
+ "story": null, "request_id": null, "card_url": null,
+ "image_attempts": [],
+ "metricool": {},
+ "music": "none",
+ "stages": {"metricool_read": "ok: slot window 13:00-15:00 empty; windows 30 Dec 13:00 .. 2 Jan 02:00 all succeeded; 2 news posts so far this RiseUp day (cap 10)",
+            "previous_slot_check": "12:01 Karachi aerial-firing feed: facebook PUBLISHED, instagram PUBLISHED; 12:06 story: facebook + instagram PUBLISHED; no ERROR statuses in the 48h window",
+            "news_search": "Dawn latest-news (newest 13:40 PKT), Tribune/Geo/Arab News listings (stale cached copies, 31 Dec), outlet-restricted searches on Dawn, Tribune, Geo, The News, Brecorder, APP, Arab News. Only items from 06:00 PKT on counted.",
+            "verification": "n/a: no candidate passed every rule",
+            "image": "not generated (no story; no Runway credits spent)",
+            "publish": "nothing scheduled"},
+ "fallback": "showbiz checked: no Pakistani showbiz item from an approved outlet within 8h (Geo showbiz newest 19 Dec; Images Dawn / Tribune Life&Style nothing fresh; Tribune Neetu Kapoor Dubai item = controversy)",
+ "skipped_candidates": [
+   {"headline": "NDMA warns of landslides, avalanches as rain, snowfall forecast Jan 2-4 (Business Recorder 12:07 PKT)", "reason": "same westerly-wave event already posted 31 Dec 2026 (PMD rain/snow 2-3 Jan, tourists warned); follow-up angle, not a new event"},
+   {"headline": "'There will be retribution': DG ISPR warns Afghan Taliban (Dawn 13:29 PKT)", "reason": "military / inter-state conflict rhetoric; thin 'more to follow' item"},
+   {"headline": "6MFY27 revenue target missed by Rs486bn (Dawn)", "reason": "published 05:57 PKT, over 8h before slot; FBR figures announced Thursday"},
+   {"headline": "Violence against women in Balochistan rose 13pc in 2026 (Dawn)", "reason": "published 05:56 PKT, over 8h before slot; includes a child and sexual-assault figures"},
+   {"headline": "President, PM hope for national unity, economic growth in new year (Dawn 11:44)", "reason": "political greeting messages, low value"},
+   {"headline": "In pictures: how the world welcomed 2027 (Dawn 13:40)", "reason": "not Pakistan-specific; New Year celebrations already covered by reels"},
+   {"headline": "Passport, Nadra, visa services online via PakID from Jan 1 (Geo/Dawn/Tribune)", "reason": "published 31 Dec, older than 8h; no fresh update found"}],
+ "errors": []}
