@@ -30442,5 +30442,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T18:00:00+05:00",
+  "request_id": "2027-01-01-hec-hat-mandatory-ms-mphil-phd",
+  "layout": "bold",
+  "headline": "HEC Chairman Dr Niaz Ahmad announced on Friday that the Higher Education Aptitude Test (HAT) will be mandatory for MS, MPhil and PhD admissions from autumn 2027, with GRE General and GRE Subject accepted as alternatives and universities' own admission tests withdrawn, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+    "published_at": "2027-01-01T16:41:00+05:00"
+   }
+  ],
+  "published": "2027-01-01T16:41:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 172966641,
+  "image": "posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd.jpg",
+  "story": "posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 18:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

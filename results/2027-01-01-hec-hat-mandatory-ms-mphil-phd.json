@@ -1,0 +1,114 @@
+{
+ "id": "2027-01-01-hec-hat-mandatory-ms-mphil-phd",
+ "revision": 1,
+ "request": "requests/2027-01-01-hec-hat-mandatory-ms-mphil-phd.json",
+ "type": "news",
+ "headline": "HEC Chairman Dr Niaz Ahmad announced on Friday that the Higher Education Aptitude Test (HAT) will be mandatory for MS, MPhil and PhD admissions from autumn 2027, with GRE General and GRE Subject accepted as alternatives and universities' own admission tests withdrawn, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2027-01-01T18:00:00+05:00",
+ "target_slot": "2027-01-01T18:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd.jpg",
+  "story": "posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 172966641,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T18:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "MS, MPhil aur PhD mein admission ke liye HAT test ab lazmi! 🎓\nDawn ke mutabiq HEC ke Chairman Dr Niaz Ahmad ne Friday ko elaan kiya ke autumn 2027 se postgraduate admissions ke liye Higher Education Aptitude Test (HAT) lazmi hoga. MS aur MPhil ke liye HAT General aur PhD ke liye HAT Subject hoga, jabke GRE General aur GRE Subject bhi qabool kiye jayenge. Universities ab apne admission test nahi le sakengi.\nKya yeh faisla students ke liye behtar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #HEC #Education #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "MS, MPhil aur PhD admission ke liye HAT test autumn 2027 se lazmi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T18:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-hec-hat-mandatory-ms-mphil-phd-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2027-01-01T17:50:18+05:00"
+}
