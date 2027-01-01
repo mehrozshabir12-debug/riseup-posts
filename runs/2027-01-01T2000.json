@@ -1,1 +1,75 @@
-{"slot": "2027-01-01T20:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T19:46:00+05:00"}
+{
+ "slot": "2027-01-01T20:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "run_started_pkt": "2027-01-01T19:46:00+05:00",
+ "run_finished_pkt": "2027-01-01T19:53:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PM Shehbaz Sharif orders stronger cybersecurity to protect citizens' data and financial institutions; will chair progress reviews twice a month (Geo News)",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697325-pm-shehbaz-orders-stronger-cybersecurity-measures-to-protect-critical-digital-infrastructure",
+    "published_at": "2027-01-01T18:57:00+05:00"
+   }
+  ]
+ },
+ "freshness_window": "2h",
+ "request_id": "2027-01-01-pm-orders-stronger-cybersecurity",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pm-orders-stronger-cybersecurity.jpg",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "runway_task": "087d6c42-578d-4acd-a949-9b48c09c832f",
+   "model": "nano-banana-2-lite"
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 497822284,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6294949723613843168",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING",
+    "tiktok": "PENDING"
+   }
+  },
+  "story": {
+   "id": 497822318,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=6808811418288409852",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 19:00-21:00 had only the 19:00 feed + 19:05 story (ours, previous slot); six-hour windows 30 Dec 18:00 .. 2 Jan 08:00 all succeeded; 5 news posts so far this RiseUp day (cap 10); TikTok 2 today",
+  "previous_slot_check": "19:00 FIA feed PUBLISHED FB+IG (https://www.instagram.com/p/Dhp-qHojDVg/); 19:05 story PUBLISHED FB+IG; no ERROR statuses",
+  "news_search": "outlet-restricted searches (Dawn, Tribune, Geo/The News, Arab News/Brecorder/APP); PM cybersecurity meeting (Geo 18:57 PKT) newest suitable story in 2h window; new development after 30 Dec task-force post and 31 Dec bank cyberattack post (second task-force meeting, new directives, PM twice-monthly reviews)",
+  "verification": "Geo News article read: article:published_time 2027-01-01T18:57:00+05:00, modified 18:58:54; PM directed stronger cybersecurity for citizens' personal data, financial institutions, logistics/supply chain data; will chair review meetings twice a month; 234+ baseline controls under Pakistan Information Security Framework",
+  "image": "Runway nano-banana-2-lite, 1 image, cybersecurity monitoring room with anonymous analysts from behind, no readable text or real people",
+  "publish": "workflow awaiting_publish; feed card and story compared with approved 2026-11-13 Ivanhoe card: identical layout; feed 20:00 FB+IG+TikTok, story 20:05 FB+IG scheduled PENDING; slot re-checked: only our posts"
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Ben Stokes defends PSL spending on foreign players (Geo)",
+   "reason": "podcast opinion with 'reportedly' contract figures; less relevant than cybersecurity directive"
+  },
+  {
+   "headline": "Dar directs ministries to meet GSP+ commitments (Dawn/Tribune)",
+   "reason": "technical trade-policy story, lower public interest"
+  },
+  {
+   "headline": "Pakistan rejects Indian criticism of PSL spending / India terror report (Dawn/Tribune)",
+   "reason": "India-Pakistan sensitivity"
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  "Third cyber-topic post in 3 days (30 Dec task force, 31 Dec bank attacks); judged a genuinely new development"
+ ]
+}
