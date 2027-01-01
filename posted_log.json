@@ -30719,8 +30719,8 @@
   "metricool_ids": {}
  },
  {
-  "date": "2027-01-01",
-  "slot": "2027-01-01T23:40:00+05:00",
+  "date": "2027-01-02",
+  "slot": "2027-01-02T00:00:00+05:00",
   "slug": "2027-01-01-bilawal-darte-reel",
   "headline": "Owner reel: Darte Nahi Ho To Baat Kyun Kar Rahe Ho? PTI Mehmaan Ka Bilawal Ko Jawab",
   "topic": "Hum Dekhen Ge Mansoor Ali Khan debate clip",
@@ -30728,14 +30728,14 @@
   "reel": true,
   "tiktok": true,
   "networks": {
-   "facebook": "POST(video) 2027-01-01T23:40:00+05:00",
-   "instagram": "REEL 2027-01-01T23:40:00+05:00",
-   "tiktok": "VIDEO 2027-01-02T01:10:00+05:00"
+   "facebook": "POST(video) 2027-01-02T00:00:00+05:00",
+   "instagram": "REEL 2027-01-02T00:00:00+05:00",
+   "tiktok": "VIDEO 2027-01-02T00:00:00+05:00"
   },
   "video": "posts/2027-01-01-bilawal-darte-reel.mp4",
   "cover": "posts/2027-01-01-bilawal-darte-reel-cover.jpg",
   "source": "owner video",
-  "tiktok_slot": "2027-01-02T01:10:00+05:00",
+  "tiktok_slot": "2027-01-02T00:00:00+05:00",
   "metricool_ids": {}
  }
 ]
