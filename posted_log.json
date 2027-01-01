@@ -30612,5 +30612,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T22:00:00+05:00",
+  "request_id": "2027-01-01-astore-road-blocked-akf-helicopter-relief",
+  "layout": "bold",
+  "headline": "Gilgit-Baltistan Chief Minister Amjad Hussain Azar made an aerial visit to disaster-hit Astore on a helicopter provided by the Aga Khan Foundation, which is flying food to communities cut off by the still-blocked Astore Valley road, Geo News reported.",
+  "source_outlet": "Geo News",
+  "source": "https://www.geo.tv/latest/697333-gb-govt-akf-join-hands-to-support-disaster-hit-communities-in-astore",
+  "sources": [
+   {
+    "outlet": "Geo News",
+    "url": "https://www.geo.tv/latest/697333-gb-govt-akf-join-hands-to-support-disaster-hit-communities-in-astore",
+    "published_at": "2027-01-01T21:13:00+05:00"
+   }
+  ],
+  "published": "2027-01-01T21:13:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 830738743,
+  "image": "posts/2027-01-01-astore-road-blocked-akf-helicopter-relief.jpg",
+  "story": "posts/2027-01-01-astore-road-blocked-akf-helicopter-relief-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 22:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
