@@ -1,1 +1,21 @@
-{"slot": "2027-01-01T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T15:46:00+05:00"}
+{"slot": "2027-01-01T16:00:00+05:00", "riseup_day": "2027-01-01", "run_started_pkt": "2027-01-01T15:46:00+05:00", "run_finished_pkt": "2027-01-01T15:53:00+05:00",
+ "test_mode": false, "outcome": "scheduled",
+ "story": {"headline": "Pakistan's headline CPI inflation rose to 10.0% YoY in December 2026 (9.7% in Nov, 5.6% in Dec 2025), PBS data via Business Recorder",
+           "sources": [{"outlet": "Business Recorder", "url": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026", "published_at": "2027-01-01T14:24:57+05:00"}]},
+ "freshness_window": "2h",
+ "request_id": "2027-01-01-december-inflation-10-percent",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-december-inflation-10-percent.jpg",
+ "image_attempts": [{"attempt": 1, "result": "ok", "runway_task": "9ecc16b1-cf58-474f-aa8e-f7295be4c5ef", "model": "nano-banana-2-lite"}],
+ "metricool": {"feed": {"id": 497542394, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=8321102090678259303", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+               "story": {"id": 497542419, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=2855247790299103653", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}},
+ "music": "none",
+ "stages": {"metricool_read": "ok: brand 7305396 Asia/Karachi, FB/IG/TikTok connected; slot window 15:00-17:00 empty; windows 30 Dec 15:00 .. 2 Jan 04:00 all succeeded; 2 news posts so far this RiseUp day (cap 10), 0 TikTok today",
+            "previous_slot_check": "14:00 slot was skipped (no post); 12:01 aerial-firing feed + 12:06 story PUBLISHED on all networks; no ERROR statuses in the 48h window",
+            "news_search": "outlet-restricted searches (Dawn, Tribune, Geo, The News, Brecorder, Arab News, APP); December CPI 10% is the newest high-impact story; no inflation post in last 48h",
+            "verification": "Business Recorder article read: published 2027-01-01T14:24:57+05:00; 10.0% YoY Dec 2026, 9.7% Nov, 5.6% Dec 2025, urban 9.4%, rural 10.9% (PBS). Also matches Arab News/Reuters 15:29 PKT",
+            "image": "Runway nano-banana-2-lite, 1 image, grocery shop scene, no readable text or real people",
+            "publish": "workflow awaiting_publish; feed card and story compared with approved 2027-01-01 petrol card: identical layout; feed 16:00 FB+IG+TikTok, story 16:05 FB+IG scheduled PENDING"},
+ "skipped_candidates": [
+   {"headline": "Pakistan, India exchange prisoner lists (Brecorder)", "reason": "lower public interest than inflation; India-Pakistan sensitivity"},
+   {"headline": "Citizens deported for begging down 75% in 2026 (Arab News)", "reason": "inflation more important for ordinary people"}],
+ "errors": []}
