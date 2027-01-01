@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-01-hec-hat-mandatory-ms-mphil-phd",
+ "type": "news",
+ "headline": "HEC Chairman Dr Niaz Ahmad announced on Friday that the Higher Education Aptitude Test (HAT) will be mandatory for MS, MPhil and PhD admissions from autumn 2027, with GRE General and GRE Subject accepted as alternatives and universities' own admission tests withdrawn, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
+   "published_at": "2027-01-01T16:41:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/71f4b9da-10c6-4812-87b8-b8dcaa77ca16/5c7e62e4-77f8-44cd-8670-92764c7c095e/Realistic_photo_of_a_large_university_examination_hall_in_Pa.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiMzMxNzdmMjJhZDI3OGQwMiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODkzNzg5MH0.KxFjvK3FoZCDBKka3Pm63er_hls7QhkLMQbGNVdFM-A",
+  "head1": "MS, PhD Admission",
+  "head2_hl": "HAT Test",
+  "head2": "Lazmi",
+  "kicker": "Autumn 2027 Se Lagu Hoga",
+  "desc": "Universities ke apne admission test khatam, GRE bhi qabool",
+  "source": "Dawn",
+  "date": "01 JAN 2027"
+ },
+ "caption": "MS, MPhil aur PhD mein admission ke liye HAT test ab lazmi! 🎓\nDawn ke mutabiq HEC ke Chairman Dr Niaz Ahmad ne Friday ko elaan kiya ke autumn 2027 se postgraduate admissions ke liye Higher Education Aptitude Test (HAT) lazmi hoga. MS aur MPhil ke liye HAT General aur PhD ke liye HAT Subject hoga, jabke GRE General aur GRE Subject bhi qabool kiye jayenge. Universities ab apne admission test nahi le sakengi.\nKya yeh faisla students ke liye behtar hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #HEC #Education #Pakistan",
+ "tiktok_title": "MS, MPhil aur PhD admission ke liye HAT test autumn 2027 se lazmi",
+ "publish": {
+  "slot": "2027-01-01T18:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
