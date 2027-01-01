@@ -1,1 +1,73 @@
-{"slot": "2027-01-01T23:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T22:46:00+05:00"}
+{
+ "slot": "2027-01-01T23:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "run_started_pkt": "2027-01-01T22:46:00+05:00",
+ "run_finished_pkt": "2027-01-01T22:54:52+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday, January 2 to Monday, January 4, 2027, as OGRA did not announce a revised price on Friday; petrol stays at Rs308 and high-speed diesel at Rs309 per litre (Business Recorder).",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
+    "published_at": "2027-01-01T22:37:11+05:00"
+   }
+  ]
+ },
+ "request_id": "2027-01-01-petrol-diesel-unchanged-till-jan-4",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-petrol-diesel-unchanged-till-jan-4.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "9bc87056-bbe2-41dd-a1d0-2ec6efbad203",
+   "credits_remaining_after": 1795
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 498087552,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9184909077107328906",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 498087594,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=1919899476530384664",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "6h windows 2026-12-30T22:00..2027-01-02T11:00 all read OK (+ 22:00-24:00 slot window); no post at 23:00; news feed posts this RiseUp day before slot = 8 (cap 10); TikTok count 7 incl. 20:50 owner post (pipeline skipped TikTok: allowed by 23:00 = 7). Fuel-price post at 10:00 covered the Rs2 change; this is a new development (no revision for 2-4 Jan).",
+  "previous_slot_check": "22:00 feed 497996582: FB PUBLISHED, IG PUBLISHED, TikTok AWAITING_CONFIRMATION (detailedStatus Published); 22:05 story 497996614: FB+IG PUBLISHED. No errors, no retries.",
+  "news_search": "Searched Dawn, Geo, Tribune, Arab News, APP, The News, Brecorder. Newest suitable: Brecorder 22:37 PKT petrol/diesel unchanged (2h window).",
+  "verification": "Single approved outlet (Business Recorder); page meta published 2027-01-01T22:37:11+05:00, modified 22:39:01. Dates 2-4 Jan, Rs308 petrol, Rs309 HSD, Rs2 changes on Thursday effective 1 Jan, OGRA spokesperson 'No price today. Holiday in Singapore.' checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3 night fuel-station scene, 1 attempt; no readable text or public figures (tiny unreadable vehicle badges only).",
+  "publish": "Workflow result awaiting_publish (TikTok skipped by pipeline, daily allowance). Feed card compared with 2027-01-01-astore-road-blocked-akf-helicopter-relief.jpg: identical approved layout; story card checked. Scheduled payloads.feed (FB+IG POST 23:00) and payloads.story (FB+IG STORY 23:05) exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Gold per tola up Rs1,600 to Rs380,136 (Brecorder, first published 15:18 PKT)",
+   "reason": "older (8h window) than chosen 2h-window story"
+  },
+  {
+   "headline": "Dar directs ministries to retain GSP+ status (Tribune 17:59 PKT)",
+   "reason": "older (6h window) than chosen story"
+  },
+  {
+   "headline": "DG ISPR warns Afghanistan / Pakistan rejects India's criticism",
+   "reason": "military/India-rivalry, avoid"
+  }
+ ],
+ "errors": []
+}
