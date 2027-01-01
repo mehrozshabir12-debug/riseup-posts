@@ -1,1 +1,73 @@
-{"slot": "2027-01-01T21:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-01T20:46:30+05:00"}
+{
+ "slot": "2027-01-01T21:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "run_started_pkt": "2027-01-01T20:46:30+05:00",
+ "run_finished_pkt": "2027-01-01T20:58:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "Pakistan's Foreign Office said on Friday the Pakistan-GCC free trade agreement will be signed once two more GCC members approve it, after Saudi Arabia's Cabinet authorised signing on Tuesday (Arab News).",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-gulf-trade-pact-awaits-two-more-approvals-after-saudi-nod-3011674",
+    "published_at": "2027-01-01T19:46:18+05:00"
+   }
+  ]
+ },
+ "request_id": "2027-01-01-pakistan-gcc-trade-pact-two-approvals",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg",
+ "freshness_window": "2h",
+ "language": "English",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "f80b4829-3c96-4031-b422-72a0e6de5223",
+   "credits_remaining_before": 1803
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 497909482,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=9052416183870113395",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 497909508,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=5250567165332573992",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "brand 7305396 Asia/Karachi, FB/IG/TikTok connected; all 6h windows 2026-12-30T20:00..2027-01-02T10:00 read OK; no non-Story post at 21:00; news today before this slot = 6 (cap 10); TikTok today = 6 incl. 20:50 owner post",
+  "previous_slot_check": "20:00 feed 497822284: FB PUBLISHED, IG PUBLISHED, TikTok AWAITING_CONFIRMATION (Published:7725856611138553908); 20:05 story 497822318: FB+IG PUBLISHED. No errors, no retries.",
+  "news_search": "Chose Arab News Pakistan-GCC FTA story published 19:46 PKT (2h window). Not a duplicate of the last 48h on Metricool/posted_log.",
+  "verification": "Single approved outlet (Arab News), article meta published 2027-01-01T14:46:18Z = 19:46 PKT; names (Sajjad Haider Khan), Saudi cabinet approval on Tuesday, UAE/Oman (per diplomatic official), export sectors checked against article.",
+  "image": "Runway nano-banana-2-lite 4:3 port scene, 1 attempt, no readable text/logos/public figures.",
+  "publish": "Workflow result awaiting_publish; feed card compared with 2027-01-01-pm-orders-stronger-cybersecurity.jpg: identical approved layout. Pipeline dropped TikTok (warning: 6 TikTok posts by 21:00 allowed = 6). Scheduled payloads.feed (FB+IG POST 21:01) and payloads.story (FB+IG STORY 21:06) exactly as returned; both PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "23 security personnel martyred in KP/Balochistan operations (Geo)",
+   "reason": "violence/casualty story, skipped per content rules"
+  },
+  {
+   "headline": "Dar directs ministries to retain GSP+ status (Tribune)",
+   "reason": "published 17:59 PKT, older than the chosen 2h-window story"
+  },
+  {
+   "headline": "President/PM New Year messages",
+   "reason": "routine statements, less useful"
+  }
+ ],
+ "errors": []
+}
