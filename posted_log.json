@@ -30357,5 +30357,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T12:00:00+05:00",
+  "request_id": "2027-01-01-karachi-new-year-aerial-firing-2-killed",
+  "layout": "bold",
+  "headline": "At least two people were killed and 24 injured by aerial firing during New Year's Eve celebrations in Karachi, police said, with 116 people arrested and 109 weapons recovered (Dawn).",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
+    "published_at": "2027-01-01T10:37:00+05:00"
+   }
+  ],
+  "published": "2027-01-01T10:37:00+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 587924723,
+  "image": "posts/2027-01-01-karachi-new-year-aerial-firing-2-killed.jpg",
+  "story": "posts/2027-01-01-karachi-new-year-aerial-firing-2-killed-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 12:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
