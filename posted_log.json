@@ -30737,5 +30737,25 @@
   "source": "owner video",
   "tiktok_slot": "2027-01-02T00:00:00+05:00",
   "metricool_ids": {}
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T10:00:00+05:00",
+  "slug": "2027-01-02-election-2024-sawal-reel",
+  "headline": "Owner reel: Dil Par Haath Rakh Ke Batayein, 2024 Ke Election Free & Fair Thay?",
+  "topic": "Hum Dekhen Ge Mansoor Ali Khan 2024 election question",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2027-01-02T10:00:00+05:00",
+   "instagram": "REEL 2027-01-02T10:00:00+05:00",
+   "tiktok": "VIDEO 2027-01-02T10:00:00+05:00"
+  },
+  "video": "posts/2027-01-02-election-2024-sawal-reel.mp4",
+  "cover": "posts/2027-01-02-election-2024-sawal-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2027-01-02T10:00:00+05:00",
+  "metricool_ids": {}
  }
 ]
