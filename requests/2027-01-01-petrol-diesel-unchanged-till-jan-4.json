@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-01-petrol-diesel-unchanged-till-jan-4",
+ "type": "news",
+ "headline": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday, January 2 to Monday, January 4, 2027, as OGRA did not announce a revised price on Friday, Business Recorder reported; petrol stays at Rs308 and high-speed diesel at Rs309 per litre.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
+   "published_at": "2027-01-01T22:37:11+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9bc87056-bbe2-41dd-a1d0-2ec6efbad203/ba132a66-b811-4572-b035-65d91c3e2ddf/Realistic_news_photo_at_night_of_a_roadside_fuel_station_in_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiOTc1YmNlNjU2MDg3YzJiMyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODkyODIyOX0.77kauDYF7RabTL6gs0_hdt6BzoHNpYAlwsfnf0K7QB8",
+  "head1": "Petrol, Diesel Ki Qeemat",
+  "head2_hl": "Koi Tabdeeli",
+  "head2": "Nahi",
+  "kicker": "2 Se 4 January Tak",
+  "desc": "Petrol Rs308 aur diesel Rs309 fi litre par barqarar",
+  "source": "Business Recorder",
+  "date": "01 JAN 2027"
+ },
+ "caption": "Petrol aur diesel ki qeemat 4 January tak wohi rahegi! ⛽\nBusiness Recorder ke mutabiq Saturday 2 January se Monday 4 January 2027 tak petrol aur diesel ki qeematein tabdeel nahi hongi, kyunke Ogra ne Friday ko nayi qeematon ka elaan nahi kiya. Ogra ke tarjuman ke mutabiq aaj Singapore mein chhutti ki wajah se nayi qeemat nahi aayi. Is waqt petrol Rs308 aur high-speed diesel Rs309 fi litre hai. Thursday ko hukumat ne petrol Rs2 mehnga aur diesel Rs2 sasta kiya tha, jo 1 January se laagu hua.\nKya aap ko agle hafte qeemat kam hone ki umeed hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PetrolPrice #BreakingNews",
+ "tiktok_title": "Petrol Rs308, diesel Rs309: 4 January tak qeemat mein koi tabdeeli nahi",
+ "publish": {
+  "slot": "2027-01-01T23:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
