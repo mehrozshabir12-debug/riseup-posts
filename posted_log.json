@@ -30570,5 +30570,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T21:00:00+05:00",
+  "request_id": "2027-01-01-pakistan-gcc-trade-pact-two-approvals",
+  "layout": "bold",
+  "headline": "Pakistan's Foreign Office said on Friday the Pakistan-GCC free trade agreement will be signed once two more GCC members approve it, after Saudi Arabia's Cabinet authorised signing on Tuesday, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/pakistan-says-gulf-trade-pact-awaits-two-more-approvals-after-saudi-nod-3011674",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-says-gulf-trade-pact-awaits-two-more-approvals-after-saudi-nod-3011674",
+    "published_at": "2027-01-01T19:46:18+05:00"
+   }
+  ],
+  "published": "2027-01-01T19:46:18+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 876047507,
+  "image": "posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg",
+  "story": "posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 21:01 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

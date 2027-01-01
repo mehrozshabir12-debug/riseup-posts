@@ -1,0 +1,105 @@
+{
+ "id": "2027-01-01-pakistan-gcc-trade-pact-two-approvals",
+ "revision": 1,
+ "request": "requests/2027-01-01-pakistan-gcc-trade-pact-two-approvals.json",
+ "type": "news",
+ "headline": "Pakistan's Foreign Office said on Friday the Pakistan-GCC free trade agreement will be signed once two more GCC members approve it, after Saudi Arabia's Cabinet authorised signing on Tuesday, Arab News reported.",
+ "warnings": [
+  "TikTok skipped: 6 TikTok posts on RiseUp day 2027-01-01; allowed by 21:00 = 6 (max 8/day)"
+ ],
+ "errors": [],
+ "slot_pkt": "2027-01-01T21:01:00+05:00",
+ "target_slot": "2027-01-01T21:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg",
+  "story": "posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 876047507,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T21:01:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "Pakistan-GCC free trade deal now awaits just two more approvals 🤝\nAccording to Arab News, Foreign Office spokesperson Sajjad Haider Khan said on Friday that the agreement will be signed once two more Gulf Cooperation Council members approve it. Saudi Arabia's Cabinet authorised signing on Tuesday, and a diplomatic official told Arab News the remaining two are the UAE and Oman. Pakistan expects better market access for its textile, agricultural and pharmaceutical exports.\nCould this deal boost Pakistani exports? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #PakistanEconomy #Trade",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T21:06:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-pakistan-gcc-trade-pact-two-approvals-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2027-01-01T20:55:25+05:00"
+}
