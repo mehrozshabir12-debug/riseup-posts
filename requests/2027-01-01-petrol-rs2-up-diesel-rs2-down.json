@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-01-petrol-rs2-up-diesel-rs2-down",
+ "type": "news",
+ "headline": "The government raised the petrol price by Rs2 per litre to Rs308 and cut the high-speed diesel price by Rs2 per litre to Rs309 from January 1, according to an Ogra notification (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-cut-by-rs2",
+   "published_at": "2027-01-01T02:26:48+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/9b562a52-5227-4449-9c34-00eea2d2c273/71b554bd-af77-4da2-9efe-14b220d6bdc6/Realistic_photo_of_a_roadside_fuel_station_in_Pakistan_on_a_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNzhhMWJmZmZhYTk5OGQxNyIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODg4MDc2N30.rlCi2IJCLFE_U8P35jxfDT1QGfjxvLpSjErktOhfuyc",
+  "head1": "Petrol Rs2 Mehnga,",
+  "head2_hl": "Diesel",
+  "head2": "Sasta",
+  "kicker": "Petrol Rs308, Diesel Rs309",
+  "desc": "Ogra notification: naye rates 1 January se laagu",
+  "source": "Dawn",
+  "date": "01 JAN 2027"
+ },
+ "caption": "Naye saal par petrol Rs2 mehnga, diesel Rs2 sasta! ⛽\nDawn ke mutabiq Ogra ke notification ke tehat 1 January se petrol ki qeemat Rs2 fi litre barh kar Rs308 ho gayi hai, jabke high-speed diesel Rs2 fi litre kam ho kar Rs309 ho gaya hai.\nAap ke ghar ka budget is se kitna mutasir hoga? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #PetrolPrice #Pakistan #Diesel",
+ "tiktok_title": "1 January se petrol Rs2 mehnga (Rs308), diesel Rs2 sasta (Rs309)",
+ "publish": {
+  "slot": "2027-01-01T10:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
