@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-01-karachi-new-year-aerial-firing-2-killed",
+ "type": "news",
+ "headline": "At least two people were killed and 24 injured by aerial firing during New Year's Eve celebrations in Karachi, police said, with 116 people arrested and 109 weapons recovered (Dawn).",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
+   "published_at": "2027-01-01T10:37:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/34a3d509-01a8-48bf-8f6f-d8fd1259af35/a679fd79-4b28-4b39-936a-4356857f42c9/Realistic_photo_of_a_Karachi_seaside_promenade_at_night_just.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZDI1ZmQ3ZTA3NTQ4ZmUwZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODkwNDU0NH0.aSRngpVQB4q0FpxHptULbBz3qeURSt-BoG6YgL1oK7Q",
+  "head1": "Karachi Mein Hawai Firing",
+  "head2_hl": "2 Jaan Bahaq",
+  "head2": "24 Zakhmi",
+  "kicker": "Naye Saal Ki Raat",
+  "desc": "Police: 116 afraad giraftar, 109 hathiyar baramad",
+  "source": "Dawn",
+  "date": "01 JAN 2027"
+ },
+ "caption": "Naye saal ki raat Karachi mein hawai firing se 2 afraad jaan bahaq, 24 zakhmi! 📌\nDawn ke mutabiq police ne bataya ke jaan bahaq hone wale dono afraad East aur Central District se the. Karachi ke Additional IG Azad Khan ke mutabiq hawai firing par 116 afraad giraftar kiye gaye aur 109 hathiyar baramad hue.\nKhushi ke mauqe par hawai firing kab band hogi? Comment mein apni raye dein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Karachi #Pakistan #BreakingNews",
+ "tiktok_title": "Karachi: naye saal ki raat hawai firing se 2 jaan bahaq, 24 zakhmi",
+ "publish": {
+  "slot": "2027-01-01T12:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
