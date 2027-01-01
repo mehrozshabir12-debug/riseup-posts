@@ -30655,5 +30655,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T23:00:00+05:00",
+  "request_id": "2027-01-01-petrol-diesel-unchanged-till-jan-4",
+  "layout": "bold",
+  "headline": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday, January 2 to Monday, January 4, 2027, as OGRA did not announce a revised price on Friday, Business Recorder reported; petrol stays at Rs308 and high-speed diesel at Rs309 per litre.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
+    "published_at": "2027-01-01T22:37:11+05:00"
+   }
+  ],
+  "published": "2027-01-01T22:37:11+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 302680504,
+  "image": "posts/2027-01-01-petrol-diesel-unchanged-till-jan-4.jpg",
+  "story": "posts/2027-01-01-petrol-diesel-unchanged-till-jan-4-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 23:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
