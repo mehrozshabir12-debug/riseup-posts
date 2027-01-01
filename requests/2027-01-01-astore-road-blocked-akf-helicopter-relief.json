@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-01-astore-road-blocked-akf-helicopter-relief",
+ "type": "news",
+ "headline": "Gilgit-Baltistan Chief Minister Amjad Hussain Azar made an aerial visit to disaster-hit Astore on a helicopter provided by the Aga Khan Foundation, which is flying food to communities cut off by the still-blocked Astore Valley road, Geo News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Geo News",
+   "url": "https://www.geo.tv/latest/697333-gb-govt-akf-join-hands-to-support-disaster-hit-communities-in-astore",
+   "published_at": "2027-01-01T21:13:00+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/2027df32-ac6e-485c-a55d-a4c2b864d244/099273f7-6f41-40ac-bb3c-60431e8564d6/Realistic_news_photo_of_a_white_relief_helicopter_landed_on_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiNDFlNzBjYTg2Yzk5ZTQyMCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODkzNDY5Nn0.TmeiLcSkBYcsJkOXuZBTORgQapjkflZvzj72H2qH-Zc",
+  "head1": "Astore Mein Rasta Band",
+  "head2_hl": "Helicopter",
+  "head2": "Se Rashan",
+  "kicker": "AKF Aur GB Hukumat Ki Madad",
+  "desc": "CM Amjad Hussain Azar ne mutasir ilaqon ka fazai daura kiya",
+  "source": "Geo News",
+  "date": "01 JAN 2027"
+ },
+ "caption": "Astore ka rasta band, helicopter se pohanch raha hai rashan! 🚁\nGeo News ke mutabiq Gilgit-Baltistan ke Wazir-e-Aala Advocate Amjad Hussain Azar ne Aga Khan Foundation (AKF) ke diye hue helicopter par Astore ka fazai daura kiya aur haal hi ki aafat se mutasir logon se mile. Astore Valley ki sarak abhi bhi band hai, is liye AKF ka helicopter un ilaqon tak khana pohancha raha hai jahan sarak ke zariye pohanchna mumkin nahi. GBDMA ne zaroori adwiyat aur Focus Humanitarian Assistance Pakistan ne health aur hygiene kits di hain.\nKya mutasir khandanon tak madad waqt par pohanch rahi hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #BreakingNews #Astore",
+ "tiktok_title": "Astore ka rasta band, AKF helicopter se mutasir logon tak rashan",
+ "publish": {
+  "slot": "2027-01-01T22:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
