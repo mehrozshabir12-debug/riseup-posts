@@ -1,0 +1,114 @@
+{
+ "id": "2027-01-01-december-inflation-10-percent",
+ "revision": 1,
+ "request": "requests/2027-01-01-december-inflation-10-percent.json",
+ "type": "news",
+ "headline": "Pakistan's headline CPI inflation rose to 10.0% year-on-year in December 2026, up from 9.7% in November and 5.6% in December 2025, according to Pakistan Bureau of Statistics data reported by Business Recorder.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2027-01-01T16:00:00+05:00",
+ "target_slot": "2027-01-01T16:00:00+05:00",
+ "riseup_day": "2027-01-01",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-december-inflation-10-percent.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-december-inflation-10-percent-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2027-01-01-december-inflation-10-percent.jpg",
+  "story": "posts/2027-01-01-december-inflation-10-percent-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 355295567,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "December mein mehngai 10% tak pohanch gayi! 📌\nBusiness Recorder ke mutabiq Pakistan Bureau of Statistics (PBS) ne Friday ko bataya ke December 2026 mein mehngai ki saalana sharah 10.0% rahi. November mein yeh 9.7% thi, jabke December 2025 mein sirf 5.6% thi. Sheharon mein mehngai 9.4% aur dehaat mein 10.9% rahi.\nKya aap ko bhi ghar ka kharcha chalana mushkil lag raha hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Inflation #Mehngai #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-december-inflation-10-percent.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "December 2026 mein mehngai 10% ho gayi, pichle saal sirf 5.6% thi",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2027-01-01T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-01-december-inflation-10-percent-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2027-01-01T15:50:52+05:00"
+}

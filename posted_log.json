@@ -30399,5 +30399,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T16:00:00+05:00",
+  "request_id": "2027-01-01-december-inflation-10-percent",
+  "layout": "bold",
+  "headline": "Pakistan's headline CPI inflation rose to 10.0% year-on-year in December 2026, up from 9.7% in November and 5.6% in December 2025, according to Pakistan Bureau of Statistics data reported by Business Recorder.",
+  "source_outlet": "Business Recorder",
+  "source": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026",
+  "sources": [
+   {
+    "outlet": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026",
+    "published_at": "2027-01-01T14:24:57+05:00"
+   }
+  ],
+  "published": "2027-01-01T14:24:57+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 355295567,
+  "image": "posts/2027-01-01-december-inflation-10-percent.jpg",
+  "story": "posts/2027-01-01-december-inflation-10-percent-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-01 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
