@@ -30757,5 +30757,25 @@
   "source": "owner video",
   "tiktok_slot": "2027-01-02T01:00:00+05:00",
   "metricool_ids": {}
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T02:00:00+05:00",
+  "slug": "2027-01-02-abubakar-aman-look-reel",
+  "headline": "Owner reel: Imran Khan Ya Asif Zardari? Abu Bakar & Aman Kis Se Inspired?",
+  "topic": "Sheheryar Munawar on Dar-e-Nijaat looks",
+  "people": [],
+  "reel": true,
+  "tiktok": true,
+  "networks": {
+   "facebook": "POST(video) 2027-01-02T02:00:00+05:00",
+   "instagram": "REEL 2027-01-02T02:00:00+05:00",
+   "tiktok": "VIDEO 2027-01-02T02:00:00+05:00"
+  },
+  "video": "posts/2027-01-02-abubakar-aman-look-reel.mp4",
+  "cover": "posts/2027-01-02-abubakar-aman-look-reel-cover.jpg",
+  "source": "owner video",
+  "tiktok_slot": "2027-01-02T02:00:00+05:00",
+  "metricool_ids": {}
  }
 ]
