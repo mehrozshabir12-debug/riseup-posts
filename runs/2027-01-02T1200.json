@@ -1,1 +1,77 @@
-{"slot": "2027-01-02T12:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-02T11:46:00+05:00"}
+{
+ "slot": "2027-01-02T12:00:00+05:00",
+ "riseup_day": "2027-01-02",
+ "run_started_pkt": "2027-01-02T11:46:00+05:00",
+ "run_finished_pkt": "2027-01-02T11:57:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "KWSC: power to Hub Pumping Station suspended 10am-8pm Sunday for K-Electric maintenance; Orangi and Metroville water supply partially affected, ~50 MGD shortfall (Dawn).",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+    "published_at": "2027-01-02T07:58:52+05:00"
+   }
+  ]
+ },
+ "request_id": "2027-01-02-karachi-water-hub-shutdown-sunday",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-karachi-water-hub-shutdown-sunday.jpg",
+ "freshness_window": "6h",
+ "language": "Roman Urdu",
+ "image_attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "model": "nano-banana-2-lite",
+   "runway_task": "fae8adb0-5959-451f-b8db-db3558b96120",
+   "credits_remaining_after": 1787
+  }
+ ],
+ "metricool": {
+  "feed": {
+   "id": 498995410,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-6594574966008886935",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  },
+  "story": {
+   "id": 498995432,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=4852577131616947030",
+   "networks": {
+    "facebook": "PENDING",
+    "instagram": "PENDING"
+   }
+  }
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand settings OK (FB, IG, TikTok; Asia/Karachi). Slot window 11:00-13:00 empty. 6h windows 2026-12-31T11:00..2027-01-02T23:59 all read OK. News feed posts this RiseUp day before slot = 1 (cap 10). No Karachi water post in last 48h.",
+  "previous_slot_check": "10:02 feed 498892989 FB+IG PUBLISHED; 10:07 story 498893004 FB+IG PUBLISHED. No errors, no retries.",
+  "news_search": "Searched Dawn, Geo, Tribune, Arab News, Brecorder, APP, The News. Search index/listing pages stale; newest suitable story within 8h: Dawn 07:58 Karachi Hub shutdown (6h window).",
+  "verification": "Single approved outlet (Dawn); meta published 2027-01-02T07:58:52+05:00, modified 09:34. KWSC spokesperson, Sunday 10am-8pm, K-Electric annual maintenance, Orangi/Metroville partial, 50 MGD shortfall of 100 MGD, Crush Plant-I/II hydrants closed, use water sparingly: all checked. No earlier report found.",
+  "image": "Runway nano-banana-2-lite 4:3 Karachi street, anonymous residents filling water cans; 1 attempt, no text/logos/public figures.",
+  "publish": "Workflow result awaiting_publish (pipeline gave FB+IG only, no TikTok). Feed card compared with 2027-01-02-saudi-backs-pakistan-qatar-mediation-iran.jpg: identical approved layout; all text checked. Scheduled payloads.feed (FB+IG POST 12:02) and payloads.story (FB+IG STORY 12:07) exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {
+   "headline": "Nanbais threaten strike over soaring flour prices (Tribune)",
+   "reason": "published 02:19 PKT, older than 8h before slot"
+  },
+  {
+   "headline": "KP, Punjab to reactivate flour permit tracking (Dawn 08:00)",
+   "reason": "print story on a Dec 30 meeting; first report not clearly fresh"
+  },
+  {
+   "headline": "200,000 stranded as snow grips G-B / KKH blocked (Tribune, Dawn)",
+   "reason": "too close to recent GB/Astore post; Tribune print story older than 8h"
+  },
+  {
+   "headline": "Maryam declares 2027 Year of AI (Dawn/Tribune)",
+   "reason": "less important; political"
+  }
+ ],
+ "errors": []
+}
