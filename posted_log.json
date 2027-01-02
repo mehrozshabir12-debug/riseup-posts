@@ -30903,5 +30903,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T16:00:00+05:00",
+  "request_id": "2027-01-02-pia-suspends-uae-riyadh-dammam-flights",
+  "layout": "bold",
+  "headline": "PIA said on Saturday it has temporarily suspended all flight operations to the UAE, Dammam and Riyadh until 12 AM on Sunday, January 3, citing airspace restrictions in the Middle East, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+    "published_at": "2027-01-02T15:34:56+05:00"
+   }
+  ],
+  "published": "2027-01-02T15:34:56+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 872680260,
+  "image": "posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.jpg",
+  "story": "posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights-story.jpg",
+  "tiktok": true,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-02 16:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "id": "2027-01-02-pia-suspends-uae-riyadh-dammam-flights",
+ "revision": 1,
+ "request": "requests/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.json",
+ "type": "news",
+ "headline": "PIA said on Saturday it has temporarily suspended all flight operations to the UAE, Dammam and Riyadh until 12 AM on Sunday, January 3, citing airspace restrictions in the Middle East, Dawn reported.",
+ "warnings": [],
+ "errors": [],
+ "slot_pkt": "2027-01-02T16:00:00+05:00",
+ "target_slot": "2027-01-02T16:00:00+05:00",
+ "riseup_day": "2027-01-02",
+ "media": {
+  "feed": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.jpg",
+  "story": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights-story.jpg"
+ },
+ "media_paths": {
+  "feed": "posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.jpg",
+  "story": "posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights-story.jpg",
+  "reel_kind": "none"
+ },
+ "render": {},
+ "card_seed": 872680260,
+ "published": false,
+ "metricool": {
+  "blogId": "7305396",
+  "mode": "chatgpt_connector",
+  "payloads": {
+   "feed": {
+    "publicationDate": {
+     "dateTime": "2027-01-02T16:00:00",
+     "timezone": "Asia/Karachi"
+    },
+    "text": "PIA ne UAE, Riyadh aur Dammam ki parwazein arzi taur par band kar di hain! ✈️\nDawn ke mutabiq PIA ne Saturday ko bataya ke Middle East mein fazai hudood (airspace) par pabandiyon ki wajah se UAE, Dammam aur Riyadh ki tamam parwazein Sunday, 3 January ke 12 AM tak band rahengi. PIA ka kehna hai ke woh aviation authorities ke saath surat-e-haal par musalsal nazar rakh rahi hai. Musafir apni flight ka status PIA call centre 111-786-786 se maloom karein.\nKya aap ya aap ke ghar wale in routes par safar karne wale thay? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #PIA #Travel #Pakistan",
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "tiktok"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "POST"
+    },
+    "instagramData": {
+     "type": "POST",
+     "isAiGenerated": true
+    },
+    "tiktokData": {
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "title": "PIA ki UAE, Riyadh aur Dammam parwazein 3 January 12 AM tak band",
+     "autoAddMusic": true,
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false
+    }
+   },
+   "story": {
+    "publicationDate": {
+     "dateTime": "2027-01-02T16:05:00",
+     "timezone": "Asia/Karachi"
+    },
+    "providers": [
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "instagram"
+     }
+    ],
+    "media": [
+     "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights-story.jpg"
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "shortener": false,
+    "firstCommentText": "",
+    "mediaAltText": [],
+    "descendants": [],
+    "hasNotReadNotes": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "facebookData": {
+     "type": "STORY"
+    },
+    "instagramData": {
+     "type": "STORY",
+     "isAiGenerated": true
+    }
+   }
+  },
+  "posts": {}
+ },
+ "status": "awaiting_publish",
+ "log": "posted_log.json",
+ "updated_at": "2027-01-02T15:54:54+05:00"
+}
