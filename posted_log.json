@@ -30861,5 +30861,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T14:00:00+05:00",
+  "request_id": "2027-01-02-kurram-coal-mine-explosion",
+  "layout": "bold",
+  "headline": "One person was killed and 12 were injured in a coal mine explosion in the Ali Sherzai area of Kurram district, Khyber Pakhtunkhwa, on Saturday, according to Rescue 1122, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/1-killed-12-injured-in-coal-mine-explosion-in-northwestern-pakistan-3011720",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/1-killed-12-injured-in-coal-mine-explosion-in-northwestern-pakistan-3011720",
+    "published_at": "2027-01-02T12:44:48+05:00"
+   }
+  ],
+  "published": "2027-01-02T12:44:48+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 576374291,
+  "image": "posts/2027-01-02-kurram-coal-mine-explosion.jpg",
+  "story": "posts/2027-01-02-kurram-coal-mine-explosion-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-02 14:00 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
