@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-02-karachi-water-hub-shutdown-sunday",
+ "type": "news",
+ "headline": "Karachi Water and Sewerage Corporation said power to the Hub Pumping Station will be suspended from 10am to 8pm on Sunday for K-Electric maintenance, partially affecting water supply to Orangi and Metroville with an estimated 50 MGD shortfall, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+   "published_at": "2027-01-02T07:58:52+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/fae8adb0-5959-451f-b8db-db3558b96120/613f0c3a-b971-432d-a57c-70d59e311dbd/Realistic_news_photo_of_a_narrow_residential_street_in_Karac.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYjQ3YzE2MTU0NzNjODljOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODk5MDk5N30.pG-kSH8Is8a_EjeJbZDIdeL6Og1Is5yK_vIU8Ivfp3w",
+  "head1": "Karachi Mein Kal",
+  "head2_hl": "Pani Ki Kami",
+  "head2": "",
+  "kicker": "Hub Station Par Bijli Band",
+  "desc": "Orangi aur Metroville mein 50 MGD pani kam milega",
+  "source": "Dawn",
+  "date": "02 JAN 2027"
+ },
+ "caption": "Karachi walon dhyan dein: kal Sunday ko kai ilaqon mein pani kam aayega! 💧\nDawn ke mutabiq KWSC ke tarjuman ne bataya ke K-Electric ke salana maintenance kaam ki wajah se Sunday ko subah 10 baje se raat 8 baje tak Hub Pumping Station ki bijli band rahegi. Is se Orangi aur Metroville mein pani ki supply jazvi tor par mutasir hogi aur andaazan 50 million gallon rozana (MGD) pani kam milega. Is dauran Crush Plant-I aur II ke hydrants bhi band rahenge. Bijli bahal hone ke baad supply aahista aahista maamool par aa jayegi. KWSC ne shehriyon se pani kifayat se istemal karne ki apeal ki hai.\nKya aap ke ilaqe mein bhi pani ki kami rehti hai? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Karachi #KarachiWater #Pakistan",
+ "tiktok_title": "Karachi: kal Sunday ko Orangi, Metroville mein pani kam aayega",
+ "publish": {
+  "slot": "2027-01-02T12:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
