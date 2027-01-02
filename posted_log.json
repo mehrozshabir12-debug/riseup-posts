@@ -30819,5 +30819,34 @@
     "instagram": "PENDING"
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T12:00:00+05:00",
+  "request_id": "2027-01-02-karachi-water-hub-shutdown-sunday",
+  "layout": "bold",
+  "headline": "Karachi Water and Sewerage Corporation said power to the Hub Pumping Station will be suspended from 10am to 8pm on Sunday for K-Electric maintenance, partially affecting water supply to Orangi and Metroville with an estimated 50 MGD shortfall, Dawn reported.",
+  "source_outlet": "Dawn",
+  "source": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+    "published_at": "2027-01-02T07:58:52+05:00"
+   }
+  ],
+  "published": "2027-01-02T07:58:52+05:00",
+  "language": "Roman Urdu",
+  "scene": "ai_photo",
+  "seed": 500977700,
+  "image": "posts/2027-01-02-karachi-water-hub-shutdown-sunday.jpg",
+  "story": "posts/2027-01-02-karachi-water-hub-shutdown-sunday-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-02 12:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
