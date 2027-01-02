@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-02-kurram-coal-mine-explosion",
+ "type": "news",
+ "headline": "One person was killed and 12 were injured in a coal mine explosion in the Ali Sherzai area of Kurram district, Khyber Pakhtunkhwa, on Saturday, according to Rescue 1122, Arab News reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/1-killed-12-injured-in-coal-mine-explosion-in-northwestern-pakistan-3011720",
+   "published_at": "2027-01-02T12:44:48+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/97ef9c01-a395-460c-ad39-1203254e0661/c431a9bc-4ae5-49fc-b983-b6fb8c4d094c/Realistic_news_photo_of_a_small_coal_mine_entrance_on_a_dry_.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiODAwZDYwYWY4ZDc5NmYwOCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5OTA0NTE2N30.1gY_Strr1zisQJ4UEmklq8SSmnlXmUiN8ETFMdqIDjs",
+  "head1": "Kurram Ki Koyla Kaan",
+  "head2_hl": "Mein Dhamaka",
+  "head2": "",
+  "kicker": "1 Jaan Bahaq, 12 Zakhmi",
+  "desc": "Rescue 1122: 2 shadeed zakhmi mazdoor Peshawar muntaqil",
+  "source": "Arab News",
+  "date": "02 JAN 2027"
+ },
+ "caption": "Kurram ki koyla kaan mein dhamaka, 1 shakhs jaan bahaq aur 12 zakhmi! 📌\nArab News ke mutabiq Rescue 1122 ne Saturday ko bataya ke Khyber Pakhtunkhwa ke zila Kurram ke ilaqe Ali Sherzai mein koyle ki kaan mein dhamaka hua. Tamam 12 zakhmiyon ko pehle THQ Hospital Ghaljo le jaya gaya. Do shadeed zakhmi mazdooron, Muhammad Iqbal aur Fazal Rehman, ko Peshawar ke Hayatabad Medical Complex muntaqil kar diya gaya. Dhamake ki wajah abhi nahi batayi gayi.\nKya koyla kaanon mein mazdooron ki hifazat ke intezamat kaafi hain? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Kurram #KhyberPakhtunkhwa #Pakistan",
+ "tiktok_title": "Kurram ki koyla kaan mein dhamaka: 1 jaan bahaq, 12 zakhmi",
+ "publish": {
+  "slot": "2027-01-02T14:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
