@@ -30777,5 +30777,34 @@
   "source": "owner video",
   "tiktok_slot": "2027-01-02T02:00:00+05:00",
   "metricool_ids": {}
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "2027-01-02T10:00:00+05:00",
+  "request_id": "2027-01-02-saudi-backs-pakistan-qatar-mediation-iran",
+  "layout": "bold",
+  "headline": "Saudi Arabia's foreign ministry on Saturday backed the resumption of mediation by Pakistan and Qatar and called for an end to escalation, after President Trump announced new joint US-Israeli strikes on Iran on Friday, Arab News reported.",
+  "source_outlet": "Arab News",
+  "source": "https://www.arabnews.pk/pakistan/saudi-arabia-backs-resumption-of-pakistan-qatar-mediation-amid-us-israel-strikes-on-iran-3011713",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.pk/pakistan/saudi-arabia-backs-resumption-of-pakistan-qatar-mediation-amid-us-israel-strikes-on-iran-3011713",
+    "published_at": "2027-01-02T08:48:57+05:00"
+   }
+  ],
+  "published": "2027-01-02T08:48:57+05:00",
+  "language": "English",
+  "scene": "ai_photo",
+  "seed": 874262689,
+  "image": "posts/2027-01-02-saudi-backs-pakistan-qatar-mediation-iran.jpg",
+  "story": "posts/2027-01-02-saudi-backs-pakistan-qatar-mediation-iran-story.jpg",
+  "tiktok": false,
+  "anime": false,
+  "reel_kind": "none",
+  "scheduled": "2027-01-02 10:02 PKT",
+  "music": null,
+  "publish_status": "awaiting_publish",
+  "metricool_ids": {}
  }
 ]
