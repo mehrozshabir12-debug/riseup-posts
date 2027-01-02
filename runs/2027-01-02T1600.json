@@ -1,1 +1,36 @@
-{"slot": "2027-01-02T16:00:00+05:00", "outcome": "started", "run_started_pkt": "2027-01-02T15:47:00+05:00"}
+{
+ "slot": "2027-01-02T16:00:00+05:00",
+ "riseup_day": "2027-01-02",
+ "run_started_pkt": "2027-01-02T15:45:00+05:00",
+ "run_finished_pkt": "2027-01-02T16:00:00+05:00",
+ "test_mode": false,
+ "outcome": "scheduled",
+ "story": {
+  "headline": "PIA temporarily suspended all flight operations to the UAE, Dammam and Riyadh until 12 AM Sunday, January 3, citing Middle East airspace restrictions (Dawn).",
+  "sources": [{"outlet": "Dawn", "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east", "published_at": "2027-01-02T15:34:56+05:00"}]
+ },
+ "request_id": "2027-01-02-pia-suspends-uae-riyadh-dammam-flights",
+ "card_url": "https://raw.githubusercontent.com/mehrozshabir12-debug/riseup-posts/main/posts/2027-01-02-pia-suspends-uae-riyadh-dammam-flights.jpg",
+ "freshness_window": "2h",
+ "language": "Roman Urdu",
+ "image_attempts": [{"attempt": 1, "result": "ok", "model": "nano-banana-2-lite", "runway_task": "bca8791a-20f6-44af-a98d-e1aacf85f72b", "credits_remaining_after": 1779}],
+ "metricool": {
+  "feed": {"id": 499250859, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=3042454451065014658", "networks": {"facebook": "PENDING", "instagram": "PENDING", "tiktok": "PENDING"}},
+  "story": {"id": 499250913, "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7305396&openWithPostUuid=-5424655686489387703", "networks": {"facebook": "PENDING", "instagram": "PENDING"}}
+ },
+ "music": "none",
+ "stages": {
+  "metricool_read": "Brand 7305396 Asia/Karachi, FB/IG/TikTok connected. Slot window 13:00-17:00: no post at 16:00. 6h windows 2026-12-31T15:00..2027-01-03T04:00 all read OK. News feed posts this RiseUp day before slot = 3 (cap 10). No PIA/flight-suspension post in last 48h.",
+  "previous_slot_check": "14:00 feed 499109523 FB+IG PUBLISHED; 14:05 story 499109542 FB+IG PUBLISHED. No retries.",
+  "news_search": "Searched general, Dawn, Arab News, Geo. Newest suitable story: Dawn 15:34 PIA suspends UAE/Dammam/Riyadh flights (2h window). Arab News 15:40 confirms.",
+  "verification": "Dawn meta published 2027-01-02T15:34:56+05:00, modified 15:36:08. PIA on Saturday: all flights to UAE, Dammam, Riyadh suspended until 12 AM Sunday Jan 3; airspace restrictions in Middle East; monitoring with aviation authorities; call centre 111-786-786. All checked.",
+  "image": "Runway nano-banana-2-lite 4:3 airport departure hall, anonymous travellers, plain white jet; 1 attempt, no text/logos/public figures.",
+  "publish": "Workflow result awaiting_publish, no warnings. Feed card compared with 2027-01-02-kurram-coal-mine-explosion.jpg: identical approved layout; all text checked. Scheduled payloads.feed (FB+IG POST+TikTok 16:00) and payloads.story (FB+IG STORY 16:05) exactly as returned; all PENDING."
+ },
+ "skipped_candidates": [
+  {"headline": "One killed, Pakistanis among 12 injured by debris from air defense interception in Dubai (Arab News)", "reason": "casualty story; PIA suspension is broader public-service news"},
+  {"headline": "30 terrorists killed in KP operations: ISPR (Dawn)", "reason": "security/violence story; avoided"},
+  {"headline": "Naval chief: Pakistan ready to host US-Iran talks again", "reason": "lower direct impact on ordinary people"}
+ ],
+ "errors": []
+}
