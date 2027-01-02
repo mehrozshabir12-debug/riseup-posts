@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-02-saudi-backs-pakistan-qatar-mediation-iran",
+ "type": "news",
+ "headline": "Saudi Arabia's foreign ministry on Saturday backed the resumption of mediation by Pakistan and Qatar and called for an end to escalation, after President Trump announced new joint US-Israeli strikes on Iran on Friday, Arab News reported.",
+ "language": "English",
+ "sources": [
+  {
+   "outlet": "Arab News",
+   "url": "https://www.arabnews.pk/pakistan/saudi-arabia-backs-resumption-of-pakistan-qatar-mediation-amid-us-israel-strikes-on-iran-3011713",
+   "published_at": "2027-01-02T08:48:57+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/87567992-1ca0-4c24-a46f-719ec5b62f69/fc0d88fb-201a-4104-aad3-97d17db95daf/Realistic_news_photo_of_an_empty_formal_diplomatic_meeting_r.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZjFhNWE3Mzc4NzhjNWJlZCIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODk1MjUwM30.uLMoYCmytzj-PRe5g8ZeBOGcIoHQWH78OjvwH_XVGbU",
+  "head1": "Saudi Arabia Backs",
+  "head2_hl": "Pakistan",
+  "head2": "Mediation",
+  "kicker": "After New US-Israel Strikes On Iran",
+  "desc": "Riyadh calls for end to escalation and return to diplomacy",
+  "source": "Arab News",
+  "date": "02 JAN 2027"
+ },
+ "caption": "Saudi Arabia backs Pakistan and Qatar's mediation after new strikes on Iran 🇵🇰\nAccording to Arab News, Saudi Arabia's foreign ministry on Saturday backed the resumption of mediation by Pakistan and Qatar, called for an end to escalation and a return to diplomacy, and said it was following the fresh US-Iran escalation with \"grave concern\". On Friday, President Donald Trump announced new joint US-Israeli strikes on Iran. Pakistan hosted direct US-Iran talks in April and brokered an interim peace deal in June.\nCan Pakistan help bring peace back to the region? Tell us below 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #Pakistan #BreakingNews #WorldNews",
+ "tiktok_title": "Saudi Arabia backs Pakistan, Qatar mediation after new US-Israeli strikes on Iran",
+ "publish": {
+  "slot": "2027-01-02T10:00:00+05:00",
+  "networks": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {
+  "type": "none"
+ },
+ "ai_generated": true
+}
