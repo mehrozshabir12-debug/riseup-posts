@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-02-pia-suspends-uae-riyadh-dammam-flights",
+ "type": "news",
+ "headline": "PIA said on Saturday it has temporarily suspended all flight operations to the UAE, Dammam and Riyadh until 12 AM on Sunday, January 3, citing airspace restrictions in the Middle East, Dawn reported.",
+ "language": "Roman Urdu",
+ "sources": [
+  {
+   "outlet": "Dawn",
+   "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "published_at": "2027-01-02T15:34:56+05:00"
+  }
+ ],
+ "card": {
+  "photo_url": "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3.1-flash-lite-image/images/bca8791a-20f6-44af-a98d-e1aacf85f72b/ec0530f8-3a70-4f5b-bf18-f1fe7035f9ac/Realistic_news_photo_of_a_Pakistani_airport_departure_hall_i.jpg?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiZjZlNmRmZGE4Y2I5M2U4NSIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5ODk4NDkyMn0._VACH55dtdyquEGMbcUpF9eXdn3UBFufS-YiwVFCrOE",
+  "head1": "PIA Ki Parwazein",
+  "head2_hl": "Arzi Band",
+  "head2": "",
+  "kicker": "UAE, Riyadh Aur Dammam",
+  "desc": "Sunday, 3 January, 12 AM tak; wajah fazai pabandiyan",
+  "source": "Dawn",
+  "date": "02 JAN 2027"
+ },
+ "caption": "PIA ne UAE, Riyadh aur Dammam ki parwazein arzi taur par band kar di hain! ✈️\nDawn ke mutabiq PIA ne Saturday ko bataya ke Middle East mein fazai hudood (airspace) par pabandiyon ki wajah se UAE, Dammam aur Riyadh ki tamam parwazein Sunday, 3 January ke 12 AM tak band rahengi. PIA ka kehna hai ke woh aviation authorities ke saath surat-e-haal par musalsal nazar rakh rahi hai. Musafir apni flight ka status PIA call centre 111-786-786 se maloom karein.\nKya aap ya aap ke ghar wale in routes par safar karne wale thay? Comment mein batayein 👇\n\nImage: AI-generated illustration.\n\n#RiseUpPakistan #PakistanNews #PIA #Travel #Pakistan",
+ "tiktok_title": "PIA ki UAE, Riyadh aur Dammam parwazein 3 January 12 AM tak band",
+ "publish": {
+  "slot": "2027-01-02T16:00:00+05:00",
+  "networks": ["facebook", "instagram", "tiktok"],
+  "stories": true,
+  "dry_run": false
+ },
+ "reel": {"type": "none"},
+ "ai_generated": true
+}
